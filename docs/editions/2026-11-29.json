@@ -1,0 +1,1494 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T12:37:12.229Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞的記憶體、資料中心、晶圓設備與出口",
+      "en": "Memory, data centers, wafer equipment and trade in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "集邦科技公布 DRAM 採購與供給展望，ETIX 曼谷機房則確認投入服務，分別補上伺服器記憶體與東南亞資料中心的最新資訊。",
+    "en": "TrendForce updated its DRAM demand and supply outlook, while ETIX confirmed service at its Bangkok site, adding new information on server memory and Southeast Asian data center capacity."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "集邦科技估一般型 DRAM 合約價 2027 年漲幅逐季收斂，基礎情境下 2028 年可能轉跌。",
+        "en": "TrendForce expects smaller conventional DRAM contract price gains in 2027 and a possible decline in 2028."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "彭博以申報序號辨識出上海機房的一座技嘉 Blackwell 機櫃，買方、運送路徑及許可狀態未確認。",
+        "en": "Bloomberg matched a filing serial number to a Gigabyte Blackwell rack at a Shanghai site. Its buyer, route and licensing status remain unverified."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "檳城 10 月全品類出口達 1,241 億令吉，年增 109.3%，占馬來西亞出口 51.9%。",
+        "en": "Penang’s October exports rose 109.3% year over year to RM124.1 billion, accounting for 51.9% of Malaysia’s total."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "台灣 10 月景氣燈號續紅。機械及電機設備進口值年增 114.8%，實質半導體設備進口的去趨勢月指標下滑。",
+        "en": "Taiwan’s business signal stayed red. Machinery and electrical equipment imports rose 114.8% year over year, while the detrended monthly real semiconductor equipment import indicator fell."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "ETIX 曼谷 BKK#2 已上線，23MW 是新樓規劃 IT 容量；目前可用與已租用容量未公布。",
+        "en": "ETIX’s Bangkok BKK#2 is in service, with 23MW of planned IT capacity. Available and contracted capacity were not disclosed."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "trendforce-conventional-dram-contract-price-outlook-november-2026",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "集邦科技估一般型 DRAM 合約價漲幅於 2027 年收斂",
+        "en": "TrendForce expects conventional DRAM contract price gains to narrow in 2027"
+      },
+      "summary": {
+        "zh": "集邦科技 11 月 27 日公布 DRAM 供需展望，基礎情境是一般型 DRAM 合約價在 2027 年漲幅逐季收斂，2028 年可能轉跌。該機構把雲端業者的伺服器記憶體需求調整、原廠新增產能及製程升級列入估算。",
+        "en": "TrendForce published its DRAM outlook on November 27. Its base case calls for progressively smaller conventional DRAM contract price gains in 2027 and a possible decline in 2028, factoring in cloud operators’ server memory demand, added capacity and process upgrades."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "集邦科技表示，中國雲端服務商從 2026 年第四季初下修伺服器 DRAM 需求，釋出的供給大致由北美雲端業者吸收。研究也納入消費性電子業者的記憶體成本壓力，討論的是一般型 DRAM 合約市場。",
+            "en": "TrendForce said Chinese cloud service providers began cutting server DRAM requirements in early Q4 2026 and North American peers largely absorbed the released supply. Its analysis also factors in consumer electronics makers’ cost pressures and concerns the conventional DRAM contract market."
+          }
+        },
+        {
+          "label": {
+            "zh": "預測依據",
+            "en": "Forecast assumptions"
+          },
+          "text": {
+            "zh": "集邦科技預期新產能與製程轉換將增加 DRAM 位元供給。若伺服器出貨增速於 2028 年放緩，該機構的基礎情境估合約價從當年第一季下跌；若伺服器代工廠與新興雲端業者提前縮減採購，悲觀情境的轉折點落在 2027 年第四季。",
+            "en": "TrendForce expects capacity additions and process transitions to expand DRAM bit supply. If server shipment growth slows in 2028, its base case puts the first declines in Q1; its downside case puts the turn in Q4 2027 if server manufacturers and emerging cloud providers cut procurement earlier."
+          }
+        }
+      ],
+      "metric": "DRAM 合約價展望",
+      "metricLabel": {
+        "zh": "價格預測",
+        "en": "Price forecast"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "集邦科技 · DRAM 供需與合約價預測",
+            "en": "TrendForce · DRAM supply, demand and contract price outlook"
+          },
+          "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "集邦科技 · 中文研究說明",
+            "en": "TrendForce · Chinese language research release"
+          },
+          "url": "https://www.trendforce.com.tw/presscenter/news/20261127-13325.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 記憶體報導",
+            "en": "United Daily News · Memory report"
+          },
+          "url": "https://udn.com/news/story/7240/9906834?from=udn-catelistnews_ch2",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣、美國、中國",
+          "en": "Taiwan, United States, China"
+        },
+        "industries": {
+          "zh": "DRAM 記憶體、伺服器、資料中心",
+          "en": "DRAM, servers, data centers"
+        },
+        "chain": {
+          "zh": "DRAM 記憶體至伺服器與資料中心",
+          "en": "DRAM through servers and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "集邦科技稱部分雲端服務商下修伺服器 DRAM 需求。",
+            "en": "TrendForce reported lower server DRAM demand estimates at some cloud providers."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "一般型 DRAM 供需變動反映在伺服器及消費電子採購。",
+            "en": "Conventional DRAM serves both server and consumer electronics procurement."
+          },
+          "timing": {
+            "zh": "集邦科技於 11 月 27 日公布公開展望，聯合報於 11 月 28 日報導。",
+            "en": "TrendForce released the public outlook on November 27 and United Daily News covered it on November 28."
+          },
+          "unknowns": {
+            "zh": "公開資料沒有列出合約報價、跌幅或各客戶調整量。",
+            "en": "The public release gives no contract prices, rate of decline or customer level volumes."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對記憶體製程電源與測試設備業者而言，值得向原廠確認新增位元供給來自製程轉換或擴充晶圓投片。公開展望沒有廠別排程，還無法判斷新增設備的認證時點。",
+        "en": "Process power and memory test suppliers would ask manufacturers how much additional bit output comes from node transitions and how much comes from added wafer starts. The public outlook gives no fab schedules to establish equipment qualification timing."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：彭博以序號辨識上海機房的一座技嘉 Blackwell 機櫃",
+        "en": "Follow-up: Bloomberg traces a Blackwell rack in Shanghai to Taiwan’s Gigabyte"
+      },
+      "summary": {
+        "zh": "彭博 11 月 27 日報導，依中國監管申報所載序號與保固資料，比對出上海一處資料中心使用一座由台灣技嘉組裝的 GB300 NVL72 機櫃。彭博稱營運商之一曾公開表示為新加坡 Megaspeed 提供服務，機櫃的銷售對象與運送路徑仍未獲證實。",
+        "en": "Bloomberg reported on November 27 that it matched a regulatory filing serial number to warranty records for a Gigabyte GB300 NVL72 rack at a Shanghai data center. It said one site operator had identified itself as a service provider to Singapore’s Megaspeed. The rack’s buyer and shipping route are unconfirmed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "技嘉為輝達平台組裝伺服器與機櫃。彭博把申報序號與保固資料的型號比對，並稱技嘉以公司政策為由，未回答該設備最初賣給誰或何時出售。",
+            "en": "Gigabyte assembles servers and racks based on NVIDIA platforms. Bloomberg said it matched the filing serial number to a model in warranty records and that Gigabyte cited company policy in declining to identify the original buyer or sale date."
+          }
+        },
+        {
+          "label": {
+            "zh": "與既有規則的關係",
+            "en": "Regulatory context"
+          },
+          "text": {
+            "zh": "美國工業與安全局 11 月 19 日生效的規則，對向新加坡等指定司法管轄區出貨的特定先進晶片，以及特定海外遠端算力存取安排，增訂許可要求。彭博新披露的是特定機櫃的辨識結果。",
+            "en": "The November 19 U.S. rule added licensing requirements for specified advanced chip shipments to jurisdictions including Singapore and for certain remote access arrangements. Bloomberg’s new reporting concerns the identification of a specific rack."
+          }
+        }
+      ],
+      "metric": "GB300 NVL72",
+      "metricLabel": {
+        "zh": "報導辨識型號",
+        "en": "Model identified in reporting"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "彭博 · 檔案及保固序號比對",
+            "en": "Bloomberg · Filing and warranty lookup"
+          },
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "海峽時報 · 彭博調查及公司回應",
+            "en": "The Straits Times · Bloomberg reporting and company responses"
+          },
+          "url": "https://www.straitstimes.com/asia/east-asia/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "美國聯邦公報 · 先進半導體遠端存取規則",
+            "en": "Federal Register · Advanced semiconductor remote access rule"
+          },
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣、新加坡、中國、美國",
+          "en": "Taiwan, Singapore, China, United States"
+        },
+        "industries": {
+          "zh": "AI 伺服器、整機機櫃、資料中心",
+          "en": "AI servers, integrated racks, data centers"
+        },
+        "chain": {
+          "zh": "伺服器整機至資料中心算力",
+          "en": "Integrated servers through data center compute"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "報導把台灣機櫃組裝商與特定機房設備連起來，並援引營運商對新加坡客戶關係的說法。",
+            "en": "The report links a Taiwanese rack assembler to specific data center equipment and cites an operator’s statement about its relationship with a Singapore customer."
+          },
+          "timing": {
+            "zh": "彭博 11 月 27 日首刊，更新時間為台北時間 11 月 28 日。",
+            "en": "Bloomberg first published on November 27 and updated the report on November 28 Taipei time."
+          },
+          "unknowns": {
+            "zh": "機櫃辨識仰賴彭博查閱的申報與序號資料。公開來源未能確認運送途徑、實際買方或該設備所涉的許可狀態。",
+            "en": "The identification relies on filings and serial records reviewed by Bloomberg. The route, buyer and applicable licensing status remain unverified."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "彭博以申報序號辨識的技嘉機櫃",
+            "en": "Gigabyte rack identified by Bloomberg from the filing serial"
+          },
+          "current": 1,
+          "unit": "個機櫃",
+          "period": {
+            "zh": "2026 年 11 月報導所辨識",
+            "en": "Identified in November 2026 reporting"
+          },
+          "owner": {
+            "zh": "彭博",
+            "en": "Bloomberg"
+          },
+          "sourceUrl": "https://news.bloomberglaw.com/tech-and-telecom-law/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "向整機廠供應機櫃電源與量測設備的業者，可確認客戶如何記錄機櫃序號、交付對象與最終部署地址。單一序號比對不足以判斷其他批次的交付路徑或供應量。",
+        "en": "Rack power and instrumentation suppliers could ask integrators how they track rack serials, recipients and final deployment addresses. A single serial number match cannot establish routes or volumes for other shipments."
+      },
+      "location": {
+        "zh": "中國上海，長三角專案資料中心（設備所在地，據彭博報導）",
+        "en": "Yangtze River Delta Project data center, Shanghai, China (reported equipment site)"
+      }
+    },
+    {
+      "id": 3,
+      "topic": "malaysia-dosm-october-2026-penang-trade",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "檳城 10 月出口 1,241 億令吉，年增 109.3%",
+        "en": "Penang October exports reach RM124.1 billion, up 109.3% year over year"
+      },
+      "summary": {
+        "zh": "馬來西亞統計局 11 月 27 日發布分州數據，檳城 10 月出口年增 109.3% 至 1,241 億令吉，占全國出口 51.9%。出口是州別全品類加總；馬來西亞另有全國電子電機產品資料，可用來辨別統計範圍。",
+        "en": "Malaysia’s statistics department reported on November 27 that Penang’s October exports rose 109.3% year over year to RM124.1 billion, or 51.9% of national exports. The state figures cover all products, while Malaysia separately publishes national electrical and electronics trade data."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "發布數據",
+            "en": "Published figures"
+          },
+          "text": {
+            "zh": "依統計局同月分州表，檳城進口 679 億令吉，年增 104.3%；馬來西亞整體出口 2,392 億令吉，年增 61.1%。檳城的出口增額為 648 億令吉，統計局列為各州中最高。",
+            "en": "The same state table puts Penang imports at RM67.9 billion, up 104.3% year over year, and Malaysian exports at RM239.2 billion, up 61.1%. The department reported an RM64.8 billion increase in Penang exports, the largest among states."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "馬來西亞投資、貿易及工業部 11 月 20 日的全國資料指出，電子電機產品是 10 月全國出口增長的最大來源，該類出口較上年同月增加 585.1 億令吉。國家與州別統計的分類口徑不同，這筆增額無法分配到檳城。",
+            "en": "In its November 20 national release, Malaysia’s trade ministry identified electrical and electronics products as the largest contributor to October export growth, with category exports up by RM58.51 billion from a year earlier. The national product and state totals do not allocate that increase to Penang."
+          }
+        }
+      ],
+      "metric": "1,241 億令吉",
+      "metricLabel": {
+        "zh": "檳城 10 月出口額",
+        "en": "Penang October exports"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "馬來西亞統計局 · 10 月分州進出口",
+            "en": "DOSM · October trade by state"
+          },
+          "url": "https://www.dosm.gov.my/portal-main/release-content/export-import-statistics-by-state-oct2026",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞統計局 · 分州新聞稿與數表",
+            "en": "DOSM · State trade release and tables"
+          },
+          "url": "https://www.dosm.gov.my/site/downloadrelease?admin_view=&id=export-import-statistics-by-state-oct2026&lang=English",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞投資、貿易及工業部 · 10 月全國貿易",
+            "en": "Malaysia Ministry of Investment, Trade and Industry · October national trade"
+          },
+          "url": "https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_Oct2026.pdf",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "電子電機產品、製造工廠、出口貿易",
+          "en": "Electrical and electronics products, factories, merchandise trade"
+        },
+        "chain": {
+          "zh": "電子製造工廠至終端出口",
+          "en": "Electronics factories through merchandise exports"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "檳城出口與進口額均較上年同期增加，分州資料沒有品類訂單量。",
+            "en": "Penang exports and imports rose year over year. The state data give no product order volumes."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "分州統計顯示檳城在貨物出口的比重；全國電子電機數字提供產業背景。",
+            "en": "The state report quantifies Penang’s share of merchandise exports. The national electrical and electronics data provide industry context."
+          },
+          "timing": {
+            "zh": "本次數據涵蓋 2026 年 10 月，分州結果於 11 月 27 日公布。",
+            "en": "The data cover October 2026, with the state release issued on November 27."
+          },
+          "unknowns": {
+            "zh": "分州摘要沒有列出檳城半導體或個別電子產品金額，也沒有公司或客戶資料。",
+            "en": "The state release gives no Penang breakdown for semiconductor or individual electronics products, and no company or customer data."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "檳城出口",
+            "en": "Penang exports"
+          },
+          "current": 124100,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞統計局",
+            "en": "DOSM"
+          },
+          "sourceUrl": "https://www.dosm.gov.my/site/downloadrelease?admin_view=&id=export-import-statistics-by-state-oct2026&lang=English",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 1.093,
+          "baseStatus": "當期新聞稿未列可比基期值"
+        },
+        {
+          "name": {
+            "zh": "檳城進口",
+            "en": "Penang imports"
+          },
+          "current": 67900,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞統計局",
+            "en": "DOSM"
+          },
+          "sourceUrl": "https://www.dosm.gov.my/site/downloadrelease?admin_view=&id=export-import-statistics-by-state-oct2026&lang=English",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 1.043,
+          "baseStatus": "當期新聞稿未列可比基期值"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞出口",
+            "en": "Malaysia exports"
+          },
+          "current": 239200,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞統計局",
+            "en": "DOSM"
+          },
+          "sourceUrl": "https://www.dosm.gov.my/site/downloadrelease?admin_view=&id=export-import-statistics-by-state-oct2026&lang=English",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.611,
+          "baseStatus": "當期新聞稿未列可比基期值"
+        },
+        {
+          "name": {
+            "zh": "檳城占全國出口比重",
+            "en": "Penang share of national exports"
+          },
+          "current": 0.519,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞統計局",
+            "en": "DOSM"
+          },
+          "sourceUrl": "https://www.dosm.gov.my/portal-main/release-content/export-import-statistics-by-state-oct2026",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "檳城出口年增額",
+            "en": "Increase in Penang exports from a year earlier"
+          },
+          "current": 64800,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 10 月較上年同期",
+            "en": "October 2026 versus a year earlier"
+          },
+          "owner": {
+            "zh": "馬來西亞統計局",
+            "en": "DOSM"
+          },
+          "sourceUrl": "https://www.dosm.gov.my/portal-main/release-content/export-import-statistics-by-state-oct2026",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞電子電機出口年增額",
+            "en": "Increase in Malaysian electrical and electronics exports from a year earlier"
+          },
+          "current": 58510,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 10 月全國貿易",
+            "en": "October 2026 national trade"
+          },
+          "owner": {
+            "zh": "馬來西亞投資、貿易及工業部",
+            "en": "Malaysia Ministry of Investment, Trade and Industry"
+          },
+          "sourceUrl": "https://www.miti.gov.my/miti/resources/Media%20Release/Press_Release_Trade_Performance_Oct2026.pdf",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "面向檳城電子製造客戶的量測與製程電源供應商，可向客戶確認測試、組裝或零組件出貨何者改變。州別總額無法定位到個別廠區、設備採購或訂單。",
+        "en": "Measurement and process power suppliers serving Penang manufacturers would look for customer confirmation of changes in test, assembly or component shipments. State totals do not identify individual sites, equipment purchases or orders."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "taiwan-ndc-october-2026-business-indicators",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣 10 月景氣燈號續紅，機械及電機設備進口值年增 114.8%",
+        "en": "Taiwan’s October business signal stays red as machinery and electrical equipment imports rise 114.8%"
+      },
+      "summary": {
+        "zh": "國發會 11 月 27 日公布，台灣 10 月景氣對策信號為 40 分，較 9 月減少 1 分，續呈紅燈。機械及電機設備進口值年增 114.8%，同一份報告中，另一項去除長期趨勢的實質半導體設備進口指標較上月下滑。",
+        "en": "Taiwan’s National Development Council reported on November 27 that the October monitoring indicator scored 40, down one point from September, and stayed red. The value of machinery and electrical equipment imports rose 114.8% year over year, while a separate detrended index of real semiconductor equipment imports fell from the previous month."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published figures"
+          },
+          "text": {
+            "zh": "國發會列出的海關出口值變動率為 67.9%，機械及電機設備進口值變動率由 9 月修正後的 82.2% 升至 114.8%。製造業營業氣候測驗點由 101.79 降至 98.94，對應燈號由黃紅轉為綠燈。",
+            "en": "The council put customs export growth at 67.9% and the machinery and electrical equipment import growth rate at 114.8%, versus a revised 82.2% in September. The manufacturing sentiment measure fell to 98.94 from 101.79, changing its signal from yellow-red to green."
+          }
+        },
+        {
+          "label": {
+            "zh": "設備統計口徑",
+            "en": "Equipment measures"
+          },
+          "text": {
+            "zh": "機械及電機設備進口是景氣對策信號的組成項目；實質半導體設備進口則是領先指標的組成項目。後者比較去除長期趨勢後的月度變化，涵蓋範圍和比較基礎不同。",
+            "en": "Machinery and electrical equipment imports are a component of the monitoring signal. Real semiconductor equipment imports are part of the leading indicator and are compared month over month after detrending, so the measures differ in scope and basis."
+          }
+        }
+      ],
+      "metric": "40 分",
+      "metricLabel": {
+        "zh": "景氣對策信號",
+        "en": "Business monitoring score"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "國發會 · 10 月景氣概況",
+            "en": "Taiwan NDC · October business indicators"
+          },
+          "url": "https://www.ndc.gov.tw/nc_332_40723",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 景氣燈號報導",
+            "en": "Economic Daily News · Business indicator report"
+          },
+          "url": "https://money.udn.com/money/story/10869/9906804?from=edn_focus_index",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體設備、機械與電機設備、工廠",
+          "en": "Semiconductor equipment, machinery and electrical equipment, factories"
+        },
+        "chain": {
+          "zh": "設備進口至工廠與晶圓製造",
+          "en": "Equipment imports through factories and wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "機械及電機設備進口值年增，實質半導體設備進口的去趨勢月指標下滑。",
+            "en": "Machinery and electrical equipment import values rose year over year, while the detrended monthly index for real semiconductor equipment imports fell."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "設備進口與製造業景氣指標可用來辨識不同口徑下的活動變化。",
+            "en": "The release tracks import and manufacturing activity using distinct measures."
+          },
+          "timing": {
+            "zh": "統計涵蓋 2026 年 10 月，國發會於 11 月 27 日公布。",
+            "en": "The indicators cover October 2026 and were released on November 27."
+          },
+          "unknowns": {
+            "zh": "國發會未在新聞稿中列出實質半導體設備進口指標的月減幅，也沒有按製程列出設備進口。",
+            "en": "The release gives neither the monthly change in the real semiconductor equipment import indicator nor imports by process type."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "景氣對策信號綜合判斷分數",
+            "en": "Business monitoring score"
+          },
+          "current": 40,
+          "unit": "點",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "台灣國發會",
+            "en": "Taiwan NDC"
+          },
+          "sourceUrl": "https://www.ndc.gov.tw/nc_332_40723",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 41,
+          "basePeriod": {
+            "zh": "2026 年 9 月",
+            "en": "September 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "國發會前月分數"
+        },
+        {
+          "name": {
+            "zh": "機械及電機設備進口值年增率",
+            "en": "Machinery and electrical equipment import growth year over year"
+          },
+          "current": 1.148,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "台灣國發會",
+            "en": "Taiwan NDC"
+          },
+          "sourceUrl": "https://www.ndc.gov.tw/nc_332_40723",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.822,
+          "basePeriod": {
+            "zh": "2026 年 9 月",
+            "en": "September 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "前月上修後年增率"
+        },
+        {
+          "name": {
+            "zh": "海關出口值年增率",
+            "en": "Customs export growth year over year"
+          },
+          "current": 0.679,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "台灣國發會",
+            "en": "Taiwan NDC"
+          },
+          "sourceUrl": "https://www.ndc.gov.tw/nc_332_40723",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.676,
+          "basePeriod": {
+            "zh": "2026 年 9 月",
+            "en": "September 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "國發會前月年增率"
+        },
+        {
+          "name": {
+            "zh": "製造業營業氣候測驗點",
+            "en": "Manufacturing sentiment indicator"
+          },
+          "current": 98.94,
+          "unit": "指數點",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "台灣國發會",
+            "en": "Taiwan NDC"
+          },
+          "sourceUrl": "https://www.ndc.gov.tw/nc_332_40723",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 101.79,
+          "basePeriod": {
+            "zh": "2026 年 9 月",
+            "en": "September 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "前月上修後指數"
+        }
+      ],
+      "ceoView": {
+        "zh": "製程電源與量測設備業者可向設備商確認進口變動對應到哪些設備與裝機階段。總體指標無法辨別既有訂單到貨、備品採購或新增專案。",
+        "en": "Process power and instrumentation suppliers could ask equipment makers which tool categories and installation stages account for shipment changes. Aggregate indicators cannot distinguish delivery of existing orders, spare purchases or new projects."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "etix-bkk2-thailand-operational-status-november-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "ETIX 曼谷第二座資料中心已上線，規劃 IT 容量 23MW",
+        "en": "ETIX’s second Bangkok data center is live with 23MW of planned IT capacity"
+      },
+      "summary": {
+        "zh": "DatacenterDynamics 11 月 26 日引述業者證實，ETIX 在泰國曼谷東南側的 BKK#2 資料中心已投入服務。ETIX 先前公布新樓規劃 IT 容量 23MW，支援液冷與氣冷。",
+        "en": "DatacenterDynamics reported on November 26 that ETIX’s BKK#2 data center southeast of Bangkok, Thailand, was in service. ETIX previously specified 23MW of planned IT capacity for the building, with support for liquid and air cooling."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "BKK#2 鄰接 BKK#1，兩棟合為曼谷園區。ETIX 先前的融資公告說，BKK#2 依建置階段擴充；DatacenterDynamics 引述業者稱園區現已達 25MW，ETIX 官網則列兩棟合併規劃容量 28MW。",
+            "en": "BKK#2 sits beside BKK#1, and the two buildings form the Bangkok campus. ETIX’s earlier financing release described a phased buildout. DatacenterDynamics cited ETIX as saying the campus had reached 25MW, while ETIX’s campus page lists 28MW of combined design capacity."
+          }
+        },
+        {
+          "label": {
+            "zh": "啟用時間",
+            "en": "Opening timeline"
+          },
+          "text": {
+            "zh": "業者表示已於 10 月 14 日舉行開幕活動；11 月 26 日刊出的報導確認機房已上線。",
+            "en": "The operator said it held an opening event on October 14. Reporting published November 26 confirmed that the site was in service."
+          }
+        }
+      ],
+      "metric": "23MW",
+      "metricLabel": {
+        "zh": "BKK#2 規劃 IT 容量",
+        "en": "BKK#2 planned IT capacity"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "ETIX · 曼谷園區融資與機房規格",
+            "en": "ETIX · Bangkok campus financing and specifications"
+          },
+          "url": "https://www.etixeverywhere.com/etix-muzinich-us70m-bangkok-data-center-campus/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "ETIX · 曼谷據點地址與容量",
+            "en": "ETIX · Bangkok sites and capacities"
+          },
+          "url": "https://www.etixeverywhere.com/data-centers-in-bangkok/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "ETIX · 曼谷園區機櫃與冷卻規格",
+            "en": "ETIX · Bangkok campus rack and cooling specifications"
+          },
+          "url": "https://apac.etixeverywhere.com/thailand-bangkok-data-center-campus/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "DatacenterDynamics · 啟用消息與業者說法",
+            "en": "DatacenterDynamics · Service update and operator statements"
+          },
+          "url": "https://www.datacenterdynamics.com/en/news/etix-launches-23mw-data-center-in-bangkok-thailand/",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-26",
+        "countries": {
+          "zh": "泰國",
+          "en": "Thailand"
+        },
+        "industries": {
+          "zh": "資料中心、機櫃供電、液冷與氣冷",
+          "en": "Data centers, rack power, liquid and air cooling"
+        },
+        "chain": {
+          "zh": "電源與液冷至資料中心機房",
+          "en": "Power and cooling through data center halls"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "機櫃密度及冷卻規格直接關聯資料中心的電源轉換與散熱設備。",
+            "en": "Rack density and cooling specifications relate directly to data center power conversion and thermal equipment."
+          },
+          "timing": {
+            "zh": "事件欄顯示媒體確認上線的 11 月 26 日；開幕活動在 10 月 14 日舉行。",
+            "en": "The event field records the November 26 service report. The opening ceremony took place on October 14."
+          },
+          "unknowns": {
+            "zh": "公開資料未分列新樓可用與已租用容量。DatacenterDynamics 引述業者稱新樓單櫃上限為 150kW，ETIX 官網則列最高 200kW，兩種配置的適用範圍未說明。",
+            "en": "Available and contracted capacity for the new building remain undisclosed. DatacenterDynamics cited a 150kW rack maximum; ETIX’s site lists up to 200kW, without clarifying how the configurations differ."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "BKK#2 規劃 IT 容量",
+            "en": "BKK#2 planned IT capacity"
+          },
+          "current": 23,
+          "unit": "MW",
+          "period": {
+            "zh": "BKK#2 建置規格",
+            "en": "BKK#2 design"
+          },
+          "owner": {
+            "zh": "ETIX",
+            "en": "ETIX"
+          },
+          "sourceUrl": "https://www.etixeverywhere.com/etix-muzinich-us70m-bangkok-data-center-campus/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "業者所述曼谷園區容量",
+            "en": "Bangkok campus capacity stated by the operator"
+          },
+          "current": 25,
+          "unit": "MW",
+          "period": {
+            "zh": "2026 年 11 月業者說法",
+            "en": "Operator statement in November 2026"
+          },
+          "owner": {
+            "zh": "ETIX，由 DatacenterDynamics 引述",
+            "en": "ETIX, quoted by DatacenterDynamics"
+          },
+          "sourceUrl": "https://www.datacenterdynamics.com/en/news/etix-launches-23mw-data-center-in-bangkok-thailand/",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "兩棟機房合併規劃容量",
+            "en": "Combined design capacity of both buildings"
+          },
+          "current": 28,
+          "unit": "MW",
+          "period": {
+            "zh": "曼谷園區設計規格",
+            "en": "Bangkok campus design"
+          },
+          "owner": {
+            "zh": "ETIX",
+            "en": "ETIX"
+          },
+          "sourceUrl": "https://apac.etixeverywhere.com/thailand-bangkok-data-center-campus/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "媒體所引機櫃功率密度上限",
+            "en": "Rack power ceiling cited in reporting"
+          },
+          "current": 150,
+          "unit": "kW",
+          "period": {
+            "zh": "BKK#2 業者說法",
+            "en": "BKK#2 operator statement"
+          },
+          "owner": {
+            "zh": "ETIX，由 DatacenterDynamics 引述",
+            "en": "ETIX, quoted by DatacenterDynamics"
+          },
+          "sourceUrl": "https://www.datacenterdynamics.com/en/news/etix-launches-23mw-data-center-in-bangkok-thailand/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "官網所列機櫃功率密度上限",
+            "en": "Rack power ceiling on the operator site"
+          },
+          "current": 200,
+          "unit": "kW",
+          "period": {
+            "zh": "曼谷園區設計規格",
+            "en": "Bangkok campus design"
+          },
+          "owner": {
+            "zh": "ETIX",
+            "en": "ETIX"
+          },
+          "sourceUrl": "https://apac.etixeverywhere.com/thailand-bangkok-data-center-campus/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心電源與監控設備供應商可向 ETIX 確認部署階段與各機房的實際機櫃功率分布。機櫃上限和園區口徑都無法推算單批設備數量。",
+        "en": "Data center power and monitoring suppliers would ask ETIX about deployment phases and the actual rack power mix by hall. The rack ceiling and campus figure do not establish equipment quantities for any phase."
+      },
+      "location": {
+        "zh": "泰國北欖府 Bang Chalong，ETIX BKK#2（曼谷東南側專案所在地）",
+        "en": "ETIX BKK#2, Bang Chalong, Samut Prakan, Thailand (project site southeast of Bangkok)"
+      }
+    },
+    {
+      "id": 6,
+      "topic": "tsmc-esmc-dresden-fab-schedule-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：台積電稱德勒斯登合資晶圓廠進度如期",
+        "en": "Follow-up: TSMC says its Dresden joint venture fab remains on schedule"
+      },
+      "summary": {
+        "zh": "台積電 11 月 27 日回應媒體，表示與英飛凌、博世及恩智浦合資的德勒斯登晶圓廠進度如期。中央社報導該廠預計 2027 年底投產；台積電先前公布的設計月產能為 4 萬片 12 吋晶圓。",
+        "en": "TSMC told local media on November 27 that its Dresden fab with Infineon, Bosch and NXP remains on schedule. CNA reported that production is expected in late 2027. TSMC previously disclosed a design capacity of 40,000 300mm wafers a month."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "台積電與合作夥伴 2023 年公告的德勒斯登計畫包括 28 奈米及 22 奈米平面 CMOS、16 奈米及 12 奈米 FinFET 製程，面向汽車及工業晶片客戶。設計產能是整廠規劃。",
+            "en": "The venture’s 2023 announcement specified 28nm and 22nm planar CMOS and 16nm and 12nm FinFET processes for automotive and industrial chips. The design capacity applies to the planned fab."
+          }
+        },
+        {
+          "label": {
+            "zh": "工程進度",
+            "en": "Construction timeline"
+          },
+          "text": {
+            "zh": "中央社報導廠房主體於 2026 年 9 月完成，台積電 11 月 27 日的回應重申整體工程按計畫推進。",
+            "en": "CNA reported that the main structure was completed in September 2026. TSMC’s November 27 response reiterated that the project was proceeding to plan."
+          }
+        }
+      ],
+      "metric": "2027 年底",
+      "metricLabel": {
+        "zh": "媒體報導的投產時程",
+        "en": "Reported production target"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 台積電回應德勒斯登廠進度",
+            "en": "Economic Daily News · TSMC response on Dresden schedule"
+          },
+          "url": "https://money.udn.com/money/story/5599/9906798?from=edn_related_storybottom",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 德勒斯登晶圓廠與時程",
+            "en": "CNA · Dresden fab and schedule"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611270023.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "台積電 · ESMC 合資案與設計產能",
+            "en": "TSMC · ESMC joint venture and rated capacity"
+          },
+          "url": "https://pr.tsmc.com/english/news/3049",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣、德國",
+          "en": "Taiwan, Germany"
+        },
+        "industries": {
+          "zh": "晶圓代工、汽車與工業晶片",
+          "en": "Wafer foundry, automotive and industrial chips"
+        },
+        "chain": {
+          "zh": "設備與晶圓製造至汽車及工業終端",
+          "en": "Equipment and wafer fabrication through automotive and industrial end markets"
+        },
+        "changes": {
+          "investment": {
+            "zh": "台積電稱工程如期，未披露追加投資。",
+            "en": "TSMC said construction remained on schedule and gave no new investment figure."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "台積電維持原公布的德國合資布局。",
+            "en": "TSMC reported that the previously announced German joint venture project remained on track."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣晶圓代工商參與合資並提供製程技術。",
+            "en": "The Taiwanese foundry is a joint venture partner and provides process technology."
+          },
+          "timing": {
+            "zh": "台積電於 11 月 27 日回應媒體，2027 年底仍為報導所列投產時程。",
+            "en": "TSMC responded to media on November 27. Late 2027 remains the reported production target."
+          },
+          "unknowns": {
+            "zh": "11 月回應未公布新設備進駐日期、各階段產能或客戶驗證時間。",
+            "en": "The November response gave no new equipment move-in dates, phase capacities or customer qualification dates."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "ESMC 規劃月產能",
+            "en": "ESMC rated monthly capacity"
+          },
+          "current": 40000,
+          "unit": "wafers/month",
+          "period": {
+            "zh": "德勒斯登廠設計規格",
+            "en": "Dresden fab design"
+          },
+          "owner": {
+            "zh": "ESMC 合資夥伴，由台積電發布",
+            "en": "ESMC partners, announced by TSMC"
+          },
+          "sourceUrl": "https://pr.tsmc.com/english/news/3049",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "服務晶圓廠的射頻電源與量測業者，可向合資公司確認平面 CMOS 與 FinFET 設備裝機及驗證的分段時程。整廠設計產能尚無法換算首批設備或各製程的採購量。",
+        "en": "RF power and measurement suppliers serving wafer fabs would ask the venture about tool move-in and qualification dates for planar CMOS and FinFET. The fab’s rated capacity does not establish initial tool quantities or purchases by process."
+      },
+      "location": {
+        "zh": "德國薩克森邦德勒斯登，ESMC 晶圓廠（專案所在地）",
+        "en": "ESMC wafer fab, Dresden, Saxony, Germany (project site)"
+      }
+    },
+    {
+      "id": 7,
+      "topic": "micron-taoyuan-labor-mediation-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "美光桃園工會將於 12 月 2 日提案，12 月 4 日再調解",
+        "en": "Micron’s Taoyuan union to submit a proposal on December 2 before December 4 mediation"
+      },
+      "summary": {
+        "zh": "桃園市勞動局 11 月 26 日召開美光桃園勞資爭議第二次調解。依地方媒體引述勞動局，工會同意在 12 月 2 日提交方案，勞資雙方定於 12 月 4 日再次調解。",
+        "en": "Taoyuan’s labor department held its second mediation session in the Micron Taoyuan labor dispute on November 26. Local reporting cited the department as saying the union would submit a proposal on December 2, with a third mediation scheduled for December 4."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "這次調解涉及美光桃園記憶體晶圓營運的獎酬爭議。焦點事件報導，桃園工會成員先前投票否決資方的方案，工會將改提自己的版本。",
+            "en": "The mediation concerns a compensation dispute at Micron’s Taoyuan memory wafer operations. Events in Focus reported that union members rejected the company’s earlier offer and would make their own proposal."
+          }
+        },
+        {
+          "label": {
+            "zh": "調解安排",
+            "en": "Mediation arrangements"
+          },
+          "text": {
+            "zh": "桃園電子報引述勞動局說法，資方同意在對與會工會人員與律師設有一定保密義務的情況下，提供相關獎酬說明資料供工會評估。",
+            "en": "Taoyuan Electronic News cited the labor department as saying the company agreed to provide compensation materials for review subject to confidentiality conditions for participating union representatives and lawyers."
+          }
+        }
+      ],
+      "metric": "12 月 4 日",
+      "metricLabel": {
+        "zh": "下一次調解",
+        "en": "Next mediation"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "自由時報 · 桃園市勞動局調解說明",
+            "en": "Liberty Times · Taoyuan labor department account of mediation"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5654712",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "焦點事件 · 工會投票與調解報導",
+            "en": "Events in Focus · Union vote and mediation report"
+          },
+          "url": "https://eventsinfocus.org/news/7148581",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "桃園電子報 · 調解後資料與方案安排",
+            "en": "Taoyuan Electronic News · Mediation follow-up and proposal schedule"
+          },
+          "url": "https://n.yam.com/Article/20261127435001",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Newtalk · 桃園市府查證與後續調解",
+            "en": "Newtalk · City government response and mediation schedule"
+          },
+          "url": "https://newtalk.tw/news/view/2026-11-26/1073962",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-26",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "DRAM 記憶體、晶圓製造、人力",
+          "en": "DRAM, wafer fabrication, workforce"
+        },
+        "chain": {
+          "zh": "記憶體晶圓工廠",
+          "en": "Memory wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "調解針對既有記憶體晶圓營運的員工獎酬。",
+            "en": "The mediation concerns employee compensation at an existing memory wafer operation."
+          },
+          "timing": {
+            "zh": "11 月 26 日進行第二次調解，桃園電子報於 11 月 28 日更新報導。",
+            "en": "The second mediation took place on November 26. Taoyuan Electronic News updated its report on November 28."
+          },
+          "unknowns": {
+            "zh": "工會方案與最終協議尚未公布。桃園市府表示，未取得足以證實當時關廠與資遣傳聞的資訊。",
+            "en": "The union proposal and any final agreement remain unpublished. Taoyuan’s city government said it had found no information confirming reports of a closure and layoffs."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "服務美光桃園廠的製程電源與測試設備商，可向廠方確認既定維護及裝機窗口。調解進度尚無法判斷晶圓投片或現場設備時程是否改變。",
+        "en": "Process power and test equipment suppliers serving Micron Taoyuan would check existing maintenance and installation windows with the site. The mediation timetable says little about wafer starts or equipment schedules."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "tokyo-electron-southern-taiwan-rd-office-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "東京威力科創規劃 2027 年整合高雄據點並啟用新辦公室",
+        "en": "Tokyo Electron plans to consolidate Kaohsiung sites and open a new office in 2027"
+      },
+      "summary": {
+        "zh": "東京威力科創台灣 11 月 26 日透過新聞稿表示，規劃於 2027 年整合現有高雄據點並啟用新辦公室。公司也確認，2026 年已在南部科學園區開設台南研發中心，支援先進製程及高階設備。",
+        "en": "Tokyo Electron Taiwan said in a release reported on November 26 that it plans to consolidate its existing Kaohsiung locations and open a new office in 2027. It also said it had opened a Tainan R&D center in the Southern Taiwan Science Park in 2026 to support advanced processes and equipment."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "公司將台南研發中心列為南部先進製程及高階設備支援的一環。東京威力科創的官方據點頁也列有台南營運中心及高雄的既有地址。",
+            "en": "Tokyo Electron described the Tainan R&D center as part of its advanced process and equipment support in southern Taiwan. Its office directory separately lists a Tainan operations center and existing addresses in Kaohsiung."
+          }
+        },
+        {
+          "label": {
+            "zh": "據點進度",
+            "en": "Site timeline"
+          },
+          "text": {
+            "zh": "中央社與科技新報引述公司新聞稿，分別交代台南研發中心已設立、高雄新辦公室仍在規劃。",
+            "en": "CNA and TechNews cited the company release, distinguishing the operating Tainan R&D center from the planned Kaohsiung office."
+          }
+        }
+      ],
+      "metric": "2027 年",
+      "metricLabel": {
+        "zh": "高雄新辦公室預定啟用",
+        "en": "Planned Kaohsiung office opening"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 東京威力科創台灣據點報導",
+            "en": "CNA · Tokyo Electron Taiwan site update"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611260104.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "科技新報 · 台南研發中心與高雄計畫",
+            "en": "TechNews · Tainan R&D and Kaohsiung plans"
+          },
+          "url": "https://technews.tw/2026/11/26/tel-taiwan-kaohsiung-and-tainan/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "東京威力科創 · 台灣現有據點",
+            "en": "Tokyo Electron · Existing Taiwan locations"
+          },
+          "url": "https://www.tel.com/about/locations/tet.html",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-26",
+        "countries": {
+          "zh": "台灣、日本",
+          "en": "Taiwan, Japan"
+        },
+        "industries": {
+          "zh": "半導體設備、在地研發、晶圓製造",
+          "en": "Semiconductor equipment, local R&D, wafer fabrication"
+        },
+        "chain": {
+          "zh": "設備技術支援至晶圓工廠",
+          "en": "Equipment support through wafer fabs"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公司公布高雄據點整合計畫，金額未披露。",
+            "en": "The company announced a Kaohsiung site consolidation plan without giving a value."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "設備商在台南及高雄的研發與服務據點與南部晶圓製造相關。",
+            "en": "The equipment maker’s R&D and service sites in Tainan and Kaohsiung support southern Taiwan’s wafer fabrication industry."
+          },
+          "timing": {
+            "zh": "台灣團隊於 11 月 26 日說明，高雄新辦公室規劃 2027 年啟用。",
+            "en": "The Taiwan team outlined the planned 2027 Kaohsiung opening on November 26."
+          },
+          "unknowns": {
+            "zh": "公司未公開高雄新辦公室的確切地址、啟用日、員額或投資金額。",
+            "en": "The company gave no specific address, opening day, headcount or investment figure for the new Kaohsiung office."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "向東京威力科創供應製程電源與量測零件的業者，可確認台南與高雄各自負責的設備支援及驗證範圍。據點規劃沒有列出新增機台或備品需求。",
+        "en": "Process power and instrumentation suppliers serving Tokyo Electron would ask which equipment support and qualification functions are assigned to each site. The office plan does not specify additional tool or spare part requirements."
+      },
+      "location": {
+        "zh": "台灣台南南部科學園區（研發中心所在地）；高雄新辦公室地址未公告。",
+        "en": "Southern Taiwan Science Park, Tainan, Taiwan (R&D site). The new Kaohsiung office address is unpublished."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "哪種記憶體合約價可能轉跌？",
+        "en": "Which memory contract prices could turn lower?"
+      },
+      "text": {
+        "zh": "集邦科技的轉折時點指一般型 DRAM 合約價，取決於伺服器出貨增速與位元供給。",
+        "en": "TrendForce’s timing concerns conventional DRAM contracts and depends on server shipment growth and bit supply."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "檳城分州出口能分出半導體嗎？",
+        "en": "Do the Penang state export figures isolate semiconductors?"
+      },
+      "text": {
+        "zh": "分州表呈現貨品總額；電子電機成長是另一份全國資料，未按州別分配。",
+        "en": "The state table covers all goods. Electrical and electronics growth comes from a separate national release without a breakdown by state."
+      }
+    },
+    {
+      "id": 4,
+      "question": {
+        "zh": "兩項設備進口數字為何方向不同？",
+        "en": "Why do the two equipment import indicators move in different directions?"
+      },
+      "text": {
+        "zh": "機械及電機設備看進口值年增率，實質半導體設備觀察的是較窄分類去除長期趨勢後的月度方向。",
+        "en": "The machinery and electrical equipment figure measures year over year import value growth. The narrower real semiconductor equipment series measures the monthly direction after detrending."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "補充資料",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "DRAM 合約價為集邦科技預測。上海機櫃的辨識來自彭博對申報與序號資料的比對，交易與許可狀態未明。ETIX 公布的是新樓規劃容量，未列實際可用容量。",
+    "en": "The DRAM price outlook is a TrendForce forecast. The Shanghai rack identification relies on Bloomberg’s filing and serial number review; the transaction and licensing status remain unclear. ETIX provided design capacity for the new building without a current availability figure."
+  }
+}

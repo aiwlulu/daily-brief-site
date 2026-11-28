@@ -1,0 +1,112 @@
+{
+  "weekStart": "2026-11-29",
+  "generatedAt": "2026-11-28T12:37:12.229Z",
+  "throughline": {
+    "zh": "本週已刊內容涵蓋一般型 DRAM 採購展望、台灣與馬來西亞設備及貿易數據，以及東南亞機房進度。",
+    "en": "Published coverage this week spans conventional DRAM procurement, Taiwanese and Malaysian equipment and trade data, and Southeast Asian data center developments."
+  },
+  "highlights": [
+    {
+      "id": "memory-demand-and-fabrication-workforce",
+      "category": "tech",
+      "title": {
+        "zh": "DRAM 合約價展望與台灣記憶體廠勞資調解",
+        "en": "DRAM contract price outlook and memory fab mediation in Taiwan"
+      },
+      "summary": {
+        "zh": "集邦科技估一般型 DRAM 合約價漲幅於 2027 年收斂，2028 年可能轉跌。美光桃園工會將於 12 月 2 日提案，12 月 4 日再調解。",
+        "en": "TrendForce sees smaller conventional DRAM contract price increases in 2027 and a possible decline in 2028. Micron’s Taoyuan union is due to submit its proposal on December 2 before mediation on December 4."
+      },
+      "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 1
+        },
+        {
+          "date": "2026-11-29",
+          "storyId": 7
+        }
+      ]
+    },
+    {
+      "id": "server-rack-traceability",
+      "category": "global",
+      "title": {
+        "zh": "彭博以申報序號辨識技嘉 Blackwell 機櫃",
+        "en": "Bloomberg identifies a Gigabyte Blackwell rack through a filing serial number"
+      },
+      "summary": {
+        "zh": "彭博報導，上海一處資料中心使用的機櫃可由保固資料辨識為技嘉組裝。營運商之一曾稱與新加坡 Megaspeed 有服務往來，設備運送路徑和許可狀態未明。",
+        "en": "Bloomberg reported that warranty records identified a Gigabyte rack at a Shanghai data center. One site operator had described a service relationship with Singapore’s Megaspeed; the rack’s route and licensing status remain unclear."
+      },
+      "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 2
+        }
+      ]
+    },
+    {
+      "id": "manufacturing-trade-and-equipment",
+      "category": "global",
+      "title": {
+        "zh": "檳城貿易與台灣設備進口",
+        "en": "Penang trade and Taiwan equipment imports"
+      },
+      "summary": {
+        "zh": "檳城 10 月出口年增 109.3% 至 1,241 億令吉，為全品類合計。台灣機械及電機設備進口值年增 114.8%，同時實質半導體設備進口的去趨勢月指標下降。",
+        "en": "Penang’s all-product exports rose 109.3% to RM124.1 billion in October. Taiwan’s machinery and electrical equipment import value rose 114.8%, while its detrended monthly real semiconductor equipment import measure fell."
+      },
+      "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 3
+        },
+        {
+          "date": "2026-11-29",
+          "storyId": 4
+        }
+      ]
+    },
+    {
+      "id": "bangkok-data-center-power",
+      "category": "global",
+      "title": {
+        "zh": "曼谷第二座 ETIX 機房投入服務",
+        "en": "Second ETIX Bangkok site enters service"
+      },
+      "summary": {
+        "zh": "ETIX 曼谷 BKK#2 已上線，新樓規劃 IT 容量 23MW，支援液冷與氣冷。現階段可用與已租用容量尚未公布。",
+        "en": "ETIX’s Bangkok BKK#2 is live, with 23MW of planned IT capacity and liquid and air cooling. Available and contracted capacity remain undisclosed."
+      },
+      "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 5
+        }
+      ]
+    },
+    {
+      "id": "wafer-fab-and-equipment-footprints",
+      "category": "taiwan",
+      "title": {
+        "zh": "晶圓廠工程進度與設備服務據點",
+        "en": "Wafer fab schedule and equipment service sites"
+      },
+      "summary": {
+        "zh": "台積電稱德勒斯登合資晶圓廠工程如期。東京威力科創台灣公布高雄據點整合計畫，並稱台南研發中心已於 2026 年設立。",
+        "en": "TSMC said its Dresden joint venture fab remained on schedule. Tokyo Electron Taiwan announced a Kaohsiung consolidation plan and said its Tainan R&D center had opened in 2026."
+      },
+      "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 6
+        },
+        {
+          "date": "2026-11-29",
+          "storyId": 8
+        }
+      ]
+    }
+  ]
+}
