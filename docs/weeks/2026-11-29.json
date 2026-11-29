@@ -1,21 +1,95 @@
 {
   "weekStart": "2026-11-29",
-  "generatedAt": "2026-11-28T12:37:12.229Z",
+  "generatedAt": "2026-11-29T08:24:36.229Z",
   "throughline": {
-    "zh": "本週已刊內容涵蓋一般型 DRAM 採購展望、台灣與馬來西亞設備及貿易數據，以及東南亞機房進度。",
-    "en": "Published coverage this week spans conventional DRAM procurement, Taiwanese and Malaysian equipment and trade data, and Southeast Asian data center developments."
+    "zh": "本週已刊內容涵蓋台灣發電政策與跨國網通投資、東南亞機房配電與晶片許可，以及記憶體供需和封測設備採購。",
+    "en": "Published coverage this week spans Taiwan’s power policy, cross-border networking investment, Southeast Asian data center power and chip controls, and updates on memory supply and packaging equipment."
   },
   "highlights": [
+    {
+      "id": "electricity-policy-and-site-power",
+      "category": "global",
+      "title": {
+        "zh": "台灣核電公投與東南亞園區及機房供電",
+        "en": "Taiwan’s nuclear referendum and Southeast Asian site power"
+      },
+      "summary": {
+        "zh": "台灣核電公投達通過門檻，經濟部尚未公布機組時程。越南 Stavian 園區公布供電上限 66MW，馬來西亞資料中心採購 119 套接地電阻器，ETIX 曼谷新樓則確認投入服務。",
+        "en": "Taiwan’s nuclear referendum cleared the threshold, with reactor dates yet to be published. Stavian’s Vietnam cluster has a 66MW power rating; a Malaysian data center ordered 119 earthing resistor sets, and ETIX placed its new Bangkok site into service."
+      },
+      "references": [
+        {
+          "date": "2026-11-30",
+          "storyId": 1
+        },
+        {
+          "date": "2026-11-30",
+          "storyId": 4
+        },
+        {
+          "date": "2026-11-30",
+          "storyId": 5
+        },
+        {
+          "date": "2026-11-29",
+          "storyId": 5
+        }
+      ]
+    },
+    {
+      "id": "accton-regional-capacity-and-networking",
+      "category": "taiwan",
+      "title": {
+        "zh": "智邦公布五國擴產規劃與全液冷交換器出貨",
+        "en": "Accton details expansion across five countries and liquid cooled switch shipments"
+      },
+      "summary": {
+        "zh": "智邦列出 2026 至 2027 年逾 10 億美元的五國投資規劃，海外占 68%。公司表示全液冷 1.6T 交換器已出貨，800V 直流供電仍列為開發目標。",
+        "en": "Accton disclosed more than US$1 billion in planned 2026 and 2027 investment across five countries, with 68% abroad. It said fully liquid cooled 1.6T switches have shipped and listed 800V DC infrastructure as a development target."
+      },
+      "references": [
+        {
+          "date": "2026-11-30",
+          "storyId": 2
+        }
+      ]
+    },
+    {
+      "id": "server-rack-traceability",
+      "category": "global",
+      "title": {
+        "zh": "印尼回應出口許可要求，伺服器終端用途受關注",
+        "en": "Indonesia addresses licensing as server end use comes under scrutiny"
+      },
+      "summary": {
+        "zh": "印尼將與美國釐清出口許可，並加強資料中心客戶和算力用途查核。彭博報導以序號辨識上海機房的一座技嘉機櫃，買方與轉運路徑未獲證實；台北市電腦公會理事長也公開談及出貨後的用途查核。",
+        "en": "Indonesia plans to seek clarity on U.S. licenses and strengthen data center customer and workload checks. Bloomberg identified a Gigabyte rack in Shanghai without establishing its buyer or route, and the Taipei Computer Association chair discussed end-use checks."
+      },
+      "references": [
+        {
+          "date": "2026-11-30",
+          "storyId": 3
+        },
+        {
+          "date": "2026-11-30",
+          "storyId": 8
+        },
+        {
+          "date": "2026-11-29",
+          "storyId": 2
+        }
+      ]
+    },
     {
       "id": "memory-demand-and-fabrication-workforce",
       "category": "tech",
       "title": {
-        "zh": "DRAM 合約價展望與台灣記憶體廠勞資調解",
-        "en": "DRAM contract price outlook and memory fab mediation in Taiwan"
+        "zh": "DRAM 合約價展望與記憶體廠勞資調解",
+        "en": "DRAM contract price outlook and memory fab mediation"
       },
       "summary": {
         "zh": "集邦科技估一般型 DRAM 合約價漲幅於 2027 年收斂，2028 年可能轉跌。美光桃園工會將於 12 月 2 日提案，12 月 4 日再調解。",
-        "en": "TrendForce sees smaller conventional DRAM contract price increases in 2027 and a possible decline in 2028. Micron’s Taoyuan union is due to submit its proposal on December 2 before mediation on December 4."
+        "en": "TrendForce expects smaller conventional DRAM contract price increases in 2027 and a possible decline in 2028. Micron’s Taoyuan union is due to submit its proposal on December 2 before mediation on December 4."
       },
       "references": [
         {
@@ -29,75 +103,21 @@
       ]
     },
     {
-      "id": "server-rack-traceability",
-      "category": "global",
+      "id": "wafer-and-packaging-equipment",
+      "category": "tech",
       "title": {
-        "zh": "彭博以申報序號辨識技嘉 Blackwell 機櫃",
-        "en": "Bloomberg identifies a Gigabyte Blackwell rack through a filing serial number"
+        "zh": "晶圓與封測設備採購和據點變化",
+        "en": "Wafer and packaging equipment purchases and site updates"
       },
       "summary": {
-        "zh": "彭博報導，上海一處資料中心使用的機櫃可由保固資料辨識為技嘉組裝。營運商之一曾稱與新加坡 Megaspeed 有服務往來，設備運送路徑和許可狀態未明。",
-        "en": "Bloomberg reported that warranty records identified a Gigabyte rack at a Shanghai data center. One site operator had described a service relationship with Singapore’s Megaspeed; the rack’s route and licensing status remain unclear."
+        "zh": "矽品公告向愛德萬測試取得約新台幣 48.07 億元設備，日月光半導體另公告一筆設備採購。台積電重申德勒斯登廠進度如期，東京威力科創則公布台南研發中心與高雄據點計畫。",
+        "en": "SPIL disclosed about NT$4.807 billion in equipment acquisitions from Advantest, and ASE Semiconductor reported a separate purchase. TSMC reiterated that its Dresden fab is on schedule, while Tokyo Electron detailed its Tainan and Kaohsiung sites."
       },
       "references": [
         {
-          "date": "2026-11-29",
-          "storyId": 2
-        }
-      ]
-    },
-    {
-      "id": "manufacturing-trade-and-equipment",
-      "category": "global",
-      "title": {
-        "zh": "檳城貿易與台灣設備進口",
-        "en": "Penang trade and Taiwan equipment imports"
-      },
-      "summary": {
-        "zh": "檳城 10 月出口年增 109.3% 至 1,241 億令吉，為全品類合計。台灣機械及電機設備進口值年增 114.8%，同時實質半導體設備進口的去趨勢月指標下降。",
-        "en": "Penang’s all-product exports rose 109.3% to RM124.1 billion in October. Taiwan’s machinery and electrical equipment import value rose 114.8%, while its detrended monthly real semiconductor equipment import measure fell."
-      },
-      "references": [
-        {
-          "date": "2026-11-29",
-          "storyId": 3
+          "date": "2026-11-30",
+          "storyId": 6
         },
-        {
-          "date": "2026-11-29",
-          "storyId": 4
-        }
-      ]
-    },
-    {
-      "id": "bangkok-data-center-power",
-      "category": "global",
-      "title": {
-        "zh": "曼谷第二座 ETIX 機房投入服務",
-        "en": "Second ETIX Bangkok site enters service"
-      },
-      "summary": {
-        "zh": "ETIX 曼谷 BKK#2 已上線，新樓規劃 IT 容量 23MW，支援液冷與氣冷。現階段可用與已租用容量尚未公布。",
-        "en": "ETIX’s Bangkok BKK#2 is live, with 23MW of planned IT capacity and liquid and air cooling. Available and contracted capacity remain undisclosed."
-      },
-      "references": [
-        {
-          "date": "2026-11-29",
-          "storyId": 5
-        }
-      ]
-    },
-    {
-      "id": "wafer-fab-and-equipment-footprints",
-      "category": "taiwan",
-      "title": {
-        "zh": "晶圓廠工程進度與設備服務據點",
-        "en": "Wafer fab schedule and equipment service sites"
-      },
-      "summary": {
-        "zh": "台積電稱德勒斯登合資晶圓廠工程如期。東京威力科創台灣公布高雄據點整合計畫，並稱台南研發中心已於 2026 年設立。",
-        "en": "TSMC said its Dresden joint venture fab remained on schedule. Tokyo Electron Taiwan announced a Kaohsiung consolidation plan and said its Tainan R&D center had opened in 2026."
-      },
-      "references": [
         {
           "date": "2026-11-29",
           "storyId": 6

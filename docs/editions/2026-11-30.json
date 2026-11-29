@@ -1,0 +1,1659 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T08:24:36.229Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞的電力政策、網通設備、資料中心與半導體封測",
+      "en": "Power policy, networking equipment, data centers, and semiconductor assembly and test in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台灣完成核電政策公投開票，智邦披露五國擴產，印尼公布晶片出口管制因應措施，越南與馬來西亞則有工業區供電及機房配電進度。",
+    "en": "Taiwan counted its nuclear policy vote, Accton outlined investment in five countries and Indonesia addressed chip export controls, while projects in Vietnam and Malaysia disclosed industrial and data center power developments."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台灣核電政策公投達通過門檻，同意票 743 萬餘票，經濟部尚未公布機組恢復供電時程。",
+        "en": "Taiwan’s nuclear policy referendum cleared the threshold with more than 7.43 million yes votes. The government gave no timetable for reactors to resume supply."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "智邦列出 2026 至 2027 年逾 10 億美元投資規劃，海外占 68%，並稱全液冷 1.6T 交換器已開始出貨。",
+        "en": "Accton outlined more than US$1 billion of planned investment for 2026 and 2027, with a 68% overseas share, and disclosed shipments of fully liquid cooled 1.6T switches."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "印尼公布晶片出口管制因應措施，將與美方釐清許可條件，並加強資料中心客戶與算力用途查核。",
+        "en": "Indonesia plans to clarify U.S. chip licensing conditions and strengthen data center checks on customers and workloads."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "越南興安省 Stavian 工業區啟用，供電設計上限 66MW，招商涵蓋電子電機與精密工程。",
+        "en": "Stavian inaugurated its Hung Yen industrial cluster in Vietnam, with a 66MW power rating and a focus on electronics and precision engineering tenants."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "Swift Energy 揭露馬來西亞資料中心採購 119 套 11kV 接地電阻器，未單列合約金額。",
+        "en": "Swift Energy disclosed an order for 119 sets of 11kV earthing resistors for a Malaysian data center, with no separate contract value."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "taiwan-nuclear-policy-referendum-22-november-2026",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣第 22 案核電政策公投開票完成，7,434,677 票同意",
+        "en": "Taiwan’s nuclear power policy referendum clears the threshold with 7,434,677 yes votes"
+      },
+      "summary": {
+        "zh": "中選會 11 月 28 日完成第 22 案全國性公投開票，有效同意票 7,434,677 票、不同意票 4,557,768 票，達到通過門檻。經濟部表示將審慎處理核電政策，尚未公布任何機組恢復供電的日期。",
+        "en": "Taiwan’s Central Election Commission completed the November 28 count for Referendum 22. The result cleared the threshold with 7,434,677 valid yes votes and 4,557,768 no votes. The Ministry of Economic Affairs said it would proceed cautiously on nuclear power policy and gave no date for any reactor to resume supplying electricity."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "開票結果",
+            "en": "Vote count"
+          },
+          "text": {
+            "zh": "同意票占有效票 61.99%，占投票權人總數 37.17%；整體投票率為 62.79%。《公民投票法》規定，同意票須多於不同意票，且達全體投票權人四分之一。",
+            "en": "Yes votes accounted for 61.99% of valid votes and 37.17% of eligible voters. Turnout was 62.79%. Under the Referendum Act, yes votes must outnumber no votes and reach at least one quarter of eligible voters."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "本案涉及台灣發電政策。依《公民投票法》第 30 條，重大政策公投案通過後，權責機關須為實現案文採取必要處置。經濟部表示，核電議題仍須考量核安、核廢處置及社會共識。",
+            "en": "The vote concerns Taiwan’s generation policy. Under Article 30 of the Referendum Act, the competent authority must take the steps needed to give effect to a passed major-policy referendum. The economic ministry said it would continue to consider nuclear safety, waste management and public consensus."
+          }
+        }
+      ],
+      "metric": "7,434,677 票",
+      "metricLabel": {
+        "zh": "全國有效同意票",
+        "en": "Valid yes votes nationwide"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中選會 · 第 22 案全國開票結果",
+            "en": "Taiwan CEC · Nationwide count for Referendum 22"
+          },
+          "url": "https://vote.cec.gov.tw/2026-ref/zh-TW/F1/00000000000000000.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "全國法規資料庫 · 公民投票法",
+            "en": "Laws and Regulations Database · Referendum Act"
+          },
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 開票結果與公告時間",
+            "en": "CNA · Count and formal notice timetable"
+          },
+          "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 經濟部回應",
+            "en": "CNA · Ministry of Economic Affairs response"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611280198.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-28",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電力供應、能源政策、工業用電",
+          "en": "Power supply, energy policy, industrial electricity use"
+        },
+        "chain": {
+          "zh": "電力供應至工廠與資料中心",
+          "en": "Power supply for factories and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "公投涉及發電政策，工廠與資料中心仍依現行電力系統供電。",
+            "en": "The referendum concerns generation policy. Factories and data centers continue to rely on the existing power system."
+          },
+          "timing": {
+            "zh": "11 月 28 日完成投開票，中央社於 11 月 29 日報導全國完整開票數字。",
+            "en": "Voting and counting concluded on November 28. CNA reported the full national count on November 29."
+          },
+          "unknowns": {
+            "zh": "開票結果已公開，正式公告須依中選會程序。經濟部尚未提出機組安排或新增可用供電容量。",
+            "en": "The count is public and the formal notice follows the Commission’s statutory process. The ministry has yet to announce reactor schedules or incremental generation capacity."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "有效同意票",
+            "en": "Valid yes votes"
+          },
+          "current": 7434677,
+          "unit": "votes",
+          "period": {
+            "zh": "2026 年 11 月 28 日全國性公投",
+            "en": "November 28, 2026 national referendum"
+          },
+          "owner": {
+            "zh": "中央選舉委員會",
+            "en": "Central Election Commission"
+          },
+          "sourceUrl": "https://vote.cec.gov.tw/2026-ref/zh-TW/F1/00000000000000000.html",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "有效不同意票",
+            "en": "Valid no votes"
+          },
+          "current": 4557768,
+          "unit": "votes",
+          "period": {
+            "zh": "2026 年 11 月 28 日全國性公投",
+            "en": "November 28, 2026 national referendum"
+          },
+          "owner": {
+            "zh": "中央選舉委員會",
+            "en": "Central Election Commission"
+          },
+          "sourceUrl": "https://vote.cec.gov.tw/2026-ref/zh-TW/F1/00000000000000000.html",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "同意票占有效票比率",
+            "en": "Yes votes as a share of valid votes"
+          },
+          "current": 0.6199,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月 28 日全國性公投",
+            "en": "November 28, 2026 national referendum"
+          },
+          "owner": {
+            "zh": "中央選舉委員會",
+            "en": "Central Election Commission"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/aipl/202611290009.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "同意票占全體投票權人比率",
+            "en": "Yes votes as a share of eligible voters"
+          },
+          "current": 0.3717,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月 28 日全國性公投",
+            "en": "November 28, 2026 national referendum"
+          },
+          "owner": {
+            "zh": "中央選舉委員會",
+            "en": "Central Election Commission"
+          },
+          "sourceUrl": "https://vote.cec.gov.tw/2026-ref/zh-TW/F1/00000000000000000.html",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "投票率",
+            "en": "Turnout"
+          },
+          "current": 0.6279,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月 28 日全國性公投",
+            "en": "November 28, 2026 national referendum"
+          },
+          "owner": {
+            "zh": "中央選舉委員會",
+            "en": "Central Election Commission"
+          },
+          "sourceUrl": "https://vote.cec.gov.tw/2026-ref/zh-TW/F1/00000000000000000.html",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "法定同意票占全體投票權人門檻",
+            "en": "Required yes share of eligible voters"
+          },
+          "current": 0.25,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月 28 日全國性公投",
+            "en": "November 28, 2026 national referendum"
+          },
+          "owner": {
+            "zh": "公民投票法",
+            "en": "Taiwan Referendum Act"
+          },
+          "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "向工廠與資料中心提供電力轉換和監測設備的業者，可區分公投結果與電力公司後續對供電容量的公告。目前無機組時程可供核對，無法判斷個別場址的併網條件是否改變。",
+        "en": "Power conversion and monitoring suppliers serving factories and data centers would distinguish the referendum count from subsequent utility capacity announcements. With no unit timetable, the effect on individual site interconnections remains unknown."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "accton-global-capacity-expansion-liquid-networking-november-2026",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "智邦法說列五國擴產計畫，公布全液冷 1.6T 交換器已出貨",
+        "en": "Accton outlines expansion across five countries and reports fully liquid cooled 1.6T switch shipments"
+      },
+      "summary": {
+        "zh": "智邦 11 月 27 日在台灣舉行線上法說會，簡報將 2026 至 2027 年投資規劃列為逾 10 億美元，涵蓋台灣、越南、新加坡、馬來西亞和美國，海外配置占 68%。公司並在會中表示，全液冷 1.6T 交換器已於 2026 年初開始出貨。",
+        "en": "At its November 27 online briefing in Taiwan, Accton presented more than US$1 billion in planned investment for 2026 and 2027 across Taiwan, Vietnam, Singapore, Malaysia and the United States. Its overseas share is 68%. Management said fully liquid cooled 1.6T switch systems began shipping in early 2026."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "智邦把高速網路、光通訊和機櫃整合列入同份簡報。公司表示 800G 交換器自 2024 年初出貨，2026 年初開始出貨的全液冷 1.6T 系統，是會中披露的另一項產品進度。",
+            "en": "Accton’s presentation covers high speed networking, optics and rack integration. Management said it began shipping 800G switches in early 2024 and disclosed at the briefing that fully liquid cooled 1.6T systems started shipping in early 2026."
+          }
+        },
+        {
+          "label": {
+            "zh": "投資與工程時程",
+            "en": "Investment and engineering timetable"
+          },
+          "text": {
+            "zh": "智邦簡報將海外配置列為總計畫的 68%，未列各國金額。公司另將 800V 直流供電基礎設施列為 2027 年開發目標。",
+            "en": "The presentation gives a 68% overseas share and leaves country amounts unspecified. It also lists 800V DC infrastructure as a 2027 development target."
+          }
+        }
+      ],
+      "metric": "逾 10 億美元",
+      "metricLabel": {
+        "zh": "2026 至 2027 年投資規劃",
+        "en": "2026 and 2027 investment plan"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "智邦 · 法說會簡報",
+            "en": "Accton · Investor presentation"
+          },
+          "url": "https://www.accton.com/wp-content/uploads/2026/11/Accon-Investors-Meeting-2026-EN.pdf",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "鉅亨網 · 法說會出貨與研發說明",
+            "en": "Anue · Investor briefing on shipments and R&D"
+          },
+          "url": "https://gfemobile.cnyes.com/news/id/6673825",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 法說會出貨與產能",
+            "en": "Liberty Times · Investor briefing on shipments and manufacturing"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5655519",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣、越南、新加坡、馬來西亞、美國",
+          "en": "Taiwan, Vietnam, Singapore, Malaysia, United States"
+        },
+        "industries": {
+          "zh": "資料中心、網路交換器、液冷、機櫃供電、工廠投資",
+          "en": "Data centers, network switches, liquid cooling, rack power, manufacturing investment"
+        },
+        "chain": {
+          "zh": "液冷與電源設備至伺服器機櫃和資料中心",
+          "en": "Cooling and power equipment through server racks and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "智邦簡報列 2026 至 2027 年規劃投資逾 10 億美元。",
+            "en": "Accton’s presentation lists more than US$1 billion in planned investment for 2026 and 2027."
+          },
+          "demand": {
+            "zh": "公司披露全液冷 1.6T 交換器已出貨，未列客戶或數量。",
+            "en": "The company disclosed shipments of fully liquid cooled 1.6T switches without naming buyers or volumes."
+          },
+          "fdi": {
+            "zh": "智邦規劃在越南、新加坡、馬來西亞及美國配置合計 68% 投資。",
+            "en": "Accton allocates 68% of its planned investment to Vietnam, Singapore, Malaysia and the United States combined."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "智邦把高速交換器、光通訊、機櫃電源及液冷納入資料中心產品布局。",
+            "en": "Accton’s data center product plans cover high speed switching, optics, rack power and liquid cooling."
+          },
+          "timing": {
+            "zh": "11 月 27 日法說披露出貨進度。投資涵蓋 2026 至 2027 年。",
+            "en": "The November 27 briefing disclosed shipment progress. The investment plan spans 2026 and 2027."
+          },
+          "unknowns": {
+            "zh": "公開簡報沒有各廠產能、各國支出分配或全液冷 1.6T 出貨量，也未列 800V 系統商用交付日期。",
+            "en": "The presentation gives no site capacities, country spending breakdown, shipments by volume or commercial delivery date for the 800V systems."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "五國投資規劃下限",
+            "en": "Lower bound of planned investment across five countries"
+          },
+          "current": 1,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 至 2027 年投資規劃",
+            "en": "2026 to 2027 investment plan"
+          },
+          "owner": {
+            "zh": "智邦",
+            "en": "Accton"
+          },
+          "sourceUrl": "https://www.accton.com/wp-content/uploads/2026/11/Accon-Investors-Meeting-2026-EN.pdf",
+          "kind": "公司目標, 超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "海外投資配置比重",
+            "en": "Overseas share of planned investment"
+          },
+          "current": 0.68,
+          "unit": "%",
+          "period": {
+            "zh": "2026 至 2027 年投資規劃",
+            "en": "2026 to 2027 investment plan"
+          },
+          "owner": {
+            "zh": "智邦",
+            "en": "Accton"
+          },
+          "sourceUrl": "https://www.accton.com/wp-content/uploads/2026/11/Accon-Investors-Meeting-2026-EN.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "投資配置涵蓋國家",
+            "en": "Countries in the investment plan"
+          },
+          "current": 5,
+          "unit": "個國家",
+          "period": {
+            "zh": "2026 至 2027 年投資規劃",
+            "en": "2026 to 2027 investment plan"
+          },
+          "owner": {
+            "zh": "智邦",
+            "en": "Accton"
+          },
+          "sourceUrl": "https://www.accton.com/wp-content/uploads/2026/11/Accon-Investors-Meeting-2026-EN.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "全液冷交換器速率規格",
+            "en": "Fully liquid cooled switch speed class"
+          },
+          "current": 1.6,
+          "unit": "Tbps",
+          "period": {
+            "zh": "2026 年出貨機種",
+            "en": "2026 shipping system"
+          },
+          "owner": {
+            "zh": "智邦，由鉅亨網引述",
+            "en": "Accton, reported by Anue"
+          },
+          "sourceUrl": "https://gfemobile.cnyes.com/news/id/6673825",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "直流供電開發目標電壓",
+            "en": "DC infrastructure development voltage"
+          },
+          "current": 800,
+          "unit": "V",
+          "period": {
+            "zh": "2027 年開發目標",
+            "en": "2027 development target"
+          },
+          "owner": {
+            "zh": "智邦",
+            "en": "Accton"
+          },
+          "sourceUrl": "https://www.accton.com/wp-content/uploads/2026/11/Accon-Investors-Meeting-2026-EN.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "向智邦等系統整合商供應電源、冷卻或驗證設備的業者，可區分 1.6T 量產平台與 800V 直流開發專案，確認各自的驗證條件。公開資料不足以推估各廠的採購日期或設備數量。",
+        "en": "Power, cooling and verification suppliers could ask Accton how qualification for its 1.6T production platform differs from the 800V DC development program. The disclosed plan gives too little detail to estimate site purchasing dates or equipment volumes."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "indonesia-ai-chip-export-controls-government-response-november-2026",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "印尼公布三項因應措施，將與美國釐清 AI 晶片出口許可要求",
+        "en": "Indonesia outlines three responses to U.S. AI chip export licensing rules"
+      },
+      "summary": {
+        "zh": "印尼通訊與數位事務部 11 月 27 日公布三項措施，因應美國對部分 AI 晶片與伺服器的新許可要求。印尼將協調跨部會立場、加強資料中心客戶及算力用途查核，並與美方釐清規則適用和許可條件。",
+        "en": "Indonesia’s communications and digital affairs ministry outlined three responses on November 27 to new U.S. licensing rules for certain AI chips and servers. It plans to coordinate across agencies, strengthen data center customer and workload checks, and seek clarification from Washington on licensing conditions."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "美國《聯邦公報》所列臨時最終規則於 11 月 19 日生效，將印尼、新加坡、馬來西亞和泰國等市場納入特定先進運算產品許可規定，部分海外遠端存取安排也受規則約束。",
+            "en": "The interim final rule published in the U.S. Federal Register took effect on November 19. It added licensing requirements for covered advanced computing products in markets including Indonesia, Singapore, Malaysia and Thailand, and applies to certain overseas remote access arrangements."
+          }
+        },
+        {
+          "label": {
+            "zh": "主管機關說明",
+            "en": "Ministry statement"
+          },
+          "text": {
+            "zh": "印尼部長 Meutya Hafid 表示，涵蓋在規則內的產品仍可提出許可申請，由美方逐案審查。印尼主管機關同時要求關注客戶身分，以及客戶如何使用所租算力。",
+            "en": "Minister Meutya Hafid said covered products remain eligible for license applications, which U.S. authorities review case by case. Her ministry also called attention to customer identity and how customers use rented compute capacity."
+          }
+        }
+      ],
+      "metric": "三項措施",
+      "metricLabel": {
+        "zh": "印尼政府回應",
+        "en": "Government response"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "印尼通訊與數位事務部 · 晶片出口新規回應",
+            "en": "Indonesia Komdigi · Response to chip export controls"
+          },
+          "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/10753",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "印尼安塔拉通訊社 · 部長回應",
+            "en": "ANTARA · Minister’s remarks"
+          },
+          "url": "https://en.antaranews.com/news/445911/indonesia-prepares-3-measures-to-address-us-ai-chip-export-controls",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "美國聯邦公報 · 先進半導體遠端存取規則",
+            "en": "U.S. Federal Register · Advanced semiconductor remote access rule"
+          },
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "印尼、美國",
+          "en": "Indonesia, United States"
+        },
+        "industries": {
+          "zh": "AI 伺服器、資料中心、算力服務、出口政策",
+          "en": "AI servers, data centers, compute services, export policy"
+        },
+        "chain": {
+          "zh": "伺服器出貨至資料中心算力服務",
+          "en": "Server shipments through data center compute services"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "措施涉及印尼資料中心的伺服器交付及算力租用查核。",
+            "en": "The measures concern server delivery and compute rental checks at Indonesian data centers."
+          },
+          "timing": {
+            "zh": "美國規則 11 月 19 日生效，印尼部會 11 月 27 日公布因應措施。",
+            "en": "The U.S. rule took effect November 19. Indonesia announced its response on November 27."
+          },
+          "unknowns": {
+            "zh": "印尼未公布雙邊磋商日期、個案許可結果或受影響出貨數量。",
+            "en": "Indonesia did not announce a date for bilateral talks, individual licensing outcomes or affected shipment volumes."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "印尼已公布的因應措施",
+            "en": "Response measures announced by Indonesia"
+          },
+          "current": 3,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 11 月 27 日部會說明",
+            "en": "November 27, 2026 ministry statement"
+          },
+          "owner": {
+            "zh": "印尼通訊與數位事務部",
+            "en": "Indonesia Komdigi"
+          },
+          "sourceUrl": "https://portal.komdigi.go.id/kanal-publik/berita-kini/10753",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "供應機櫃電源與量測設備的業者，可向整機廠確認印尼部署案的伺服器交付是否涉及新增的許可程序。各案仍待個別審查，目前無法判斷機房安裝排程。",
+        "en": "Rack power and measurement suppliers could ask integrators whether Indonesian server deliveries face new licensing steps. Without case-specific outcomes, installation schedules remain uncertain."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "stavian-hung-yen-quan-do-industrial-cluster-inauguration-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "越南興安省 Stavian 工業區啟用，供電系統上限 66MW",
+        "en": "Stavian inaugurates Hung Yen industrial cluster with up to 66MW of power capacity"
+      },
+      "summary": {
+        "zh": "Stavian 11 月 27 日在越南興安省啟用 66.5 公頃的 Quán Đỏ 工業區及園區管理中心。省政府與開發商公布園區供電設計上限 66MW，招商對象包括電子電機與精密工程業者。",
+        "en": "Stavian inaugurated the 66.5 hectare Quan Do Industrial Cluster and opened its administration building in Vietnam’s Hung Yen Province on November 27. The province and developer put the power system’s maximum capacity at 66MW and identified electrical and electronics manufacturing and precision engineering as target sectors."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "園區供應鏈",
+            "en": "Industrial supply chain"
+          },
+          "text": {
+            "zh": "興安省政府表示，開幕時主要道路、供電、給排水、消防和電信設施已完成。可供工業使用面積約 48.9 公頃，園區位於連接河內、興安及海防的公路沿線。",
+            "en": "The provincial government said internal roads, power, water, drainage, fire protection and telecommunications were in place at inauguration. Around 48.9 hectares are designated for industrial use, and the site sits near a route linking Hanoi, Hung Yen and Hai Phong."
+          }
+        },
+        {
+          "label": {
+            "zh": "公共設施",
+            "en": "Utilities"
+          },
+          "text": {
+            "zh": "開發商公布清水供應能力每日 2,200 立方公尺，集中污水處理設計能力每日 2,000 立方公尺，第一階段處理能力每日 1,000 立方公尺。",
+            "en": "The developer lists a clean water supply capacity of 2,200 cubic metres per day and a wastewater design capacity of 2,000 cubic metres per day. The first wastewater phase can handle 1,000 cubic metres per day."
+          }
+        }
+      ],
+      "metric": "66MW",
+      "metricLabel": {
+        "zh": "園區供電上限",
+        "en": "Maximum site power capacity"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Stavian · 園區啟用與設施規格",
+            "en": "Stavian · Cluster inauguration and infrastructure ratings"
+          },
+          "url": "https://stavian.com/stavian-industrial-park-inaugurates-stavian-hung-yen-industrial-cluster-and-officially-opens-its-administration-building/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "越南興安省 · 園區完工資料",
+            "en": "Hung Yen Province · Completed cluster infrastructure"
+          },
+          "url": "https://hungyen.gov.vn/khanh-thanh-cum-cong-nghiep-quan-do-c287995.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Da Nang Voice · 園區開幕及產業定位",
+            "en": "Da Nang Voice · Cluster opening and industry focus"
+          },
+          "url": "https://www.danangvoice.com/stories/stavian-industrial-cluster-hung-yen-66-5-hectares-inaugurated-27-november-doan-dao/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "越南",
+          "en": "Vietnam"
+        },
+        "industries": {
+          "zh": "工業園區、電子工廠、精密工程、供電",
+          "en": "Industrial cluster, electronics factories, precision engineering, power supply"
+        },
+        "chain": {
+          "zh": "園區供電至電子與精密工程工廠",
+          "en": "Industrial power supply for electronics and precision engineering factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "主要工程完工並啟用管理中心。",
+            "en": "Core infrastructure was completed and the administration building opened."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "園區把供電、用水、污水處理與工業廠地一併交付。",
+            "en": "The industrial cluster combines developable factory land with power, water and wastewater treatment."
+          },
+          "timing": {
+            "zh": "11 月 27 日舉行啟用典禮，區域媒體於 11 月 28 日報導。",
+            "en": "The inauguration took place on November 27 and was reported by regional media on November 28."
+          },
+          "unknowns": {
+            "zh": "園區未公布電子租戶名單、個別廠房投產日或已使用的電力容量。",
+            "en": "The developer gave no electronics tenant list, individual factory start dates or current power load."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "園區供電設計上限",
+            "en": "Maximum designed power capacity"
+          },
+          "current": 66,
+          "unit": "MW",
+          "period": {
+            "zh": "2026 年 11 月園區啟用規格",
+            "en": "November 2026 cluster opening specifications"
+          },
+          "owner": {
+            "zh": "Stavian 工業園區公司",
+            "en": "Stavian Industrial Park"
+          },
+          "sourceUrl": "https://stavian.com/stavian-industrial-park-inaugurates-stavian-hung-yen-industrial-cluster-and-officially-opens-its-administration-building/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "園區總面積",
+            "en": "Total cluster area"
+          },
+          "current": 665000,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "2026 年 11 月園區啟用規格",
+            "en": "November 2026 cluster opening specifications"
+          },
+          "owner": {
+            "zh": "Stavian 工業園區公司",
+            "en": "Stavian Industrial Park"
+          },
+          "sourceUrl": "https://stavian.com/stavian-industrial-park-inaugurates-stavian-hung-yen-industrial-cluster-and-officially-opens-its-administration-building/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "工業用地面積",
+            "en": "Land designated for industrial use"
+          },
+          "current": 489000,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "2026 年 11 月園區啟用規格",
+            "en": "November 2026 cluster opening specifications"
+          },
+          "owner": {
+            "zh": "Stavian 工業園區公司",
+            "en": "Stavian Industrial Park"
+          },
+          "sourceUrl": "https://stavian.com/stavian-industrial-park-inaugurates-stavian-hung-yen-industrial-cluster-and-officially-opens-its-administration-building/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "清水每日供應能力",
+            "en": "Daily clean water capacity"
+          },
+          "current": 2200,
+          "unit": "m³/day",
+          "period": {
+            "zh": "園區清水系統規格",
+            "en": "Cluster clean water system"
+          },
+          "owner": {
+            "zh": "Stavian 工業園區公司",
+            "en": "Stavian Industrial Park"
+          },
+          "sourceUrl": "https://stavian.com/stavian-industrial-park-inaugurates-stavian-hung-yen-industrial-cluster-and-officially-opens-its-administration-building/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "污水每日處理設計上限",
+            "en": "Daily wastewater design capacity"
+          },
+          "current": 2000,
+          "unit": "m³/day",
+          "period": {
+            "zh": "園區污水設計規格",
+            "en": "Cluster wastewater design"
+          },
+          "owner": {
+            "zh": "Stavian 工業園區公司",
+            "en": "Stavian Industrial Park"
+          },
+          "sourceUrl": "https://stavian.com/stavian-industrial-park-inaugurates-stavian-hung-yen-industrial-cluster-and-officially-opens-its-administration-building/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "第一階段污水每日處理能力",
+            "en": "Phase one daily wastewater capacity"
+          },
+          "current": 1000,
+          "unit": "m³/day",
+          "period": {
+            "zh": "2026 年 11 月園區啟用時第一階段",
+            "en": "Phase one at the November 2026 cluster opening"
+          },
+          "owner": {
+            "zh": "Stavian 工業園區公司",
+            "en": "Stavian Industrial Park"
+          },
+          "sourceUrl": "https://stavian.com/stavian-industrial-park-inaugurates-stavian-hung-yen-industrial-cluster-and-officially-opens-its-administration-building/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "工業電源及量測設備業者可向園區確認租戶接電、配電系統驗收與個別廠房投產的時程。園區供電上限無法反映已訂用容量或租戶設備採購。",
+        "en": "Industrial power and instrumentation suppliers could ask the developer for tenant interconnection, distribution acceptance and factory startup dates. The site power rating does not establish contracted load or tenant equipment purchases."
+      },
+      "location": {
+        "zh": "越南興安省 Đoàn Đào 社，Quán Đỏ 工業區（專案及啟用典禮所在地）",
+        "en": "Quan Do Industrial Cluster, Doan Dao Commune, Hung Yen Province, Vietnam (project and inauguration site)"
+      }
+    },
+    {
+      "id": 5,
+      "topic": "swift-energy-malaysia-data-center-neutral-earthing-resistor-orders-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "Swift Energy 接獲馬來西亞資料中心訂單，供應 119 套接地電阻器",
+        "en": "Swift Energy takes order for 119 earthing resistor sets for a Malaysian data center"
+      },
+      "summary": {
+        "zh": "馬來西亞 Swift Energy Technology 11 月 27 日公告子公司取得多筆採購單。據 The Star 引述申報文件，Cummins Sales and Service 向其中一家子公司採購 119 套 11kV Cressall 中性點接地電阻器，供馬來西亞一處資料中心使用。",
+        "en": "Malaysia’s Swift Energy Technology disclosed multiple subsidiary purchase orders on November 27. The Star cited the filing as saying Cummins Sales and Service ordered 119 sets of 11kV Cressall neutral earthing resistors from one subsidiary for a Malaysian data center."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "Cressall 的產品資料說明，中性點接地電阻器用來限制接地故障電流。MarketScreener 報導，這筆訂單預計在 2027 年第二至第三季交付。",
+            "en": "Cressall describes neutral earthing resistors as a way to limit earth fault current. MarketScreener reported that delivery is expected in the second and third quarters of 2027."
+          }
+        },
+        {
+          "label": {
+            "zh": "公告金額",
+            "en": "Disclosed value"
+          },
+          "text": {
+            "zh": "公司公告的合計金額約 4,421.1 萬令吉，包含這筆資料中心訂單及其他海上油氣專案。",
+            "en": "The company disclosed a combined value of roughly RM44.211 million covering the data center order and other offshore oil and gas projects."
+          }
+        }
+      ],
+      "metric": "119 套",
+      "metricLabel": {
+        "zh": "資料中心訂單數量",
+        "en": "Data center order quantity"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Swift Energy 經 KLSE Screener 刊載 · 採購單公告",
+            "en": "Swift Energy via KLSE Screener · Filed order notice"
+          },
+          "url": "https://mobapp.klsescreener.com/v2/announcements/view/11712163",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "The Star · 公告所載資料中心訂單",
+            "en": "The Star · Data center order from the filing"
+          },
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/27/swift-energy-secures-rm442mil-in-contracts",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "MarketScreener · 採購單交貨時程",
+            "en": "MarketScreener · Order delivery timetable"
+          },
+          "url": "https://ca.marketscreener.com/news/swift-energy-technology-berhad-announces-acceptance-of-multiple-purchase-orders-from-cummins-sales-a-ce7851d9dc8efe21",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Cressall · 中性點接地電阻器用途",
+            "en": "Cressall · Neutral earthing resistor applications"
+          },
+          "url": "https://www.cressall.com/products/neutral-earthing-resistors/",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "資料中心、配電設備、接地保護",
+          "en": "Data centers, power distribution equipment, earthing protection"
+        },
+        "chain": {
+          "zh": "配電零組件至資料中心供電",
+          "en": "Distribution components through data center power"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "Cummins Sales and Service 下單 119 套中性點接地電阻器。",
+            "en": "Cummins Sales and Service ordered 119 neutral earthing resistor sets."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "零件用於資料中心配電的接地保護。",
+            "en": "The components provide earthing protection for data center power distribution."
+          },
+          "timing": {
+            "zh": "交易訊息於 11 月 27 日公告，2027 年交貨仍為預定。",
+            "en": "The orders were disclosed November 27. Delivery in 2027 is scheduled."
+          },
+          "unknowns": {
+            "zh": "公告未分列資料中心訂單金額，也未具名終端客戶、城市或機房。",
+            "en": "The notice does not break out the data center order value or identify the end customer, city or facility."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "資料中心接地電阻器採購量",
+            "en": "Data center earthing resistor order"
+          },
+          "current": 119,
+          "unit": "套",
+          "period": {
+            "zh": "2026 年 11 月公告的資料中心訂單",
+            "en": "Data center order disclosed in November 2026"
+          },
+          "owner": {
+            "zh": "Swift Energy，由 The Star 引述",
+            "en": "Swift Energy, reported by The Star"
+          },
+          "sourceUrl": "https://www.thestar.com.my/business/business-news/2026/11/27/swift-energy-secures-rm442mil-in-contracts",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "接地電阻器電壓規格",
+            "en": "Earthing resistor voltage rating"
+          },
+          "current": 11,
+          "unit": "kV",
+          "period": {
+            "zh": "2026 年 11 月公告的資料中心訂單",
+            "en": "Data center order disclosed in November 2026"
+          },
+          "owner": {
+            "zh": "Swift Energy，由 The Star 引述",
+            "en": "Swift Energy, reported by The Star"
+          },
+          "sourceUrl": "https://www.thestar.com.my/business/business-news/2026/11/27/swift-energy-secures-rm442mil-in-contracts",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "資料中心及海上油氣訂單總額",
+            "en": "Combined data center and offshore oil and gas orders"
+          },
+          "current": 44.211,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 11 月全數公告訂單",
+            "en": "All orders disclosed in November 2026 notice"
+          },
+          "owner": {
+            "zh": "Swift Energy Technology",
+            "en": "Swift Energy Technology"
+          },
+          "sourceUrl": "https://mobapp.klsescreener.com/v2/announcements/view/11712163",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "供應資料中心配電監測設備的業者，可向承包商確認接地保護測試和交付批次。單筆設備數量未說明機房負載或其他零組件訂單。",
+        "en": "Data center distribution monitoring suppliers would ask the contractor about earthing protection tests and delivery lots. The resistor count does not establish facility loads or orders for other components."
+      },
+      "location": {
+        "zh": "馬來西亞（資料中心專案所在國，城市與機房未揭露）",
+        "en": "Malaysia (project country; city and facility undisclosed)"
+      }
+    },
+    {
+      "id": 6,
+      "topic": "spil-auo-guishan-hwaya-facility-transaction-2026-11",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：矽品另公告向愛德萬取得八批設備，總額約 48.07 億元",
+        "en": "Follow-up: SPIL discloses NT$4.807 billion in separate equipment purchases from Advantest"
+      },
+      "summary": {
+        "zh": "日月光投控 11 月 27 日公告，矽品在 11 月 18 至 27 日間向愛德萬測試取得八批營業用設備，總額新台幣 48.07 億元。日月光半導體同日另公告向聚嶸科技取得一批營業用設備，累計金額約 10.22 億元，未稅。",
+        "en": "ASE Technology Holding disclosed on November 27 that SPIL bought eight lots of operating equipment from Advantest between November 18 and 27 for about NT$4.807 billion. A separate same-day filing disclosed an ASE Semiconductor equipment lot from Cohpros International with a cumulative value of about NT$1.022 billion before tax."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "愛德萬測試的產品線包括邏輯、類比和射頻晶片測試系統。矽品公告八批設備平均每批約 6.01 億元，並列明愛德萬測試為非關係人。",
+            "en": "Advantest’s portfolio includes systems for logic, analog and radio frequency testing. SPIL disclosed an average price of about NT$601 million per lot and identified Advantest as an unrelated party."
+          }
+        },
+        {
+          "label": {
+            "zh": "交易範圍",
+            "en": "Transaction scope"
+          },
+          "text": {
+            "zh": "另案披露日月光半導體與聚嶸科技的設備取得。兩筆公告涉及不同買方及賣方。日月光半導體列出的交易期間為 8 月 5 日至 11 月 27 日。",
+            "en": "The other filing describes an equipment purchase by ASE Semiconductor from Cohpros International. The two disclosures identify separate counterparties. ASE Semiconductor reported an August 5 to November 27 transaction window."
+          }
+        }
+      ],
+      "metric": "48.07 億元",
+      "metricLabel": {
+        "zh": "矽品設備取得總額",
+        "en": "SPIL equipment acquisition value"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "日月光投控經 MoneyDJ 刊載 · 矽品設備取得公告",
+            "en": "ASE Technology Holding via MoneyDJ · SPIL equipment acquisition disclosure"
+          },
+          "url": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_36535354-2626-4D58-B1C9-DF9CB8C01B15.djhtm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "日月光投控經 MoneyDJ 刊載 · 日月光半導體設備取得公告",
+            "en": "ASE Technology Holding via MoneyDJ · ASE equipment acquisition disclosure"
+          },
+          "url": "https://m.moneydj.com/f1a.aspx?a=97ce9728-dfe8-43be-9753-1e5e200608ad&c=MB06",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "愛德萬測試 · 晶片測試系統產品線",
+            "en": "Advantest · Chip test system portfolio"
+          },
+          "url": "https://www.advantest.com/tw/products/semiconductor-test-system/soc/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟部商工登記 · 聚嶸科技英文名稱",
+            "en": "Taiwan company registry · Cohpros International name"
+          },
+          "url": "https://findbiz.nat.gov.tw/fts/company/24661971",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣、日本",
+          "en": "Taiwan, Japan"
+        },
+        "industries": {
+          "zh": "封裝測試、半導體設備",
+          "en": "Packaging and testing, semiconductor equipment"
+        },
+        "chain": {
+          "zh": "設備供應商至封裝與測試",
+          "en": "Equipment suppliers through packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "矽品公告設備取得約新台幣 48.07 億元，日月光半導體另公告約 10.22 億元未稅。",
+            "en": "SPIL disclosed about NT$4.807 billion in equipment acquisitions. ASE Semiconductor separately reported about NT$1.022 billion before tax."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "披露涵蓋兩家封測營運公司的設備取得，供應商之一為測試設備商愛德萬測試。",
+            "en": "Two packaging and test operators disclosed equipment purchases, one from test equipment supplier Advantest."
+          },
+          "timing": {
+            "zh": "矽品交易期間為 11 月 18 至 27 日，兩筆採購於 11 月 27 日各自公告。",
+            "en": "The SPIL transaction window ran from November 18 to 27. Both notices were issued on November 27."
+          },
+          "unknowns": {
+            "zh": "公告未列出機台型號、安裝廠區或新增測試產能，亦未把設備指定給桃園華亞廠。",
+            "en": "The filings do not identify models, installation sites or added test capacity, and do not assign the equipment to the Taoyuan Hwaya site."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "矽品向愛德萬測試取得設備金額",
+            "en": "SPIL equipment purchases from Advantest"
+          },
+          "current": 4.807346759,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月 18 至 27 日",
+            "en": "November 18 to 27, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控代矽品公告",
+            "en": "ASE Technology Holding on behalf of SPIL"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_36535354-2626-4D58-B1C9-DF9CB8C01B15.djhtm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "矽品每批設備平均金額",
+            "en": "Average value per SPIL equipment lot"
+          },
+          "current": 0.600918345,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月 18 至 27 日每批平均",
+            "en": "Average per lot, November 18 to 27, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控代矽品公告",
+            "en": "ASE Technology Holding on behalf of SPIL"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_36535354-2626-4D58-B1C9-DF9CB8C01B15.djhtm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "矽品取得設備批次",
+            "en": "SPIL equipment lots"
+          },
+          "current": 8,
+          "unit": "batches",
+          "period": {
+            "zh": "2026 年 11 月 18 至 27 日",
+            "en": "November 18 to 27, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控代矽品公告",
+            "en": "ASE Technology Holding on behalf of SPIL"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_36535354-2626-4D58-B1C9-DF9CB8C01B15.djhtm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        },
+        {
+          "name": {
+            "zh": "日月光半導體向聚嶸科技取得設備累計金額",
+            "en": "ASE Semiconductor cumulative purchase from Cohpros International"
+          },
+          "current": 1.021715,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 8 月 5 日至 11 月 27 日",
+            "en": "August 5 to November 27, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控代日月光半導體公告",
+            "en": "ASE Technology Holding on behalf of ASE Semiconductor"
+          },
+          "sourceUrl": "https://m.moneydj.com/f1a.aspx?a=97ce9728-dfe8-43be-9753-1e5e200608ad&c=MB06",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "供應封測機台電源、燒機與量測設備的業者，可向矽品或日月光確認購置機台的測試平台及驗證時程。公告總額無法分辨機台配置、台數或新增產能。",
+        "en": "Test, burn-in and precision power suppliers would ask SPIL or ASE about platform configurations and qualification schedules. The filing values do not identify tool counts or added production capacity."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "taiwan-mofa-semiconductor-supply-chain-delegation-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "外交部率駐台代表走訪家登、迪思科、聯電與汎銓",
+        "en": "Taiwan’s foreign ministry brings overseas representatives to Gudeng, DISCO, UMC and MSSCORPS"
+      },
+      "summary": {
+        "zh": "台灣外交部 11 月 27 日公布，駐台外交與商務人員在 26 至 27 日走訪家登、迪思科、聯電和汎銓。參訪團包括汶萊、新加坡、印尼等地駐台代表或官員，行程涵蓋光罩載具、精密加工、晶圓代工及材料分析。",
+        "en": "Taiwan’s foreign ministry said on November 27 that diplomatic and trade representatives visited Gudeng, DISCO, UMC and MSSCORPS on November 26 and 27. Participants included representatives or officials from Brunei, Singapore and Indonesia. The stops covered mask carriers, precision processing, wafer foundry services and materials analysis."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "家登生產晶圓與光罩載具，迪思科提供晶圓切割、研削與拋光設備，聯電提供特殊製程代工。汎銓則提供材料、故障及可靠度分析服務。",
+            "en": "Gudeng makes wafer and mask carriers, DISCO provides wafer cutting, grinding and polishing equipment, and UMC provides specialty process foundry services. MSSCORPS covers materials, failure and reliability analysis."
+          }
+        }
+      ],
+      "metric": "四家企業",
+      "metricLabel": {
+        "zh": "半導體參訪企業",
+        "en": "Semiconductor companies visited"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "外交部 · 參訪成員與企業名單",
+            "en": "Taiwan MOFA · Delegation and company visits"
+          },
+          "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123536&sms=73",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣、汶萊、新加坡、印尼等",
+          "en": "Taiwan, Brunei, Singapore, Indonesia and others"
+        },
+        "industries": {
+          "zh": "光罩載具、零組件、晶圓設備、晶圓代工、材料分析",
+          "en": "Mask carriers, components, wafer equipment, foundry services, materials analysis"
+        },
+        "chain": {
+          "zh": "材料與設備至晶圓代工和可靠度測試",
+          "en": "Materials and equipment through wafer foundry and reliability testing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "東南亞駐台代表與載具、加工設備、晶圓代工及分析業者交流。",
+            "en": "Southeast Asian representatives met with carrier, precision equipment, foundry and analysis providers."
+          },
+          "timing": {
+            "zh": "參訪在 11 月 26 至 27 日進行，外交部於 27 日發布。",
+            "en": "The visits ran November 26 to 27 and the ministry released its account on November 27."
+          },
+          "unknowns": {
+            "zh": "外交部公開參訪名單與技術主題，未公布簽約、投資承諾或個別合作時程。",
+            "en": "The ministry disclosed the companies and technology topics. It did not announce signed contracts, investment commitments or project timetables."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "外交部列出的半導體參訪企業",
+            "en": "Semiconductor companies listed in the itinerary"
+          },
+          "current": 4,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 11 月 26 至 27 日參訪",
+            "en": "November 26 and 27, 2026 visits"
+          },
+          "owner": {
+            "zh": "台灣外交部",
+            "en": "Taiwan MOFA"
+          },
+          "sourceUrl": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123536&sms=73",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "不適用"
+        }
+      ],
+      "ceoView": {
+        "zh": "服務晶圓工廠的製程電源與量測業者，可確認後續是否出現與載具、切磨設備或故障分析相關的共同驗證項目。現有資料只交代參訪對象與主題。",
+        "en": "Process power and measurement suppliers could check whether later joint qualification work covers carriers, grinding equipment or failure analysis. The release identifies only visits and technical topics."
+      },
+      "location": {
+        "zh": "台灣台北、新北、桃園及新竹（主辦方公布的整體參訪範圍）",
+        "en": "Taipei, New Taipei, Taoyuan and Hsinchu, Taiwan (organizer’s itinerary area)"
+      }
+    },
+    {
+      "id": 8,
+      "topic": "taipei-computer-association-ai-server-customer-screening-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台北市電腦公會理事長談東南亞伺服器交付的客戶查核",
+        "en": "Taipei Computer Association chair addresses end customer checks for Southeast Asian server shipments"
+      },
+      "summary": {
+        "zh": "《經濟日報》11 月 29 日報導，宏碁董事長兼台北市電腦公會理事長陳俊聖談到台灣 AI 伺服器出口，主張業者加強辨識客戶及貨品終端用途。報導引述的是產業代表意見，未提公會通過作業準則或政府發布新要求。",
+        "en": "Economic Daily News reported on November 29 that Acer and Taipei Computer Association chair Jason Chen called for closer checks on customers and end use in Taiwanese AI server exports. The report describes an industry representative’s comments and identifies no new association standard or government requirement."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "陳俊聖說，出口目的地與設備最終用途應分開查核。美國 11 月 19 日生效的規則則把新加坡、泰國等列入特定先進運算產品的許可範圍，並涵蓋部分海外遠端算力。",
+            "en": "Chen said shipment destination and final use warrant separate checks. The U.S. rule in effect since November 19 puts markets including Singapore and Thailand within the license requirements for covered advanced computing products and also addresses certain overseas remote access arrangements."
+          }
+        }
+      ],
+      "metric": "客戶查核",
+      "metricLabel": {
+        "zh": "產業代表說法",
+        "en": "Industry representative’s comments"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 台北市電腦公會理事長訪談",
+            "en": "Economic Daily News · Taipei Computer Association chair interview"
+          },
+          "url": "https://money.udn.com/money/story/5599/9908437?from=edn_maintab_cate",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "美國聯邦公報 · 先進半導體遠端存取規則",
+            "en": "U.S. Federal Register · Advanced semiconductor remote access rule"
+          },
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-29",
+        "countries": {
+          "zh": "台灣、新加坡、泰國",
+          "en": "Taiwan, Singapore, Thailand"
+        },
+        "industries": {
+          "zh": "AI 伺服器、整機出貨、資料中心",
+          "en": "AI servers, system shipments, data centers"
+        },
+        "chain": {
+          "zh": "伺服器出口至資料中心部署",
+          "en": "Server exports through data center deployment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "demand": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          },
+          "fdi": {
+            "zh": "來源未披露變動。",
+            "en": "The sources gave no update."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "訪談涉及整機出貨後的買方識別與資料中心最終部署。",
+            "en": "The interview concerns buyer identification and final deployment after server shipment."
+          },
+          "timing": {
+            "zh": "訪談日期未另行公布，事件欄採 11 月 29 日報導日期。",
+            "en": "The interview date was not reported separately, so the event field uses the November 29 publication date."
+          },
+          "unknowns": {
+            "zh": "訪談未確認哪些出貨有轉運，也未披露任何個案、數量或訂單變動。",
+            "en": "The interview identified no particular shipment as diverted and disclosed no cases, volumes or changes in orders."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "供應台灣整機廠機櫃電源與量測設備的業者，可確認客戶對交付地點和設備移轉的文件要求。產業代表的說法未提供可據以判斷出貨變化的個案。",
+        "en": "Rack power and instrumentation suppliers could ask Taiwan integrators what documentation they require for delivery destinations or equipment transfers. The remarks name no case from which to infer shipment changes."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "61.99% 與 37.17% 分別以什麼為分母？",
+        "en": "What are the denominators for 61.99% and 37.17%?"
+      },
+      "text": {
+        "zh": "61.99% 以有效票為分母，37.17% 以全體投票權人為分母。公投通過門檻採後者。",
+        "en": "The first uses valid votes and the second all eligible voters. The statutory threshold uses the latter."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "智邦披露哪些產品已出貨，哪些仍在開發？",
+        "en": "Which Accton products have shipped and which remain in development?"
+      },
+      "text": {
+        "zh": "公司稱全液冷 1.6T 交換器已出貨，800V 直流供電基礎設施列為 2027 年開發目標。",
+        "en": "Accton said fully liquid cooled 1.6T switches have shipped. Its 800V DC infrastructure is a 2027 development target."
+      }
+    },
+    {
+      "id": 5,
+      "question": {
+        "zh": "4,421.1 萬令吉包含哪些案子？",
+        "en": "What does the RM44.211 million cover?"
+      },
+      "text": {
+        "zh": "合計包含資料中心接地電阻器及其他海上油氣設備訂單，單一機房訂單價值未單列。",
+        "en": "The total covers the data center earthing resistors plus offshore oil and gas equipment orders. The data center value was not itemized."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "補充資料",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "核電公投開票數字已公開，機組時程仍待主管機關公布。智邦投資為公司規劃；越南園區的 66MW 為供電上限，Swift Energy 訂單亦未單列機房金額。",
+    "en": "The official referendum count is public; reactor schedules remain pending. Accton’s investment is planned, the Vietnam site’s 66MW is a system rating, and Swift Energy did not itemize the data center contract."
+  }
+}
