@@ -1,0 +1,1131 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T12:01:13.332Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣及東南亞的半導體、設備與資料中心供應鏈",
+      "en": "Semiconductor, equipment and data center supply chains in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "越南封測廠動工、上銀公布檳城測試設備合作，新加坡則新增矽光子研發協議及工程訓練空間。",
+    "en": "A chip packaging and test plant broke ground in Vietnam, HIWIN disclosed a Penang test equipment collaboration, and Singapore gained a silicon photonics research agreement and expanded training space."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "越南興安省封測與機器人工廠動工，封測首期投資 7,500 萬美元，設計年產約 2 億件。",
+        "en": "Chip packaging and robot plants broke ground in Hung Yen, Vietnam. The chip plant starts with US$75 million in planned investment and capacity of about 200 million units annually."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "上銀成立馬來西亞孫公司，檳城團隊與當地設備商開發晶片測試設備，目標 2027 年出貨。",
+        "en": "HIWIN set up a Malaysian subsidiary. Its Penang team and a local equipment maker are developing chip test equipment with shipments targeted for 2027."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "Lam Research 與新加坡 A*STAR 簽署矽光子研究協議，Lam 同日啟用擴建後的工程訓練中心。",
+        "en": "Lam Research and Singapore’s A*STAR signed a silicon photonics research agreement. Lam opened its expanded engineering training center the same day."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "馬來西亞投資部副部長在上議院表示，使用美國先進晶片的資料中心須遵循美方規範，執行細則待確認。",
+        "en": "Malaysia’s deputy investment minister told the Senate that data centers using advanced U.S. chips must follow U.S. rules. Local implementation details remain unconfirmed."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "技嘉已聯絡馬來西亞客戶，查核 GB300 樣本後續流向，尚未取得客戶的更新資料。",
+        "en": "Gigabyte has contacted its Malaysian customer to trace a GB300 sample and is awaiting further information."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "geleximco-chery-hung-phu-packaging-robotics",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "Geleximco 與奇瑞在越南興安省動工興建封測廠與機器人工廠",
+        "en": "Geleximco and Chery break ground on chip packaging and robot plants in Hung Yen"
+      },
+      "summary": {
+        "zh": "越南 Geleximco 與中國奇瑞 11 月 29 日在興安省興富工業區動工興建半導體與機器人工廠。路透引述合資方資料，半導體廠首期投資 7,500 萬美元，主做組裝、封裝與測試，規劃年產約 2 億件。",
+        "en": "Vietnam’s Geleximco and China’s Chery broke ground on semiconductor and robot plants at Hung Phu Industrial Park on November 29. Reuters reported a US$75 million initial investment and design capacity of about 200 million units annually for the chip assembly, packaging and test plant."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "兩家公司同日啟用 Omoda & Jaecoo 汽車廠及研發中心。興安省資料顯示，研發中心涵蓋汽車、晶片與機器人零組件開發與測試。",
+            "en": "The partners also opened the Omoda & Jaecoo vehicle plant and an R&D center. Provincial documents describe the center’s work as component development and testing for vehicles, chips and robots."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "依合資方規劃，封測廠預計 2028 年 2 月投運，後續階段年產目標為 20 億件，另有 8 吋晶圓廠構想。機器人工廠首期投資 1,600 萬美元，設計年產 12,000 台，預計 2027 年 11 月投運。",
+            "en": "The joint venture targets a February 2028 start for the packaging and test plant, with a later capacity target of 2 billion units a year and a separate proposal for an 8-inch wafer fab. The robot plant has an initial US$16 million budget, annual design capacity of 12,000 units and a November 2027 target start."
+          }
+        }
+      ],
+      "location": {
+        "zh": "專案場址為越南興安省興富社興富工業區。",
+        "en": "Project site: Hung Phu Industrial Park, Hung Phu commune, Hung Yen province, Vietnam."
+      },
+      "metric": "US$75M",
+      "metricLabel": {
+        "zh": "封測廠首期投資",
+        "en": "Initial chip plant investment"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "興安省人民議會入口網站 · 興富工業區動工與啟用紀錄",
+            "en": "Hung Yen People’s Council portal · Hung Phu opening and groundbreaking"
+          },
+          "url": "https://hdnd.vnpthungyen.com.vn/dia-phuong/khanh-thanh-nha-may-san-xuat-o-to-khoi-cong-nha-may-san-xuat-chip-ban-dan-va-robot-tai-khu-cong-nghiep-hung-phu.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "路透 · 越南合資案各廠規劃",
+            "en": "Reuters · Vietnam joint venture project plans"
+          },
+          "url": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Investor · 封測與機器人工廠規劃",
+            "en": "The Investor · Packaging, test and robot plant plans"
+          },
+          "url": "https://theinvestor.vn/geleximco-chery-opens-319-mln-auto-plant-in-northern-vietnam-d20554.html",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-29",
+        "countries": {
+          "zh": "越南、中國",
+          "en": "Vietnam, China"
+        },
+        "industries": {
+          "zh": "半導體封裝與測試、工廠自動化、工業園區投資",
+          "en": "Semiconductor packaging and test, factory automation, industrial park investment"
+        },
+        "chain": {
+          "zh": "封裝測試至汽車工廠與機器人自動化",
+          "en": "Packaging and test through vehicle factories and robotics"
+        },
+        "changes": {
+          "investment": {
+            "zh": "封測廠與機器人工廠分別公布首期投資。",
+            "en": "Initial investment was reported for each of the two plants."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "越南 Geleximco 與中國奇瑞合作。",
+            "en": "Vietnam’s Geleximco is partnering with China’s Chery."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "首期封測服務涵蓋電子、車用及自動化應用。",
+            "en": "The first packaging and test phase serves electronics, automotive and automation applications."
+          },
+          "timing": {
+            "zh": "工程於 11 月 29 日動工，兩座工廠分別提出投運目標。",
+            "en": "Both projects broke ground on November 29, with separate target start dates."
+          },
+          "unknowns": {
+            "zh": "未揭露封裝型式、設備供應商、已簽客戶與晶圓廠動工日期。",
+            "en": "Package types, equipment suppliers, signed customers and a start date for the proposed wafer fab were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "封測廠首期投資",
+            "en": "Initial chip plant investment"
+          },
+          "current": 0.075,
+          "unit": "USD billion",
+          "period": {
+            "zh": "首期設計規劃",
+            "en": "Initial phase design"
+          },
+          "owner": {
+            "zh": "Geleximco 與奇瑞，由路透報導",
+            "en": "Geleximco and Chery, reported by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "資料未公布同口徑比較基期。"
+        },
+        {
+          "name": {
+            "zh": "機器人工廠首期投資",
+            "en": "Initial robot plant investment"
+          },
+          "current": 0.016,
+          "unit": "USD billion",
+          "period": {
+            "zh": "首期設計規劃",
+            "en": "Initial phase design"
+          },
+          "owner": {
+            "zh": "Geleximco 與奇瑞，由路透報導",
+            "en": "Geleximco and Chery, reported by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "資料未公布同口徑比較基期。"
+        },
+        {
+          "name": {
+            "zh": "封測首期設計年產",
+            "en": "Initial annual packaging and test capacity"
+          },
+          "current": 200000000,
+          "unit": "件",
+          "period": {
+            "zh": "首期設計規劃",
+            "en": "Initial phase design"
+          },
+          "owner": {
+            "zh": "Geleximco 與奇瑞，由路透報導",
+            "en": "Geleximco and Chery, reported by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "資料未公布同口徑比較基期。"
+        },
+        {
+          "name": {
+            "zh": "封測後續設計年產",
+            "en": "Later annual packaging and test capacity"
+          },
+          "current": 2000000000,
+          "unit": "件",
+          "period": {
+            "zh": "後續階段規劃",
+            "en": "Later phase design"
+          },
+          "owner": {
+            "zh": "Geleximco 與奇瑞，由路透報導",
+            "en": "Geleximco and Chery, reported by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "資料未公布同口徑比較基期。"
+        },
+        {
+          "name": {
+            "zh": "機器人設計年產",
+            "en": "Annual robot design capacity"
+          },
+          "current": 12000,
+          "unit": "台",
+          "period": {
+            "zh": "首期設計規劃",
+            "en": "Initial phase design"
+          },
+          "owner": {
+            "zh": "Geleximco 與奇瑞，由路透報導",
+            "en": "Geleximco and Chery, reported by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/markets/emerging/vietnam-china-jv-launches-automobile-factory-starts-building-chip-robotics-2026-11-30/",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "資料未公布同口徑比較基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "精密電源與量測設備業者可先確認 Geleximco 與奇瑞的封裝型式、測試平台和驗收時程。晶圓廠尚在構想階段，現有資料不足以判定前段設備規格。",
+        "en": "Power and measurement suppliers would ask Geleximco and Chery about package types, test platforms and acceptance milestones. The proposed wafer fab is too preliminary to establish front-end equipment requirements."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "hiwin-penang-semiconductor-test-positioning",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "上銀公布檳城據點，與馬來西亞設備商開發晶片測試設備",
+        "en": "HIWIN announces Penang operation and local chip test equipment collaboration"
+      },
+      "summary": {
+        "zh": "上銀 11 月 30 日宣布成立馬來西亞孫公司，在檳城設置營運據點。公司表示，當地團隊正與測試設備商合作，把大銀微系統的高精度定位平台導入新一代 AI 晶片測試設備，預計 2027 年開始出貨。",
+        "en": "Taiwan’s HIWIN said on November 30 that it had set up a Malaysian subsidiary with a Penang operation. The company said the team and a local equipment maker are developing AI chip test equipment with precision positioning stages from HIWIN Mikrosystem, with shipments targeted for 2027."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "定位平台是測試設備的運動控制元件。上銀表示，檳城團隊將與既有新加坡據點協作，涵蓋技術支援、產品供應與客戶服務。",
+            "en": "The positioning stage is a motion-control component in the test tool. HIWIN said its Penang team and existing Singapore operation will coordinate technical support, product supply and customer service."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "據中央社及鉅亨網轉述，上銀在新聞稿中同時列出先進封裝與半導體自動化設備為區域業務範圍。",
+            "en": "CNA and Anue reported that HIWIN’s announcement also described advanced packaging and semiconductor automation as regional business areas."
+          }
+        }
+      ],
+      "location": {
+        "zh": "營運據點位於馬來西亞檳城，報導未列城市與門牌。",
+        "en": "Operating site: Penang, Malaysia. The reports did not give a city or street address."
+      },
+      "metric": "2027",
+      "metricLabel": {
+        "zh": "公司預計開始出貨年份",
+        "en": "Company’s first shipment target"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 上銀新聞稿與檳城合作",
+            "en": "CNA · HIWIN announcement and Penang collaboration"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611300256.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "鉅亨網 · 檳城據點與測試設備開發",
+            "en": "Anue · Penang operation and test equipment development"
+          },
+          "url": "https://news.cnyes.com/news/id/6675666",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "台灣、馬來西亞、新加坡",
+          "en": "Taiwan, Malaysia, Singapore"
+        },
+        "industries": {
+          "zh": "精密運動控制、半導體測試設備、先進封裝",
+          "en": "Precision motion control, semiconductor test equipment, advanced packaging"
+        },
+        "chain": {
+          "zh": "定位零組件至晶片測試設備及封裝測試",
+          "en": "Positioning components for chip test equipment and packaging operations"
+        },
+        "changes": {
+          "investment": {
+            "zh": "上銀宣布成立馬來西亞孫公司，未公布金額。",
+            "en": "HIWIN announced a Malaysian subsidiary without an investment figure."
+          },
+          "demand": {
+            "zh": "公司稱已啟動共同開發。",
+            "en": "The company says joint development has begun."
+          },
+          "fdi": {
+            "zh": "台灣上銀集團在馬來西亞新增營運據點。",
+            "en": "Taiwan’s HIWIN group added an operation in Malaysia."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "大銀微系統定位平台用於測試機開發。",
+            "en": "The test tool design incorporates HIWIN Mikrosystem positioning stages."
+          },
+          "timing": {
+            "zh": "11 月 30 日對外宣布，2027 年為出貨目標。",
+            "en": "The announcement was made on November 30, with shipments targeted for 2027."
+          },
+          "unknowns": {
+            "zh": "兩家媒體轉述同一公司新聞稿，合作業者、機型、訂單數量及驗收狀態未公布。",
+            "en": "Both reports drew on the company handout. The partner, tool model, order volume and acceptance status were not disclosed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "測試電源及精密量測供應商會向設備商確認定位平台與探測、供電及校正模組的介面。單憑出貨目標還無法判定客戶驗收或預定投產台數。",
+        "en": "Test power and measurement suppliers would ask the tool maker how the positioning stage interfaces with probing, power and calibration modules. The shipment target leaves customer acceptance and build volumes unresolved."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "lam-astar-silicon-photonics",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "Lam Research 與新加坡 A*STAR 簽署矽光子研發協議",
+        "en": "Lam Research and Singapore’s A*STAR sign silicon photonics research agreement"
+      },
+      "summary": {
+        "zh": "Lam Research 與新加坡科技研究局 A*STAR 於 11 月 30 日在新加坡簽署總體研究合作協議，首批研究聚焦矽光子積體電路及相關製程。同日，Lam 啟用擴建後的工程訓練中心。",
+        "en": "Lam Research and Singapore’s Agency for Science, Technology and Research signed a master research agreement in Singapore on November 30, with silicon photonic integrated circuits and related processes as the first focus. Lam opened its expanded engineering training center the same day."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "Lam 表示，研究由 Velocity Lab 推動，範圍包含低損耗波導、調變器、雷射及光電系統整合，涉及資料中心與高速通訊的光互連。",
+            "en": "Lam says its Velocity Lab will lead work on low-loss waveguides, modulators, lasers and photonic system integration, areas related to optical interconnects for data centers and high-speed communications."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "擴建後的中心將訓練 Lam 與客戶的工程師。公司將縮短設備資格訓練時間列為目標。",
+            "en": "The expanded center will train Lam and customer engineers. The company identified shorter time to qualification on its equipment as an objective."
+          }
+        }
+      ],
+      "location": {
+        "zh": "簽約與訓練中心啟用位於新加坡，報導未公布場館及完整地址。",
+        "en": "Signing and training center opening: Singapore. The reports gave no venue name or full address."
+      },
+      "metric": "R&D",
+      "metricLabel": {
+        "zh": "總體研究合作協議",
+        "en": "Master research agreement"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "TNGlobal · Lam 與 A*STAR 協議及訓練中心",
+            "en": "TNGlobal · Lam and A*STAR agreement and training center"
+          },
+          "url": "https://technode.global/2026/11/30/us-lam-research-singapores-astar-to-jointly-conduct-silicon-photonics-research-expand-training-center/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "The Straits Times · 新加坡矽光子研發合作",
+            "en": "The Straits Times · Singapore silicon photonics research collaboration"
+          },
+          "url": "https://www.straitstimes.com/business/astar-inks-rd-pact-with-us-semiconductor-equipment-maker-lam-research",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "新加坡、美國",
+          "en": "Singapore, United States"
+        },
+        "industries": {
+          "zh": "矽光子、半導體設備、光互連、資料中心",
+          "en": "Silicon photonics, semiconductor equipment, optical interconnects, data centers"
+        },
+        "chain": {
+          "zh": "材料與製程設備至矽光子晶片及資料中心互連",
+          "en": "Materials and process tools through silicon photonics chips and data center interconnects"
+        },
+        "changes": {
+          "investment": {
+            "zh": "Lam 啟用擴建後的訓練中心，未公布金額。",
+            "en": "Lam opened the expanded training center without disclosing investment."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "研究範圍涵蓋元件與光電系統整合。",
+            "en": "The agreement covers devices and photonic system integration."
+          },
+          "timing": {
+            "zh": "11 月 30 日簽約並啟用訓練中心。",
+            "en": "The agreement and opening were announced on November 30."
+          },
+          "unknowns": {
+            "zh": "協議細節由媒體引述 Lam，研究預算、量產時程及客戶導入未公布。",
+            "en": "Coverage of the agreement draws on Lam’s statements. Research budget, production schedule and customer adoption were not disclosed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "電漿製程電源與光電量測供應商會確認 Lam 與 A*STAR 的試驗晶圓、材料和沉積或蝕刻條件。公開資訊尚不足以界定設備驗收條件與量產規格。",
+        "en": "Plasma power and photonics measurement suppliers would ask Lam and A*STAR about test wafers, materials and deposition or etch conditions. Public information leaves tool acceptance criteria and production specifications open."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "malaysia-data-center-chip-export-controls",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "馬來西亞投資部副部長稱資料中心須遵循美方先進晶片規則",
+        "en": "Malaysian deputy minister says data centers must follow U.S. advanced chip rules"
+      },
+      "summary": {
+        "zh": "馬來西亞投資、貿易暨工業部副部長沈志勤 11 月 30 日在吉隆坡的國會上議院表示，使用美國先進晶片的資料中心營運商須遵循美方規範。Bernama 報導，答詢涉及資料中心向受限制企業提供場地、託管或其他服務。",
+        "en": "Malaysian Deputy Investment, Trade and Industry Minister Sim Tze Tzin told the Senate in Kuala Lumpur on November 30 that data center operators using advanced U.S. chips must follow U.S. rules. Bernama said the questioning covered space, hosting and other services for restricted firms."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "美國商務部的暫行規則涵蓋向馬來西亞等地出口、再出口及境內移轉指定先進半導體的許可，也處理特定外國實體遠端使用運算資源的情況。",
+            "en": "The U.S. Commerce Department’s interim rule covers licensing for exports, reexports and domestic transfers of specified advanced semiconductors to destinations including Malaysia. It also addresses some foreign entities’ remote access to computing power."
+          }
+        }
+      ],
+      "metric": "BIS",
+      "metricLabel": {
+        "zh": "資料中心晶片合規答詢",
+        "en": "Data center chip compliance remarks"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Bernama · 副部長在上議院答詢",
+            "en": "Bernama · Deputy minister’s Senate remarks"
+          },
+          "url": "https://web26.bernama.com/en/news.php?id=2641488",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Malay Mail · 馬來西亞資料中心規範答詢",
+            "en": "Malay Mail · Senate response on data center rules"
+          },
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/30/miti-malaysia-to-enforce-us-rules-on-data-centres-using-advanced-american-chips/245322",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "美國商務部 · 先進半導體遠端存取暫行規則",
+            "en": "U.S. Commerce Department · Interim rule on remote access to advanced semiconductors"
+          },
+          "url": "https://public-inspection.federalregister.gov/2026-23529.pdf?1794863711=",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "馬來西亞、美國",
+          "en": "Malaysia, United States"
+        },
+        "industries": {
+          "zh": "先進晶片、資料中心、出口管理",
+          "en": "Advanced chips, data centers, export controls"
+        },
+        "chain": {
+          "zh": "先進晶片與伺服器交付至資料中心",
+          "en": "Advanced chip and server deliveries to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "答詢涉及晶片流向以及資料中心承租人與算力使用者。",
+            "en": "The remarks address chip transfers, data center tenants and users of computing power."
+          },
+          "timing": {
+            "zh": "11 月 30 日為馬方上議院答詢日期，美國暫行規則已先行公布。",
+            "en": "The Malaysian Senate remarks came on November 30, after publication of the U.S. interim rule."
+          },
+          "unknowns": {
+            "zh": "馬方答詢由媒體引述，尚未確認馬方操作細則、個案許可及既有合約如何處理。",
+            "en": "The Malaysian remarks are reported by media. Local implementation, individual licenses and treatment of existing contracts remain unconfirmed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "機櫃電源與量測設備供應商會向機房營運商確認，哪些專案的客戶審查或運算設備交付排程受到影響。答詢資訊不足以判定個別專案是否會延後驗收。",
+        "en": "Rack power and measurement suppliers would ask operators whether customer checks or compute deliveries affect individual project schedules. The remarks do not establish which projects, if any, will see acceptance delays."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：技嘉已聯絡馬來西亞客戶，查核 GB300 樣本後續流向",
+        "en": "Follow-up: Gigabyte contacts Malaysian customer to trace GB300 sample"
+      },
+      "summary": {
+        "zh": "技嘉 11 月 30 日在台灣表示，已聯絡馬來西亞客戶，正等待對方提供 GB300 樣本伺服器的更新資料。公司 29 日稱，依序號查核，樣本於 2025 年底取得出口許可後出貨給該客戶。",
+        "en": "Taiwan’s Gigabyte said on November 30 that it had contacted its Malaysian customer and was awaiting updated information about a GB300 server sample. A day earlier, it said the serial number matched a sample shipped to that customer in late 2025 after obtaining an export license."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "彭博先前報導在上海資料中心辨識出技嘉組裝的機櫃。技嘉發言人表示，客戶須遵守合約，若查明違約，將停止向該客戶供貨。",
+            "en": "Bloomberg previously reported identifying a Gigabyte-assembled rack at a Shanghai data center. Gigabyte’s spokesperson said the company would stop supplying the customer if it confirmed a breach of contract."
+          }
+        }
+      ],
+      "metric": "GB300",
+      "metricLabel": {
+        "zh": "涉事樣本伺服器",
+        "en": "Server sample discussed"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 技嘉 11 月 30 日記者會",
+            "en": "CNA · Gigabyte’s November 30 press conference"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611300053.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "路透 · 技嘉對樣本伺服器流向的說法",
+            "en": "Reuters · Gigabyte’s account of the server sample"
+          },
+          "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "台灣、馬來西亞、中國",
+          "en": "Taiwan, Malaysia, China"
+        },
+        "industries": {
+          "zh": "AI 伺服器、機櫃、出口管理",
+          "en": "AI servers, racks, export controls"
+        },
+        "chain": {
+          "zh": "伺服器 ODM 出貨至資料中心",
+          "en": "Server ODM shipments to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "本案涉及組裝商、客戶合約與出貨後的設備流向。",
+            "en": "The case concerns a server assembler, customer contracts and equipment traceability after shipment."
+          },
+          "timing": {
+            "zh": "11 月 29 日發布序號查核說明，30 日交代聯絡客戶與追查進度。",
+            "en": "Gigabyte described its serial-number check on November 29 and gave an update on customer contact on November 30."
+          },
+          "unknowns": {
+            "zh": "技嘉未公開許可證、客戶名稱或後續運輸紀錄，也表示無法確認設備是否出現在上海。",
+            "en": "Gigabyte did not publish the license, customer name or onward shipping records and said it could not confirm that the equipment was in Shanghai."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "機櫃電源供應商會向技嘉確認樣本機與量產機的配置，以及設備序號如何對應出貨與維修紀錄。客戶回覆和物流紀錄尚缺，無法判定個案是否影響其他機櫃的驗收。",
+        "en": "Rack power suppliers would ask Gigabyte how sample and production configurations differ and how serial numbers connect with shipment and service records. Without the customer’s response and transport records, effects on other rack acceptances remain unclear."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "tongtai-metal-additive-manufacturing-center",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "東台高雄數位製造中心啟用，整合金屬積層與精密切削",
+        "en": "Tongtai opens Kaohsiung center combining metal additive manufacturing and precision machining"
+      },
+      "summary": {
+        "zh": "東台 11 月 30 日對外公布，已於 27 日在高雄路竹科學園區啟用數位製造中心。據中央社轉述公司新聞稿，中心整合金屬 3D 列印設備、五軸切削與材料檢驗，服務範圍包括半導體精密零件。",
+        "en": "Tongtai said on November 30 that it had opened its Digital Manufacturing Center in Kaohsiung’s Luzhu Science Park on November 27. CNA reported that the center combines metal 3D printing, five-axis machining and materials inspection, with services covering precision semiconductor components."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "東台稱，中心可先列印金屬毛胚，再用五軸加工機切削，亦可依工件設計治具。公司 11 月較早的活動資訊已列出熱交換零件和複雜結構等應用。",
+            "en": "Tongtai says the center can print metal blanks, finish them on five-axis equipment and design fixtures for particular parts. Its earlier November showcase listed heat exchange components and complex structures as applications."
+          }
+        }
+      ],
+      "location": {
+        "zh": "專案場址為台灣高雄市路竹科學園區東台數位製造中心。",
+        "en": "Project site: Tongtai Digital Manufacturing Center, Luzhu Science Park, Kaohsiung, Taiwan."
+      },
+      "metric": "3D",
+      "metricLabel": {
+        "zh": "金屬積層製造",
+        "en": "Metal additive manufacturing"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 東台數位製造中心啟用",
+            "en": "CNA · Tongtai Digital Manufacturing Center opening"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611300136.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "東台 · 11 月積層製造應用展示",
+            "en": "Tongtai · November additive manufacturing showcase"
+          },
+          "url": "https://www.tongtaimachinetool.com/news-detail/769/",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-27",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "工具機、金屬積層製造、半導體零組件",
+          "en": "Machine tools, metal additive manufacturing, semiconductor components"
+        },
+        "chain": {
+          "zh": "金屬材料與複合加工設備至半導體零組件",
+          "en": "Metal materials and hybrid manufacturing equipment for semiconductor components"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "同一據點串接列印、切削及材料檢驗。",
+            "en": "The center combines printing, machining and materials inspection."
+          },
+          "timing": {
+            "zh": "11 月 27 日啟用，30 日對外公布。",
+            "en": "The center opened November 27 and was announced November 30."
+          },
+          "unknowns": {
+            "zh": "啟用資訊來自公司新聞稿的媒體轉述，未公布設備台數、合格產能或半導體客戶。",
+            "en": "CNA reported the opening from a company statement. Tool count, qualified capacity and semiconductor customers were not disclosed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "製程電源與量測供應商會確認東台的列印光源、設備監控方式及零件驗證項目。中心未公布量產規格或機台配置，現階段無從判定新增裝機需求。",
+        "en": "Process power and measurement suppliers would ask Tongtai about its printing energy source, process monitoring and part validation. The tool configuration and production specifications remain undisclosed, leaving equipment demand unclear."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "minebeamitsumi-cebu-building-14-backend-ramp",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "JETRO 報導宿霧封測 14 號棟預計 2028 年 1 月全面運轉",
+        "en": "JETRO reports January 2028 full operation target for Cebu semiconductor building"
+      },
+      "summary": {
+        "zh": "日本貿易振興機構 JETRO 11 月 30 日報導，MinebeaMitsumi 在菲律賓宿霧的 14 號棟預計 2027 年起投運，2028 年 1 月全面運轉。該棟於 11 月 17 日舉行竣工典禮，配置半導體後段製程用無塵室。",
+        "en": "JETRO reported on November 30 that MinebeaMitsumi’s Cebu Building 14 is due to start operations in 2027 and reach full operation in January 2028. The building, which has a cleanroom for semiconductor back-end processes, held its completion ceremony on November 17."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "MinebeaMitsumi 在 2025 年動工公告中規劃於新棟逐步導入薄型半導體封裝產線，並整合既有產線。JETRO 估全面運轉後產能為現行約兩倍。",
+            "en": "MinebeaMitsumi’s 2025 groundbreaking release outlined a phased rollout of thin semiconductor package lines and the consolidation of existing production. JETRO reported estimated capacity of about twice the current level at full operation."
+          }
+        }
+      ],
+      "location": {
+        "zh": "專案場址為菲律賓宿霧省達瑙市 Sabang 的 MRI 特殊經濟區 14 號棟。",
+        "en": "Project site: Building 14, MRI Special Economic Zone, Sabang, Danao City, Cebu, Philippines."
+      },
+      "metric": "2028",
+      "metricLabel": {
+        "zh": "預計全面運轉年份",
+        "en": "Target year for full operation"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "JETRO · 宿霧 14 號棟投產與產能預估",
+            "en": "JETRO · Cebu Building 14 ramp and capacity estimate"
+          },
+          "url": "https://www.jetro.go.jp/biznews/2026/11/29c8878c964bd8f6.html",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "MinebeaMitsumi · 2025 年 14 號棟動工公告",
+            "en": "MinebeaMitsumi · 2025 groundbreaking announcement for Building 14"
+          },
+          "url": "https://www.minebeamitsumi.com/english/news/press/2025/1210100_20344.html",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "菲律賓、日本",
+          "en": "Philippines, Japan"
+        },
+        "industries": {
+          "zh": "類比半導體、封裝測試、無塵室設備",
+          "en": "Analog semiconductors, packaging and test, cleanroom equipment"
+        },
+        "chain": {
+          "zh": "無塵室設備至類比半導體封裝",
+          "en": "Cleanroom equipment through analog semiconductor packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "日本 MinebeaMitsumi 透過菲律賓生產據點擴充後段產線。",
+            "en": "Japan’s MinebeaMitsumi is expanding back-end production at its Philippine site."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "菲律賓據點由日本 MinebeaMitsumi 集團投資。",
+            "en": "The Philippine site is an investment by Japan’s MinebeaMitsumi group."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新棟服務半導體後段製程，涵蓋薄型封裝。",
+            "en": "The new building serves semiconductor back-end processes, including thin packaging."
+          },
+          "timing": {
+            "zh": "11 月 17 日竣工，11 月 30 日公開報導全面運轉預估。",
+            "en": "The completion ceremony was November 17. The full operation estimate was reported November 30."
+          },
+          "unknowns": {
+            "zh": "公司 2025 年公告曾估園區後段產能增至當時三倍。與 JETRO 所述約兩倍的基期及涵蓋產線無法核對，實際產量尚未公布。",
+            "en": "The 2025 announcement projected back-end capacity at three times its then-current level. Its baseline and line coverage cannot be matched to JETRO’s estimate of twice the current level. Actual output has yet to be published."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "全面運轉後產能相對現況",
+            "en": "Full operation capacity relative to current level"
+          },
+          "current": 2,
+          "unit": "倍",
+          "period": {
+            "zh": "全面運轉時",
+            "en": "At full operation"
+          },
+          "owner": {
+            "zh": "日本貿易振興機構",
+            "en": "JETRO"
+          },
+          "sourceUrl": "https://www.jetro.go.jp/biznews/2026/11/29c8878c964bd8f6.html",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": 1,
+          "basePeriod": {
+            "zh": "報導所稱現況",
+            "en": "Current level cited in the report"
+          },
+          "reportedRate": null,
+          "baseStatus": "以來源所述基期為準。"
+        }
+      ],
+      "ceoView": {
+        "zh": "封裝製程電源與量測供應商會向 MinebeaMitsumi 確認薄型封裝線的搬遷、裝機及驗收批次。公開資料尚無法拆分搬入的設備與新增機台。",
+        "en": "Packaging power and measurement suppliers would ask MinebeaMitsumi about relocation, tool installation and acceptance batches for thin packages. Public disclosures do not identify which tools will be moved and which are new."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "lingsen-memory-packaging-order-outlook",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "菱生估 2027 年第二季起記憶體客戶陸續拉貨",
+        "en": "Lingsen expects memory customers to lift orders from the second quarter of 2027"
+      },
+      "summary": {
+        "zh": "台灣封測廠菱生 11 月 30 日在一場線上法說會表示，主要記憶體客戶擴廠後，預期自 2027 年第二季至下半年陸續增加訂單。公司同時估計，客戶調整產品將影響 2026 年第四季與 2027 年第一季營運。",
+        "en": "Taiwanese packaging and test company Lingsen said at an online briefing on November 30 that it expected major memory customers to increase orders from the second quarter of 2027 into the second half as they expand. It expects customers’ product changes to weigh on operations in late 2026 and early 2027."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "據鉅亨網轉述，菱生總經理許日明表示，已與主要客戶就浮動報價達成共識，貴金屬價格達調整門檻時會調整報價。",
+            "en": "Anue reported that Lingsen General Manager Hsu Jih-ming said the company and its major customers agreed to adjust quotes when precious metal prices reach agreed thresholds."
+          }
+        }
+      ],
+      "location": {
+        "zh": "台灣，兆豐證券線上法人說明會。",
+        "en": "Taiwan, online investor briefing hosted by Mega Securities."
+      },
+      "metric": "Q2 2027",
+      "metricLabel": {
+        "zh": "管理層預期拉貨起點",
+        "en": "Management’s expected start of order increases"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "鉅亨網 · 菱生線上法說與接單預期",
+            "en": "Anue · Lingsen briefing and order outlook"
+          },
+          "url": "https://news.cnyes.com/news/id/6675562",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · 菱生法說會公告全文",
+            "en": "MoneyDJ · Text of Lingsen’s briefing notice"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=59d4a4b2-cca8-4ca2-a0d6-d414375b3d17",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "記憶體、半導體封裝測試、封裝材料",
+          "en": "Memory, semiconductor packaging and test, packaging materials"
+        },
+        "chain": {
+          "zh": "記憶體至封裝測試及報價",
+          "en": "Memory through packaging and test services and pricing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "公司預期主要記憶體客戶明年第二季起拉貨。",
+            "en": "The company expects major memory customers to increase orders from the second quarter of 2027."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "菱生提供半導體封裝測試服務，出貨與客戶產品轉換及擴廠時程相關。",
+            "en": "The company’s packaging and test shipments are tied to customer product transitions and ramp schedules."
+          },
+          "timing": {
+            "zh": "11 月 30 日法說會提出管理層預期。",
+            "en": "Management gave its outlook at the November 30 briefing."
+          },
+          "unknowns": {
+            "zh": "訂單預期來自媒體引述法說，客戶名稱、確定訂單與報價調整門檻未公開。",
+            "en": "The order outlook was reported by media from the briefing. Customer names, firm orders and adjustment thresholds were not disclosed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "封測電源與量測設備商會向菱生確認記憶體客戶的封裝規格、測試負載與驗收時程。管理層的展望尚不能用來推算設備訂單。",
+        "en": "Packaging and test power suppliers would ask Lingsen about memory package specifications, test loads and acceptance timing. The outlook does not establish equipment orders."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "興富工業區封測廠與規劃中的晶圓廠，各處於什麼階段？",
+        "en": "What are the stages of the Hung Phu packaging and test plant and proposed wafer fab?"
+      },
+      "text": {
+        "zh": "11 月 29 日動工的是包括組裝、封裝與測試的半導體後段廠。8 吋晶圓廠為合資方另提的構想，尚未公布動工日期。",
+        "en": "The plant that broke ground on November 29 covers assembly, packaging and test. The venture discussed an 8-inch wafer fab separately and has published no construction start."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "大銀微系統供應的定位平台位於哪一段？",
+        "en": "Where does HIWIN Mikrosystem’s positioning stage fit in the supply chain?"
+      },
+      "text": {
+        "zh": "定位平台是測試設備的一個運動控制元件，由當地設備商與上銀檳城團隊用於共同開發。公開資訊尚未揭露機型、驗收狀態或出貨數量。",
+        "en": "The positioning stage is a motion-control component in a test tool under development by a local equipment maker and HIWIN’s Penang team. The tool model, acceptance status and shipment volume are undisclosed."
+      }
+    },
+    {
+      "id": 4,
+      "question": {
+        "zh": "馬來西亞答詢和美國暫行規則分別確認了什麼？",
+        "en": "What do the Malaysian Senate remarks and the U.S. interim rule each establish?"
+      },
+      "text": {
+        "zh": "馬方說明資料中心須遵守美方規範。美方文件另列特定半導體出口、再出口和境內移轉的許可要求，馬方執行細節仍待確認。",
+        "en": "Malaysia described the compliance expected of data centers. The U.S. text sets licensing rules for exports, reexports and transfers of specified chips, while Malaysian implementation details remain open."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "越南興富園區首期產能屬設計值。宿霧新棟的產能估計基期未能核對。馬來西亞答詢與技嘉的客戶追查進度，尚無公開的個案許可或完整運輸紀錄可核對。",
+    "en": "Hung Phu capacity figures are design estimates. The baseline for Cebu capacity estimates could not be reconciled. Public records do not yet establish individual licenses or the full onward shipping trail discussed in the Malaysia and Gigabyte stories."
+  }
+}
