@@ -1,23 +1,27 @@
 {
   "weekStart": "2026-11-29",
-  "generatedAt": "2026-11-30T12:01:13.332Z",
+  "generatedAt": "2026-12-01T11:30:23.025Z",
   "throughline": {
-    "zh": "本週追蹤越南封測廠動工、台灣設備商出貨與擴產，以及東南亞資料中心的供電與晶片合規要求。",
-    "en": "This week covers a chip packaging and test project in Vietnam, Taiwanese equipment shipments and expansion, and power and chip compliance at Southeast Asian data centers."
+    "zh": "本週台灣與越南新增材料及封測設施進展，東南亞資料中心另有場址供電計畫及進口商查核消息。",
+    "en": "Taiwan and Vietnam reported progress on materials and packaging facilities, while Southeast Asian data centers saw developments in site power and chip importer checks."
   },
   "highlights": [
     {
-      "id": "wafer-and-packaging-equipment",
+      "id": "materials-and-chip-packaging",
       "category": "tech",
       "title": {
-        "zh": "越南封測動工，台灣、馬來西亞與菲律賓更新後段設備布局",
-        "en": "Vietnam breaks ground as packaging and test equipment plans advance elsewhere"
+        "zh": "新竹材料廠竣工，台灣與越南更新封測布局",
+        "en": "Hsinchu materials plant completed as Taiwan and Vietnam report packaging developments"
       },
       "summary": {
-        "zh": "Geleximco 與奇瑞在興富工業區動工，封測廠首期規劃投資 7,500 萬美元。上銀公布檳城測試設備合作，矽品公告向愛德萬測試購置設備，菱生提出接單展望；JETRO 報導宿霧新棟預計 2028 年 1 月全面運轉。",
-        "en": "Geleximco and Chery broke ground at Hung Phu, with US$75 million planned for the initial chip packaging and test plant. HIWIN disclosed a Penang test-tool partnership, SPIL reported Advantest equipment purchases, Lingsen outlined its order outlook, and JETRO reported Cebu’s January 2028 full operation target."
+        "zh": "富士軟片新竹湖口材料廠竣工，計畫擴充研磨液等產品在台產能。信驊披露封裝長約及專屬測試合作，越南興安省則有封測廠動工。",
+        "en": "Fujifilm completed its Hukou materials plant and plans to expand local capacity for products including polishing slurries. ASPEED disclosed packaging and test arrangements, while a packaging and test plant broke ground in Hung Yen, Vietnam."
       },
       "references": [
+        {
+          "date": "2026-11-30",
+          "storyId": 6
+        },
         {
           "date": "2026-12-01",
           "storyId": 1
@@ -31,34 +35,34 @@
           "storyId": 7
         },
         {
-          "date": "2026-12-01",
-          "storyId": 8
+          "date": "2026-12-02",
+          "storyId": 1
         },
         {
-          "date": "2026-11-30",
-          "storyId": 6
+          "date": "2026-12-02",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 7
         }
       ]
     },
     {
-      "id": "server-rack-traceability",
+      "id": "chip-controls-and-distribution",
       "category": "global",
       "title": {
-        "zh": "東南亞晶片許可與伺服器出貨後流向",
-        "en": "Southeast Asian chip licensing and server shipment traceability"
+        "zh": "東南亞先進晶片許可與進口商查核",
+        "en": "Southeast Asian advanced chip licensing and importer checks"
       },
       "summary": {
-        "zh": "馬來西亞在國會說明資料中心應遵循美方規則，印尼將向美方釐清許可要求。技嘉已聯絡馬來西亞客戶追查樣本機流向，台北市電腦公會理事長也談及東南亞交付的客戶查核。",
-        "en": "Malaysia addressed U.S. chip rules in Parliament, and Indonesia plans to seek clarification on licensing. Gigabyte contacted its Malaysian customer to trace a server sample, while the Taipei Computer Association chair discussed customer checks in regional deliveries."
+        "zh": "馬來西亞請美方提供進口商名單，印尼也表示將向美方釐清許可要求。技嘉稱已聯絡馬來西亞客戶追查樣本，路透另披露 Megaspeed 的歷史採購與算力紀錄，履約狀況待確認。",
+        "en": "Malaysia requested a U.S. importer list, and Indonesia said it would seek clarity on licensing. Gigabyte said it contacted a Malaysian customer to trace a sample, while Reuters separately reported on Megaspeed’s historical records with fulfillment unconfirmed."
       },
       "references": [
         {
-          "date": "2026-12-01",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-01",
-          "storyId": 5
+          "date": "2026-11-29",
+          "storyId": 2
         },
         {
           "date": "2026-11-30",
@@ -69,23 +73,39 @@
           "storyId": 8
         },
         {
-          "date": "2026-11-29",
-          "storyId": 2
+          "date": "2026-12-01",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-01",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 6
         }
       ]
     },
     {
-      "id": "electricity-policy-and-site-power",
+      "id": "data-center-and-site-power",
       "category": "global",
       "title": {
-        "zh": "台灣核電公投與東南亞園區及機房供電",
-        "en": "Taiwan’s nuclear referendum and Southeast Asian site power"
+        "zh": "泰國資料中心公布供電規劃，馬來西亞機房有接地設備訂單",
+        "en": "Thai data center outlines planned power and Malaysian sites place grounding equipment orders"
       },
       "summary": {
-        "zh": "台灣核電公投達通過門檻，經濟部尚未公布機組時程。越南 Stavian 園區公布供電上限 66MW，馬來西亞資料中心採購 119 套接地電阻器，ETIX 曼谷新樓已投入服務。",
-        "en": "Taiwan’s nuclear referendum cleared the threshold, with reactor dates yet to be announced. The Stavian cluster has a 66MW power rating, a Malaysian data center ordered 119 earthing resistor sets, and ETIX’s new Bangkok building entered service."
+        "zh": "兒玉化學計畫間接投資泰國羅勇府的資料中心，首期規劃供電 130MW。馬來西亞 Swift Energy 公布機房接地電阻器訂單，ETIX 則表示曼谷第二座資料中心已上線。",
+        "en": "Kodama plans to invest indirectly in a Rayong data center with 130 MW of planned first-phase power. Malaysia’s Swift Energy announced grounding equipment orders, and ETIX reported that its second Bangkok data center was operational."
       },
       "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 5
+        },
         {
           "date": "2026-11-30",
           "storyId": 1
@@ -99,21 +119,21 @@
           "storyId": 5
         },
         {
-          "date": "2026-11-29",
-          "storyId": 5
+          "date": "2026-12-02",
+          "storyId": 3
         }
       ]
     },
     {
-      "id": "accton-regional-capacity-and-networking",
+      "id": "networking-photonics-and-testing",
       "category": "tech",
       "title": {
-        "zh": "液冷網通出貨與矽光子、精密製造研發",
-        "en": "Liquid cooled switch shipments and work on photonics and precision manufacturing"
+        "zh": "液冷交換器出貨，矽光子研發與晶片測試議程更新",
+        "en": "Liquid-cooled switches ship as photonics and chip test programs progress"
       },
       "summary": {
-        "zh": "智邦列出五國投資規劃並表示全液冷 1.6T 交換器已出貨，Lam 與 A*STAR 簽署矽光子研發協議。台灣的東台公布金屬積層製造中心啟用，東京威力科創說明南部據點，外交部率駐台代表走訪設備、晶圓及分析業者。",
-        "en": "Accton outlined projects in five countries and reported shipments of fully liquid cooled 1.6T switches, while Lam and A*STAR signed a silicon photonics agreement. Tongtai opened a metal additive manufacturing center, Tokyo Electron detailed its southern Taiwan sites, and Taiwan’s foreign ministry led a tour of equipment, foundry and analysis companies."
+        "zh": "智邦公布全液冷 1.6T 交換器已出貨，Lam Research 與新加坡 A*STAR 簽署矽光子研發協議。IEEE 在高雄的測試研討會首日議程涵蓋元件缺陷與診斷自動化。",
+        "en": "Accton reported shipments of its fully liquid-cooled 1.6T switch, and Lam Research signed a silicon photonics research agreement with Singapore’s A*STAR. The opening-day agenda of the IEEE test symposium in Kaohsiung covered device defects and diagnosis automation."
       },
       "references": [
         {
@@ -121,33 +141,25 @@
           "storyId": 2
         },
         {
-          "date": "2026-11-30",
-          "storyId": 7
-        },
-        {
           "date": "2026-12-01",
           "storyId": 3
         },
         {
-          "date": "2026-12-01",
-          "storyId": 6
-        },
-        {
-          "date": "2026-11-29",
+          "date": "2026-12-02",
           "storyId": 8
         }
       ]
     },
     {
-      "id": "memory-demand-and-fabrication-workforce",
+      "id": "manufacturing-and-memory-demand",
       "category": "taiwan",
       "title": {
-        "zh": "記憶體價格、晶圓廠進度與台馬製造業指標",
-        "en": "Memory prices, fab developments and manufacturing indicators in Taiwan and Malaysia"
+        "zh": "台灣製造業擴張放慢，記憶體封測廠披露拉貨預期",
+        "en": "Taiwan factory expansion slows and a memory packaging supplier discusses order timing"
       },
       "summary": {
-        "zh": "集邦科技估 2027 年一般型 DRAM 合約價漲幅收斂，美光桃園工會排定再調解，台積電重申德勒斯登合資廠進度如期。檳城 10 月出口年增 109.3%，台灣機械及電機設備進口值同月年增 114.8%。",
-        "en": "TrendForce expects slower conventional DRAM contract price gains in 2027, Micron’s Taoyuan union is due to return to mediation, and TSMC reiterated its Dresden schedule. October exports from Penang rose 109.3% year over year, while Taiwan’s imports of machinery and electrical equipment rose 114.8%."
+        "zh": "台灣 11 月製造業 PMI 降至 58.6，電子暨光學新增訂單轉持平。菱生估記憶體客戶自 2027 年第二季陸續拉貨，集邦科技則預估一般型 DRAM 合約價漲幅於 2027 年收斂。",
+        "en": "Taiwan’s November manufacturing PMI fell to 58.6 and electronics and optics new orders flattened. Lingsen expects memory customers to begin drawing orders from the second quarter of 2027, while TrendForce forecasts slower conventional DRAM contract price increases in 2027."
       },
       "references": [
         {
@@ -156,19 +168,19 @@
         },
         {
           "date": "2026-11-29",
-          "storyId": 7
-        },
-        {
-          "date": "2026-11-29",
-          "storyId": 6
-        },
-        {
-          "date": "2026-11-29",
           "storyId": 3
         },
         {
           "date": "2026-11-29",
           "storyId": 4
+        },
+        {
+          "date": "2026-12-01",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 5
         }
       ]
     }

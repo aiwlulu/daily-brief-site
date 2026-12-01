@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T11:30:23.025Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣及東南亞的半導體、設備與資料中心供應鏈",
+      "en": "Semiconductor, equipment and data center supply chains in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "富士軟片在新竹完成半導體材料廠建設，信驊披露封裝與測試安排，兒玉化學則公布參與泰國羅勇府資料中心開發的計畫。",
+    "en": "Fujifilm completed a semiconductor materials plant in Hsinchu, ASPEED disclosed packaging and test arrangements, and Kodama outlined its participation in a Rayong data center project."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "富士軟片新竹湖口廠竣工，計畫把研磨液等主要產品的在台產能提升至目前的兩倍以上。",
+        "en": "Fujifilm completed its Hukou plant and plans to at least double Taiwan capacity for key materials including polishing slurries."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "信驊披露先前已簽日月光封裝長約，並與矽格合作建置專屬系統級測試線。",
+        "en": "ASPEED disclosed an existing long-term packaging agreement with ASE and a dedicated system-level test line with Sigurd."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "兒玉化學擬間接投資泰國羅勇府資料中心 310 萬美元，首期規劃供電 130MW。",
+        "en": "Kodama plans an indirect US$3.1 million investment in a Rayong data center with 130 MW of planned first-phase power."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "馬來西亞向美方索取先進 NVIDIA 晶片進口商名單，以便查核進口紀錄。",
+        "en": "Malaysia asked the U.S. for a list of advanced NVIDIA chip importers to support enforcement."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "台灣 11 月製造業 PMI 降至 58.6，電子暨光學業新增訂單指數降至 50.0。",
+        "en": "Taiwan’s November manufacturing PMI fell to 58.6, and the electronics and optics new orders index reached 50.0."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "fujifilm-hsinchu-electronic-materials",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "富士軟片新竹半導體材料廠竣工，規劃在台主要產品產能增至至少兩倍",
+        "en": "Fujifilm completes Hsinchu materials plant and plans to at least double Taiwan capacity for key products"
+      },
+      "summary": {
+        "zh": "富士軟片 12 月 1 日在新竹縣湖口完成半導體材料新廠竣工開幕。公司將導入新產線，計畫把研磨液、研磨後清洗液與顯影液等主要產品的在台產能提高至目前的兩倍以上。",
+        "en": "Fujifilm marked completion of its semiconductor materials plant in Hukou, Hsinchu County, on December 1. It plans to add production lines to at least double Taiwan capacity for key products such as polishing slurries, post-polish cleaners and developers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "研磨液與研磨後清洗液用於晶圓平坦化及清除研磨後殘留物，顯影液則用於微影。富士軟片既有新竹與台南據點已製造半導體製程材料。",
+            "en": "Slurries and post-polish cleaners support wafer planarization and residue removal. Developers are used in lithography. Fujifilm already produces semiconductor process materials at its Hsinchu and Tainan sites."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "富士軟片表示，自 2023 年以來在台投資約 250 億日圓，涵蓋新竹廠購地、建廠與既有台南廠增產。公司規劃在新竹導入生產與研發設備，並預估台灣子公司於 2030 會計年度前新增至少 200 個工作機會。",
+            "en": "Fujifilm says it has invested about JPY 25 billion in Taiwan since 2023, covering land and construction in Hsinchu and expansion in Tainan. It plans to install production and R&D equipment in Hsinchu and expects its Taiwan subsidiary to create at least 200 jobs by fiscal 2030."
+          }
+        }
+      ],
+      "metric": "2×",
+      "metricLabel": {
+        "zh": "主要產品在台產能規劃下限",
+        "en": "Minimum target for Taiwan capacity for key products"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "富士軟片 · 新竹新廠竣工公告",
+            "en": "Fujifilm · Hsinchu plant completion"
+          },
+          "url": "https://www.fujifilm.com/jp/ja/news/list/14244",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "總統府 · 新廠開幕紀錄",
+            "en": "Taiwan Presidential Office · Plant opening"
+          },
+          "url": "https://www.president.gov.tw/News/40504",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 湖口廠竣工與追加投資",
+            "en": "United Daily News · Hukou plant and further investment"
+          },
+          "url": "https://udn.com/news/story/7240/9912927",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案場址為台灣新竹縣湖口鄉台灣富士電子材料新廠。",
+        "en": "Project site is the Fujifilm Electronic Materials plant in Hukou, Hsinchu County, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "台灣、日本",
+          "en": "Taiwan and Japan"
+        },
+        "industries": {
+          "zh": "半導體材料、晶圓製造、外資投資",
+          "en": "Semiconductor materials, wafer fabrication and foreign investment"
+        },
+        "chain": {
+          "zh": "製程材料至晶圓製造",
+          "en": "Process materials through wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "富士軟片宣布追加生產與研發設備投資。",
+            "en": "Fujifilm announced additional investment in production and research equipment."
+          },
+          "demand": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "日本富士軟片透過台灣子公司擴充在台據點。",
+            "en": "Japan’s Fujifilm is expanding its Taiwan operations through its local subsidiary."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新廠整合生產、研發與物流。",
+            "en": "The site combines production, research and logistics."
+          },
+          "timing": {
+            "zh": "新廠已竣工，生產及研發設備將陸續導入。",
+            "en": "Construction is complete. Production and research equipment will be installed in stages."
+          },
+          "unknowns": {
+            "zh": "公司未公布各項產品的絕對產能、量產日期或本次追加投資的確切金額。",
+            "en": "The company gave no absolute capacity figures by product, mass production date or exact amount for the additional investment."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "主要產品在台產能倍數下限",
+            "en": "Minimum Taiwan capacity multiple for key products"
+          },
+          "current": 2,
+          "unit": "倍",
+          "period": {
+            "zh": "新增產線導入後",
+            "en": "After new lines are installed"
+          },
+          "owner": {
+            "zh": "富士軟片",
+            "en": "Fujifilm"
+          },
+          "sourceUrl": "https://www.fujifilm.com/jp/ja/news/list/14244",
+          "kind": "公司目標, 下限",
+          "comparison": "無",
+          "base": 1,
+          "basePeriod": {
+            "zh": "公告時在台產能",
+            "en": "Taiwan capacity at announcement"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源公布比較基期。"
+        },
+        {
+          "name": {
+            "zh": "富士軟片在台累計投資約數",
+            "en": "Approximate cumulative investment in Taiwan"
+          },
+          "current": 25,
+          "unit": "JPY billion",
+          "period": {
+            "zh": "2023 年至公告時",
+            "en": "2023 to announcement"
+          },
+          "owner": {
+            "zh": "富士軟片",
+            "en": "Fujifilm"
+          },
+          "sourceUrl": "https://www.fujifilm.com/jp/ja/news/list/14244",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        },
+        {
+          "name": {
+            "zh": "新增職缺預估下限",
+            "en": "Minimum expected new jobs"
+          },
+          "current": 200,
+          "unit": "個職缺",
+          "period": {
+            "zh": "至 2030 會計年度",
+            "en": "Through fiscal 2030"
+          },
+          "owner": {
+            "zh": "富士軟片",
+            "en": "Fujifilm"
+          },
+          "sourceUrl": "https://www.fujifilm.com/jp/ja/news/list/14244",
+          "kind": "公司目標, 下限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "製程量測業者可向富士軟片確認新竹廠的材料檢測項目、設備驗收條件與導入順序。各產線的絕對產能與啟用日期還未公開，現有資料只能辨識材料類別和擴充方向。",
+        "en": "Process measurement suppliers would ask Fujifilm about material inspection, equipment acceptance criteria and installation sequencing. The disclosed products and expansion targets leave line-level capacity and start dates uncertain."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "aspeed-ase-sigurd-bmc-packaging-test",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "信驊披露日月光封裝長約，與矽格建置專屬系統級測試線",
+        "en": "ASPEED discloses long-term ASE packaging agreement and dedicated test line with Sigurd"
+      },
+      "summary": {
+        "zh": "信驊 12 月 1 日在台灣披露，先前已和日月光集團簽署封裝產能長約，並與矽格建置專屬系統級測試產線。這兩項安排支援包括 AST2700 在內的伺服器遠端管理晶片。",
+        "en": "Taiwan’s ASPEED disclosed on December 1 that it had signed a long-term packaging capacity agreement with ASE Group and was working with Sigurd on a dedicated system-level test line. The arrangements support server management chips including the AST2700."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "伺服器遠端管理晶片用於監控及管理主機。信驊的 AST2700 產品資料列有 PCIe Gen4、USB 3.2 與 DDR5 等介面。",
+            "en": "Baseboard management controllers monitor and manage server hosts. ASPEED lists interfaces including PCIe Gen4, USB 3.2 and DDR5 for the AST2700."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "中央社引述信驊說明，日月光的長約涵蓋關鍵封裝產能與材料供應，矽格則增加高階機台支援，配合晶圓產出安排成品測試。",
+            "en": "CNA reported that the ASE agreement covers packaging capacity and materials, and that Sigurd is expanding support on advanced equipment to align final testing with wafer output."
+          }
+        }
+      ],
+      "metric": "AST2700",
+      "metricLabel": {
+        "zh": "伺服器遠端管理晶片",
+        "en": "Server management chip"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 信驊封裝與測試合作",
+            "en": "CNA · ASPEED packaging and test partnerships"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612010183.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 封裝長約與系統級測試線",
+            "en": "Economic Daily News · Packaging agreement and system-level testing"
+          },
+          "url": "https://money.udn.com/money/story/5612/9913289?from=edn_hotestlist_storybottom",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "信驊 · AST2700 產品資料",
+            "en": "ASPEED · AST2700 product information"
+          },
+          "url": "https://www.aspeedtech.com/tw/server_ast2700/",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶片設計、封裝、測試、伺服器",
+          "en": "Chip design, packaging, testing and servers"
+        },
+        "chain": {
+          "zh": "伺服器晶片設計至封裝測試",
+          "en": "Server chip design through packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "信驊表示提前安排封測資源，因應客戶資料中心部署。",
+            "en": "ASPEED says it arranged capacity ahead of customers’ data center deployments."
+          },
+          "fdi": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "系統級測試安排與封裝產能分開披露。",
+            "en": "ASPEED disclosed separate arrangements for system-level testing and packaging capacity."
+          },
+          "timing": {
+            "zh": "信驊於 12 月 1 日披露先前簽訂的封裝長約及測試合作。",
+            "en": "ASPEED disclosed the previously signed packaging agreement and the test collaboration on December 1."
+          },
+          "unknowns": {
+            "zh": "合作細節由媒體引述信驊公布，合約文本、產量、金額和測試線啟用日期未公開。",
+            "en": "News reports quote ASPEED’s disclosure. The agreement text, volumes, contract value and test line start date remain undisclosed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "測試與量測設備業者可向矽格或信驊確認 AST2700 的系統級測試涵蓋範圍，以及機台驗收需要哪些電源和量測能力。專屬線的規格、數量與驗收時程仍待確認。",
+        "en": "Test and measurement suppliers would ask Sigurd or ASPEED about AST2700 system-level test coverage and power or measurement requirements for equipment acceptance. Line specifications, quantities and acceptance schedules remain open."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "kodama-haoyang-rayong-datacenter",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "兒玉化學擬間接投資泰國羅勇資料中心，首期規劃 130MW 供電",
+        "en": "Kodama plans indirect investment in Rayong data center with 130 MW of first-phase power"
+      },
+      "summary": {
+        "zh": "日本兒玉化學工業 12 月 1 日宣布，泰國子公司擬間接出資 310 萬美元，參與羅勇府 Haoyang Data Center 1 專案。設施仍在施工，規劃首期供電 130MW、全案 340MW。",
+        "en": "Japan’s Kodama Chemical Industry said on December 1 that its Thai subsidiary plans to invest US$3.1 million indirectly in Haoyang Data Center 1 in Rayong province. The site is under construction, with 130 MW of planned power in phase one and 340 MW overall."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "Thai Kodama 將透過取得 Charoen Energy and Water Asia 集團設立的控股公司股權參與。場址位於 WHA Industrial Development 開發營運的園區。",
+            "en": "Thai Kodama plans to participate by acquiring a stake in a holding company set up by the Charoen Energy and Water Asia group. The site is in an industrial estate developed and operated by WHA Industrial Development."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "兒玉化學公告列出的預定起租時間為 2027 年 6 月。310 萬美元是兒玉化學集團擬投入的金額，供電容量是專案規劃值。",
+            "en": "Kodama lists June 2027 as the target for leases to begin. The US$3.1 million figure is the group’s planned contribution, and the power figures come from the project plan."
+          }
+        }
+      ],
+      "metric": "130MW",
+      "metricLabel": {
+        "zh": "首期規劃供電",
+        "en": "Planned first-phase power"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "兒玉化學工業 · 泰國資料中心參與公告",
+            "en": "Kodama Chemical Industry · Thai data center disclosure"
+          },
+          "url": "https://www.kodama-chemical.co.jp/wp/wp-content/uploads/2026/11/0cefb95aa7fdc80973ba1cf33a144d07.pdf",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案場址為泰國羅勇府 WHA Industrial Development 營運的工業園區，公告未指明園區名稱。",
+        "en": "Project site is a WHA Industrial Development estate in Rayong province, Thailand. The filing does not identify the estate by name."
+      },
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "泰國、日本",
+          "en": "Thailand and Japan"
+        },
+        "industries": {
+          "zh": "資料中心、供電、工業園區投資",
+          "en": "Data centers, power supply and industrial estate investment"
+        },
+        "chain": {
+          "zh": "工業園區供電至資料中心",
+          "en": "Industrial estate power through data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "兒玉化學泰國子公司規劃間接出資 310 萬美元。",
+            "en": "Kodama’s Thai subsidiary plans an indirect investment of US$3.1 million."
+          },
+          "demand": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "日本公司的泰國子公司將透過持股參與。",
+            "en": "The Japanese company’s Thai subsidiary plans to participate through an equity stake."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "公告分別列出首期與全案供電容量。",
+            "en": "The filing specifies power capacity for phase one and for the full project."
+          },
+          "timing": {
+            "zh": "12 月 1 日公布參與決定，場址仍在施工。",
+            "en": "Kodama disclosed its participation decision on December 1 while work was underway."
+          },
+          "unknowns": {
+            "zh": "公告未披露 IT 負載、承租戶、併網驗收狀況或全案投資總額。",
+            "en": "The filing gives no IT load, tenants, grid acceptance status or total project investment."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "首期規劃供電容量",
+            "en": "Planned first-phase power capacity"
+          },
+          "current": 130,
+          "unit": "MW",
+          "period": {
+            "zh": "開發計畫",
+            "en": "Development plan"
+          },
+          "owner": {
+            "zh": "兒玉化學工業",
+            "en": "Kodama Chemical Industry"
+          },
+          "sourceUrl": "https://www.kodama-chemical.co.jp/wp/wp-content/uploads/2026/11/0cefb95aa7fdc80973ba1cf33a144d07.pdf",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        },
+        {
+          "name": {
+            "zh": "全案規劃供電容量",
+            "en": "Planned total power capacity"
+          },
+          "current": 340,
+          "unit": "MW",
+          "period": {
+            "zh": "開發計畫",
+            "en": "Development plan"
+          },
+          "owner": {
+            "zh": "兒玉化學工業",
+            "en": "Kodama Chemical Industry"
+          },
+          "sourceUrl": "https://www.kodama-chemical.co.jp/wp/wp-content/uploads/2026/11/0cefb95aa7fdc80973ba1cf33a144d07.pdf",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        },
+        {
+          "name": {
+            "zh": "兒玉化學計畫間接出資",
+            "en": "Planned indirect investment by Kodama"
+          },
+          "current": 0.0031,
+          "unit": "USD billion",
+          "period": {
+            "zh": "12 月 1 日公告",
+            "en": "December 1 disclosure"
+          },
+          "owner": {
+            "zh": "兒玉化學工業",
+            "en": "Kodama Chemical Industry"
+          },
+          "sourceUrl": "https://www.kodama-chemical.co.jp/wp/wp-content/uploads/2026/11/0cefb95aa7fdc80973ba1cf33a144d07.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心電源供應商可向 Haoyang 與園區營運商確認首期的供電介面和設備驗收時程，並了解機櫃 IT 負載的分配方式。專案供電容量仍不足以核定 UPS 或機櫃電源需求。",
+        "en": "Data center power suppliers would ask Haoyang and the estate operator about phase-one power interfaces, acceptance schedules and rack load allocation. The site power plan alone leaves UPS and rack power requirements undetermined."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "malaysia-data-center-chip-export-controls",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：馬來西亞向美方索取先進晶片進口商名單",
+        "en": "Follow-up: Malaysia asks the U.S. for a list of advanced chip importers"
+      },
+      "summary": {
+        "zh": "馬來西亞投資、貿易及工業部長 Johari Abdul Ghani 12 月 1 日在國會表示，政府已請美方提供進口先進 NVIDIA 晶片的業者名單，以便核對進口紀錄。馬新社報導，部長也說，使用未列入美方管制範圍晶片的資料中心可繼續營運。",
+        "en": "Investment, Trade and Industry Minister Johari Abdul Ghani told Malaysia’s parliament on December 1 that the government had asked the U.S. for a list of companies importing advanced NVIDIA chips. Bernama reported that he said data centers using chips outside the U.S. restrictions can continue operating."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "美國商務部 11 月公布的暫行規則對運往馬來西亞等地的特定先進半導體新增出口、再出口與境內轉移許可要求。",
+            "en": "The U.S. Commerce Department’s November interim rule adds licensing requirements for exports, reexports and in-country transfers of certain advanced semiconductors to destinations including Malaysia."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "路透和馬新社均報導，部長把掌握進口商資料列為查核所需的條件。",
+            "en": "Reuters and Bernama both reported that the minister cited importer records as necessary for enforcement."
+          }
+        }
+      ],
+      "metric": "NVIDIA",
+      "metricLabel": {
+        "zh": "向美方索取名單",
+        "en": "Importer list request"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透 · 馬來西亞部長在國會說明",
+            "en": "Reuters · Malaysian trade minister’s remarks to lawmakers"
+          },
+          "url": "https://www.reuters.com/world/asia-pacific/malaysia-asks-us-names-firms-importing-advanced-nvidia-chips-2026-12-01/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "馬新社 · 馬來西亞國會答詢",
+            "en": "Bernama · Malaysian parliamentary response"
+          },
+          "url": "https://web27.bernama.com/bernamabiz/news.php?id=2642025",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "美國商務部工業暨安全局 · 先進晶片及遠端存取暫行規則",
+            "en": "U.S. Bureau of Industry and Security · Interim rule on advanced chips and remote access"
+          },
+          "url": "https://public-inspection.federalregister.gov/2026-23529.pdf?1794863711=#page=1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "馬來西亞、美國",
+          "en": "Malaysia and the United States"
+        },
+        "industries": {
+          "zh": "先進晶片、伺服器、資料中心、出口許可",
+          "en": "Advanced chips, servers, data centers and export licensing"
+        },
+        "chain": {
+          "zh": "先進晶片至伺服器與資料中心",
+          "en": "Advanced chips through servers and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新進展是馬來西亞政府已提出資料請求。",
+            "en": "The new development is Malaysia’s request for importer information."
+          },
+          "timing": {
+            "zh": "部長 12 月 1 日在國會答詢。",
+            "en": "The minister addressed parliament on December 1."
+          },
+          "unknowns": {
+            "zh": "部長說法來自兩家媒體引述，尚未見美方回覆或馬方公布進口商名單。",
+            "en": "Two news outlets reported the minister’s remarks. A U.S. response and any importer list are still unconfirmed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "伺服器電源與量測設備供應商可向馬來西亞系統整合商確認，各專案採用的伺服器平台及驗收時程是否已定。進口商資料仍未公開，無法由部長答詢推定任何個案會延後。",
+        "en": "Server power and measurement suppliers would ask Malaysian integrators whether server platforms and acceptance schedules are established for individual projects. The minister’s remarks and the absent list provide no timeline for specific shipments."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "taiwan-cier-manufacturing-pmi-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣 11 月製造業 PMI 降至 58.6，電子暨光學新增訂單轉持平",
+        "en": "Taiwan’s November manufacturing PMI falls to 58.6; electronics and optics orders flatten"
+      },
+      "summary": {
+        "zh": "中華經濟研究院 12 月 1 日公布，台灣 11 月經季節調整的製造業 PMI 從 62.5 降至 58.6，仍在擴張區。電子暨光學業新增訂單指數降至 50.0，電力暨機械設備業同項指數仍為 60.7。",
+        "en": "On December 1, Taiwan’s Chung-Hua Institution for Economic Research reported a seasonally adjusted manufacturing PMI of 58.6 in November, down from 62.5 and still in expansion. The electronic and optical sector’s new orders index fell to 50.0, while the electrical and machinery sector’s equivalent was 60.7."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "調查涵蓋製造業廠商對訂單、生產、人力、交期與存貨相對上月的變化。指數是擴散指標，50 是擴張與緊縮的分界。",
+            "en": "The survey tracks reported changes from the prior month in orders, production, staffing, delivery times and inventories. The diffusion index uses 50 as the dividing line between expansion and contraction."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "整體新增訂單指數由 63.2 降至 56.6。電子暨光學業的新增訂單指數前月為 52.7，電力暨機械設備業前月為 71.3。",
+            "en": "The overall new orders index fell from 63.2 to 56.6. The prior month’s readings were 52.7 for electronics and optics and 71.3 for electrical and machinery equipment."
+          }
+        }
+      ],
+      "metric": "58.6",
+      "metricLabel": {
+        "zh": "11 月製造業 PMI",
+        "en": "November manufacturing PMI"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "國發會及中經院 · 11 月台灣 PMI 報告",
+            "en": "NDC and CIER · November Taiwan PMI report"
+          },
+          "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MjAyNuW5tDEx5pyI5Y%2Bw54Gj5o6h6LO857aT55CG5Lq65oyH5pW45paw6IGe56i%2FLnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTYyMi80MDczMC85MDkxNTdkNi01MWM0LTQxMjMtOGE1OS00ZTdmOTQ2NzA1MzIucGRm#page=1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電子暨光學、電力暨機械設備、工廠",
+          "en": "Electronics and optics, electrical and machinery equipment, and factories"
+        },
+        "chain": {
+          "zh": "設備與電子零組件至終端工廠",
+          "en": "Equipment and electronic components through end-use factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "整體新增訂單仍擴張，電子暨光學樣本轉為持平。",
+            "en": "Overall new orders continued to expand, while the electronics and optics reading was neutral."
+          },
+          "fdi": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "訂單調查分列電子暨光學與電力暨機械設備。",
+            "en": "The orders survey reports separate readings for electronics and optics and for electrical and machinery equipment."
+          },
+          "timing": {
+            "zh": "12 月 1 日公布 11 月調查結果。",
+            "en": "November survey results were released December 1."
+          },
+          "unknowns": {
+            "zh": "調查未列出個別半導體設備或材料的訂單金額與出貨量。",
+            "en": "The survey does not give order values or shipment volumes for individual types of semiconductor equipment or materials."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "經季調製造業 PMI",
+            "en": "Seasonally adjusted manufacturing PMI"
+          },
+          "current": 0.586,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "中華經濟研究院",
+            "en": "Chung-Hua Institution for Economic Research"
+          },
+          "sourceUrl": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MjAyNuW5tDEx5pyI5Y%2Bw54Gj5o6h6LO857aT55CG5Lq65oyH5pW45paw6IGe56i%2FLnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTYyMi80MDczMC85MDkxNTdkNi01MWM0LTQxMjMtOGE1OS00ZTdmOTQ2NzA1MzIucGRm#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.625,
+          "basePeriod": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源公布比較基期。"
+        },
+        {
+          "name": {
+            "zh": "整體新增訂單指數",
+            "en": "Overall new orders index"
+          },
+          "current": 0.566,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "中華經濟研究院",
+            "en": "Chung-Hua Institution for Economic Research"
+          },
+          "sourceUrl": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MjAyNuW5tDEx5pyI5Y%2Bw54Gj5o6h6LO857aT55CG5Lq65oyH5pW45paw6IGe56i%2FLnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTYyMi80MDczMC85MDkxNTdkNi01MWM0LTQxMjMtOGE1OS00ZTdmOTQ2NzA1MzIucGRm#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.632,
+          "basePeriod": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源公布比較基期。"
+        },
+        {
+          "name": {
+            "zh": "電子暨光學新增訂單指數",
+            "en": "Electronics and optics new orders index"
+          },
+          "current": 0.5,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "中華經濟研究院",
+            "en": "Chung-Hua Institution for Economic Research"
+          },
+          "sourceUrl": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MjAyNuW5tDEx5pyI5Y%2Bw54Gj5o6h6LO857aT55CG5Lq65oyH5pW45paw6IGe56i%2FLnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTYyMi80MDczMC85MDkxNTdkNi01MWM0LTQxMjMtOGE1OS00ZTdmOTQ2NzA1MzIucGRm#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.527,
+          "basePeriod": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源公布比較基期。"
+        },
+        {
+          "name": {
+            "zh": "電力暨機械設備新增訂單指數",
+            "en": "Electrical and machinery equipment new orders index"
+          },
+          "current": 0.607,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "中華經濟研究院",
+            "en": "Chung-Hua Institution for Economic Research"
+          },
+          "sourceUrl": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MjAyNuW5tDEx5pyI5Y%2Bw54Gj5o6h6LO857aT55CG5Lq65oyH5pW45paw6IGe56i%2FLnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTYyMi80MDczMC85MDkxNTdkNi01MWM0LTQxMjMtOGE1OS00ZTdmOTQ2NzA1MzIucGRm#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.713,
+          "basePeriod": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源公布比較基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "精密電源供應商可向電子及機械設備客戶確認其新增訂單、在手訂單與驗收時程。產業擴散指數反映受訪者的方向，仍需取得產品層級資料才能判斷設備需求。",
+        "en": "Precision power suppliers would ask electronics and machinery customers about new orders, backlogs and acceptance schedules. The diffusion index indicates the direction of respondents’ activity, and product-level data would be needed to assess equipment demand."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "megaspeed-southeast-asia-contract-records",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "路透查閱 Megaspeed 內部紀錄，揭露東南亞算力與設備交易條目",
+        "en": "Reuters review of Megaspeed records details Southeast Asian compute and equipment arrangements"
+      },
+      "summary": {
+        "zh": "路透 12 月 1 日報導，已查閱新加坡業者 Megaspeed 在 2024 至 2025 年的 110 筆內部紀錄，所列金額合計約 133 億美元。紀錄涉及算力服務、伺服器及資料中心租賃，合計包含押金、修約、貸款及重疊項目。",
+        "en": "Reuters reported on December 1 that it reviewed 110 entries from 2024 and 2025 involving Singapore-based Megaspeed, with face amounts totaling about US$13.3 billion. The records cover compute services, servers and data center leases, and the total includes deposits, amendments, loans and overlapping entries."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "紀錄列有阿里巴巴在新加坡的子公司 Apex Enterprise Solutions，也列有馬來西亞子公司 Speedmatrix 的設備採購與馬來西亞資料中心安排。",
+            "en": "The records list Alibaba’s Singapore subsidiary Apex Enterprise Solutions as well as equipment purchases by Megaspeed’s Malaysian subsidiary Speedmatrix and Malaysian data center arrangements."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "同一份商業安排可出現押金及修約等多筆條目，因此合計金額無法代表已履約的交易金額或營收。",
+            "en": "Deposits and amendments can generate multiple entries for a single arrangement. The aggregate does not establish completed transaction value or revenue."
+          }
+        }
+      ],
+      "metric": "US$13.3B",
+      "metricLabel": {
+        "zh": "路透報導的紀錄金額合計",
+        "en": "Total recorded amounts reported by Reuters"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透 · 查閱 Megaspeed 內部紀錄",
+            "en": "Reuters · Review of Megaspeed internal records"
+          },
+          "url": "https://www.reuters.com/business/retail-consumer/megaspeeds-13-billion-ai-computing-deals-what-internal-records-reveal-2026-12-01/",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "新加坡、馬來西亞、印尼、泰國",
+          "en": "Singapore, Malaysia, Indonesia and Thailand"
+        },
+        "industries": {
+          "zh": "伺服器、算力服務、資料中心",
+          "en": "Servers, compute services and data centers"
+        },
+        "chain": {
+          "zh": "伺服器設備至資料中心",
+          "en": "Server equipment through data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "公開的新資料為路透首次詳列的內部紀錄。",
+            "en": "The new information is Reuters’ account of the internal entries."
+          },
+          "timing": {
+            "zh": "12 月 1 日報導披露 2024 至 2025 年的紀錄。",
+            "en": "The December 1 report describes records from 2024 and 2025."
+          },
+          "unknowns": {
+            "zh": "內部紀錄未公開，路透未能確認哪些交易已履約、所有設備的最終使用者或是否取得所需的美國出口許可。",
+            "en": "The underlying records are private. Reuters could not establish which arrangements were fulfilled, all end users or whether any required U.S. licenses were obtained."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "紀錄條目數",
+            "en": "Number of entries reviewed"
+          },
+          "current": 110,
+          "unit": "項",
+          "period": {
+            "zh": "2024 至 2025 年紀錄",
+            "en": "2024 and 2025 records"
+          },
+          "owner": {
+            "zh": "路透查閱的 Megaspeed 紀錄",
+            "en": "Megaspeed records reviewed by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/business/retail-consumer/megaspeeds-13-billion-ai-computing-deals-what-internal-records-reveal-2026-12-01/",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        },
+        {
+          "name": {
+            "zh": "紀錄金額合計約數",
+            "en": "Approximate total recorded amounts"
+          },
+          "current": 13.3,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2024 至 2025 年紀錄",
+            "en": "2024 and 2025 records"
+          },
+          "owner": {
+            "zh": "路透查閱的 Megaspeed 紀錄",
+            "en": "Megaspeed records reviewed by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/business/retail-consumer/megaspeeds-13-billion-ai-computing-deals-what-internal-records-reveal-2026-12-01/",
+          "kind": "媒體引述, 含重疊項目",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "機櫃電源與測試供應商可向資料中心或系統整合業者確認哪些歷史安排已有可核對的交付和驗收紀錄。報導的合計金額無法用來換算已安裝的機櫃或電源數量。",
+        "en": "Rack power and test suppliers would ask operators or integrators which historical arrangements have documented delivery and acceptance. The reported aggregate does not establish how many racks or power units were installed."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "apt-advanced-packaging-delivery-schedule",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "印能稱封測客戶將原排 2027 年全年的設備交貨提前至上半年",
+        "en": "APT says packaging and test customers moved full-year 2027 equipment deliveries into the first half"
+      },
+      "summary": {
+        "zh": "印能科技 11 月 30 日在台北的櫃買業績發表會表示，封測客戶原排在 2027 年全年的訂單將集中於上半年交貨。公司說，晶圓代工客戶的拉貨安排沒有改變。",
+        "en": "At Taipei Exchange Corporate Day in Taipei on November 30, APT said packaging and test customers had moved deliveries originally scheduled throughout 2027 into the first half. The company said foundry customers’ delivery schedules were unchanged."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "櫃買中心將印能列為先進封裝供應鏈場次的除泡設備商。中央社引述公司說法，已有記憶體及晶圓代工客戶對用於三維積體電路的第三代產品下單至 2028 年。",
+            "en": "Taipei Exchange lists APT as a supplier of debubbling equipment in its advanced packaging session. CNA quoted APT as saying memory and foundry customers had ordered its third-generation equipment for 3D integrated circuits through 2028."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "印能並表示，第四代設備已完成認證，開始向部分晶圓代工及封測客戶交貨。",
+            "en": "APT also said fourth-generation equipment had cleared qualification and begun shipping to some foundry and packaging and test customers."
+          }
+        }
+      ],
+      "metric": "2027 H1",
+      "metricLabel": {
+        "zh": "封測客戶交貨安排",
+        "en": "Planned delivery window for packaging and test customers"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "櫃買中心 · 先進封裝供應鏈場次議程",
+            "en": "Taipei Exchange · Advanced packaging session agenda"
+          },
+          "url": "https://www.tpex.org.tw/event/web/supervise_115Q4/%E8%AD%B0%E7%A8%8B%E8%A1%A8.pdf#page=1",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 印能在櫃買業績發表會的說明",
+            "en": "CNA · APT remarks at Taipei Exchange Corporate Day"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611300181.aspx",
+          "type": "Source-limited"
+        }
+      ],
+      "location": {
+        "zh": "活動會場為台灣台北市台北花園大酒店 2 樓國際廳。",
+        "en": "Event venue is the International Hall on the second floor of Taipei Garden Hotel, Taipei, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "先進封裝、封測、記憶體、除泡設備",
+          "en": "Advanced packaging, outsourced test and assembly, memory and debubbling equipment"
+        },
+        "chain": {
+          "zh": "封裝設備至封測與晶圓代工",
+          "en": "Packaging tools through outsourced assembly, test and foundries"
+        },
+        "changes": {
+          "investment": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "印能稱封測客戶提前交貨安排。",
+            "en": "APT said packaging and test customers moved deliveries forward."
+          },
+          "fdi": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "封測與晶圓代工客戶的交貨安排分別說明。",
+            "en": "APT described separate delivery schedules for packaging and test customers and foundries."
+          },
+          "timing": {
+            "zh": "公司於 11 月 30 日發表會說明交貨及認證進度。",
+            "en": "APT discussed deliveries and qualification on November 30."
+          },
+          "unknowns": {
+            "zh": "交貨安排來自媒體引述公司說法。客戶名稱、設備台數與驗收日期未公布。",
+            "en": "The timing comes from media coverage of APT’s remarks. Customer names, equipment counts and acceptance dates remain undisclosed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "製程電源及量測業者可向印能確認不同世代除泡設備的電源介面與驗收項目。客戶交貨安排提前，設備台數與實際驗收批次仍未確定。",
+        "en": "Process power and measurement suppliers would ask APT about electrical interfaces and acceptance procedures across debubbling equipment generations. The delivery window moved forward, while exact quantities and acceptance batches remain unknown."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "ieee-ats-kaohsiung-2026",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "IEEE 亞洲測試研討會在高雄開場，首日聚焦元件缺陷與診斷自動化",
+        "en": "IEEE Kaohsiung test symposium schedules opening tutorials on device defects and diagnosis automation"
+      },
+      "summary": {
+        "zh": "IEEE 亞洲測試研討會的官方議程自 12 月 1 日在高雄日航酒店展開。首日安排兩場教學，分別討論考量元件特性的測試方法與晶片診斷自動化，技術場次排在 12 月 2 日至 3 日。",
+        "en": "The official program for the IEEE Asian Test Symposium began on December 1 at Hotel Nikko Kaohsiung with two scheduled tutorials on device-aware testing and chip diagnosis automation. Technical sessions are scheduled for December 2 and 3."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "台夫特理工大學的 Said Hamdioui 負責元件特性測試場次，國立清華大學的 Wu-Tung Cheng 主講診斷自動化。",
+            "en": "Said Hamdioui of TU Delft leads the device-aware testing tutorial, and Wu-Tung Cheng of National Tsing Hua University leads the diagnosis automation tutorial."
+          }
+        }
+      ],
+      "metric": "2",
+      "metricLabel": {
+        "zh": "首日教學場次",
+        "en": "Opening-day tutorials"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "IEEE 亞洲測試研討會 · 主辦方議程",
+            "en": "IEEE Asian Test Symposium · Official program"
+          },
+          "url": "https://ats2026.tw/",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "活動會場為台灣高雄市高雄日航酒店。",
+        "en": "Event venue is Hotel Nikko Kaohsiung, Kaohsiung, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體測試、可靠度、晶片設計",
+          "en": "Semiconductor test, reliability and chip design"
+        },
+        "chain": {
+          "zh": "晶片設計至測試與失效診斷",
+          "en": "Chip design through test and failure diagnosis"
+        },
+        "changes": {
+          "investment": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "此次未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "議程涵蓋晶片缺陷測試及診斷流程。",
+            "en": "The program covers chip defect testing and diagnostic workflows."
+          },
+          "timing": {
+            "zh": "官方議程會期為 12 月 1 日至 3 日。",
+            "en": "The official program runs from December 1 through 3."
+          },
+          "unknowns": {
+            "zh": "議程資料未提供量產導入時間或測試成效數據。",
+            "en": "The program does not provide production adoption dates or measured test performance."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "首日教學場次",
+            "en": "Opening-day tutorials"
+          },
+          "current": 2,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 12 月 1 日",
+            "en": "December 1, 2026"
+          },
+          "owner": {
+            "zh": "IEEE 亞洲測試研討會主辦方",
+            "en": "IEEE Asian Test Symposium organizers"
+          },
+          "sourceUrl": "https://ats2026.tw/",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可直接比較的數值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "測試量測供應商可向講者確認研究方法所需的量測設備、失效樣本與驗證條件。會議議程不足以判斷方法何時進入商用測試線。",
+        "en": "Measurement suppliers would ask presenters about instrumentation, failure samples and validation conditions for the methods discussed. The program gives no timing for adoption in commercial test lines."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "新竹廠新增的產能涵蓋哪些製程材料？",
+        "en": "Which materials are covered by the Hsinchu expansion?"
+      },
+      "text": {
+        "zh": "公司公告列出研磨液、研磨後清洗液與顯影液，並規劃引進材料評估及檢測設備。",
+        "en": "Fujifilm lists polishing slurries, post-polish cleaners and developers, and plans to add materials evaluation and inspection equipment."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "羅勇專案的 130MW 對應哪一階段？",
+        "en": "What does the Rayong project’s 130 MW figure cover?"
+      },
+      "text": {
+        "zh": "公告將 130MW 列為首期規劃供電容量，並將全案容量列為 340MW。",
+        "en": "The filing lists 130 MW of planned first-phase power and 340 MW for the overall project."
+      }
+    },
+    {
+      "id": 5,
+      "question": {
+        "zh": "電子暨光學與電力暨機械設備的新增訂單讀數各是多少？",
+        "en": "What were the new orders readings for electronics and optics and for machinery and electrical equipment?"
+      },
+      "text": {
+        "zh": "11 月兩項讀數分別是 50.0 與 60.7。兩者均為產業調查的擴散指數。",
+        "en": "The November readings were 50.0 and 60.7, respectively. Both are sector survey diffusion indexes."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "信驊的封裝長約與測試合作由媒體引述公司披露。Megaspeed 紀錄僅由路透查閱，金額含押金、修約、貸款與重疊條目，履約狀況待確認。",
+    "en": "News outlets reported the ASPEED partnership details from the company’s disclosure. Reuters reviewed private Megaspeed records that include deposits, amendments, loans and overlapping entries. Fulfillment remains unverified."
+  }
+}
