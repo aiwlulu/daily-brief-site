@@ -1,21 +1,21 @@
 {
   "weekStart": "2026-11-29",
-  "generatedAt": "2026-12-01T11:30:23.025Z",
+  "generatedAt": "2026-12-02T15:40:43.468Z",
   "throughline": {
-    "zh": "本週台灣與越南新增材料及封測設施進展，東南亞資料中心另有場址供電計畫及進口商查核消息。",
-    "en": "Taiwan and Vietnam reported progress on materials and packaging facilities, while Southeast Asian data centers saw developments in site power and chip importer checks."
+    "zh": "本週台越新增半導體材料與封測設施消息，資料中心則有羅勇府供電規劃、鴻海模組製造與東南亞晶片許可進展。",
+    "en": "This week brought semiconductor materials and packaging developments in Taiwan and Vietnam, alongside Rayong power plans, Foxconn’s modular data center manufacturing and Southeast Asian chip licensing developments."
   },
   "highlights": [
     {
       "id": "materials-and-chip-packaging",
       "category": "tech",
       "title": {
-        "zh": "新竹材料廠竣工，台灣與越南更新封測布局",
-        "en": "Hsinchu materials plant completed as Taiwan and Vietnam report packaging developments"
+        "zh": "台越半導體材料與封測設施更新，UMS 簽約購越南廠房",
+        "en": "Taiwan and Vietnam report materials and packaging projects as UMS signs property deal"
       },
       "summary": {
-        "zh": "富士軟片新竹湖口材料廠竣工，計畫擴充研磨液等產品在台產能。信驊披露封裝長約及專屬測試合作，越南興安省則有封測廠動工。",
-        "en": "Fujifilm completed its Hukou materials plant and plans to expand local capacity for products including polishing slurries. ASPEED disclosed packaging and test arrangements, while a packaging and test plant broke ground in Hung Yen, Vietnam."
+        "zh": "富士軟片新竹材料廠竣工，信驊披露封測長約與專線安排，日月光半導體公布設備交易。越南興安省的封測廠已動工，UMS 另在胡志明市簽約擬購兩座廠房。",
+        "en": "Fujifilm completed its Hsinchu materials plant, ASPEED disclosed packaging and test arrangements, and ASE reported an equipment purchase. A packaging plant broke ground in Hung Yen, while UMS signed a separate agreement for two Ho Chi Minh City factories."
       },
       "references": [
         {
@@ -44,6 +44,56 @@
         },
         {
           "date": "2026-12-02",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 4
+        }
+      ]
+    },
+    {
+      "id": "data-center-and-site-power",
+      "category": "global",
+      "title": {
+        "zh": "資料中心供電與模組化部署，從泰國羅勇府到鴻海德州製造",
+        "en": "Data center power and modular deployment from Rayong to Foxconn’s Texas manufacturing"
+      },
+      "summary": {
+        "zh": "泰國羅勇府資料中心首期規劃供電 130MW，台灣能源署長稱掌握至 2035 年約 1.2GW 民間大型算力中心規劃。輝達公布鴻海將在休士頓製造 DSX POD，淡馬錫向胡志明市表達開發興趣。",
+        "en": "The Rayong data center plans 130 MW of first-phase power, and Taiwan’s energy agency chief cited about 1.2 GW of private data center plans through 2035. NVIDIA named Foxconn to build DSX POD systems in Houston, and Temasek expressed interest in Ho Chi Minh City data center development."
+      },
+      "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 5
+        },
+        {
+          "date": "2026-11-30",
+          "storyId": 4
+        },
+        {
+          "date": "2026-11-30",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-03",
           "storyId": 7
         }
       ]
@@ -56,8 +106,8 @@
         "en": "Southeast Asian advanced chip licensing and importer checks"
       },
       "summary": {
-        "zh": "馬來西亞請美方提供進口商名單，印尼也表示將向美方釐清許可要求。技嘉稱已聯絡馬來西亞客戶追查樣本，路透另披露 Megaspeed 的歷史採購與算力紀錄，履約狀況待確認。",
-        "en": "Malaysia requested a U.S. importer list, and Indonesia said it would seek clarity on licensing. Gigabyte said it contacted a Malaysian customer to trace a sample, while Reuters separately reported on Megaspeed’s historical records with fulfillment unconfirmed."
+        "zh": "馬來西亞向美方索取進口商名單，印尼表示將釐清許可要求。技嘉稱已聯絡馬來西亞客戶追查樣本，路透另披露 Megaspeed 歷史交易紀錄，履約狀況待確認。",
+        "en": "Malaysia requested a U.S. importer list, and Indonesia said it would clarify licensing requirements. Gigabyte said it contacted a Malaysian customer to trace a sample, while Reuters separately reported on historical Megaspeed records with fulfillment unconfirmed."
       },
       "references": [
         {
@@ -91,49 +141,15 @@
       ]
     },
     {
-      "id": "data-center-and-site-power",
-      "category": "global",
-      "title": {
-        "zh": "泰國資料中心公布供電規劃，馬來西亞機房有接地設備訂單",
-        "en": "Thai data center outlines planned power and Malaysian sites place grounding equipment orders"
-      },
-      "summary": {
-        "zh": "兒玉化學計畫間接投資泰國羅勇府的資料中心，首期規劃供電 130MW。馬來西亞 Swift Energy 公布機房接地電阻器訂單，ETIX 則表示曼谷第二座資料中心已上線。",
-        "en": "Kodama plans to invest indirectly in a Rayong data center with 130 MW of planned first-phase power. Malaysia’s Swift Energy announced grounding equipment orders, and ETIX reported that its second Bangkok data center was operational."
-      },
-      "references": [
-        {
-          "date": "2026-11-29",
-          "storyId": 5
-        },
-        {
-          "date": "2026-11-30",
-          "storyId": 1
-        },
-        {
-          "date": "2026-11-30",
-          "storyId": 4
-        },
-        {
-          "date": "2026-11-30",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-02",
-          "storyId": 3
-        }
-      ]
-    },
-    {
       "id": "networking-photonics-and-testing",
       "category": "tech",
       "title": {
-        "zh": "液冷交換器出貨，矽光子研發與晶片測試議程更新",
-        "en": "Liquid-cooled switches ship as photonics and chip test programs progress"
+        "zh": "液冷交換器出貨，矽光子研發與製程分析業務更新",
+        "en": "Liquid-cooled switch shipments, photonics research and process analysis updates"
       },
       "summary": {
-        "zh": "智邦公布全液冷 1.6T 交換器已出貨，Lam Research 與新加坡 A*STAR 簽署矽光子研發協議。IEEE 在高雄的測試研討會首日議程涵蓋元件缺陷與診斷自動化。",
-        "en": "Accton reported shipments of its fully liquid-cooled 1.6T switch, and Lam Research signed a silicon photonics research agreement with Singapore’s A*STAR. The opening-day agenda of the IEEE test symposium in Kaohsiung covered device defects and diagnosis automation."
+        "zh": "智邦公布全液冷 1.6T 交換器已出貨，Lam Research 與新加坡 A*STAR 簽署矽光子研發協議。汎銓公布 11 月自結營收，並說明海外據點與光電分析業務。",
+        "en": "Accton reported shipments of a fully liquid-cooled 1.6T switch, and Lam Research signed a silicon photonics research agreement with Singapore’s A*STAR. MSSCorps released preliminary November revenue and discussed its overseas operations and optical analysis business."
       },
       "references": [
         {
@@ -147,6 +163,10 @@
         {
           "date": "2026-12-02",
           "storyId": 8
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 6
         }
       ]
     },
@@ -154,12 +174,12 @@
       "id": "manufacturing-and-memory-demand",
       "category": "taiwan",
       "title": {
-        "zh": "台灣製造業擴張放慢，記憶體封測廠披露拉貨預期",
-        "en": "Taiwan factory expansion slows and a memory packaging supplier discusses order timing"
+        "zh": "台灣製造業擴張放慢，記憶體與材料業者披露營收及訂單",
+        "en": "Taiwan manufacturing expansion slows as memory and materials suppliers report revenue and orders"
       },
       "summary": {
-        "zh": "台灣 11 月製造業 PMI 降至 58.6，電子暨光學新增訂單轉持平。菱生估記憶體客戶自 2027 年第二季陸續拉貨，集邦科技則預估一般型 DRAM 合約價漲幅於 2027 年收斂。",
-        "en": "Taiwan’s November manufacturing PMI fell to 58.6 and electronics and optics new orders flattened. Lingsen expects memory customers to begin drawing orders from the second quarter of 2027, while TrendForce forecasts slower conventional DRAM contract price increases in 2027."
+        "zh": "台灣 11 月製造業 PMI 降至 58.6，集邦估第三季全球 DRAM 營收季增 24.5%。菱生估記憶體客戶自 2027 年第二季陸續拉貨，耐特表示 11 月半導體材料出貨增加。",
+        "en": "Taiwan’s November manufacturing PMI fell to 58.6, and TrendForce estimated 24.5% sequential growth in Q3 global DRAM revenue. Lingsen expects memory customer pull-ins from Q2 2027, and NYTEX reported higher semiconductor materials shipments in November."
       },
       "references": [
         {
@@ -181,6 +201,14 @@
         {
           "date": "2026-12-02",
           "storyId": 5
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 8
         }
       ]
     }

@@ -1,0 +1,1520 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T15:40:43.468Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣及東南亞半導體設備、記憶體與資料中心供應鏈",
+      "en": "Taiwan and Southeast Asian semiconductor equipment, memory and data center supply chains"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "鴻海的模組化資料中心設備有了製造與交付時程，UMS 披露越南廠房收購，台灣能源署則說明大型算力中心的供電規劃盤點。",
+    "en": "Foxconn’s modular data center systems gained a manufacturing site and delivery window, UMS disclosed a Vietnam property agreement, and Taiwan’s energy agency detailed its data center planning inventory."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "輝達公布鴻海將在休士頓製造 DSX POD 模組，預計 2027 年初交付。",
+        "en": "NVIDIA said Foxconn will build DSX POD modules in Houston, with delivery expected in early 2027."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "UMS 越南子公司簽約擬購胡志明市兩座廠房，價金 1,855.2 億越南盾，仍待交割。",
+        "en": "UMS’s Vietnam subsidiary signed an agreement to buy two Ho Chi Minh City factories for VND 185.52 billion, subject to closing."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "台灣能源署長稱，目前掌握至 2035 年約 1.2GW 的民間大型算力中心規劃。",
+        "en": "Taiwan’s energy agency director cited about 1.2 GW of private large data center plans through 2035."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "日月光半導體披露向東京威力科創取得一批營業用設備，未稅約新台幣 10.06 億元。",
+        "en": "ASE disclosed an equipment lot from Tokyo Electron for about NT$1.006 billion before tax."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "集邦估第三季全球 DRAM 營收季增 24.5%，南亞科及華邦電的估計營收均上升。",
+        "en": "TrendForce estimated that Q3 global DRAM revenue grew 24.5% from Q2, with increases at Nanya and Winbond."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "foxconn-nvidia-dsx-pod",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "輝達公布鴻海將在休士頓製造 DSX POD 模組",
+        "en": "NVIDIA names Foxconn to build DSX POD modules in Houston"
+      },
+      "summary": {
+        "zh": "輝達 12 月 1 日宣布，鴻海將在美國德州休士頓率先製造採用 DSX POD 參考設計的貨櫃式運算模組，預計 2027 年初交付。輝達估計，已完成場地準備的客戶最快可在 14 天內部署。",
+        "en": "On December 1, NVIDIA named Foxconn the first manufacturer of containerized computing modules based on its DSX POD design, to be built in Houston, Texas. Delivery is expected in early 2027, and NVIDIA estimates deployment can take as little as 14 days at a prepared site."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "貨櫃在交付前整合並測試 NVIDIA Vera Rubin 運算基礎設施，現場仍須具備部署條件。鴻海曾於 10 月在台灣展示依同一參考設計打造的貨櫃。",
+            "en": "The containers integrate and test NVIDIA Vera Rubin infrastructure before delivery, and the site still needs to be prepared. Foxconn demonstrated a container based on the same reference design in Taiwan in October."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "輝達公告列出休士頓製造安排，中央社另引述鴻海說明，初期目標為 2027 年初交付。",
+            "en": "NVIDIA named Houston as the manufacturing site. CNA separately reported Foxconn’s early 2027 delivery target."
+          }
+        }
+      ],
+      "metric": "14 days",
+      "metricLabel": {
+        "zh": "輝達估計的最短現場部署時間",
+        "en": "NVIDIA’s fastest estimated on-site deployment time"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "輝達 · 美國製造與鴻海 DSX POD 公告",
+            "en": "NVIDIA · U.S. manufacturing and Foxconn DSX POD announcement"
+          },
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Expand-US-Manufacturing-Create-Jobs-and-Invest-in-American-Workers/default.aspx",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 鴻海模組化設備交付說明",
+            "en": "CNA · Foxconn modular system delivery plans"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612010320.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "鴻海 · 10 月 DSX POD 展示紀錄",
+            "en": "Foxconn · October DSX POD demonstration"
+          },
+          "url": "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2130",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "製造場址為美國德州休士頓，公告未指明廠房。",
+        "en": "Manufacturing site is in Houston, Texas, United States. The announcement does not identify the building."
+      },
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "台灣、美國",
+          "en": "Taiwan and United States"
+        },
+        "industries": {
+          "zh": "伺服器整合、資料中心模組",
+          "en": "Server integration and modular data centers"
+        },
+        "chain": {
+          "zh": "伺服器整機至資料中心部署",
+          "en": "Server systems through data center deployment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "鴻海負責依輝達設計製造模組。",
+            "en": "Foxconn will manufacture modules based on NVIDIA’s design."
+          },
+          "timing": {
+            "zh": "12 月 1 日公布製造安排，交付預期在 2027 年初。",
+            "en": "The manufacturing arrangement was announced on December 1, with delivery expected in early 2027."
+          },
+          "unknowns": {
+            "zh": "輝達未列出客戶、訂單量、每座模組的供電或散熱規格。",
+            "en": "NVIDIA did not identify customers, order quantities or module-level power and cooling specifications."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "已備妥場地的最快部署時間",
+            "en": "Fastest deployment at a prepared site"
+          },
+          "current": 14,
+          "unit": "天",
+          "period": {
+            "zh": "12 月 1 日公布的部署估計",
+            "en": "Deployment estimate announced December 1"
+          },
+          "owner": {
+            "zh": "輝達",
+            "en": "NVIDIA"
+          },
+          "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Expand-US-Manufacturing-Create-Jobs-and-Invest-in-American-Workers/default.aspx",
+          "kind": "規劃估算, 最短",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        }
+      ],
+      "ceoView": {
+        "zh": "機櫃電源與量測設備業者可向鴻海確認出廠整合測試、現場驗收與供電接口的分工。輝達所列部署時間適用於已準備好的場地，電源與散熱設備需求仍須依實際規格判讀。",
+        "en": "Rack power and measurement suppliers would ask Foxconn how factory integration, site acceptance and electrical interfaces are divided. NVIDIA’s timing assumes a prepared site, and power or cooling requirements depend on specifications yet to be disclosed."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "ums-ho-chi-minh-factory-acquisition",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "UMS 越南子公司簽約購買胡志明市兩座廠房",
+        "en": "UMS Vietnam subsidiary signs agreement to acquire two Ho Chi Minh City factories"
+      },
+      "summary": {
+        "zh": "新加坡半導體設備製造商 UMS Integration 披露，越南子公司於 11 月 30 日簽約，擬以 1,855.2 億越南盾買下胡志明市工業用地及其上兩座廠房。交易仍待先決條件滿足或獲豁免。",
+        "en": "Singapore-based semiconductor equipment manufacturer UMS Integration disclosed that its Vietnamese subsidiary signed an agreement on November 30 to acquire industrial land and two factories in Ho Chi Minh City for VND 185.52 billion. Closing remains subject to conditions being fulfilled or waived."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "UMS 向馬來西亞交易所披露，這批廠房將支援越南製造布局。兩座廠房樓地板面積合計 31,488 平方公尺，工業用地面積為 15,356.5 平方公尺。",
+            "en": "UMS told Bursa Malaysia that the factories would support its manufacturing operations in Vietnam. They have a combined gross floor area of 31,488 square meters on 15,356.5 square meters of industrial land."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "EdgeProp 引述申報指出，UMS 擬用內部資金支付，並按簽約、交割及土地使用權證書核發等階段付款。",
+            "en": "EdgeProp reported from the filing that UMS intends to use internal funds and stage payment around signing, closing and issuance of a land-use rights certificate."
+          }
+        }
+      ],
+      "metric": "VND 185.52B",
+      "metricLabel": {
+        "zh": "廠房與工業用地交易金額",
+        "en": "Factory and industrial land purchase price"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "EdgeProp · 引述 UMS 廠房收購申報",
+            "en": "EdgeProp · UMS factory acquisition filing coverage"
+          },
+          "url": "https://www.edgeprop.my/content/1918597/ums-buy-two-factories-ho-chi-minh-city-s928m",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "越南投資評論 · UMS 廠房購置報導",
+            "en": "Vietnam Investment Review · UMS factory acquisition coverage"
+          },
+          "url": "https://vir.com.vn/ums-acquires-properties-in-ho-chi-minh-city-166444.html",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案場址位於越南胡志明市的工業用地，報導未列出門牌或園區名稱。",
+        "en": "The project site is industrial land in Ho Chi Minh City, Vietnam. The report gives no street address or estate name."
+      },
+      "market": {
+        "eventDate": "2026-11-30",
+        "countries": {
+          "zh": "越南、新加坡",
+          "en": "Vietnam and Singapore"
+        },
+        "industries": {
+          "zh": "半導體設備、工廠投資",
+          "en": "Semiconductor equipment and factory investment"
+        },
+        "chain": {
+          "zh": "精密零組件至半導體設備製造",
+          "en": "Precision components through semiconductor equipment manufacturing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "UMS 越南子公司擬以 1,855.2 億越南盾購置工業用地及廠房。",
+            "en": "UMS’s Vietnamese subsidiary agreed to buy industrial land and factories for VND 185.52 billion."
+          },
+          "demand": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "新加坡母公司透過全資越南子公司簽約。",
+            "en": "The Singapore parent is acting through its wholly owned Vietnamese subsidiary."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "買方是 UMS 的全資越南子公司。",
+            "en": "UMS’s wholly owned Vietnamese subsidiary is the buyer."
+          },
+          "timing": {
+            "zh": "11 月 30 日簽約，12 月 1 日披露。",
+            "en": "The agreement was signed November 30 and disclosed December 1."
+          },
+          "unknowns": {
+            "zh": "交易細節由媒體引述申報。交割日、各廠用途、設備配置與新增產能未披露。",
+            "en": "Transaction details come from reporting on the filing. No closing date, plant-by-plant use, equipment configuration or incremental capacity was disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "交易價金美元約數",
+            "en": "Approximate purchase price in U.S. dollars"
+          },
+          "current": 0.00718,
+          "unit": "USD billion",
+          "period": {
+            "zh": "12 月 1 日披露的交易",
+            "en": "Transaction disclosed December 1"
+          },
+          "owner": {
+            "zh": "越南投資評論引述 UMS 公告",
+            "en": "Vietnam Investment Review, citing UMS"
+          },
+          "sourceUrl": "https://vir.com.vn/ums-acquires-properties-in-ho-chi-minh-city-166444.html",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "擬購廠房數",
+            "en": "Factories covered by the agreement"
+          },
+          "current": 2,
+          "unit": "處",
+          "period": {
+            "zh": "公告交易範圍",
+            "en": "Disclosed transaction scope"
+          },
+          "owner": {
+            "zh": "UMS，由 EdgeProp 引述",
+            "en": "UMS, reported by EdgeProp"
+          },
+          "sourceUrl": "https://www.edgeprop.my/content/1918597/ums-buy-two-factories-ho-chi-minh-city-s928m",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "廠房樓地板面積合計",
+            "en": "Combined factory floor area"
+          },
+          "current": 31488,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "公告交易範圍",
+            "en": "Disclosed transaction scope"
+          },
+          "owner": {
+            "zh": "UMS，由 EdgeProp 引述",
+            "en": "UMS, reported by EdgeProp"
+          },
+          "sourceUrl": "https://www.edgeprop.my/content/1918597/ums-buy-two-factories-ho-chi-minh-city-s928m",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "工業用地面積",
+            "en": "Industrial site area"
+          },
+          "current": 15356.5,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "公告交易範圍",
+            "en": "Disclosed transaction scope"
+          },
+          "owner": {
+            "zh": "UMS，由 EdgeProp 引述",
+            "en": "UMS, reported by EdgeProp"
+          },
+          "sourceUrl": "https://www.edgeprop.my/content/1918597/ums-buy-two-factories-ho-chi-minh-city-s928m",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        }
+      ],
+      "ceoView": {
+        "zh": "精密電源與量測設備業者可向 UMS 確認兩座廠各自承接的製造工序、設備移入與驗收時程。購地及廠房面積已披露，製造設備與公用設施需求仍無法由面積判定。",
+        "en": "Power and measurement suppliers would ask UMS which processes each plant will house and when equipment moves and acceptance are planned. Property area alone leaves production equipment and utility requirements uncertain."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "taiwan-ai-datacenter-power-planning",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "能源署長稱台灣掌握至 2035 年約 1.2GW 大型算力中心規劃",
+        "en": "Taiwan energy agency chief cites about 1.2 GW of large data center plans through 2035"
+      },
+      "summary": {
+        "zh": "經濟部能源署長吳志偉 12 月 2 日在台北的能源論壇表示，經濟部目前掌握的民間大型算力中心設置規劃，至 2035 年約為 1.2GW。署長說，各部門估計有差異，能源署將持續更新。",
+        "en": "Taiwan Energy Administration Director-General Wu Chih-wei told a Taipei energy forum on December 2 that the ministry’s inventory of private large-scale data center plans through 2035 amounts to about 1.2 GW. He said agencies’ estimates differ and the inventory will be updated."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "自由時報引述吳志偉指出，半導體與大型算力中心用電都已納入電力需求評估。中央社另報導，經濟部長龔明鑫在同場論壇提到，未來十年年均用電成長率預估由 1.7% 調至 2.5%。",
+            "en": "Liberty Times reported that the agency accounts for semiconductor and large computing center electricity demand. CNA separately reported that Minister Kung Ming-hsin cited a revision in projected annual electricity demand growth for the next ten years, from 1.7% to 2.5%."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "約 1.2GW 是當時掌握的民間規劃量，年均用電成長率則涵蓋整體用電。兩個數字定義與期間不同。",
+            "en": "The 1.2 GW figure describes private plans in the current inventory. The growth forecast covers overall electricity demand, with a different definition and time horizon."
+          }
+        }
+      ],
+      "metric": "1.2GW",
+      "metricLabel": {
+        "zh": "能源署目前掌握的設置規劃",
+        "en": "Data center plans currently tracked by the energy agency"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "自由時報 · 能源署長說明大型算力中心盤點",
+            "en": "Liberty Times · Energy Administration director on data center planning"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5660374",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 能源願景高峰論壇議程",
+            "en": "Economic Daily News · Energy Vision Summit agenda"
+          },
+          "url": "https://money.udn.com/ACT/2026/greenenergy/index.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 經濟部長論壇致詞",
+            "en": "CNA · Economic affairs minister at the energy forum"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612020076.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "活動會場為台灣台北市台北國際會議中心 101 室。",
+        "en": "Event venue is Room 101, Taipei International Convention Center, Taipei, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "資料中心、電力、晶圓製造",
+          "en": "Data centers, electricity and wafer fabrication"
+        },
+        "chain": {
+          "zh": "電力供應至晶圓工廠與資料中心",
+          "en": "Electricity supply through fabs and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "經濟部估未來十年平均用電年成長率為 2.5%。",
+            "en": "The ministry projects average annual electricity demand growth of 2.5% over the next ten years."
+          },
+          "fdi": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "這項盤點與台灣供電規劃相關。",
+            "en": "The inventory informs Taiwan’s power planning."
+          },
+          "timing": {
+            "zh": "12 月 2 日在能源願景高峰論壇說明。",
+            "en": "The figures were discussed at the Energy Vision Summit on December 2."
+          },
+          "unknowns": {
+            "zh": "約 1.2GW 由媒體引述署長，逐案容量、併網進度與盤點方法未公開。",
+            "en": "Media reported the 1.2 GW figure from the director-general. Project-level capacity, connection status and the inventory methodology were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "民間大型算力中心設置規劃約數",
+            "en": "Approximate private large-scale data center plans"
+          },
+          "current": 1.2,
+          "unit": "GW",
+          "period": {
+            "zh": "至 2035 年",
+            "en": "Through 2035"
+          },
+          "owner": {
+            "zh": "能源署，由自由時報引述",
+            "en": "Energy Administration, reported by Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5660374",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "平均用電年成長率預估",
+            "en": "Forecast average annual electricity demand growth"
+          },
+          "current": 0.025,
+          "unit": "%",
+          "period": {
+            "zh": "未來十年",
+            "en": "Next ten years"
+          },
+          "owner": {
+            "zh": "經濟部，由中央社引述",
+            "en": "Ministry of Economic Affairs, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612020076.aspx",
+          "kind": "預測",
+          "comparison": "預測修訂",
+          "base": 0.017,
+          "basePeriod": {
+            "zh": "前次十年預估",
+            "en": "Previous ten-year forecast"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源公布可比較的基期數值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心供電設備業者可向台電與開發商確認個別機房的申請容量、接電日期與 UPS 驗收需求。全台盤點數仍會調整，也未分列個別場址與 IT 負載。",
+        "en": "Data center power suppliers would ask Taipower and developers about individual connection requests, energization dates and UPS acceptance requirements. The nationwide inventory is subject to revision and provides neither site figures nor IT loads."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "ase-tokyo-electron-equipment-december-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "日月光半導體披露向東京威力科創取得一批營業設備",
+        "en": "ASE discloses purchase of an equipment lot from Tokyo Electron"
+      },
+      "summary": {
+        "zh": "日月光投控 12 月 2 日在台灣代日月光半導體公告，向東京威力科創取得一批營業用機器設備，交易金額為新台幣 10.06372 億元，未稅。申報列出供營業使用的用途。",
+        "en": "On December 2, Taiwan’s ASE Technology Holding disclosed that its subsidiary Advanced Semiconductor Engineering acquired one lot of operating machinery from Tokyo Electron for NT$1.006372 billion before tax. The filing lists the equipment for operating use."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "買方為日月光半導體，賣方為日本東京威力科創。公司揭露以比價及議價決定交易條件。",
+            "en": "The buyer is Advanced Semiconductor Engineering and the seller is Japan’s Tokyo Electron. ASE said it determined the terms through price comparisons and negotiations."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "重大訊息列出的交易期間從 6 月 25 日至 12 月 2 日，總經理於 12 月 2 日核決。",
+            "en": "The disclosure covers June 25 through December 2 and lists general manager approval on December 2."
+          }
+        }
+      ],
+      "metric": "NT$1.006372B",
+      "metricLabel": {
+        "zh": "機器設備交易金額，未稅",
+        "en": "Equipment transaction value, before tax"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "日月光投控 · 設備交易重大訊息，由玉山證券刊載",
+            "en": "ASE Technology Holding · Equipment transaction disclosure reproduced by E.SUN Securities"
+          },
+          "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BFDF2E6AD-71A6-47AA-87EF-C98FFA919D2A%7D",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣、日本",
+          "en": "Taiwan and Japan"
+        },
+        "industries": {
+          "zh": "半導體設備、封裝測試",
+          "en": "Semiconductor equipment, packaging and test"
+        },
+        "chain": {
+          "zh": "半導體設備至封測公司",
+          "en": "Semiconductor equipment through packaging and test operators"
+        },
+        "changes": {
+          "investment": {
+            "zh": "日月光半導體披露一筆營業用機器設備交易。",
+            "en": "ASE disclosed an operating equipment purchase."
+          },
+          "demand": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "這是日月光半導體與設備商之間的一批營業設備交易。",
+            "en": "The disclosure covers one equipment lot between ASE and its supplier."
+          },
+          "timing": {
+            "zh": "日月光投控於 12 月 2 日披露累計金額。",
+            "en": "ASE Technology Holding disclosed the aggregate amount on December 2."
+          },
+          "unknowns": {
+            "zh": "公告未列設備型號、個別機台數、使用廠區或交付時間。",
+            "en": "The filing gives no model numbers, individual tool counts, receiving facility or delivery date."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "營業設備交易金額，未稅",
+            "en": "Operating equipment transaction value, before tax"
+          },
+          "current": 1.006372,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 6 月 25 日至 12 月 2 日",
+            "en": "June 25 to December 2, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BFDF2E6AD-71A6-47AA-87EF-C98FFA919D2A%7D",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "交易批數",
+            "en": "Equipment lots in transaction"
+          },
+          "current": 1,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 6 月 25 日至 12 月 2 日",
+            "en": "June 25 to December 2, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BFDF2E6AD-71A6-47AA-87EF-C98FFA919D2A%7D",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        }
+      ],
+      "ceoView": {
+        "zh": "製程電源與量測業者可向東京威力科創及日月光確認這批機器的製程別、電源介面與驗收項目。公告未提供機台型號及用途細目，尚無法確認所需電源配置。",
+        "en": "Process power and measurement suppliers would ask Tokyo Electron and ASE which processes, power interfaces and acceptance tests the equipment requires. Model numbers and detailed uses are unavailable, leaving the power configuration uncertain."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "trendforce-dram-q3-2026-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "集邦估第三季全球 DRAM 營收季增 24.5%，南亞科與華邦電均成長",
+        "en": "TrendForce estimates global DRAM revenue rose 24.5% in Q3, with gains at Nanya and Winbond"
+      },
+      "summary": {
+        "zh": "台灣研調機構集邦科技 12 月 1 日估計，2026 年第三季全球 DRAM 營收超過 1,926 億美元，季增 24.5%。集邦同時估計，南亞科營收季增 59.9%，華邦電季增 48.9%。",
+        "en": "Taiwan-based TrendForce estimated on December 1 that global DRAM revenue exceeded US$192.6 billion in Q3 2026, up 24.5% quarter over quarter. It estimated revenue growth of 59.9% at Nanya and 48.9% at Winbond."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "集邦將全球營收上升與一般型 DRAM 合約價格上漲及北美雲端業者加訂伺服器記憶體模組連結。南亞科與華邦電的第三季 DRAM 營收估計分別接近 41.8 億及 14.9 億美元。",
+            "en": "TrendForce linked the global revenue rise to higher conventional DRAM contract prices and additional server memory module orders from North American cloud providers. It estimated Q3 DRAM revenue at nearly US$4.18 billion for Nanya and nearly US$1.49 billion for Winbond."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "力積電自有 DRAM 產品營收估計為 2 億美元，季增 74.2%，該金額未納入其 DRAM 晶圓代工收入。",
+            "en": "TrendForce estimated PSMC’s own-brand DRAM revenue at US$200 million, up 74.2% sequentially, excluding its DRAM foundry business."
+          }
+        }
+      ],
+      "metric": "24.5%",
+      "metricLabel": {
+        "zh": "第三季全球 DRAM 營收估計季增率",
+        "en": "Estimated Q3 global DRAM revenue growth from the prior quarter"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "集邦科技 · 第三季 DRAM 營收調查",
+            "en": "TrendForce · Third-quarter DRAM revenue survey"
+          },
+          "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "台灣、全球",
+          "en": "Taiwan and global"
+        },
+        "industries": {
+          "zh": "DRAM、記憶體晶圓代工、伺服器",
+          "en": "DRAM, memory foundries and servers"
+        },
+        "chain": {
+          "zh": "記憶體製造至伺服器模組",
+          "en": "Memory manufacturing through server modules"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "研調區分台灣業者自有 DRAM 產品與晶圓代工。",
+            "en": "The survey distinguishes Taiwanese suppliers’ own DRAM products from foundry revenue."
+          },
+          "timing": {
+            "zh": "12 月 1 日發布第三季調查。",
+            "en": "The third-quarter survey was published December 1."
+          },
+          "unknowns": {
+            "zh": "營收是集邦調查估算；南亞科、華邦電及力積電的金額口徑與各公司合併財報不同。",
+            "en": "Figures are survey estimates and use a different scope from the companies’ consolidated accounts."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "全球 DRAM 營收估計下限",
+            "en": "Lower bound of estimated global DRAM revenue"
+          },
+          "current": 192.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+          "kind": "規劃估算, 全球合計",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.245,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "南亞科 DRAM 營收估計約數",
+            "en": "Approximate Nanya DRAM revenue estimate"
+          },
+          "current": 4.18,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+          "kind": "規劃估算, 研調",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.599,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "華邦電 DRAM 營收估計約數",
+            "en": "Approximate Winbond DRAM revenue estimate"
+          },
+          "current": 1.49,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+          "kind": "規劃估算, 研調",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.489,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "力積電自有 DRAM 產品營收估計",
+            "en": "Estimated PSMC own-brand DRAM revenue"
+          },
+          "current": 0.2,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+          "kind": "規劃估算, 不含代工",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.742,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        }
+      ],
+      "ceoView": {
+        "zh": "晶圓製程電源或測試業者可向南亞科、華邦電及力積電確認營收變化中價格、投片與產品組合的影響。產業營收估計不足以判定製程設備投資與驗收時程。",
+        "en": "Wafer process power and test suppliers would ask Nanya, Winbond and PSMC how much of the movement reflects pricing, wafer starts and product mix. Revenue estimates alone leave equipment spending and acceptance schedules uncertain."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "msscorps-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "汎銓 11 月營收 2.76 億元，海外占 42.29%",
+        "en": "MSSCorps reports NT$275.7 million in November revenue, with overseas operations at 42.29%"
+      },
+      "summary": {
+        "zh": "台灣半導體分析服務商汎銓 12 月 2 日公告，11 月自結合併營收為新台幣 2.76 億元，年增 33.09%。公司表示，海外營收占 42.29%，美國及日本等據點對營收已有貢獻。",
+        "en": "Taiwanese semiconductor analysis provider MSSCorps reported on December 2 that preliminary November consolidated revenue reached NT$275.7 million, up 33.09% year over year. It said overseas operations accounted for 42.29%, with contributions from sites including the United States and Japan."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "汎銓提供製程材料、故障與矽光子分析服務，並以自有或共同開發的設備支援客戶驗證。",
+            "en": "MSSCorps provides process materials, failure and silicon photonics analysis, with in-house or jointly developed tools for customer validation."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "11 月營收月增 8.2%。前 11 月累計營收約 25.04 億元，去年同期約 19.65 億元，年增 27.41%。",
+            "en": "November revenue was up 8.2% from October. Revenue through November was about NT$2.504 billion, up 27.41% from roughly NT$1.965 billion a year earlier."
+          }
+        }
+      ],
+      "metric": "NT$275.7M",
+      "metricLabel": {
+        "zh": "11 月自結合併營收",
+        "en": "Preliminary November consolidated revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "玉山證券 · 汎銓自結營收表",
+            "en": "E.SUN Securities · MSSCorps preliminary revenue table"
+          },
+          "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BE73F26BE-CD13-47A0-B7B2-EB5C20BCF5D4%7D",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 汎銓海外營收與分析業務",
+            "en": "CNA · MSSCorps overseas revenue and analysis services"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612020181.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣、美國、日本",
+          "en": "Taiwan, United States and Japan"
+        },
+        "industries": {
+          "zh": "製程材料分析、晶圓故障分析、矽光子測試",
+          "en": "Process materials analysis, wafer failure analysis and silicon photonics test"
+        },
+        "chain": {
+          "zh": "材料與晶圓製程至光電測試",
+          "en": "Materials and wafer processing through optical test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "自結營收涵蓋材料與故障分析等業務。",
+            "en": "Preliminary revenue covers businesses including materials and failure analysis."
+          },
+          "timing": {
+            "zh": "12 月 2 日公告 11 月與前 11 月營收。",
+            "en": "The company released November and year-to-date revenue on December 2."
+          },
+          "unknowns": {
+            "zh": "月報未列毛利、獲利或個別海外據點及業務營收。",
+            "en": "The monthly figures do not disclose margins, earnings or revenue by overseas site or business line."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 0.275683,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "汎銓科技",
+            "en": "MSSCorps"
+          },
+          "sourceUrl": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BE73F26BE-CD13-47A0-B7B2-EB5C20BCF5D4%7D",
+          "kind": "公司實績, 自結",
+          "comparison": "YoY",
+          "base": 0.207144,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.3309,
+          "baseStatus": "來源公布可比較的基期數值。"
+        },
+        {
+          "name": {
+            "zh": "前 11 月累計營收",
+            "en": "Revenue through November"
+          },
+          "current": 2.503756,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "汎銓科技",
+            "en": "MSSCorps"
+          },
+          "sourceUrl": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BE73F26BE-CD13-47A0-B7B2-EB5C20BCF5D4%7D",
+          "kind": "公司實績, 自結",
+          "comparison": "YoY",
+          "base": 1.965163,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.2741,
+          "baseStatus": "來源公布可比較的基期數值。"
+        },
+        {
+          "name": {
+            "zh": "海外營收占比",
+            "en": "Overseas revenue share"
+          },
+          "current": 0.4229,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "汎銓科技，由中央社引述",
+            "en": "MSSCorps, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612020181.aspx",
+          "kind": "公司實績, 自結",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "11 月營收月增率",
+            "en": "November revenue growth from October"
+          },
+          "current": 0.082,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "汎銓科技，由中央社引述",
+            "en": "MSSCorps, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612020181.aspx",
+          "kind": "公司實績, 自結",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        }
+      ],
+      "ceoView": {
+        "zh": "材料分析與光電量測業者可向汎銓確認哪些服務項目增加、各據點的設備驗收標準如何訂定。月營收沒有按業務或據點拆分，無法推估個別儀器需求。",
+        "en": "Materials and photonics measurement suppliers would ask which services drove activity and how equipment acceptance is set at each lab. The sales release does not break out sites or businesses, leaving instrument demand uncertain."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "temasek-ho-chi-minh-datacenter-talks",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "淡馬錫與胡志明市政府會晤，表達對資料中心開發的興趣",
+        "en": "Temasek discusses data center development with Ho Chi Minh City officials"
+      },
+      "summary": {
+        "zh": "胡志明市人民委員會主席 Lê Quốc Phong 12 月 1 日與淡馬錫董事 Lee Theng Kiat 會晤。市方紀錄顯示，淡馬錫表達對越南資料中心開發的興趣，討論範圍包括胡志明市。",
+        "en": "Ho Chi Minh City People’s Committee Chairman Lê Quốc Phong met Temasek board member Lee Theng Kiat on December 1. The city’s account says Temasek expressed interest in Vietnamese data center development, including in Ho Chi Minh City."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "市方紀錄提及新加坡電信與吉寶等淡馬錫投資組合企業已在東南亞參與資料中心業務。胡志明市則將資料經濟列為優先領域之一。",
+            "en": "The meeting account notes that Temasek portfolio companies including Singtel and Keppel already participate in Southeast Asian data center businesses. Ho Chi Minh City identifies the data economy as a priority."
+          }
+        }
+      ],
+      "metric": "Temasek",
+      "metricLabel": {
+        "zh": "資料中心開發會談",
+        "en": "Data center development discussion"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "越南共產黨胡志明市入口網站 · 市府會晤紀錄",
+            "en": "Vietnamese Communist Party’s Ho Chi Minh City portal · City meeting account"
+          },
+          "url": "https://dangcongsan.vn/tphochiminh/tin-tuc-hoat-dong/tap-doan-temasek-holdings-quan-tam-dau-tu-phat-trien-trung-tam-du-lieu-tai-viet-nam.html",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-01",
+        "countries": {
+          "zh": "越南、新加坡",
+          "en": "Vietnam and Singapore"
+        },
+        "industries": {
+          "zh": "資料中心、外資投資",
+          "en": "Data centers and foreign investment"
+        },
+        "chain": {
+          "zh": "資料中心投資與開發",
+          "en": "Data center investment and development"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新進展為市府會晤及投資興趣表達。",
+            "en": "The development is a city meeting and an expression of investment interest."
+          },
+          "timing": {
+            "zh": "12 月 1 日會晤並刊載市方紀錄。",
+            "en": "The meeting and city account are dated December 1."
+          },
+          "unknowns": {
+            "zh": "市方未公布已簽約專案、場址、供電容量或承諾金額。",
+            "en": "The city did not announce a signed project, site, power capacity or committed investment."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "資料中心電源業者可向市方及潛在開發商確認是否進入場址評估與供電申請。現階段公開資訊僅到會談，機房容量與設備規格尚無法判定。",
+        "en": "Data center power suppliers would ask the city and potential developers whether site assessment or grid applications have begun. The public account covers discussions and provides no capacity or equipment specifications."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "nytex-november-2026-semiconductor-materials",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "耐特 11 月營收 3.13 億元，公司稱半導體材料出貨增加",
+        "en": "NYTEX reports NT$312.7 million in November revenue and cites higher semiconductor materials shipments"
+      },
+      "summary": {
+        "zh": "台灣複合材料廠耐特 12 月 2 日公布 11 月自結營收約新台幣 3.13 億元，年增 41.93%。公司表示，半導體相關材料出貨增加，是當月營收上升的主要因素。",
+        "en": "Taiwanese composites maker NYTEX reported preliminary November revenue of about NT$312.7 million on December 2, up 41.93% year over year. The company attributed the rise primarily to higher shipments of semiconductor-related materials."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "耐特供應半導體載具及封測用 IC 托盤材料。公司統計半導體材料占營收比重為 2026 年前三季 20.01%，2025 年全年為 15.58%。",
+            "en": "NYTEX supplies materials for semiconductor carriers and IC trays used in packaging and test. It reported that semiconductor materials accounted for 20.01% of revenue in the first three quarters of 2026, compared with 15.58% in full-year 2025."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "耐特 11 月營收月增 24.27%，前 11 月累計約新台幣 27.01 億元，年增 20.64%。",
+            "en": "November revenue rose 24.27% from October. Revenue for the first 11 months was about NT$2.701 billion, up 20.64% year over year."
+          }
+        }
+      ],
+      "metric": "NT$312.7M",
+      "metricLabel": {
+        "zh": "11 月自結營收",
+        "en": "Preliminary November revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "玉山證券 · 耐特自結營收表",
+            "en": "E.SUN Securities · NYTEX preliminary revenue table"
+          },
+          "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B38641EF7-FFFC-4B69-A50A-32C7CC73291B%7D",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 耐特半導體材料出貨及營收",
+            "en": "CNA · NYTEX semiconductor materials shipments and revenue"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612020231.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體載具材料、封裝測試",
+          "en": "Semiconductor carrier materials and packaging and test"
+        },
+        "chain": {
+          "zh": "複合材料至封測載具與托盤",
+          "en": "Composite materials through packaging and test carriers and trays"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "耐特表示 11 月半導體材料出貨增加。",
+            "en": "NYTEX reported higher shipments of semiconductor materials in November."
+          },
+          "fdi": {
+            "zh": "未披露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "載具與托盤材料用於半導體製造及封測。",
+            "en": "Carrier and tray materials are used in semiconductor manufacturing and test."
+          },
+          "timing": {
+            "zh": "12 月 2 日發布月度自結營收。",
+            "en": "Preliminary monthly revenue was released December 2."
+          },
+          "unknowns": {
+            "zh": "月度資料未披露單項材料的出貨量、售價、毛利或獲利。",
+            "en": "The monthly data give no volumes, prices, margins or earnings for individual materials."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月自結營收",
+            "en": "Preliminary November revenue"
+          },
+          "current": 0.312738,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "耐特科技",
+            "en": "NYTEX"
+          },
+          "sourceUrl": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B38641EF7-FFFC-4B69-A50A-32C7CC73291B%7D",
+          "kind": "公司實績, 自結",
+          "comparison": "YoY",
+          "base": 0.220349,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.4193,
+          "baseStatus": "來源公布可比較的基期數值。"
+        },
+        {
+          "name": {
+            "zh": "前 11 月累計營收",
+            "en": "Revenue through November"
+          },
+          "current": 2.70142,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "耐特科技",
+            "en": "NYTEX"
+          },
+          "sourceUrl": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B38641EF7-FFFC-4B69-A50A-32C7CC73291B%7D",
+          "kind": "公司實績, 自結",
+          "comparison": "YoY",
+          "base": 2.239249,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.2064,
+          "baseStatus": "來源公布可比較的基期數值。"
+        },
+        {
+          "name": {
+            "zh": "11 月營收月增率",
+            "en": "November revenue growth from October"
+          },
+          "current": 0.2427,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "耐特科技，由中央社引述",
+            "en": "NYTEX, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612020231.aspx",
+          "kind": "公司實績, 自結",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "半導體材料營收占比",
+            "en": "Semiconductor materials share of revenue"
+          },
+          "current": 0.2001,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年前三季",
+            "en": "First three quarters of 2026"
+          },
+          "owner": {
+            "zh": "耐特科技，由中央社引述",
+            "en": "NYTEX, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612020231.aspx",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        },
+        {
+          "name": {
+            "zh": "半導體材料營收占比",
+            "en": "Semiconductor materials share of revenue"
+          },
+          "current": 0.1558,
+          "unit": "%",
+          "period": {
+            "zh": "2025 年全年",
+            "en": "Full-year 2025"
+          },
+          "owner": {
+            "zh": "耐特科技，由中央社引述",
+            "en": "NYTEX, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612020231.aspx",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未公布可直接比較的基期金額或數量。"
+        }
+      ],
+      "ceoView": {
+        "zh": "材料量測與測試業者可向耐特確認載具及托盤用材料的尺寸、潔淨度與驗證條件。公司未按材料類別披露出貨量與單價，難以由月營收判定測試需求。",
+        "en": "Materials measurement suppliers would ask NYTEX about dimensional, cleanliness and validation criteria for carrier and tray materials. The release does not break out shipments or pricing by material, leaving test demand uncertain."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "輝達所稱最快 14 天部署取決於什麼？",
+        "en": "What condition applies to NVIDIA’s 14-day deployment estimate?"
+      },
+      "text": {
+        "zh": "客戶場址須已備妥，貨櫃內的運算基礎設施會在交付前完成整合與測試。",
+        "en": "The site must be prepared, and the containerized computing infrastructure is integrated and tested before delivery."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "廠房協議何時簽署，何時披露？",
+        "en": "When was the UMS property agreement signed and disclosed?"
+      },
+      "text": {
+        "zh": "越南子公司 11 月 30 日簽約，UMS 於 12 月 1 日披露，交割仍有先決條件。",
+        "en": "The Vietnam subsidiary signed on November 30 and UMS disclosed the agreement on December 1. Closing remains conditional."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "能源署盤點的 1.2GW 與用電成長率涵蓋範圍如何區分？",
+        "en": "How does the 1.2 GW inventory differ in scope from the electricity demand forecast?"
+      },
+      "text": {
+        "zh": "前者是到 2035 年掌握的民間大型算力中心設置規劃，後者是未來十年整體用電的平均年成長率。",
+        "en": "The inventory covers planned private large-scale computing centers through 2035. The forecast gives average annual growth in overall electricity demand over the next ten years."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "UMS 交易條件由媒體引述交易所披露，交割日未公布。台灣約 1.2GW 為媒體引述能源署長說明的規劃盤點，逐案資料尚未公布。",
+    "en": "Media reports cite UMS’s exchange disclosure and give no closing date. Taiwan’s approximate 1.2 GW figure comes from reported remarks by the energy agency director, with project-level details undisclosed."
+  }
+}

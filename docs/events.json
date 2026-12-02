@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "id": "ocp-global-2026",
@@ -718,8 +718,8 @@
         "en": "Thiskyhall Sala Convention Center, Ho Chi Minh City, Vietnam"
       },
       "focus": {
-        "zh": "半導體供應商媒合、技術會議及能源圓桌。主展期為 12 月 3 日至 4 日，部分活動於 12 月 2 日先行舉辦。",
-        "en": "Semiconductor supplier sourcing, technical sessions and an energy roundtable. The main expo runs December 3 and 4, with pre-event activities on December 2."
+        "zh": "主展期為 12 月 3 日至 4 日，涵蓋半導體供應商媒合、技術會議及能源圓桌。12 月 2 日另安排展前交流活動。",
+        "en": "The main expo runs December 3 and 4, with semiconductor supplier meetings, technical sessions and an energy roundtable. Pre-event networking takes place December 2."
       },
       "source": {
         "name": {
@@ -935,6 +935,32 @@
           "en": "Taipei Exchange · Official Corporate Day agenda"
         },
         "url": "https://www.tpex.org.tw/event/web/supervise_115Q4/%E8%AD%B0%E7%A8%8B%E8%A1%A8.pdf"
+      }
+    },
+    {
+      "id": "taipei-energy-vision-summit-2026",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "type": "datacenter",
+      "region": "tw",
+      "name": {
+        "zh": "2026 能源願景高峰論壇",
+        "en": "2026 Energy Vision Summit"
+      },
+      "place": {
+        "zh": "台灣台北市，台北國際會議中心 101 室",
+        "en": "Room 101, Taipei International Convention Center, Taipei, Taiwan"
+      },
+      "focus": {
+        "zh": "資料中心用電、電網規劃及能源管理。",
+        "en": "Data center electricity demand, grid planning and energy management."
+      },
+      "source": {
+        "name": {
+          "zh": "經濟日報 · 能源願景高峰論壇議程",
+          "en": "Economic Daily News · Energy Vision Summit agenda"
+        },
+        "url": "https://money.udn.com/ACT/2026/greenenergy/index.html"
       }
     }
   ]
