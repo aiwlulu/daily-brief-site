@@ -36,6 +36,8 @@ jobs:
           node --test scripts/*.test.mjs
       - name: Generate compact editorial context
         run: node scripts/edition-context.mjs
+      - name: Generate site statistics
+        run: node scripts/site-stats.mjs
       - name: Version page assets
         run: node scripts/prepare-pages.mjs
       - name: Configure Pages

@@ -46,14 +46,41 @@ function englishUnit(m){
  }
 }
 
+const moneyUnits={
+ 'NTD billion':[9,'NT$','新台幣 ','元',2,2],
+ 'USD billion':[9,'US$','','美元',6,5],
+ 'JPY billion':[9,'¥','','日圓',2,1],
+ 'MYR million':[6,'RM','','令吉',2,2],
+};
+const moneyScalesEn=[[12,'T'],[9,'B'],[6,'M'],[3,'K'],[0,'']];
+const moneyScalesZh=[[12,'兆'],[8,'億'],[4,'萬'],[0,'']];
+function formatMoney(v,lang,[input,en,prefix,unit,enDigits,zhDigits]){
+ const zh=lang==='zh',scales=zh?moneyScalesZh:moneyScalesEn;
+ const absolute=Math.abs(v);
+ let index=scales.findIndex(([scale])=>absolute>=10**(scale-input));
+ if(index<0)index=scales.length-1;
+ const scaled=scale=>absolute/10**(scale-input);
+ // Keep the existing precision where the original unit reads naturally.
+ const digits=scale=>zh?(scale===12?3:scale===8?zhDigits:2):
+  scale>input?2:Math.max(2,enDigits+scale-input);
+ let [scale,suffix]=scales[index],value=scaled(scale);
+ // Promote rounded boundary values before adding the suffix.
+ if(index>0){
+  const [larger,nextSuffix]=scales[index-1];
+  const limit=10**(larger-scale);
+  if(num(value,lang,zh?digits(scale):2)===num(limit,lang)){
+   scale=larger;suffix=nextSuffix;value=1;
+  }
+ }
+ const display=num(value,lang,digits(scale)),sign=v<0&&display!=='0'?'-':'';
+ return zh?prefix+sign+display+' '+suffix+unit:sign+en+display+suffix;
+}
+
 // Display value and unit for one metric in the reader's language.
 export function formatMetric(m,lang){
  const v=m.current,zh=lang==='zh';
+ if(Object.hasOwn(moneyUnits,m.unit))return formatMoney(v,lang,moneyUnits[m.unit]);
  switch(m.unit){
-  case 'NTD billion':return zh?(v>=1000?'新台幣 '+num(v/1000,lang,3)+' 兆元':'新台幣 '+num(v*10,lang,1)+' 億元'):'NT$'+num(v,lang)+'B';
-  case 'USD billion':return zh?num(v*10,lang,5)+' 億美元':'US$'+num(v,lang,6)+'B';
-  case 'MYR million':return zh?num(v/100,lang,2)+' 億令吉':'RM'+num(v,lang)+'M';
-  case 'JPY billion':return zh?num(v*10,lang,1)+' 億日圓':'¥'+num(v,lang)+'B';
   case '%':return pct(v,lang);
   case '個職缺':return zh?num(v,lang)+' 個職缺':num(v,lang)+' openings';
   case 'wafers/month':return num(v,lang)+(zh?' 片／月':' wafers/month');

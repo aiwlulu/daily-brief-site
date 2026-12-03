@@ -38,7 +38,8 @@ Weekly periods run Sunday through Saturday. Weekly view is a concise digest of a
 ## Daily reading and editorial depth
 
 - Place the daily 30-second brief near the top, before story bodies and deeper-reading recommendations. New editions should include `brief: [{id, text: {zh,en}}]` with 3 to 5 concise points referencing actual story IDs. Preserve the fallback for older editions without this field.
-- Show every story's source links directly below its summary, outside collapsed analysis. Preserve source-type labels, accessible names and custom vector icons.
+- The first `brief` item is the page headline and its story's `metrics[0]` is the figure beneath it; the other items form the numbered brief. The throughline and, on current editions, the next three calendar events sit beside them.
+- Show every story's source links directly below its summary, outside collapsed analysis. Collapsed rows show publisher names; expanded stories show the full source name and type. Preserve accessible names and custom vector icons.
 - New editions use `coverage.approach: "facts-first"`. Omit story.takeaway, market.business and metric.impact. Keep market.facts.relevance/timing/unknowns bilingual. Do not impersonate another publication or copy its wording.
 - Choose about 3 consequential lead stories with `depth: "lead"` for editorial importance and richer coverage. Start in Essentials mode with detailed sections closed. The Essentials / Full analysis switch collapses or expands all stories; individual overrides remain possible and must survive filtering and language changes. Weekly view remains concise and has no depth control.
 - For leads, add verified background, named industry participants, source-attributed product and business facts, comparable numbers and known data gaps. Preserve depth through factual detail and source documents. Do not add decision scenarios, strategic implications, action recommendations or unsupported causal conclusions.
@@ -48,15 +49,16 @@ Weekly periods run Sunday through Saturday. Weekly view is a concise digest of a
 ## Story paragraph presentation
 
 - Each daily story uses a bold headline followed inline by its event date (`market.eventDate`, labelled 事件 / Event) in a semantic time element; stories without an event date show the edition date. Use only verified timestamps if exact publication times are available; never invent hours or minutes.
-- Render one continuous reading paragraph below the headline. Combine the news, verified industry/supply-chain context, venue and material limitations within that paragraph. Do not render separate metrics, editorial boxes or subsection headings. Source links remain immediately after the paragraph.
-- Read more expands that same paragraph in place, retaining full source details and optional table figures as prose; Show less restores the shorter paragraph. Preserve global reading modes, individual overrides, search, language and complete print output. Keep the current factual-only coverage requirement, with no CEO role-play or decision advice.
+- Collapsed rows show `summary` clamped to two lines (three on phones) and `metrics[0]` as the key figure. Location, chain position and all figures appear when the story is expanded.
+- Expanded stories render one continuous reading paragraph below the headline. Combine the news, verified industry/supply-chain context, venue and material limitations within that paragraph. Do not render separate metrics, editorial boxes or subsection headings. Source links remain immediately after the paragraph.
+- Read more replaces the summary with that paragraph in place, with full source details and optional table figures as prose; Show less restores the summary. Preserve global reading modes, individual overrides, search, language and complete print output. Keep the current factual-only coverage requirement, with no CEO role-play or decision advice.
 
 
 ## Visual reading aids
 
 - Everything shown in the English interface must be English. Source names, metric `period` and metric `owner` use `{zh,en}` (older plain strings remain valid); calendar `source.name` likewise.
 
-- Daily view shows an "At a glance" section after the brief: a supply-chain flow (upstream to downstream, with investment and policy as a separate band) and a table of every figure. Do not chart growth rates or values from different owners, periods or definitions side by side. Each story may show a chain-position strip and its figures after the source links; source links stay directly below the paragraph.
+- Daily view shows an "At a glance" section after the brief: a supply-chain flow (upstream to downstream, with investment and policy as a separate band) and a table of every figure. Do not chart growth rates or values from different owners, periods or definitions side by side. Expanded stories show a chain-position strip and their figures after the source links; source links stay directly below the paragraph.
 - Charts read only structured `metrics` and `market` fields. Same-unit metrics in a story are compared as bars; others become stat tiles with a status chip (actual, specification, target, forecast, estimate, plan, statistic, reported, statement). Never chart mismatched units or present growth rates from different owners as a ranking.
 - Data marks use the validated series blue; comparison baselines use gray. Colour never carries meaning alone.
 - Stories render leads first, then 30-second brief order, then the rest.
@@ -67,6 +69,10 @@ Weekly periods run Sunday through Saturday. Weekly view is a concise digest of a
 - The calendar view offers a schedule workbook (`docs/exports/events-UPDATED[-en].xlsx`): title, month bands, one row per event with dates, bold name with a one-line focus, region, venue and type; Taiwan and Southeast Asia rows are tinted and ended events are grey. Rebuild it with `python3 scripts/build-workbooks.py REPO_ROOT events` whenever `docs/events.json` changes (the date form rebuilds it too).
 - Each event needs dates, region, type, bilingual name/place/focus and an inspected organizer or authoritative HTTPS source. Record material date or venue discrepancies in `focus`. Omit events whose dates cannot be verified. Update `updated` when checked.
 - The calendar view collapses ended events behind a toggle (closed by default, remembered per browser); the month grid then starts at the current month. Ended events stay viewable for 90 days after their end date and then drop from the site; `events.json` and the workbook keep them.
+
+## Process page
+
+- `docs/how.html` explains the workflow. Its counts come from `docs/site-stats.json`, generated by `scripts/site-stats.mjs` at deploy time and never committed. Incidents described there must match public commits and Actions runs.
 
 ## Interface defaults
 
@@ -86,7 +92,7 @@ Weekly periods run Sunday through Saturday. Weekly view is a concise digest of a
 ## Writing style
 
 - Paragraphs read as news, not audit notes: lead with what happened and why it matters, use natural transitions, and gather limitations at the end in one or two sentences. Avoid internal editing language (本期, 本文, 今日整合追蹤, 標為來源受限) and repeated "does not mean" caveats.
-- The website shows location under the headline and verification confidence as a chip beside the category; paragraphs no longer append location, confidence or "label: figure" text. The Excel Full paragraph appends location at the end.
+- The website shows location in the expanded story and verification confidence as plain text beside the category; paragraphs no longer append location, confidence or "label: figure" text. The Excel Full paragraph appends location at the end.
 - New drafts write limitations once in `market.facts.unknowns`. Web and Excel append that text to the paragraph. Earlier editions with a dedicated limitations section remain supported. Dedicated deep-reading questions are optional when they add verified background. Keep rejected candidates out of new public editions.
 
 ## Traditional Chinese typography

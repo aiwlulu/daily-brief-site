@@ -18,7 +18,9 @@
   <a class="skip" id="skip" href="#stories">Skip to stories</a>
   <header class="masthead">
     <a class="brand" href="./"><span class="brand-mark">DB</span><span>DAILY BRIEF<small id="brand-sub">商業與科技日報</small></span></a>
+    <label class="search"><span id="search-label" class="sr-only">搜尋</span><span id="search-icon" class="search-glyph" aria-hidden="true"></span><input id="search" aria-labelledby="search-label" type="text" placeholder="公司、事件或關鍵字" autocomplete="off"><button id="clear-search" class="clear-search" type="button" aria-label="清除搜尋" hidden>×</button></label>
     <nav aria-label="閱讀設定">
+      <a id="how-link" class="how-link" href="./how.html">How it’s made</a>
       <button id="lang" type="button" aria-label="切換為繁體中文">中</button>
       <button id="theme" type="button" aria-label="Dark theme"></button>
       <a id="export-excel" class="export-excel" hidden download>Excel</a>
@@ -51,19 +53,29 @@
     </section>
     <div class="coverage"><p id="coverage" role="status" aria-live="polite"></p><button id="latest" type="button" hidden>閱讀最新一期</button></div>
     <section class="hero" aria-labelledby="headline">
-      <div><div class="eyebrow" id="edition"></div>
-      <h1 id="headline">今天，值得理解的事。</h1>
-      <p class="publication-status" id="publication-status"></p><p id="intro">從 AI 晶片到能源供應，讀事件，也讀成本、競爭與接下來的變化。</p>
-      <div id="edition-links" class="edition-links" role="navigation" aria-label="本期章節" hidden>
-        <a href="#quick-brief" id="jump-brief">30 秒速覽</a>
-        <a href="#numbers" id="jump-numbers">圖表</a>
-        <a href="#stories" id="start">全部新聞</a>
-      </div></div>
-    </section>
-    <section id="quick-brief" class="quick-brief" aria-labelledby="brief-title">
-      <div class="section-top"><h2 id="brief-title">30 秒 Brief</h2><span id="brief-sub">先掌握今天的變化</span></div>
-      <div class="brief-layout"><ol id="brief-list" class="brief-list"></ol>
-      <aside class="lead"><span class="eyebrow" id="theme-label">今日主線</span><p id="throughline"></p><div class="edition-meta"><span id="story-total"></span><span id="edition-date"></span></div></aside></div>
+      <div class="edition-line">
+        <span class="eyebrow" id="edition"></span><span id="story-total"></span><span class="publication-status" id="publication-status"></span>
+        <div id="edition-links" class="edition-links" role="navigation" aria-label="本期章節" hidden>
+          <a href="#quick-brief" id="jump-brief">30 秒速覽</a>
+          <a href="#numbers" id="jump-numbers">圖表</a>
+          <a href="#stories" id="start">全部新聞</a>
+        </div>
+      </div>
+      <div class="front">
+        <div class="front-main">
+          <h1 id="headline"></h1>
+          <p id="intro"></p>
+          <div id="lead-figure" class="lead-figure" hidden></div>
+          <section id="quick-brief" class="quick-brief" aria-labelledby="brief-title">
+            <h2 id="brief-title" class="rail-title">30 秒 Brief</h2>
+            <ol id="brief-list" class="brief-list"></ol>
+          </section>
+        </div>
+        <aside class="front-side">
+          <section class="lead"><h2 class="rail-title" id="theme-label">今日主線</h2><p id="throughline"></p></section>
+          <section id="upcoming" class="upcoming" hidden><h2 class="rail-title" id="upcoming-title"></h2><ul id="upcoming-list"></ul><a id="upcoming-all" class="text-link" href="./?view=events"></a></section>
+        </aside>
+      </div>
     </section>
     <section id="numbers" class="numbers" aria-labelledby="numbers-title" hidden>
       <div class="section-top"><h2 id="numbers-title">數據一覽</h2><span id="numbers-sub"></span></div>
@@ -75,8 +87,10 @@
     </section>
     <section id="stories" class="news" aria-labelledby="news-title">
       <div class="section-top"><h2 id="news-title">今日新聞</h2><span id="count" role="status" aria-live="polite"></span></div>
-      <div id="reading-controls" class="reading-controls"><span id="reading-label">閱讀方式</span><div class="reading-switch" role="group" aria-labelledby="reading-label"><button id="reading-summary" type="button" aria-pressed="true">重點摘要</button><button id="reading-deep" type="button" aria-pressed="false">深度閱讀</button></div><span id="reading-note">每篇也可單獨展開</span></div>
-      <div class="toolbar"><div id="filters" class="filters" role="group" aria-label="新聞分類"></div><label class="search"><span id="search-label" class="sr-only">搜尋</span><span id="search-icon" class="search-glyph" aria-hidden="true"></span><input id="search" aria-labelledby="search-label" type="text" placeholder="公司、事件或關鍵字" autocomplete="off"><button id="clear-search" class="clear-search" type="button" aria-label="清除搜尋" hidden>×</button></label></div>
+      <div class="list-bar">
+        <div id="filters" class="filters" role="group" aria-label="新聞分類"></div>
+        <div id="reading-controls" class="reading-controls"><span id="reading-label" class="sr-only">閱讀方式</span><div class="reading-switch" role="group" aria-labelledby="reading-label"><button id="reading-summary" type="button" aria-pressed="true">重點摘要</button><button id="reading-deep" type="button" aria-pressed="false">深度閱讀</button></div></div>
+      </div>
       <div id="news-list"></div><p id="empty" hidden>找不到符合條件的新聞。</p><button id="reset-results" type="button" hidden>清除條件，顯示全部新聞</button>
     </section>
     <section id="events-view" class="events-view" aria-label="Industry calendar"></section>
@@ -89,7 +103,7 @@
     <div id="error" role="alert" hidden><p>資料載入失敗，請重新整理頁面。</p><button id="retry" type="button">重新載入</button></div>
     <noscript><style>.loading-skeleton{display:none!important}</style><p>請啟用 JavaScript，以閱讀新聞與使用篩選功能。原始內容位於 editions 目錄。</p></noscript>
   </main>
-  <footer><span>DAILY BRIEF · 2026</span><a href="#edition-top" id="back-top">回到頁首</a></footer>
+  <footer><span>DAILY BRIEF · 2026</span><a href="./how.html" id="how-foot">How it’s made</a><a href="#edition-top" id="back-top">回到頁首</a></footer>
 </body>
 </html>
 

@@ -56,6 +56,7 @@
 docs/                    網站（GitHub Pages 發布此目錄）
   index.html             頁面骨架與載入畫面
   app.js                 狀態、載入與渲染
+  how.html / how.js      製作流程頁
   viz.mjs                數據圖表、供應鏈圖與數字卡
   events.mjs             產業行事曆
   calendar.mjs           日期選擇器
@@ -68,6 +69,7 @@ docs/                    網站（GitHub Pages 發布此目錄）
   events.json            產業行事曆資料
   exports/               Excel 下載檔
 scripts/                 檢查、測試、Excel 匯出與部署前處理
+  site-stats.mjs         部署前產生網站統計
 prompts/                 ChatGPT 排程指令（不部署）
 AGENTS.md                內容、資料結構與介面的正式規格
 ```

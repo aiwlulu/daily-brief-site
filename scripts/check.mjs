@@ -113,9 +113,13 @@ for(const e of calendar.events){
  checkChineseCopy(e,'events.'+e.id);
  assert.equal(new URL(e.source.url).protocol,'https:');
 }
-const html = fs.readFileSync(new URL('../docs/index.html',import.meta.url),'utf8');
-const app = fs.readFileSync(new URL('../docs/app.js',import.meta.url),'utf8');
-for(const match of app.matchAll(/el\('([^']+)'\)/g))assert.ok(html.includes('id="'+match[1]+'"'),'Missing element '+match[1]);
-assert.ok(!app.includes('innerHTML'));
+for(const [page,script] of [['index.html','app.js'],['how.html','how.js']]){
+ const htmlFile=new URL('../docs/'+page,import.meta.url),jsFile=new URL('../docs/'+script,import.meta.url);
+ if(page==='how.html'&&(!fs.existsSync(htmlFile)||!fs.existsSync(jsFile)))continue;
+ const html=fs.readFileSync(htmlFile,'utf8'),js=fs.readFileSync(jsFile,'utf8');
+ const ids=new Set(Array.from(html.matchAll(/\sid\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))/gi),match=>match[1]??match[2]??match[3]));
+ for(const match of js.matchAll(/\bel\(\s*(['"])(.*?)\1\s*\)/g))assert.ok(ids.has(match[2]),'Missing element '+match[2]+' in '+page);
+ assert.ok(!js.includes('innerHTML'),'innerHTML in '+script);
+}
 console.log('PASS: edition manifest, bilingual stories, source URLs, deep links and UI targets.');
 

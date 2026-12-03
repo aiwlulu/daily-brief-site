@@ -22,11 +22,45 @@ test('physical capacity and area units have bilingual display text',()=>{
  assert.equal(formatMetric({...metric,unit:'GPUs',current:4328},'en'),'4,328 GPUs');
  assert.equal(formatMetric({...metric,unit:'racks',current:100},'zh'),'100 櫃');
  assert.equal(formatMetric({...metric,unit:'racks',current:100},'en'),'100 racks');
- assert.equal(formatMetric({...metric,unit:'USD billion',current:.086},'en'),'US$0.086B');
- assert.equal(formatMetric({...metric,unit:'USD billion',current:.086},'zh'),'0.86 億美元');
- assert.equal(formatMetric({...metric,unit:'USD billion',current:.000086},'en'),'US$0.000086B');
- assert.equal(formatMetric({...metric,unit:'JPY billion',current:115},'zh'),'1,150 億日圓');
- assert.equal(formatMetric({...metric,unit:'JPY billion',current:115},'en'),'¥115B');
+});
+test('money uses readable scales while keeping established precision',()=>{
+ const check=(unit,current,en,zh)=>{
+  assert.equal(formatMetric({unit,current},'en'),en);
+  assert.equal(formatMetric({unit,current},'zh'),zh);
+ };
+ check('USD billion',.00718,'US$7.18M','718 萬美元');
+ check('USD billion',.48026,'US$480.26M','4.8026 億美元');
+ check('USD billion',.086,'US$86M','8,600 萬美元');
+ check('USD billion',.000086,'US$86K','8.6 萬美元');
+ check('USD billion',20.899262,'US$20.899262B','208.99262 億美元');
+ check('USD billion',-.000000086,'-US$86','-86 美元');
+ check('NTD billion',.212196,'NT$212.2M','新台幣 2.12 億元');
+ check('NTD billion',.801,'NT$801M','新台幣 8.01 億元');
+ check('NTD billion',.05,'NT$50M','新台幣 5,000 萬元');
+ check('NTD billion',1234,'NT$1.23T','新台幣 1.234 兆元');
+ check('NTD billion',999.9999,'NT$1T','新台幣 1 兆元');
+ check('NTD billion',-.999999,'-NT$1B','新台幣 -10 億元');
+ check('USD billion',.099999999,'US$100M','1 億美元');
+ check('MYR million',1500,'RM1.5B','15 億令吉');
+ check('MYR million',0,'RM0','0 令吉');
+ check('JPY billion',115,'¥115B','1,150 億日圓');
+ check('JPY billion',.0042,'¥4.2M','420 萬日圓');
+});
+
+test('archived money figures never display a subunit mantissa in English',()=>{
+ const manifest=JSON.parse(readFileSync(new URL('../docs/editions/index.json',import.meta.url),'utf8'));
+ for(const entry of manifest.editions){
+  const edition=JSON.parse(readFileSync(new URL('../docs/'+entry.path,import.meta.url),'utf8'));
+  for(const story of edition.stories)for(const item of story.metrics||[]){
+   if(!/^(?:NTD|USD|JPY) billion$|^MYR million$|^(?:元|日圓|泰銖)$/.test(item.unit))continue;
+   for(const current of [item.current,item.base]){
+    if(current==null||current===0)continue;
+    const display=formatMetric({...item,current},'en');
+    const mantissa=Number(display.replaceAll(',','').match(/\d+(?:\.\d+)?/)?.[0]);
+    assert.ok(mantissa>=1,entry.date+' story '+story.id+' displays '+display);
+   }
+  }
+ }
 });
 test('PCB materials do not match PC systems',()=>{
  const story=zh=>({market:{industries:{zh}}});

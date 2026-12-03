@@ -12,7 +12,7 @@ const paths={
  moon:'M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z',
  pin:'M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z M12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5',
  flag:'M5 21V4 M5 4h10.5l-1.8 4 1.8 4H5',
- plus:'M12 5v14 M5 12h14',close:'M6 6l12 12 M6 18L18 6',down:'M7 7h10v10 M7 7l10 10',up:'M7 14l5-5 5 5 M12 9v12'
+ plus:'M12 5v14 M5 12h14',close:'M6 6l12 12 M6 18L18 6',down:'M12 5v14 M5 12l7 7 7-7',up:'M12 19V5 M5 12l7-7 7 7'
 };
 export function icon(name){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.75');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');svg.classList.add('icon');const p=document.createElementNS(svg.namespaceURI,'path');p.setAttribute('d',paths[name]);svg.append(p);return svg;}
 

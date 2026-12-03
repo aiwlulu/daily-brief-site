@@ -4,7 +4,7 @@ import {formatChineseFields} from './typography.mjs';
 import {fallbackWeekly} from './weekly.mjs';
 import {icon} from './icons.mjs';
 import {mountCalendar} from './calendar.mjs';
-import {storyFigures,chainMap,chainStrip,numbersOverview} from './viz.mjs';
+import {storyFigures,formatMetric,kindLabel,chainMap,chainStrip,numbersOverview} from './viz.mjs';
 import {renderEvents} from './events.mjs';
 import {taipeiToday, validDate, shiftDate, periodRange, selectEditions} from './dates.mjs';
 const el = id => document.getElementById(id);
@@ -102,7 +102,7 @@ function renderPeriod() {
   el('date').value = selectedDate;
   el('date-display').textContent = selectedDate.slice(5).replace('-','/');
   el('calendar-open').setAttribute('aria-label',(zh?'選擇日期：':'Choose date: ')+selectedDate);
-  el('publication-status').textContent = data.archiveType==='backfill' ? (zh?'回溯補編':'RETROSPECTIVE EDITION') : data.generatedAt ? (zh?'更新於 ':'UPDATED ')+new Intl.DateTimeFormat(zh?'zh-TW':'en',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Taipei'}).format(new Date(data.generatedAt)) : '';
+  el('publication-status').textContent = data.archiveType==='backfill' ? (zh?'回溯補編':'Retrospective edition') : data.generatedAt ? (zh?'更新於 ':'Updated ')+new Intl.DateTimeFormat(zh?'zh-TW':'en',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Taipei'}).format(new Date(data.generatedAt)) : '';
   el('today').replaceChildren(icon('current'));
   el('today').setAttribute('aria-label',zh?'回到今天':'Back to today');
   el('today').dataset.tooltip=zh?'回到今天':'Back to today';
@@ -113,21 +113,22 @@ function renderPeriod() {
   el('previous').dataset.tooltip=el('previous').getAttribute('aria-label');
   el('next').dataset.tooltip=el('next').getAttribute('aria-label');
   el('edition').textContent = period==='day' ? selectedDate.replaceAll('-','/')+' · '+new Intl.DateTimeFormat(zh?'zh-TW':'en',{weekday:'long',timeZone:'UTC'}).format(new Date(selectedDate+'T12:00:00Z')) : 'WEEKLY VIEW / '+label;
-  el('edition-date').textContent = label;
   el('news-title').textContent = zh ? (period === 'day'?'當日新聞':'關鍵精華') : (period === 'day'?'Daily stories':'Key highlights');
   el('story-total').textContent = period==='week'?(zh?weekly.highlights.length+' 個重點':weekly.highlights.length+' highlights'):words[lang].count(data.stories.length);
   el('coverage').textContent = period==='week'
     ? (zh?label+' · 台灣時間 · 已收錄 '+selectedEditions.length+'/7 天 · '+weekly.highlights.length+' 個重點':label+' · Asia/Taipei · '+selectedEditions.length+'/7 days available · '+weekly.highlights.length+' highlights')
     : (zh?'台灣時間 · '+data.stories.length+' 則新聞':'Asia/Taipei · '+data.stories.length+' stories');
   if(!selectedEditions.length)el('coverage').textContent += zh?' · 尚無刊期，可閱讀最新一期。':' · No edition yet; open the latest edition.';
-  el('theme-label').textContent = zh ? (period === 'week'?'最新刊期主線 · '+data.date:'今日主線') : (period === 'week'?'LATEST EDITION / '+data.date:'TODAY’S THROUGHLINE');
+  el('theme-label').textContent = zh ? (period === 'week'?'最新刊期主線 · '+data.date:'今日主線') : (period === 'week'?'Latest edition / '+data.date:'Today’s throughline');
   if(period === 'week' && selectedEditions.length) {
     el('context-title').textContent = (zh?'最新刊期產業脈絡 · ':'Latest context · ')+data.date;
     el('memo-title').textContent = (zh?'最新刊期分析備忘錄 · ':'Latest analysis memo · ')+data.date;
     el('lower-title').textContent = (zh?'最新刊期低權重標題 · ':'Latest lower-priority headlines · ')+data.date;
   }
   document.querySelector('.sources').hidden=period==='week'||!selectedEditions.length;
-  document.querySelector('.lead').hidden=period==='week'||!selectedEditions.length;
+  document.querySelector('.front-side').hidden=period==='week'||!selectedEditions.length;
+  document.querySelector('.search').hidden=period!=='day';
+  document.querySelector('.list-bar').hidden=period==='week'||!data.stories.length;
   document.querySelector('.quick-brief').hidden=period==='week'||!data.stories.length;
   document.querySelector('.deep').hidden=period==='week'||!data.deep.length;
   document.querySelector('.context').hidden=period==='week'||!data.context.length;
@@ -139,13 +140,12 @@ function renderPeriod() {
   el('reading-deep').textContent=zh?'深度閱讀':'Full analysis';
   el('reading-summary').setAttribute('aria-pressed',String(readingMode==='summary'));
   el('reading-deep').setAttribute('aria-pressed',String(readingMode==='deep'));
-  el('reading-note').textContent=zh?'每篇也可單獨展開或收合':'Each story can also be opened or closed individually';
 }
 
 const openStories = new Set(), closedStories = new Set();
 const words = {
-  zh: {all:'全部',tech:'科技與商業',taiwan:'台灣與政策',global:'全球與能源',pick:'深讀推薦',detail:'分析',confidence:'查證信心',sources:'新聞來源',count:n => n+' 則新聞',empty:'找不到符合條件的新聞。'},
-  en: {all:'All',tech:'Tech & business',taiwan:'Taiwan & policy',global:'Global & energy',pick:'READ DEEPER',detail:'Analysis',confidence:'Confidence',sources:'Sources',count:n => n===1?'1 story':n+' stories',empty:'No stories match your search.'}
+  zh: {all:'全部',tech:'科技與商業',taiwan:'台灣與政策',global:'全球與能源',detail:'分析',confidence:'查證信心',sources:'新聞來源',count:n => n+' 則新聞',empty:'找不到符合條件的新聞。'},
+  en: {all:'All',tech:'Tech & business',taiwan:'Taiwan & policy',global:'Global & energy',detail:'Analysis',confidence:'Confidence',sources:'Sources',count:n => n===1?'1 story':n+' stories',empty:'No stories match your search.'}
 };
 const t = value => value[lang];
 // Source names may be plain strings (older data) or {zh,en}.
@@ -164,6 +164,22 @@ function link(source) {
   a.rel = 'noopener noreferrer';
   return a;
 }
+// Publisher name alone in compact rows; the full label stays in the accessible name.
+function sourceLink(source,full){
+  const a=link(source),name=label(source.name);
+  const kind=(lang==='zh'?{'First-hand':'一手','Second-hand':'報導','Source-limited':'來源有限'}:{'First-hand':'Primary','Second-hand':'Reporting','Source-limited':'Limited'})[source.type]||source.type;
+  if(full)a.append(node('small',kind,'source-kind'));
+  else{a.firstChild.textContent=name.split(' · ')[0];a.setAttribute('aria-label',name+' ('+kind+')');}
+  return a;
+}
+// The first structured metric is the story's headline figure.
+function keyFigure(story){
+  const m=story.metrics?.[0];if(!m)return null;
+  const box=node('div',undefined,'key-figure');
+  box.append(node('strong',formatMetric(m,lang)),node('span',label(m.name)),node('small',kindLabel(m,lang)));
+  return box;
+}
+let printing=false;
 function renderStories() {
   if(period==='events'){renderEvents(el('events-view'),events,lang,taipeiToday(),eventState);return;}
   if(period==='week'){renderWeekly();return;}
@@ -187,47 +203,44 @@ function renderStories() {
     const content = node('div');
     const meta = node('div', undefined, 'story-meta');
     // Show when the event happened; older stories without one show the edition date.
-    const eventDate=s.market?.eventDate||s.editionDate,md=(+eventDate.slice(5,7))+'/'+(+eventDate.slice(8));
-    const published=node('time',s.market?.eventDate?(lang==='zh'?'事件 '+md:'Event '+new Intl.DateTimeFormat('en',{month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(eventDate+'T12:00:00Z'))):md,'story-time');
-    published.dateTime=eventDate;published.setAttribute('aria-label',(s.market?.eventDate?(lang==='zh'?'事件日期：':'Event date: '):(lang==='zh'?'刊期日期：':'Edition date: '))+eventDate);meta.append(node('span', words[lang][s.category], 'category cat-'+s.category));
-    if (s.pick) meta.append(node('span', words[lang].pick, 'pick'));
-    if (s.confidence) meta.append(node('span', words[lang].confidence+(lang==='zh'?'：':': ')+t(s.confidence), 'story-confidence'));
+    const zh=lang==='zh',eventDate=s.market?.eventDate||s.editionDate,md=(+eventDate.slice(5,7))+'/'+(+eventDate.slice(8));
+    const published=node('time',s.market?.eventDate?(zh?'事件 '+md:'Event '+new Intl.DateTimeFormat('en',{month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(eventDate+'T12:00:00Z'))):md,'story-time');
+    published.dateTime=eventDate;published.setAttribute('aria-label',(s.market?.eventDate?(zh?'事件日期：':'Event date: '):(zh?'刊期日期：':'Edition date: '))+eventDate);
+    meta.append(node('span', words[lang][s.category], 'category cat-'+s.category));
+    if (s.confidence) meta.append(node('span', words[lang].confidence+(zh?'：':': ')+t(s.confidence), 'story-confidence'));
     const heading=node('h3',undefined,'story-heading');heading.append(node('strong',t(s.title)),document.createTextNode(' '),published);
     const paragraph=node('p',undefined,'summary-text story-copy');paragraph.id=article.id+'-copy';
-    let expanded=openStories.has(s.id)||(readingMode==='deep'&&!closedStories.has(s.id));
-    paragraph.textContent=storyParagraph(s,lang,expanded);
-    content.append(meta,heading);
-    // Location sits under the headline instead of inside the paragraph.
-    if(s.location){const place=node('p',undefined,'story-location');place.append(icon('pin'),node('span',t(s.location)));content.append(place);}
-    content.append(paragraph);
-    const sources = node('div',undefined,'source-links story-sources');
-    sources.setAttribute('aria-label',(lang==='zh'?'相關連結：':'Related sources: ')+t(s.title));
-    sources.append(node('span',lang==='zh'?'相關連結':'Sources','source-label'));
-    s.sources.forEach(source=>{
-      const a=link(source);
-      const labels=lang==='zh'?{'First-hand':'一手','Second-hand':'報導','Source-limited':'來源有限'}:{'First-hand':'Primary','Second-hand':'Reporting','Source-limited':'Limited'};
-      a.append(node('small',labels[source.type]||source.type,'source-kind'));
-      sources.append(a);
-    });
-    content.append(sources);
-    const strip=chainStrip(s,lang);if(strip)content.append(strip);
-    const figures=storyFigures(s,lang);if(figures)content.append(figures);
+    const sources=node('div',undefined,'source-links story-sources');
+    sources.setAttribute('aria-label',(zh?'相關連結：':'Related sources: ')+t(s.title));
+    const detail=node('div',undefined,'story-detail');
+    if(s.location){const place=node('p',undefined,'story-location');place.append(icon('pin'),node('span',t(s.location)));detail.append(place);}
+    const strip=chainStrip(s,lang);if(strip)detail.append(strip);
+    const figures=storyFigures(s,lang);if(figures)detail.append(figures);
     const toggle=node('button',undefined,'story-toggle');toggle.type='button';
     toggle.setAttribute('aria-controls',paragraph.id);
-    const updateToggle=()=>{
-      const label=expanded?(lang==='zh'?'收合內容':'Show less'):(lang==='zh'?'閱讀更多':'Read more');
+    let expanded=printing||openStories.has(s.id)||(readingMode==='deep'&&!closedStories.has(s.id));
+    // Collapsed rows keep the summary and publisher links; expanding adds the rest.
+    const paint=()=>{
+      article.classList.toggle('is-open',expanded);
+      paragraph.textContent=expanded?storyParagraph(s,lang,true):t(s.summary);
+      detail.hidden=!expanded;
+      sources.replaceChildren(node('span',zh?'來源':'Sources','source-label'),...s.sources.map(source=>sourceLink(source,expanded)));
+      const label=expanded?(zh?'收合內容':'Show less'):(zh?'閱讀更多':'Read more');
       toggle.replaceChildren(node('span',label),icon('plus'));
       toggle.setAttribute('aria-expanded',String(expanded));
-      toggle.setAttribute('aria-label',label+'：'+t(s.title));
+      toggle.setAttribute('aria-label',label+(zh?'：':': ')+t(s.title));
     };
-    updateToggle();
     toggle.onclick=()=>{
       expanded=!expanded;
       if(expanded){openStories.add(s.id);closedStories.delete(s.id);}else{openStories.delete(s.id);closedStories.add(s.id);}
-      paragraph.textContent=storyParagraph(s,lang,expanded);updateToggle();
+      paint();
     };
-    content.append(toggle);
-    article.append(content); list.append(article);
+    paint();
+    const foot=node('div',undefined,'story-foot');foot.append(sources,toggle);
+    content.append(meta,heading,paragraph,foot,detail);
+    if(s.depth==='lead')article.classList.add('is-lead');
+    const key=keyFigure(s);
+    article.append(content);if(key)article.append(key); list.append(article);
   }
   [...el('filters').children].forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter === filter)));
 }
@@ -237,9 +250,9 @@ function renderWeekly() {
   el('reset-results').hidden = true;
   el('empty').hidden=weekly.highlights.length>0;
   el('empty').textContent=lang==='zh'?'這週尚無已發布新聞。':'No published stories this week.';
-  for(const item of weekly.highlights){
+  for(const [index,item] of weekly.highlights.entries()){
     const article=node('article',undefined,'week-highlight');
-    const number=node('span',String(item.id).padStart(2,'0'),'week-number');
+    const number=node('span',String(index+1).padStart(2,'0'),'week-number');
     const content=node('div');
     content.append(node('span',words[lang][item.category],'week-category category cat-'+item.category),node('h3',t(item.title)),node('p',t(item.summary)));
     const links=node('div',undefined,'week-references');
@@ -285,18 +298,45 @@ function renderNumbers(){
   el('numbers-charts').replaceChildren(...charts);
   updateNumbersToggle();
 }
-function renderBrief(){
-  const list=el('brief-list');list.replaceChildren();
+const showAll=()=>{filter='all';query='';el('search').value='';renderStories();};
+function briefItems(){
   const edition=selectedEditions[0];
-  const chosen=edition?.brief?.length?edition.brief: (edition?.stories||[]).filter(s=>s.pick).slice(0,5).map(s=>({id:s.id,text:s.title}));
-  for(const item of chosen){
-    const story=data.stories.find(s=>s.sourceId===item.id&&s.editionDate===edition.date);
-    if(!story)continue;
-    const li=node('li'),a=node('a');a.href='#story-'+story.id;
-    a.append(node('span',t(item.text)),icon('down'));
-    a.onclick=()=>{filter='all';query='';el('search').value='';renderStories();};
-    li.append(a);list.append(li);
-  }
+  const chosen=edition?.brief?.length?edition.brief:(edition?.stories||[]).filter(s=>s.pick).slice(0,5).map(s=>({id:s.id,text:s.title}));
+  return chosen.map(item=>({text:item.text,story:data.stories.find(s=>s.sourceId===item.id&&s.editionDate===edition.date)})).filter(item=>item.story);
+}
+// The top brief item is the page headline; the rest follow as a numbered list.
+function renderLead(){
+  const [first]=briefItems(),zh=lang==='zh';
+  el('intro').textContent='';
+  if(!first){el('headline').textContent=zh?'商業與科技日報':'Business & technology brief';return;}
+  const a=node('a',t(first.text));a.href='#story-'+first.story.id;a.onclick=showAll;
+  el('headline').replaceChildren(a);
+  const key=keyFigure(first.story);
+  el('lead-figure').hidden=!key;el('lead-figure').replaceChildren(...(key?[key]:[]));
+}
+function renderBrief(){
+  el('brief-list').replaceChildren(...briefItems().slice(1).map(({text,story})=>{
+    const li=node('li'),a=node('a');a.href='#story-'+story.id;a.onclick=showAll;
+    a.append(node('b',storyNumber(story)),node('span',t(text)));
+    li.append(a);return li;
+  }));
+}
+// Next calendar events, loaded after the edition so they never delay the news.
+async function renderUpcoming(){
+  // Archive editions skip the list: today's schedule is not part of them.
+  el('upcoming').hidden=true;
+  if(period!=='day'||selectedDate<taipeiToday())return;
+  try{events??=await readJson('./events.json');}catch{return;}
+  const zh=lang==='zh',next=events.events.filter(e=>e.end>=taipeiToday()).sort((a,b)=>a.start.localeCompare(b.start)).slice(0,3);
+  el('upcoming').hidden=!next.length;
+  el('upcoming-title').textContent=zh?'近期活動':'Coming up';
+  el('upcoming-all').replaceChildren(node('span',zh?'完整行事曆':'Full calendar'),icon('next'));
+  const day=d=>new Intl.DateTimeFormat(zh?'zh-TW':'en',{month:zh?'numeric':'short',day:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
+  el('upcoming-list').replaceChildren(...next.map(e=>{
+    const li=node('li'),time=node('time',e.start===e.end?day(e.start):e.start.slice(0,7)===e.end.slice(0,7)?day(e.start)+'–'+(+e.end.slice(8)):day(e.start)+'–'+day(e.end));time.dateTime=e.start;
+    const body=node('div');body.append(node('strong',t(e.name)),node('span',t(e.place)));
+    li.append(time,body);return li;
+  }));
 }
 const currentTheme=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
 function renderTheme(){
@@ -310,12 +350,12 @@ function render() {
   document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
   const copy = lang === 'zh' ? {
     'brand-sub':'商業與科技日報',skip:'跳到新聞內容',intro:'從 AI 晶片到能源供應，讀事件，也讀成本、競爭與接下來的變化。',
-    'jump-brief':'30 秒速覽','jump-numbers':'圖表',start:'全部新聞','reset-results':'清除條件，顯示全部新聞','story-total':'11 則重點新聞','deep-title':'延伸深讀','deep-sub':'三個值得多停留的問題','news-title':'今日新聞','brief-title':'30 秒 Brief','brief-sub':'先掌握今天的變化',
+    'jump-brief':'30 秒速覽','jump-numbers':'圖表',start:'全部新聞','reset-results':'清除條件，顯示全部新聞','story-total':'11 則重點新聞','deep-title':'延伸深讀','deep-sub':'三個值得多停留的問題','news-title':'今日新聞','brief-title':'30 秒 Brief','how-link':'製作流程','how-foot':'製作流程',
     'search-label':'搜尋','context-title':'產業脈絡','memo-title':'一頁分析備忘錄','lower-title':'降低權重的標題','sources-title':'來源與查證','back-top':'回到頁首',
     'source-note':'本期內容整理自提供的 2026 年 10 月 13 日日報，部分來源網址經重新檢索。原始財報、SPUR 技術標準及部分低權重新聞連結尚未找回，文中已註明。信心程度沿用原日報，並不表示本頁已完成全面獨立查證。'
   } : {
     'brand-sub':'BUSINESS & TECHNOLOGY',skip:'Skip to stories',intro:'From AI chips to energy supply. Read the events, the economics and the changes to watch.',
-    'jump-brief':'30-sec brief','jump-numbers':'Charts',start:'All stories','reset-results':'Clear filters and show all stories','story-total':'11 selected stories','deep-title':'Read deeper','deep-sub':'Three questions worth your time','news-title':'Today’s stories','brief-title':'30-second Brief','brief-sub':'What changed today',
+    'jump-brief':'30-sec brief','jump-numbers':'Charts',start:'All stories','reset-results':'Clear filters and show all stories','story-total':'11 selected stories','deep-title':'Read deeper','deep-sub':'Three questions worth your time','news-title':'Today’s stories','brief-title':'30-second Brief','how-link':'How it’s made','how-foot':'How it’s made',
     'search-label':'Search','context-title':'Industry context','memo-title':'One-page analysis memo','lower-title':'Lower-priority headlines','sources-title':'Sources & verification','back-top':'Back to top',
     'source-note':'Adapted from the supplied October 13, 2026 brief. Some source URLs were recovered through search. Original earnings, SPUR standard and lower-priority article links remain incomplete, as noted. Confidence labels reflect the brief and do not establish a full independent fact-check.'
   };
@@ -327,12 +367,12 @@ function render() {
   if (period === 'events') el('skip').textContent = zh ? '跳到產業行事曆' : 'Skip to industry calendar';
   for (const anchor of el('edition-links').children) anchor.append(icon('down'));
   el('back-top').append(icon('up'));
+  el('lead-figure').hidden=true;
   if(period==='week'){
-    el('headline').replaceChildren(node('span',lang==='zh'?'本週':'This week’s'),node('em',lang==='zh'?'關鍵精華。':' essentials.'));
+    el('headline').replaceChildren(node('span',lang==='zh'?'本週':'This week’s '),node('em',lang==='zh'?'關鍵精華。':'essentials.'));
     el('intro').textContent=weekly.throughline?t(weekly.throughline):(lang==='zh'?'快速回顧已收錄刊期的關鍵事件，完整細節可進入每日版閱讀。':'A concise selection from available editions. Open the daily edition for details.');
   }else {
-    el('headline').textContent=lang==='zh'?'今天，值得理解的事。':'Today, with perspective.';
-    el('intro').textContent=(data.perspective||data.coverage)?(lang==='zh'?'台灣與東南亞，沿著設備、封裝、記憶體與終端工廠，追蹤需求、成本及投資如何落地。':'Taiwan and Southeast Asia: follow equipment, packaging, memory and end-use factories to understand demand, costs and investment execution.'):(lang==='zh'?'先讀重點，再沿著背景、商業模式與競爭關係往下看。':'Start with the essentials, then explore the context, business models and competition.');
+    renderLead();
   }
   el('lang').textContent = lang === 'zh' ? 'EN' : '中';
   renderTheme();
@@ -372,13 +412,13 @@ function render() {
   });
   renderPeriod();
   renderBrief();
+  renderUpcoming();
   renderNumbers();
   el('jump-numbers').hidden = el('numbers').hidden;
   renderStories();
 }
-let beforePrint = [];
-window.addEventListener('beforeprint',()=>{beforePrint=[...document.querySelectorAll('.story-copy')].map(n=>[n,n.textContent]);for(const [n] of beforePrint){const story=data.stories.find(s=>'story-'+s.id+'-copy'===n.id);if(story)n.textContent=storyParagraph(story,lang,true);}});
-window.addEventListener('afterprint',()=>beforePrint.forEach(([n,copy])=>n.textContent=copy));
+window.addEventListener('beforeprint',()=>{if(data){printing=true;renderStories();}});
+window.addEventListener('afterprint',()=>{if(data){printing=false;renderStories();}});
 // Stories load after the page, so jump to a linked story once it exists.
 // Short links use #s12; #story-YYYY-MM-DD-12 remains supported.
 let hashHandled=false;
@@ -402,7 +442,12 @@ readJson('./editions/index.json').then(async manifest => {
   catalog=manifest.editions.slice().sort((a,b)=>b.date.localeCompare(a.date));
   el('lang').onclick=()=>{lang=lang==='zh'?'en':'zh';try{localStorage.setItem('brief-lang',lang);}catch{}render();};
   el('theme').onclick=()=>{const next=currentTheme()==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('brief-theme',next);}catch{}renderTheme();};
-  el('search').addEventListener('input',e=>{query=e.target.value.trim();renderStories();});
+  el('search').addEventListener('input',e=>{
+    query=e.target.value.trim();renderStories();
+    // Results sit below the fold, so bring them into view while typing.
+    const top=el('stories').getBoundingClientRect().top;
+    if(query&&(top>innerHeight*.6||top<0))el('stories').scrollIntoView({behavior:'instant'});
+  });
   el('reset-results').onclick = () => {
     filter = 'all';
     query = '';
