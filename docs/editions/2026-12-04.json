@@ -1,0 +1,1866 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T10:49:15+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞半導體、資料中心互連及工業設備",
+      "en": "Semiconductors, data center interconnects and industrial equipment in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台灣公布園區用地進度及光學引擎設計定案，越南則有資料中心動土及高速光模組擴產規劃。",
+    "en": "Taiwan saw a science park approval and an optical engine tape-out, while Vietnam saw a data center groundbreaking and plans for high-speed optical module capacity."
+  },
+  "brief": [
+    {
+      "id": 9,
+      "text": {
+        "zh": "StarMason 在胡志明市資料中心基地動土，首期規劃 60MW IT 負載，目標 2029 年上半年啟用。",
+        "en": "StarMason broke ground on its Ho Chi Minh City data center, with 60 MW of phase-one IT load planned and a first-half 2029 opening target."
+      }
+    },
+    {
+      "id": 1,
+      "text": {
+        "zh": "竹科管理局表示，行政院核定龍潭園區擴建，規劃約 104.65 公頃，目標於 2028 年底陸續取得用地。台積電尚未確認進駐。",
+        "en": "The park bureau said Taiwan approved a roughly 104.65-hectare Longtan expansion and aims to begin securing land by the end of 2028. TSMC has yet to confirm tenancy."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "聯發科與 Ayar Labs 在台積電 COUPE 平台完成多款光學引擎設計定案，其中一款為單波長 200Gbps。接下來是製作首批晶片供客戶評估。",
+        "en": "MediaTek and Ayar Labs taped out optical engines on TSMC’s COUPE platform, including a 200 Gbps-per-wavelength design. First silicon for customer evaluation comes next."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "正文法說簡報列越南新光電大樓目標於 2027 年第四季完工，未來年產能規劃為 800 萬支光模組。",
+        "en": "Gemtek targets fourth-quarter 2027 completion for a new optoelectronics building in Vietnam and plans future annual capacity of eight million modules."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "中華精測 11 月營收 8.01 億元，年增約 101%。公司表示高階測試介面的營收占比提高。",
+        "en": "CHPT reported NT$801 million in November sales, up about 101% year on year, and said advanced test interfaces took a larger share."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 9,
+      "topic": "starmason-saigon-datacenter-groundbreaking",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "StarMason 胡志明市資料中心動土，首期規劃 60MW IT 負載",
+        "en": "StarMason breaks ground on a Ho Chi Minh City data center with 60 MW planned for phase one"
+      },
+      "summary": {
+        "zh": "新加坡 Sembcorp Development 與越南 BB Holding 的合資公司 StarMason 於 12 月 3 日在胡志明市西貢高科技園區動土。園區管理方公告的登記資本為 4.8026 億美元，首期規劃 60MW IT 負載，目標於 2029 年上半年啟用。",
+        "en": "StarMason, a joint venture between Singapore’s Sembcorp Development and Vietnam’s BB Holding, broke ground at Saigon Hi-Tech Park in Ho Chi Minh City on December 3. The park lists US$480.26 million in registered investment, and the developer targets first-half 2029 operation for an initial 60 MW of IT load."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈與電力",
+            "en": "Supply chain and power"
+          },
+          "text": {
+            "zh": "園區管理方列出的基地是 T9 地塊，面積 4.46 公頃。開發商表示，市府電力基礎設施計畫已納入此案專用的 110kV 變電站。",
+            "en": "The park authority identifies the project site as the 4.46-hectare T9 plot. The developer said the city’s electricity infrastructure plans include a dedicated 110 kV substation for the campus."
+          }
+        },
+        {
+          "label": {
+            "zh": "分期容量與外資",
+            "en": "Phased capacity and foreign investment"
+          },
+          "text": {
+            "zh": "Sembcorp Development 持股 49%，BB Holding 持股 51%。首期 60MW 與長期可擴至 90MW 均指 IT 負載。",
+            "en": "Sembcorp Development holds 49% and BB Holding 51%. Both the initial 60 MW and the potential expansion to 90 MW refer to IT load."
+          }
+        }
+      ],
+      "metric": "60MW",
+      "metricLabel": {
+        "zh": "首期規劃 IT 負載",
+        "en": "Planned initial IT load"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "SHTP · 園區官方地塊與登記資本",
+            "en": "SHTP · official park site and investment registration"
+          },
+          "url": "https://shtp.hochiminhcity.gov.vn/shtp-pmu-khu-cong-nghe-cao-tphcm-san-sang-quy-dat-dich-vu-quy-mo-lon-don-bo-ba-du-an-ha-tang-cong-nghe-va-y-sinh-gan-115-ty-usd-1000.htm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Sembcorp · 3 月投資核准公告",
+            "en": "Sembcorp · March investment approval release"
+          },
+          "url": "https://www.sembcorp.com/vn/en/news-and-insights/news/2026/sembcorp-development-secures-investment-approval-to-develop-proposed-hyperscale-and-ai-ready-data-centre-campus-in-ho-chi-minh-city",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "The Business Times · 動土現場與首期時程",
+            "en": "The Business Times · groundbreaking and phase-one schedule"
+          },
+          "url": "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Thanh Niên · 動土及市府與開發商說明",
+            "en": "Thanh Niên · groundbreaking with city and developer remarks"
+          },
+          "url": "https://thanhnien.vn/tphcm-xay-dung-trung-tam-du-lieu-sieu-lon-480-trieu-usd-185261203094450561.htm",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-03",
+        "countries": {
+          "zh": "越南、新加坡",
+          "en": "Vietnam and Singapore"
+        },
+        "industries": {
+          "zh": "資料中心、供電、外資",
+          "en": "Data centers, power supply and foreign investment"
+        },
+        "chain": {
+          "zh": "園區投資與供電至資料中心",
+          "en": "Campus investment and power supply to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "園區管理方 8 月列出登記投資 4.8026 億美元，12 月 3 日舉行動土。",
+            "en": "The park listed US$480.26 million in registered investment in August, followed by the December 3 groundbreaking."
+          },
+          "demand": {
+            "zh": "未公布可量化的新增需求。",
+            "en": "No quantifiable new demand was disclosed."
+          },
+          "fdi": {
+            "zh": "新加坡 Sembcorp Development 持有越南合資公司 49% 股份。",
+            "en": "Singapore’s Sembcorp Development holds 49% of the Vietnamese joint venture."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "園區管理方列出的基地是 T9 地塊，面積 4.46 公頃。開發商表示，市府電力基礎設施計畫已納入此案專用的 110kV 變電站。",
+            "en": "The park authority identifies the project site as the 4.46-hectare T9 plot. The developer said the city’s electricity infrastructure plans include a dedicated 110 kV substation for the campus."
+          },
+          "timing": {
+            "zh": "2026-12-03 公開相關資訊。",
+            "en": "The development was made public on 2026-12-03."
+          },
+          "unknowns": {
+            "zh": "首期啟用時間及 90MW 屬開發計畫。開發商尚未公布主要承租客戶、設備清單或變電站送電日期。",
+            "en": "The phase-one start date and potential 90 MW are project plans. The developer has disclosed no anchor tenants, equipment list or substation energization date."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "首期 IT 負載",
+            "en": "Initial IT load"
+          },
+          "current": 60,
+          "unit": "MW",
+          "period": {
+            "zh": "StarMason 園區規劃",
+            "en": "StarMason campus plan"
+          },
+          "owner": {
+            "zh": "StarMason，由 The Business Times 報導",
+            "en": "StarMason, reported by The Business Times"
+          },
+          "sourceUrl": "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "可擴充至的 IT 負載",
+            "en": "Potential expanded IT load"
+          },
+          "current": 90,
+          "unit": "MW",
+          "period": {
+            "zh": "StarMason 園區規劃",
+            "en": "StarMason campus plan"
+          },
+          "owner": {
+            "zh": "StarMason，由 The Business Times 報導",
+            "en": "StarMason, reported by The Business Times"
+          },
+          "sourceUrl": "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "登記投資資本",
+            "en": "Registered investment"
+          },
+          "current": 0.48026,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 8 月園區登記資訊",
+            "en": "August 2026 park registration details"
+          },
+          "owner": {
+            "zh": "西貢高科技園區管理方",
+            "en": "Saigon Hi-Tech Park authority"
+          },
+          "sourceUrl": "https://shtp.hochiminhcity.gov.vn/shtp-pmu-khu-cong-nghe-cao-tphcm-san-sang-quy-dat-dich-vu-quy-mo-lon-don-bo-ba-du-an-ha-tang-cong-nghe-va-y-sinh-gan-115-ty-usd-1000.htm",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "T9 基地面積",
+            "en": "T9 site area"
+          },
+          "current": 4.46,
+          "unit": "ha",
+          "period": {
+            "zh": "2026 年 8 月園區登記資訊",
+            "en": "August 2026 park registration details"
+          },
+          "owner": {
+            "zh": "西貢高科技園區管理方",
+            "en": "Saigon Hi-Tech Park authority"
+          },
+          "sourceUrl": "https://shtp.hochiminhcity.gov.vn/shtp-pmu-khu-cong-nghe-cao-tphcm-san-sang-quy-dat-dich-vu-quy-mo-lon-don-bo-ba-du-an-ha-tang-cong-nghe-va-y-sinh-gan-115-ty-usd-1000.htm",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "專用變電站規劃電壓",
+            "en": "Planned dedicated substation voltage"
+          },
+          "current": 110,
+          "unit": "kV",
+          "period": {
+            "zh": "StarMason 園區規劃",
+            "en": "StarMason campus plan"
+          },
+          "owner": {
+            "zh": "StarMason，由 The Business Times 報導",
+            "en": "StarMason, reported by The Business Times"
+          },
+          "sourceUrl": "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "Sembcorp Development 持股",
+            "en": "Sembcorp Development ownership"
+          },
+          "current": 0.49,
+          "unit": "%",
+          "period": {
+            "zh": "StarMason 園區規劃",
+            "en": "StarMason campus plan"
+          },
+          "owner": {
+            "zh": "StarMason，由 The Business Times 報導",
+            "en": "StarMason, reported by The Business Times"
+          },
+          "sourceUrl": "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "BB Holding 持股",
+            "en": "BB Holding ownership"
+          },
+          "current": 0.51,
+          "unit": "%",
+          "period": {
+            "zh": "StarMason 園區規劃",
+            "en": "StarMason campus plan"
+          },
+          "owner": {
+            "zh": "StarMason，由 The Business Times 報導",
+            "en": "StarMason, reported by The Business Times"
+          },
+          "sourceUrl": "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心電源轉換及量測設備業者可向 StarMason 或機電承包商確認首期機櫃及備援供電的規格和驗收時程。IT 負載規劃尚無法換算成各類設備採購。",
+        "en": "Data center power conversion and measurement suppliers would check phase-one rack and redundant power specifications and acceptance dates with StarMason or its engineering contractor. Planned IT load alone gives no equipment procurement quantities."
+      },
+      "location": {
+        "zh": "越南胡志明市西貢高科技園區 T9 地塊（計畫基地）",
+        "en": "T9 plot, Saigon Hi-Tech Park, Ho Chi Minh City, Vietnam (project site)"
+      }
+    },
+    {
+      "id": 1,
+      "topic": "longtan-science-park-phase-three",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "竹科管理局稱行政院核定龍潭園區擴建，規劃開發 104.65 公頃",
+        "en": "Science park bureau says Taiwan approved a 104.65-hectare Longtan expansion"
+      },
+      "summary": {
+        "zh": "竹科管理局 12 月 3 日表示，行政院前一天核定桃園龍潭科學園區擴建計畫，範圍約 104.65 公頃。管理局以 2028 年底陸續取得用地為目標，台積電尚未確認進駐。",
+        "en": "On December 3, the Hsinchu Science Park Bureau said Taiwan’s Executive Yuan had approved a roughly 104.65-hectare expansion in Longtan, Taoyuan, the day before. The bureau aims to begin securing sites by the end of 2028, and TSMC has yet to confirm that it will move in."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "擴建範圍在現有龍潭園區東側。竹科管理局表示，新竹與龍潭現有園區土地均已滿租，因此選定這片土地提供高科技廠商建廠。",
+            "en": "The planned expansion is east of the existing Longtan park. The bureau said existing land in the Hsinchu and Longtan parks is fully leased and selected this site for high-tech factories."
+          }
+        },
+        {
+          "label": {
+            "zh": "水電與用地程序",
+            "en": "Utilities and land process"
+          },
+          "text": {
+            "zh": "管理局表示，水電規劃、環評、非都市土地開發許可及用地取得同步推進，已與桃園市政府、台電及台水等單位初步協調。",
+            "en": "The bureau said utility planning, environmental assessment, non-urban land development permits and land acquisition are proceeding in parallel, with initial coordination involving Taoyuan City, Taipower and Taiwan Water."
+          }
+        },
+        {
+          "label": {
+            "zh": "規劃估算",
+            "en": "Planning estimates"
+          },
+          "text": {
+            "zh": "管理局估算園區開發後可創造年營業額 5,500 億元及 4,500 個工作機會。",
+            "en": "The bureau estimates that the developed park could generate NT$550 billion in annual business turnover and 4,500 jobs."
+          }
+        }
+      ],
+      "metric": "104.65 公頃",
+      "metricLabel": {
+        "zh": "規劃開發面積",
+        "en": "Planned development area"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 引述竹科管理局新聞稿",
+            "en": "CNA · Hsinchu Science Park Bureau statement as reported"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612030199.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 桃園市政府回應",
+            "en": "CNA · Taoyuan City government response"
+          },
+          "url": "https://www.cna.com.tw/news/aloc/202612030184.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體園區、晶圓製造、用水與供電",
+          "en": "Science parks, wafer fabrication, water and power"
+        },
+        "chain": {
+          "zh": "園區投資至晶圓製造",
+          "en": "Science park investment to wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "行政院核定約 104.65 公頃的園區擴建計畫。",
+            "en": "The Executive Yuan approved the roughly 104.65-hectare park expansion plan."
+          },
+          "demand": {
+            "zh": "未公布可量化的新增需求。",
+            "en": "No quantifiable new demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "擴建範圍在現有龍潭園區東側。竹科管理局表示，新竹與龍潭現有園區土地均已滿租，因此選定這片土地提供高科技廠商建廠。",
+            "en": "The planned expansion is east of the existing Longtan park. The bureau said existing land in the Hsinchu and Longtan parks is fully leased and selected this site for high-tech factories."
+          },
+          "timing": {
+            "zh": "竹科管理局 12 月 3 日對外說明 12 月 2 日行政院核定的進度。",
+            "en": "On December 3 the park bureau disclosed the December 2 approval."
+          },
+          "unknowns": {
+            "zh": "行政院核定與開發範圍由中央社引述竹科管理局。環評仍在辦理，台積電未公布進駐承諾、製程或投產時間。",
+            "en": "CNA attributed the approval and site details to the park bureau. Environmental review is ongoing, and TSMC has announced no tenancy commitment, process node or production date."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "開發面積",
+            "en": "Development area"
+          },
+          "current": 104.65,
+          "unit": "ha",
+          "period": {
+            "zh": "龍潭園區擴建計畫",
+            "en": "Longtan park expansion plan"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612030199.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "開發後年營業額",
+            "en": "Estimated annual business turnover"
+          },
+          "current": 550,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "龍潭園區擴建計畫",
+            "en": "Longtan park expansion plan"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612030199.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "開發後工作機會",
+            "en": "Estimated jobs"
+          },
+          "current": 4500,
+          "unit": "人",
+          "period": {
+            "zh": "龍潭園區擴建計畫",
+            "en": "Longtan park expansion plan"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612030199.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        }
+      ],
+      "ceoView": {
+        "zh": "對晶圓廠用的電源與量測設備業者而言，需確認實際進駐廠商、製程與供電時程。土地取得目標尚不足以判斷電漿製程電源的需求。",
+        "en": "Suppliers of fab power and measurement equipment would check tenant commitments, process plans and the power connection schedule. The land acquisition target gives no basis to size demand for plasma-process power."
+      },
+      "location": {
+        "zh": "台灣桃園市龍潭區，龍潭科學園區東側（計畫基地）",
+        "en": "East of Longtan Science Park, Longtan District, Taoyuan, Taiwan (project site)"
+      }
+    },
+    {
+      "id": 2,
+      "topic": "mediatek-ayar-tsmc-coupe",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "聯發科與 Ayar Labs 在台積電 COUPE 平台完成多款光學引擎設計定案",
+        "en": "MediaTek and Ayar Labs tape out optical engines on TSMC’s COUPE platform"
+      },
+      "summary": {
+        "zh": "聯發科與 Ayar Labs 在日期列為 12 月 2 日的聯合公告中表示，雙方已在台積電 COUPE 平台完成多款光學引擎設計定案，包括單波長 200Gbps 版本。聯發科台灣頁於 12 月 3 日刊出消息，下一步是製作首批晶片供客戶評估。",
+        "en": "MediaTek and Ayar Labs said in a joint release dated December 2 that they taped out several optical engines on TSMC’s COUPE platform, including a 200 Gbps-per-wavelength variant. MediaTek published the news in Taiwan on December 3, with first silicon for customer evaluations still ahead."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈與平台",
+            "en": "Supply chain and platform"
+          },
+          "text": {
+            "zh": "兩家開發商使用台積電 COUPE 平台，以混合鍵合連接電子與光子積體電路。產品針對近封裝光學與共同封裝光學，供客製化加速器與交換晶片設計使用。",
+            "en": "The partners use TSMC’s COUPE platform to hybrid-bond electronic and photonic integrated circuits. The engines target near-packaged and co-packaged optics for custom accelerators and switch silicon."
+          }
+        },
+        {
+          "label": {
+            "zh": "產品規格",
+            "en": "Product specifications"
+          },
+          "text": {
+            "zh": "系列包括符合第一代 OCI-MSA 的版本、以第二代 OCI-MSA 為目標的版本，以及面向 PAM4 波分多工實作的單波長 200Gbps 版本。",
+            "en": "The portfolio includes a first-generation OCI-MSA design, a design targeting the second generation, and a 200 Gbps-per-wavelength variant for PAM4 wavelength-division multiplexing."
+          }
+        }
+      ],
+      "metric": "200Gbps",
+      "metricLabel": {
+        "zh": "單波長版本規格",
+        "en": "Single-wavelength variant specification"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MediaTek · 光學引擎聯合公告",
+            "en": "MediaTek · joint optical engine announcement"
+          },
+          "url": "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "MediaTek · 台灣新聞稿刊載日期",
+            "en": "MediaTek · Taiwan release publication date"
+          },
+          "url": "https://www.mediatek.com/zh-tw/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Ayar Labs · 光學引擎聯合公告",
+            "en": "Ayar Labs · joint optical engine announcement"
+          },
+          "url": "https://ayarlabs.com/news/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "The Register · 光學引擎設計定案報導",
+            "en": "The Register · optical engine tape-out reporting"
+          },
+          "url": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣、美國",
+          "en": "Taiwan and United States"
+        },
+        "industries": {
+          "zh": "晶片設計、先進封裝、資料中心光互連",
+          "en": "Chip design, advanced packaging and data center optical interconnects"
+        },
+        "chain": {
+          "zh": "晶片設計至封裝，再至資料中心網路",
+          "en": "Chip design to packaging and data center networking"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新的投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的新增需求。",
+            "en": "No quantifiable new demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "兩家開發商使用台積電 COUPE 平台，以混合鍵合連接電子與光子積體電路。產品針對近封裝光學與共同封裝光學，供客製化加速器與交換晶片設計使用。",
+            "en": "The partners use TSMC’s COUPE platform to hybrid-bond electronic and photonic integrated circuits. The engines target near-packaged and co-packaged optics for custom accelerators and switch silicon."
+          },
+          "timing": {
+            "zh": "聯合公告日期為 12 月 2 日，聯發科台灣頁於 12 月 3 日刊出。",
+            "en": "The joint release is dated December 2 and appeared on MediaTek’s Taiwan site on December 3."
+          },
+          "unknowns": {
+            "zh": "雙方未公布首批晶片送樣日期、客戶驗證結果與量產數量。",
+            "en": "The partners provided no sampling date, customer qualification results or production volumes."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單波長版本線速",
+            "en": "Per-wavelength line rate"
+          },
+          "current": 200,
+          "unit": "Gbps",
+          "period": {
+            "zh": "2026 年 12 月公開規格",
+            "en": "December 2026 specification"
+          },
+          "owner": {
+            "zh": "聯發科與 Ayar Labs",
+            "en": "MediaTek and Ayar Labs"
+          },
+          "sourceUrl": "https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        }
+      ],
+      "ceoView": {
+        "zh": "光電量測與精密供電設備業者可以確認，首批晶片將在哪個環節檢驗光耦合與功耗，以及誰制定測試條件。設計定案時客戶尚未完成驗證，設備需求量仍無從估算。",
+        "en": "Optical measurement and precision power suppliers would ask where first-silicon optical coupling and power consumption will be tested and who sets the test conditions. Customer qualification is still ahead, leaving equipment volumes uncertain."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "gemtek-vietnam-optical-transceivers",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "正文稱越南新廠擬於 2027 年下半年投產高速光收發模組",
+        "en": "Gemtek targets a second-half 2027 start for high-speed optical modules in Vietnam"
+      },
+      "summary": {
+        "zh": "正文 12 月 2 日在台北法說會的簡報中，規劃於 2027 年第四季完成越南新光電大樓，未來年產能以 800 萬支為規劃值。中央社引述董事長稱，越南新廠將加入 800G 以上高速光收發模組。",
+        "en": "At its December 2 Taipei investor briefing, Gemtek presented a fourth-quarter 2027 completion target for a new optoelectronics building in Vietnam and a future annual capacity plan of eight million modules. CNA quoted the chair as saying the new site would add transceivers rated at 800G or above."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈分工",
+            "en": "Supply-chain roles"
+          },
+          "text": {
+            "zh": "正文表示，越南現有廠以 100G 模組為主，新廠會加入高速模組。公司也規劃透過美國合作夥伴增設後段組裝與測試產線。",
+            "en": "Gemtek said the existing Vietnam operation mainly makes 100G modules and the new site will add high-speed modules. It also plans to add back-end assembly and test through a U.S. partner."
+          }
+        },
+        {
+          "label": {
+            "zh": "各地產能規劃",
+            "en": "Site capacity plans"
+          },
+          "text": {
+            "zh": "簡報列出台灣湖口廠最快於 2026 年第四季底建置 200 萬支年產能，並於 2027 年逐步擴至 400 萬支。美國廠第一、二階段分別為年產 100 萬支及 500 萬支。",
+            "en": "The slides show Taiwan’s Hukou site could establish two million units of annual capacity by end-2026 at the earliest and gradually expand to four million in 2027. The U.S. phases list one million and five million units per year."
+          }
+        }
+      ],
+      "metric": "800 萬支",
+      "metricLabel": {
+        "zh": "越南廠年產能規劃",
+        "en": "Planned annual capacity in Vietnam"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Gemtek · 公開資訊觀測站法說簡報",
+            "en": "Gemtek · MOPS investor briefing slides"
+          },
+          "url": "https://mopsov.twse.com.tw/nas/STR/490620261202M001.pdf",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 正文法說與越南產線",
+            "en": "CNA · Gemtek briefing and Vietnam production plans"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612020306.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "LTN · 正文法說產能目標",
+            "en": "LTN · Gemtek’s capacity target at its investor briefing"
+          },
+          "url": "https://stock.ltn.com.tw/article/k1bjqc3bc3vn",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 正文法說及擴產時程",
+            "en": "Economic Daily News · Gemtek briefing and expansion timing"
+          },
+          "url": "https://money.udn.com/money/amp/story/5710/9916331",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "TICC · 場館活動行事曆",
+            "en": "TICC · venue event calendar"
+          },
+          "url": "https://www.ticc.com.tw/wSite/sp?BaseDSD=7&CtUnit=152&ctNode=385&mp=2&s_showdate=2026-12-02&xdUrl=%2FwSite%2Fap%2Flp_Activity_1.jsp",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣、越南、美國",
+          "en": "Taiwan, Vietnam and United States"
+        },
+        "industries": {
+          "zh": "資料中心光模組、設備組裝與測試",
+          "en": "Data center optical modules, assembly and test"
+        },
+        "chain": {
+          "zh": "光通訊零組件至模組組裝測試，再至資料中心",
+          "en": "Optical components to module assembly and test and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "正文規劃在越南新廠及美國合作產線增加高速模組製造或後段測試。",
+            "en": "Gemtek plans additional high-speed module production in Vietnam and back-end work at a U.S. partner line."
+          },
+          "demand": {
+            "zh": "未公布可量化的新增需求。",
+            "en": "No quantifiable new demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "正文表示，越南現有廠以 100G 模組為主，新廠會加入高速模組。公司也規劃透過美國合作夥伴增設後段組裝與測試產線。",
+            "en": "Gemtek said the existing Vietnam operation mainly makes 100G modules and the new site will add high-speed modules. It also plans to add back-end assembly and test through a U.S. partner."
+          },
+          "timing": {
+            "zh": "2026-12-02 公開相關資訊。",
+            "en": "The development was made public on 2026-12-02."
+          },
+          "unknowns": {
+            "zh": "中央社引述董事長稱越南新廠擬於 2027 年第三至第四季投產；法說簡報列的是第四季完成大樓，兩者對應不同里程碑。經濟日報文章開頭將集團突破年產 1,000 萬支寫為 2028 年，內文與自由財經均引述 2028 至 2029 年。",
+            "en": "CNA quoted a third- or fourth-quarter 2027 production start in Vietnam; Gemtek’s slides specify fourth-quarter building completion, a separate milestone. Economic Daily News opens with 2028 for passing 10 million units, while its body and Liberty Times give 2028 to 2029."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "越南未來年產能規劃",
+            "en": "Planned Vietnam annual capacity"
+          },
+          "current": 8000000,
+          "unit": "modules",
+          "period": {
+            "zh": "越南廠未來產能規劃",
+            "en": "Future Vietnam capacity plan"
+          },
+          "owner": {
+            "zh": "正文",
+            "en": "Gemtek"
+          },
+          "sourceUrl": "https://mopsov.twse.com.tw/nas/STR/490620261202M001.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "湖口廠年產能規劃",
+            "en": "Planned Hukou annual capacity"
+          },
+          "current": 2000000,
+          "unit": "modules",
+          "period": {
+            "zh": "最快 2026 年第四季底",
+            "en": "End of Q4 2026 at the earliest"
+          },
+          "owner": {
+            "zh": "正文",
+            "en": "Gemtek"
+          },
+          "sourceUrl": "https://mopsov.twse.com.tw/nas/STR/490620261202M001.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "湖口廠擴充後年產能規劃",
+            "en": "Planned Hukou annual capacity after ramp"
+          },
+          "current": 4000000,
+          "unit": "modules",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "正文",
+            "en": "Gemtek"
+          },
+          "sourceUrl": "https://mopsov.twse.com.tw/nas/STR/490620261202M001.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "美國首階段年產能規劃",
+            "en": "Planned annual capacity for U.S. phase one"
+          },
+          "current": 1000000,
+          "unit": "modules",
+          "period": {
+            "zh": "美國廠第一階段",
+            "en": "U.S. phase one"
+          },
+          "owner": {
+            "zh": "正文",
+            "en": "Gemtek"
+          },
+          "sourceUrl": "https://mopsov.twse.com.tw/nas/STR/490620261202M001.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "美國第二階段年產能規劃",
+            "en": "Planned annual capacity for U.S. phase two"
+          },
+          "current": 5000000,
+          "unit": "modules",
+          "period": {
+            "zh": "美國廠第二階段",
+            "en": "U.S. phase two"
+          },
+          "owner": {
+            "zh": "正文",
+            "en": "Gemtek"
+          },
+          "sourceUrl": "https://mopsov.twse.com.tw/nas/STR/490620261202M001.pdf",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "集團總年產能目標下限",
+            "en": "Lower threshold of group annual capacity target"
+          },
+          "current": 10000000,
+          "unit": "modules",
+          "period": {
+            "zh": "2028 至 2029 年間",
+            "en": "2028 to 2029"
+          },
+          "owner": {
+            "zh": "正文管理層，由經濟日報引述",
+            "en": "Gemtek management, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/amp/story/5710/9916331",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司目標為超過該值"
+        }
+      ],
+      "ceoView": {
+        "zh": "光模組組裝與電源量測業者可向正文及其合作夥伴確認，各地產線是否使用相同的光學測試與燒機條件。越南新廠的實際放量仍取決於驗收與客戶需求。",
+        "en": "Optical module assembly and power measurement suppliers would ask Gemtek and its partners whether each site will use the same optical test and burn-in conditions. Vietnam volumes still depend on qualification and customer demand."
+      },
+      "location": {
+        "zh": "台灣台北市，台北國際會議中心（法說會場）",
+        "en": "Taipei International Convention Center, Taipei, Taiwan (briefing venue)"
+      }
+    },
+    {
+      "id": 4,
+      "topic": "chpt-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "中華精測 11 月營收 8.01 億元，公司稱高階測試介面比重提高",
+        "en": "CHPT posts NT$801 million in November revenue and reports a higher share for advanced test interfaces"
+      },
+      "summary": {
+        "zh": "台灣測試介面廠中華精測 12 月 3 日公布 11 月合併營收為新台幣 8.01 億元，月增 14.1%、年增約 101%。公司表示，高階測試介面占比提高，產線調整及導入自動化設備後，稼動率與產出效率也有所改善。",
+        "en": "Taiwan test interface supplier CHPT reported December 3 consolidated November revenue of NT$801 million, up 14.1% from October and about 101% from a year earlier. The company said advanced interfaces accounted for a larger share, while line changes and automation improved utilization and output efficiency."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "中華精測供應晶圓測試卡與晶片測試板。公司將這次的高階測試介面需求與 AI、高效能運算及先進製程連結。",
+            "en": "CHPT supplies wafer probe cards and chip test boards. It linked demand for its advanced test interfaces to AI, high-performance computing and advanced-node chips."
+          }
+        },
+        {
+          "label": {
+            "zh": "營收基準",
+            "en": "Revenue basis"
+          },
+          "text": {
+            "zh": "前 11 月合併營收為 64.05 億元，年增 45.1%。公司既有月報所列 2025 年 11 月營收為 3.98592 億元。",
+            "en": "Consolidated revenue for the first 11 months was NT$6.405 billion, up 45.1% year on year. CHPT’s historical monthly table lists November 2025 revenue of NT$398.592 million."
+          }
+        }
+      ],
+      "metric": "8.01 億元",
+      "metricLabel": {
+        "zh": "11 月合併營收",
+        "en": "November consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 中華精測 11 月營收與產線說明",
+            "en": "Economic Daily News · CHPT’s November revenue and production update"
+          },
+          "url": "https://money.udn.com/money/story/11074/9918523?from=edn_related_storybottom",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "CHPT · 官方月營收與歷史比較",
+            "en": "CHPT · official monthly revenue and historical comparisons"
+          },
+          "url": "https://esg.chpt.com/Page/fl-monthly-revenues",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-03",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓測試、測試介面、工廠自動化",
+          "en": "Wafer test, test interfaces and factory automation"
+        },
+        "chain": {
+          "zh": "晶圓至封裝測試及自動化",
+          "en": "Wafer fabrication to packaging, test and automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新的投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "公司表示 AI、高效能運算及先進製程相關測試需求帶動高階測試介面占比提高。",
+            "en": "CHPT attributed a higher advanced-interface share to AI, high-performance computing and advanced-process test demand."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "中華精測供應晶圓測試卡與晶片測試板。公司將這次的高階測試介面需求與 AI、高效能運算及先進製程連結。",
+            "en": "CHPT supplies wafer probe cards and chip test boards. It linked demand for its advanced test interfaces to AI, high-performance computing and advanced-node chips."
+          },
+          "timing": {
+            "zh": "2026-12-03 公開相關資訊。",
+            "en": "The development was made public on 2026-12-03."
+          },
+          "unknowns": {
+            "zh": "11 月新數字由經濟日報引述公司；公司未公布高階介面的實際營收比重、稼動率或各產品出貨量。",
+            "en": "Economic Daily News reported the new November figures from CHPT. The company did not quantify the advanced-interface share, utilization rate or unit shipments by product."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 0.801,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "中華精測，由經濟日報報導",
+            "en": "CHPT, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/11074/9918523?from=edn_related_storybottom",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 0.398592,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 1.01,
+          "baseStatus": "來源明列"
+        },
+        {
+          "name": {
+            "zh": "前 11 月合併營收",
+            "en": "First 11 months’ consolidated revenue"
+          },
+          "current": 6.405,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "中華精測，由經濟日報報導",
+            "en": "CHPT, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/11074/9918523?from=edn_related_storybottom",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.451,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "連續創單月新高月數",
+            "en": "Consecutive months of record sales"
+          },
+          "current": 9,
+          "unit": "個月",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "中華精測，由經濟日報報導",
+            "en": "CHPT, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/11074/9918523?from=edn_related_storybottom",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        }
+      ],
+      "ceoView": {
+        "zh": "晶圓測試供電與量測業者可確認，高階探針卡和測試板需要哪些供電及量測條件。公開營收無法拆解成各類介面需求或測試站用量。",
+        "en": "Wafer test power and measurement suppliers would check the electrical and measurement requirements of advanced probe cards and test boards. Revenue disclosures do not establish demand by interface or test station."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "yankey-engineering-october-backlog-december-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "洋基工程稱 10 月底已接單未認列金額達 591.92 億元",
+        "en": "Yankey Engineering reports NT$59.192 billion in unrecognized orders at end-October"
+      },
+      "summary": {
+        "zh": "台灣無塵室與機電工程商洋基工程 12 月 2 日在台北投資論壇表示，截至 10 月底已接單、尚未認列的金額為新台幣 591.92 億元。公司另列出約 520 億元洽談中的案子，兩組數字採不同口徑。",
+        "en": "At a December 2 investor forum in Taipei, cleanroom and mechanical and electrical contractor Yankey Engineering reported NT$59.192 billion in secured orders yet to be recognized as of end-October. It separately cited about NT$52 billion in projects still under discussion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "公司簡報列前 10 月營收 374.81 億元，去年同期為 173.77 億元，年增 115.07%。據中央社引述公司說法，資料中心與美光台南新廠等工程是營收來源，公司另提到美光在苗栗銅鑼及日本廣島的擴產。",
+            "en": "The company slides report NT$37.481 billion of revenue for the first 10 months, up 115.07% from NT$17.377 billion. CNA cited company remarks naming data centers and Micron’s new Tainan plant as contributors, as well as Micron expansions in Tongluo, Miaoli, and Hiroshima, Japan."
+          }
+        },
+        {
+          "label": {
+            "zh": "接單口徑",
+            "en": "Order definitions"
+          },
+          "text": {
+            "zh": "已接單未認列是尚待依工程進度認列的金額。經濟日報引述公司另有約 520 億元潛在訂單正在洽談。",
+            "en": "The secured backlog awaits revenue recognition as projects progress. Economic Daily News separately reported about NT$52 billion of potential orders in negotiation."
+          }
+        }
+      ],
+      "metric": "591.92 億元",
+      "metricLabel": {
+        "zh": "已接單未認列金額",
+        "en": "Secured orders not yet recognized"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "YANKEY · 公開資訊觀測站法說簡報",
+            "en": "YANKEY · MOPS investor briefing slides"
+          },
+          "url": "https://mopsov.twse.com.tw/nas/STR/669120261202M001.pdf",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 洋基工程投資論壇說法",
+            "en": "CNA · Yankey Engineering’s investor forum remarks"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612020277.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 在手訂單及洽談案",
+            "en": "Economic Daily News · backlog and projects in negotiation"
+          },
+          "url": "https://money.udn.com/money/amp/story/5710/9916694",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Taiwan Index Plus · 法說活動資訊",
+            "en": "Taiwan Index Plus · investor forum listing"
+          },
+          "url": "https://irengage.taiwanindex.com.tw/conferenceList",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣、日本",
+          "en": "Taiwan and Japan"
+        },
+        "industries": {
+          "zh": "無塵室設備、工廠機電空調、記憶體、資料中心",
+          "en": "Cleanroom equipment, factory utilities, memory and data centers"
+        },
+        "chain": {
+          "zh": "工廠機電與無塵室設備至晶圓製造與資料中心",
+          "en": "Factory utilities and cleanroom equipment to wafer fabrication and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新的投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "公司披露已接單未認列金額為 591.92 億元，另有約 520 億元案子在洽談。",
+            "en": "The company reported NT$59.192 billion in secured orders awaiting recognition and about NT$52 billion in negotiations."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "公司簡報列前 10 月營收 374.81 億元，去年同期為 173.77 億元，年增 115.07%。據中央社引述公司說法，資料中心與美光台南新廠等工程是營收來源，公司另提到美光在苗栗銅鑼及日本廣島的擴產。",
+            "en": "The company slides report NT$37.481 billion of revenue for the first 10 months, up 115.07% from NT$17.377 billion. CNA cited company remarks naming data centers and Micron’s new Tainan plant as contributors, as well as Micron expansions in Tongluo, Miaoli, and Hiroshima, Japan."
+          },
+          "timing": {
+            "zh": "2026-12-02 公開相關資訊。",
+            "en": "The development was made public on 2026-12-02."
+          },
+          "unknowns": {
+            "zh": "約 520 億元洽談案由經濟日報引述。公司簡報未列個別專案金額、供電設計或認列時點。",
+            "en": "Economic Daily News reported about NT$52 billion in negotiations. The company slides do not provide project-level amounts, power designs or recognition schedules."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "已接單未認列金額",
+            "en": "Secured orders not yet recognized"
+          },
+          "current": 59.192,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "截至 2026 年 10 月底",
+            "en": "As of end-October 2026"
+          },
+          "owner": {
+            "zh": "洋基工程",
+            "en": "Yankey Engineering"
+          },
+          "sourceUrl": "https://mopsov.twse.com.tw/nas/STR/669120261202M001.pdf",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "前 10 月營收",
+            "en": "First 10 months’ revenue"
+          },
+          "current": 37.481,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 10 月",
+            "en": "January to October 2026"
+          },
+          "owner": {
+            "zh": "洋基工程",
+            "en": "Yankey Engineering"
+          },
+          "sourceUrl": "https://mopsov.twse.com.tw/nas/STR/669120261202M001.pdf",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 17.377,
+          "basePeriod": {
+            "zh": "2025 年 1 至 10 月",
+            "en": "January to October 2025"
+          },
+          "reportedRate": 1.1507,
+          "baseStatus": "來源明列"
+        },
+        {
+          "name": {
+            "zh": "洽談中潛在案金額",
+            "en": "Potential projects in negotiation"
+          },
+          "current": 52,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月論壇時點",
+            "en": "At the December 2026 forum"
+          },
+          "owner": {
+            "zh": "洋基工程，由經濟日報報導",
+            "en": "Yankey Engineering, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/amp/story/5710/9916694",
+          "kind": "媒體引述, 洽談中",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑比較值"
+        }
+      ],
+      "ceoView": {
+        "zh": "廠務電源與環境量測設備業者可確認，客戶採購是由總包商或設備整合商主導，以及何時會釋出規格。工程訂單金額無法換算成工具電源或量測設備需求。",
+        "en": "Factory power and environmental instrumentation suppliers would check whether the general contractor or system integrator leads procurement and when specifications come out. Backlog values do not establish demand for process power or instrumentation."
+      },
+      "location": {
+        "zh": "台灣台北市，台北晶華酒店 4 樓（投資論壇會場）",
+        "en": "Fourth floor, Regent Taipei, Taipei, Taiwan (investor forum venue)"
+      }
+    },
+    {
+      "id": 6,
+      "topic": "semiexpo-vietnam-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "越南 SEMIEXPO 議程列園區供電與物流，次日安排封裝測試",
+        "en": "Vietnam SEMIEXPO agenda lists power and logistics, with packaging and test on day two"
+      },
+      "summary": {
+        "zh": "SEMI 將越南 SEMIEXPO 主展期排在 12 月 3 至 4 日，地點為胡志明市 Thiskyhall Sala 會議中心。首日議程列入半導體聚落的能源與物流，次日安排封裝、組裝與測試。",
+        "en": "SEMI scheduled the main Vietnam SEMIEXPO for December 3 and 4 at Thiskyhall Sala Convention Center in Ho Chi Minh City. Day one’s agenda lists energy and logistics for semiconductor clusters, followed by assembly, packaging and test on day two."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "SEMI 官方頁面將供應商媒合列入兩天議程，並預計約 200 個展位及超過 4,000 名參與者。",
+            "en": "SEMI lists supplier matching on both days and projects around 200 booths and more than 4,000 participants."
+          }
+        },
+        {
+          "label": {
+            "zh": "議程時序",
+            "en": "Agenda timing"
+          },
+          "text": {
+            "zh": "主辦方另列 12 月 2 日為展前活動日。胡志明市活動平台也將主展期列為 12 月 3 至 4 日。",
+            "en": "The organizer separately lists December 2 for pre-event activities. Ho Chi Minh City’s listing also dates the main expo to December 3 and 4."
+          }
+        }
+      ],
+      "metric": "約 200 個攤位",
+      "metricLabel": {
+        "zh": "主辦方展位規劃",
+        "en": "Booths planned by the organizer"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "SEMI · 主辦議程與會場",
+            "en": "SEMI · organizer agenda and venue"
+          },
+          "url": "https://www.semi.org/en/event/SEMIEXPO-Viet-Nam-2026",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Hello Vietnam · 市府平台活動資訊",
+            "en": "Hello Vietnam · city event listing"
+          },
+          "url": "https://hello.hochiminhcity.gov.vn/en/events/438d6281-0e57-4cad-acc6-c8b41dbfb465",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-03",
+        "countries": {
+          "zh": "越南",
+          "en": "Vietnam"
+        },
+        "industries": {
+          "zh": "半導體設備、封裝測試、園區供電",
+          "en": "Semiconductor equipment, packaging and test, and site power"
+        },
+        "chain": {
+          "zh": "設備及封裝測試至園區供電",
+          "en": "Equipment and packaging and test to site power"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新的投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的新增需求。",
+            "en": "No quantifiable new demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "SEMI 官方頁面將供應商媒合列入兩天議程，並預計約 200 個展位及超過 4,000 名參與者。",
+            "en": "SEMI lists supplier matching on both days and projects around 200 booths and more than 4,000 participants."
+          },
+          "timing": {
+            "zh": "SEMI 議程的首日為 12 月 3 日，次日為 12 月 4 日。",
+            "en": "SEMI lists December 3 as day one and December 4 as day two."
+          },
+          "unknowns": {
+            "zh": "展位與參與人數為主辦方預估。活動平台的時段欄位與內文有半小時差異，兩者所列展期一致。",
+            "en": "Booth and attendance counts are organizer estimates. The city listing’s time field and body differ by 30 minutes, while their exhibition dates agree."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "規劃展位",
+            "en": "Planned booths"
+          },
+          "current": 200,
+          "unit": "個攤位",
+          "period": {
+            "zh": "2026 年 12 月展會規劃",
+            "en": "December 2026 exhibition plans"
+          },
+          "owner": {
+            "zh": "SEMI 東南亞",
+            "en": "SEMI Southeast Asia"
+          },
+          "sourceUrl": "https://www.semi.org/en/event/SEMIEXPO-Viet-Nam-2026",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "主辦方數字為約數"
+        },
+        {
+          "name": {
+            "zh": "預期參與人數下限",
+            "en": "Lower threshold of expected participants"
+          },
+          "current": 4000,
+          "unit": "人",
+          "period": {
+            "zh": "2026 年 12 月展會規劃",
+            "en": "December 2026 exhibition plans"
+          },
+          "owner": {
+            "zh": "SEMI 東南亞",
+            "en": "SEMI Southeast Asia"
+          },
+          "sourceUrl": "https://www.semi.org/en/event/SEMIEXPO-Viet-Nam-2026",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "主辦方預估超過該值"
+        }
+      ],
+      "ceoView": {
+        "zh": "對封裝測試電源及量測供應商而言，可向與會設備商了解越南產線的測試介面與設備認證流程。議程和參與者估計無法確認採購金額或新增產線。",
+        "en": "Packaging and test power and measurement suppliers would ask participating equipment makers about test interfaces and equipment qualification for Vietnam lines. The agenda and attendance estimates establish no purchase values or new lines."
+      },
+      "location": {
+        "zh": "越南胡志明市 Thiskyhall Sala 會議中心（展會會場）",
+        "en": "Thiskyhall Sala Convention Center, Ho Chi Minh City, Vietnam (event venue)"
+      }
+    },
+    {
+      "id": 7,
+      "topic": "pduke-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "博大 11 月合併營收 2.12 億元，年增 50.83%",
+        "en": "P-DUKE’s November revenue rose 50.83% year on year to NT$212.2 million"
+      },
+      "summary": {
+        "zh": "台灣電源廠博大 12 月 2 日申報 11 月合併營收為新台幣 2.12 億元，年增 50.83%。經濟日報列出的銷售來源包括工業、醫療及軌道交通應用。",
+        "en": "Taiwan power supply maker P-DUKE filed November consolidated revenue of NT$212.2 million on December 2, up 50.83% year on year. Economic Daily News identified industrial, medical and rail applications as contributors."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "博大供應不同終端用途的電源產品。經濟日報報導，11 月整體營收較 10 月增加約 1.8%。",
+            "en": "P-DUKE supplies power products for several end markets. Economic Daily News reported that total revenue rose about 1.8% from October."
+          }
+        },
+        {
+          "label": {
+            "zh": "營收基準",
+            "en": "Revenue basis"
+          },
+          "text": {
+            "zh": "公司申報前 11 月合併營收 21.04 億元，去年同期為 15.68 億元，年增 34.16%。",
+            "en": "The filing puts consolidated revenue for the first 11 months at NT$2.104 billion, up 34.16% from NT$1.568 billion."
+          }
+        }
+      ],
+      "metric": "2.12 億元",
+      "metricLabel": {
+        "zh": "11 月合併營收",
+        "en": "November consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 公開資訊觀測站申報轉載",
+            "en": "MoneyDJ · reproduction of the MOPS filing"
+          },
+          "url": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=5e140703-6f07-479f-9576-f298d7afdc69",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 博大營收與應用說明",
+            "en": "Economic Daily News · P-DUKE revenue and application reporting"
+          },
+          "url": "https://money.udn.com/money/story/11074/9916336",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電源、工業設備、軌道交通",
+          "en": "Power supplies, industrial equipment and rail transport"
+        },
+        "chain": {
+          "zh": "電源零組件至工業設備與終端",
+          "en": "Power components to industrial equipment and end uses"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新的投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的新增需求。",
+            "en": "No quantifiable new demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "博大供應不同終端用途的電源產品。經濟日報報導，11 月整體營收較 10 月增加約 1.8%。",
+            "en": "P-DUKE supplies power products for several end markets. Economic Daily News reported that total revenue rose about 1.8% from October."
+          },
+          "timing": {
+            "zh": "2026-12-02 公開相關資訊。",
+            "en": "The development was made public on 2026-12-02."
+          },
+          "unknowns": {
+            "zh": "申報只列合併數字，未提供各應用的收入、出貨量或客戶別拆分。",
+            "en": "The filing gives consolidated figures and no breakdown by application, unit shipments or customer."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 0.212196,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "博大，MoneyDJ 轉載公司申報",
+            "en": "P-DUKE, filing reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=5e140703-6f07-479f-9576-f298d7afdc69",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 0.140685,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.5083,
+          "baseStatus": "來源明列"
+        },
+        {
+          "name": {
+            "zh": "前 11 月合併營收",
+            "en": "First 11 months’ consolidated revenue"
+          },
+          "current": 2.104083,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "博大，MoneyDJ 轉載公司申報",
+            "en": "P-DUKE, filing reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=5e140703-6f07-479f-9576-f298d7afdc69",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 1.56836,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.3416,
+          "baseStatus": "來源明列"
+        }
+      ],
+      "ceoView": {
+        "zh": "工業與軌道用電源業者可核對哪些電壓、隔離及認證類別有新增訂單。整體營收及終端類別無法推算個別產品出貨量。",
+        "en": "Industrial and rail power supply vendors would check which voltage, isolation and certification categories saw new orders. Consolidated revenue and end-market labels do not establish volumes by product."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "airtac-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "亞德客 11 月合併營收 37.16 億元，稱機床與電子等出貨較佳",
+        "en": "AirTAC posts NT$3.716 billion in November revenue and cites stronger machine-tool and electronics shipments"
+      },
+      "summary": {
+        "zh": "在台上市的氣動元件廠亞德客 12 月 2 日公布 11 月合併營收為新台幣 37.16 億元，年增約 22.8%、月增約 4.2%。公司表示，機床設備、電子及通用機械等類別出貨表現較佳。",
+        "en": "Taiwan-listed pneumatic component maker AirTAC reported November consolidated revenue of NT$3.716 billion on December 2, up about 22.8% year on year and 4.2% month on month. It cited stronger shipments to segments including machine tools, electronics and general machinery."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈",
+            "en": "Supply chain"
+          },
+          "text": {
+            "zh": "亞德客表示，11 月接單金額高於出貨金額，出貨表現較佳的應用還包括紡織機械、能源及照明。",
+            "en": "AirTAC said November orders exceeded shipment value and also cited textile machinery, energy and lighting among segments with stronger shipments."
+          }
+        },
+        {
+          "label": {
+            "zh": "比較期間",
+            "en": "Comparison periods"
+          },
+          "text": {
+            "zh": "前 11 月合併營收為 409.71 億元，年增約 32.1%。公司指出，去年部分訂單遞延到第四季出貨，拉高比較基期。",
+            "en": "Consolidated revenue for the first 11 months was NT$40.971 billion, up about 32.1%. AirTAC said some prior-year orders shipped in the fourth quarter, lifting the comparison base."
+          }
+        }
+      ],
+      "metric": "37.16 億元",
+      "metricLabel": {
+        "zh": "11 月合併營收",
+        "en": "November consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 亞德客 11 月營收與出貨說明",
+            "en": "Economic Daily News · AirTAC November revenue and shipments"
+          },
+          "url": "https://money.udn.com/money/amp/story/5710/9916517",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "MoneyLink · 亞德客營收及出貨引述",
+            "en": "MoneyLink · AirTAC revenue and shipment reporting"
+          },
+          "url": "https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=2452415002",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "工業自動化、氣動零組件、工廠設備",
+          "en": "Industrial automation, pneumatic components and factory equipment"
+        },
+        "chain": {
+          "zh": "氣動零組件至工廠自動化設備",
+          "en": "Pneumatic components to factory automation equipment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新的投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "亞德客稱 11 月接單金額超過出貨金額。",
+            "en": "AirTAC said November orders exceeded shipment value."
+          },
+          "fdi": {
+            "zh": "未公布新的外資金額。",
+            "en": "No new foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "亞德客表示，11 月接單金額高於出貨金額，出貨表現較佳的應用還包括紡織機械、能源及照明。",
+            "en": "AirTAC said November orders exceeded shipment value and also cited textile machinery, energy and lighting among segments with stronger shipments."
+          },
+          "timing": {
+            "zh": "2026-12-02 公開相關資訊。",
+            "en": "The development was made public on 2026-12-02."
+          },
+          "unknowns": {
+            "zh": "公司未公布各行業的出貨量、接單金額或半導體業營收比重。",
+            "en": "AirTAC did not quantify shipments or order values by industry or its semiconductor revenue share."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 3.716,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "亞德客，由經濟日報報導",
+            "en": "AirTAC, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/amp/story/5710/9916517",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.228,
+          "baseStatus": "來源未列同口徑比較值"
+        },
+        {
+          "name": {
+            "zh": "前 11 月合併營收",
+            "en": "First 11 months’ consolidated revenue"
+          },
+          "current": 40.971,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "亞德客，由經濟日報報導",
+            "en": "AirTAC, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/amp/story/5710/9916517",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.321,
+          "baseStatus": "來源未列同口徑比較值"
+        }
+      ],
+      "ceoView": {
+        "zh": "工廠自動化電源與量測業者可確認，亞德客提到的機床及電子需求集中在哪些設備與驗證流程。合併營收及接單方向仍無法說明半導體專用設備需求。",
+        "en": "Factory automation power and measurement suppliers would ask which machine-tool and electronics equipment and qualification steps account for the reported demand. The consolidated figures and direction of orders do not size demand for semiconductor-specific tools."
+      }
+    }
+  ],
+  "deep": [],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備忘",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "龍潭核定與部分法說數字來自媒體引述；正文千萬支年產能的目標年份有不同報導。越南 SEMIEXPO 數字是主辦方預估。",
+    "en": "Media reporting attributes the Longtan approval and some briefing figures to the organizations involved. Reports differ on the timing of Gemtek’s 10-million-unit annual capacity target, and SEMIEXPO figures are organizer estimates."
+  }
+}

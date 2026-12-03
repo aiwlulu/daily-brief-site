@@ -1,21 +1,71 @@
 {
   "weekStart": "2026-11-29",
-  "generatedAt": "2026-12-02T15:40:43.468Z",
+  "generatedAt": "2026-12-03T10:49:15+00:00",
   "throughline": {
-    "zh": "本週台越新增半導體材料與封測設施消息，資料中心則有羅勇府供電規劃、鴻海模組製造與東南亞晶片許可進展。",
-    "en": "This week brought semiconductor materials and packaging developments in Taiwan and Vietnam, alongside Rayong power plans, Foxconn’s modular data center manufacturing and Southeast Asian chip licensing developments."
+    "zh": "本週台越半導體消息集中在園區用地、材料與封測，光互連公布設計定案與擴產規劃，資料中心則有供電及模組製造進展。",
+    "en": "The week brought science park, materials and packaging developments in Taiwan and Vietnam, optical link tape-out and expansion plans, and data center power and modular manufacturing updates."
   },
   "highlights": [
+    {
+      "id": "data-center-and-site-power",
+      "category": "global",
+      "title": {
+        "zh": "越南資料中心動土，泰國供電規劃及鴻海模組製造更新",
+        "en": "Vietnam data center breaks ground as Thai power and Foxconn modular plans advance"
+      },
+      "summary": {
+        "zh": "StarMason 在胡志明市動土，首期規劃 60MW IT 負載；泰國羅勇府資料中心首期規劃 130MW 供電。輝達公布鴻海將在休士頓製造 DSX POD，洋基工程則披露廠務工程的在手未認列金額。",
+        "en": "StarMason broke ground in Ho Chi Minh City with 60 MW of initial IT load planned, while the Rayong project plans 130 MW of first-phase supply. NVIDIA named Foxconn to make DSX PODs in Houston, and Yankey disclosed its factory engineering backlog."
+      },
+      "references": [
+        {
+          "date": "2026-11-29",
+          "storyId": 5
+        },
+        {
+          "date": "2026-11-30",
+          "storyId": 4
+        },
+        {
+          "date": "2026-11-30",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 9
+        }
+      ]
+    },
     {
       "id": "materials-and-chip-packaging",
       "category": "tech",
       "title": {
-        "zh": "台越半導體材料與封測設施更新，UMS 簽約購越南廠房",
-        "en": "Taiwan and Vietnam report materials and packaging projects as UMS signs property deal"
+        "zh": "龍潭園區擴建核定，台越新增材料及封測設施進度",
+        "en": "Longtan expansion gains approval as Taiwan and Vietnam report materials and packaging projects"
       },
       "summary": {
-        "zh": "富士軟片新竹材料廠竣工，信驊披露封測長約與專線安排，日月光半導體公布設備交易。越南興安省的封測廠已動工，UMS 另在胡志明市簽約擬購兩座廠房。",
-        "en": "Fujifilm completed its Hsinchu materials plant, ASPEED disclosed packaging and test arrangements, and ASE reported an equipment purchase. A packaging plant broke ground in Hung Yen, while UMS signed a separate agreement for two Ho Chi Minh City factories."
+        "zh": "竹科管理局稱龍潭已獲行政院核定，規劃開發約 104.65 公頃。富士軟片新竹材料廠竣工，台灣廠商公布封測長約與設備交易，越南興安省有封測廠動工，UMS 另簽約擬購胡志明市兩座廠房。",
+        "en": "The park bureau said the government approved a roughly 104.65-hectare Longtan expansion. Fujifilm completed its Hsinchu materials plant, Taiwan companies reported packaging and equipment transactions, a packaging plant broke ground in Hung Yen, and UMS signed for two Ho Chi Minh City factories."
       },
       "references": [
         {
@@ -53,48 +103,56 @@
         {
           "date": "2026-12-03",
           "storyId": 4
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 6
         }
       ]
     },
     {
-      "id": "data-center-and-site-power",
-      "category": "global",
+      "id": "networking-photonics-and-testing",
+      "category": "tech",
       "title": {
-        "zh": "資料中心供電與模組化部署，從泰國羅勇府到鴻海德州製造",
-        "en": "Data center power and modular deployment from Rayong to Foxconn’s Texas manufacturing"
+        "zh": "光學引擎設計定案，越南新增高速光模組產線規劃",
+        "en": "Optical engines reach tape-out and Gemtek plans high-speed production in Vietnam"
       },
       "summary": {
-        "zh": "泰國羅勇府資料中心首期規劃供電 130MW，台灣能源署長稱掌握至 2035 年約 1.2GW 民間大型算力中心規劃。輝達公布鴻海將在休士頓製造 DSX POD，淡馬錫向胡志明市表達開發興趣。",
-        "en": "The Rayong data center plans 130 MW of first-phase power, and Taiwan’s energy agency chief cited about 1.2 GW of private data center plans through 2035. NVIDIA named Foxconn to build DSX POD systems in Houston, and Temasek expressed interest in Ho Chi Minh City data center development."
+        "zh": "聯發科與 Ayar Labs 在台積電平台完成設計定案，正文稱越南新廠預計於 2027 年下半年投入高速模組生產。智邦公布液冷交換器已出貨，中華精測稱高階測試介面營收占比提高。",
+        "en": "MediaTek and Ayar Labs taped out designs on TSMC’s platform, while Gemtek targets a second-half 2027 start for high-speed modules in Vietnam. Accton reported liquid-cooled switch shipments, and CHPT said advanced test interfaces made up a larger revenue share."
       },
       "references": [
         {
-          "date": "2026-11-29",
-          "storyId": 5
+          "date": "2026-11-30",
+          "storyId": 2
         },
         {
-          "date": "2026-11-30",
-          "storyId": 4
-        },
-        {
-          "date": "2026-11-30",
-          "storyId": 5
+          "date": "2026-12-01",
+          "storyId": 3
         },
         {
           "date": "2026-12-02",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-04",
           "storyId": 3
         },
         {
-          "date": "2026-12-03",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-03",
-          "storyId": 3
-        },
-        {
-          "date": "2026-12-03",
-          "storyId": 7
+          "date": "2026-12-04",
+          "storyId": 4
         }
       ]
     },
@@ -141,45 +199,15 @@
       ]
     },
     {
-      "id": "networking-photonics-and-testing",
-      "category": "tech",
-      "title": {
-        "zh": "液冷交換器出貨，矽光子研發與製程分析業務更新",
-        "en": "Liquid-cooled switch shipments, photonics research and process analysis updates"
-      },
-      "summary": {
-        "zh": "智邦公布全液冷 1.6T 交換器已出貨，Lam Research 與新加坡 A*STAR 簽署矽光子研發協議。汎銓公布 11 月自結營收，並說明海外據點與光電分析業務。",
-        "en": "Accton reported shipments of a fully liquid-cooled 1.6T switch, and Lam Research signed a silicon photonics research agreement with Singapore’s A*STAR. MSSCorps released preliminary November revenue and discussed its overseas operations and optical analysis business."
-      },
-      "references": [
-        {
-          "date": "2026-11-30",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-01",
-          "storyId": 3
-        },
-        {
-          "date": "2026-12-02",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-03",
-          "storyId": 6
-        }
-      ]
-    },
-    {
       "id": "manufacturing-and-memory-demand",
       "category": "taiwan",
       "title": {
-        "zh": "台灣製造業擴張放慢，記憶體與材料業者披露營收及訂單",
-        "en": "Taiwan manufacturing expansion slows as memory and materials suppliers report revenue and orders"
+        "zh": "記憶體、電源及工廠設備供應商更新營收",
+        "en": "Memory, power and factory equipment suppliers update revenue"
       },
       "summary": {
-        "zh": "台灣 11 月製造業 PMI 降至 58.6，集邦估第三季全球 DRAM 營收季增 24.5%。菱生估記憶體客戶自 2027 年第二季陸續拉貨，耐特表示 11 月半導體材料出貨增加。",
-        "en": "Taiwan’s November manufacturing PMI fell to 58.6, and TrendForce estimated 24.5% sequential growth in Q3 global DRAM revenue. Lingsen expects memory customer pull-ins from Q2 2027, and NYTEX reported higher semiconductor materials shipments in November."
+        "zh": "台灣 11 月製造業 PMI 為 58.6，集邦估第三季全球 DRAM 營收季增 24.5%。博大與亞德客 11 月營收分別年增 50.83% 與約 22.8%，兩家公司供應的產品涵蓋電源與氣動元件。",
+        "en": "Taiwan’s November manufacturing PMI was 58.6, and TrendForce estimated third-quarter global DRAM revenue rose 24.5% sequentially. November revenue rose 50.83% at power supplier P-DUKE and about 22.8% at pneumatic component supplier AirTAC."
       },
       "references": [
         {
@@ -208,6 +236,14 @@
         },
         {
           "date": "2026-12-03",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-04",
           "storyId": 8
         }
       ]
