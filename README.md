@@ -44,11 +44,11 @@
 
 ## 內容如何產生
 
-1. ChatGPT「Daily News Brief」排程於台灣時間 08:00 開始蒐集、查證並撰寫刊期，指令見 [`prompts/chatgpt-daily-brief.md`](prompts/chatgpt-daily-brief.md)。
-2. 排程在以最新 main 建立的 drafts/YYYY-MM-DD 分支提交 daily-draft.json。Publish researched draft 工作流程從草稿產生刊期、週精華、索引與雙語 Excel，驗證後一次提交 main 並觸發部署。
-3. 推送到 `main` 後，GitHub Actions 執行檢查、為資源加上版本號，再部署到 GitHub Pages。
+1. 維護者每天傍晚執行 ChatGPT「Daily News Brief」，準備台北時間隔天的刊期，納入當天已查證的新聞。每次都從最新的 `main` 讀取排程提示與 `AGENTS.md`。啟動指令見 [每日編採與發布](prompts/chatgpt-daily-brief.md)。
+2. 驗證通過後，以 aiwlulu 身分直接向 `main` 送出一筆原子提交，一次更新刊期、週精華、索引、四份中英日報與週報 Excel，以及行事曆資料與工作簿的變更。提交使用 `expected_sha`。如果 HEAD 已變動，先以最新 `main` 重新整併、建表並驗證。
+3. 推送後由 GitHub Actions 部署到 GitHub Pages。確認部署涵蓋最終內容提交，且線上刊期與下載通過檢查後，才回報發布成功。
 
-排程需要維持 GitHub 連線；repo 內沒有 cron 或獨立新聞服務。完成時間依查證與部署而異。
+`drafts/*` 的 Publish researched draft 工作流程是備援，尚未實際執行。排程需要維持 GitHub 連線，儲存庫內沒有 cron 或獨立新聞服務。
 
 ## 專案結構
 

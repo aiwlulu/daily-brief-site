@@ -1,23 +1,65 @@
-# Daily News Brief · 每日編採
+# 每日編採與發布
 
-排程固定指令：每天台北時間 08:00，以 aiwlulu 身分讀取 aiwlulu/daily-brief-site 最新 main 的 prompts/chatgpt-daily-brief.md，依下列規格查證並發布。回報刊期、篇數、部署結果與網址。若執行環境提供用量，分列模型輸入、輸出與工具用量。
+## 啟動指令
 
-## 取材與上下文
+```text
+確認目前連線的 GitHub 帳號是 aiwlulu。
+讀取 aiwlulu/daily-brief-site 最新 main 的 AGENTS.md 與 prompts/chatgpt-daily-brief.md。
+準備台北時間明天的刊期，納入今天已查證的新聞。若有指定日期，以指定日期為準。
+依提示查證、產製、驗證並發布，規則衝突時以 AGENTS.md 為準。
+依提示的回報格式列出成果與部署狀態。
+```
 
-先取得 main 的 HEAD。從 https://aiwlulu.github.io/daily-brief-site/editor-context/index.json 取得最近刊期，再讀同目錄最新日的 YYYY-MM-DD.json，編週報時讀本週已有刊期的短索引與 docs/weeks/SUNDAY.json（若有）。若 Pages 尚在更新，以 main 當期資料為準。索引含 story ID、topic、事件日期、標題與已報導事實。只有追蹤事件或需要核對數字時才查該篇原文。檢查與匯出交由工作流程執行。
+## 取材與查證
 
-聚焦台灣、東南亞精密電源、半導體與封測、伺服器、資料中心電力與工廠供應鏈。境外事件需有直接區域關聯，排除印度與中亞。挑選重要且可核實的進展，通常 8–12 則，素材不足可減量。事件在過去 72 小時，或首次報導於過去 24 小時，舊資料註明日期。追蹤事件指出新增事實。實際開啟直接 HTTPS 來源，優先一手，重要或爭議說法尋找獨立佐證，受限時標明。核對日期、地點、歸屬、幣別、期間、比較與原話。只呈現事實、具名說法及不確定性。禁止公開提及 AEIS 或 Advanced Energy Industries。
+- 記下執行當下的台北日期、時間以及 `main` 的 HEAD。刊期預設為台北時間明天，`generatedAt` 填實際產製時間的 ISO 8601 字串。事件的 72 小時窗口從刊期日零時往前算，首次報導的 24 小時窗口從執行時間往前算。`market.eventDate` 最晚為台北執行日，未來日期只能在文字中作為已查證的日程。
+- 先讀最近的編採索引及同目錄的日期檔，避免重複報導，追蹤稿交代新增事實。編週精華時讀刊期所屬週的既有刊期及週檔。索引尚未跟上部署時，以最新 `main` 為準。[編採索引](https://aiwlulu.github.io/daily-brief-site/editor-context/index.json)
+- 依 `AGENTS.md` 的區域與產業範圍選題。逐則問：影響誰？規模多大？新在哪裡？有可查證的來源嗎？與哪個供應鏈環節直接相關？通常選 8 至 12 則，查證充分的素材較少時就減量。單純股價波動、炒作、宣傳和搜尋引擎導流內容放在後面考量。
+- 只引用實際開啟、能支持對應說法的直接 HTTPS 網址。優先使用一手來源，重要或有爭議的說法找獨立佐證。轉手再轉載的彙整一律排除。數字標明發布者、幣別與期間，分清 YoY、QoQ、相對預期的差距，以及百分比與百分點。
+- 發布前逐則排除五種錯誤：數字或單位錯誤、捏造或錯引發言、日期或期間混淆、連結無法支持說法、誇大因果關係。
 
-## 一份草稿
+## 撰稿與資料
 
-在 drafts/YYYY-MM-DD 分支（以剛核對的 main 為基底）一次提交根目錄 daily-draft.json。只提交有變更的完整草稿。頂層為 edition、week；週日或新聞涉及展會時核對未來 60 天活動，若有更新才附完整 events（沿用 docs/events.json 結構、保留歷史、核對主辦來源）。日期均使用台北刊期。讀寫失敗時回報原因。
+沿用最新刊期的欄位，依 `AGENTS.md` 與 `scripts/check.mjs` 核對。中英兩版事實、數字與來源須一致。保留 `lower: []`，`deep` 無額外內容時填 `[]`。舊資料放在 `context` 並標明日期。個別新聞的限制只寫在 `market.facts.unknowns`，網站和 Excel 會接在段尾。公開刊期、週精華、介面文字與 Excel 一律禁止出現 AEIS 或 Advanced Energy Industries。
 
-以下「雙語」為 {zh,en}，使用自然繁中與英文。數字與來源兩版一致。
+追蹤同一事件時沿用 `topic`，方便比對既有報導。來源類型沿用 `First-hand`、`Second-hand` 或 `Source-limited`，以符合雙語介面標籤。
 
-- edition：date、generatedAt（實際 ISO 時間）、coverage {focus:雙語, approach:"facts-first"}、throughline（雙語）、brief（3–5 個 {id,text:雙語} 連到真實故事）、stories、verificationNote（雙語，限影響讀者理解的查證限制）。context 可附已核實的背景。深讀沿用 lead 正文；僅在有額外內容時提供 deep [{id,question:雙語,text:雙語}]。淘汰題材留在內部。
-- story：整數 id、穩定 topic、category（tech/taiwan/global）、pick、depth（lead/standard，約三篇主稿）、雙語 title、summary、confidence、metricLabel、字串 metric、sections [{label:雙語,text:雙語}]、sources [{name:雙語,url,type}]。來源類型 First-hand、Second-hand 或 Source-limited。正文寫供應鏈背景、參與者與可比較數字。活動或專案有可查證地點時加雙語 location。ceoView 為雙語 2–3 句供應商待查事項，僅供 Excel，勿給投資建議或預測營收。
-- market：eventDate、雙語 countries/industries/chain、changes 裡的雙語 investment/demand/fdi、facts 裡的雙語 relevance/timing/unknowns。尚未確認事項只寫在 unknowns，網站與 Excel 會接到段尾。
-- metrics：無可核實數字時填 []。每筆含雙語 name/period/owner、數值 current、unit、sourceUrl（見 sources）、kind（如公司實績、產品規格、預測或官方統計）、comparison、base、basePeriod、reportedRate、baseStatus。比例用小數，缺乏明確可比基期用 null 並說明，勿反推。
-- week：weekStart（週日）、generatedAt、雙語 throughline、highlights（最多 5 個 {id,category,title:雙語,summary:雙語,references:[{date,storyId}]}）。依重要性合併連續進展，每則只引用一次，限當週已發布及本次事件。
+`summary` 第一句要能單獨閱讀，讓只看前兩行的人也知道誰在何時做了什麼，以及最關鍵的數字（如有）。把最重要的新聞排在 `brief[0]` 作為頭條，`brief[0].text` 各用一句話，英文約 110 字元、中文約 45 字以內。每則把最重要的數字放在 `metrics[0]`，作為該則的首要數字。
 
-等候 Publish researched draft 與其觸發的 Deploy GitHub Pages 成功，核對線上日期與下載。驗證失敗只查對應步驟；若 main 已更新，先核對新內容再以新 main 為基底提交修訂草稿。Excel、索引和 Git 發布由 Actions 處理。
+`ceoView` 用雙語各寫 2 至 3 句，以供應商角度寫出涉及的客戶、製程或產品，接著說明下一步要查證的事項與目前的不確定性。禁止提及執行長或其他角色。這段只供 Excel 完整版的「AI 解讀」／「AI interpretation」欄，網站與週精華維持事實敘述。
+
+圖表依 `docs/viz.mjs` 判讀 `market.chain.zh` 與 `market.industries.zh`。依實際關聯選用下表詞語。
+
+| 環節 | 比對詞 |
+| --- | --- |
+| 材料與設備 | 材料、設備、零組件、製程設備 |
+| 晶圓製造 | 晶圓、代工、晶片設計、設計至 |
+| 記憶體 | HBM、DRAM、NAND、記憶體、SSD |
+| 封裝測試 | 封裝、封測、測試、載板、基板 |
+| 伺服器與整機 | ODM、伺服器、整機、獨立單字 PC、電腦 |
+| 電源與散熱 | 電源、供電、液冷、散熱、電力、電價 |
+| 資料中心 | 資料中心、機房、算力 |
+| 終端工廠 | 工廠、在地工廠、自動化、終端 |
+| 投資與政策 | 投資、FDI、外資、園區、預測、人才、招募、資金 |
+
+`metrics` 只用 `docs/viz.mjs` 支援的單位。金額依幣別存為 `NTD billion`、`USD billion`、`JPY billion` 或 `MYR million`，數值以儲存單位為準，億、兆等顯示換算由網站處理。比率用小數，例如 11.55% 填 `0.1155`。`groupMetrics` 依單位、發布者、期間與資料性質（`unit`、`owner`、`period`、`kind`）分組，四者相同、同組至少兩筆且全為非負值才畫橫條，百分比一律用數字卡。
+
+依 `AGENTS.md` 更新刊期所屬週的精華，限該週既有刊期與本次內容。每週日或新聞涉及展會時查核未來 60 天的活動。有變更時整併行事曆，保留既有活動紀錄。
+
+## 直接發布至 main
+
+1. 在剛核對的 `main` 基底上更新刊期、週精華與 `docs/editions/index.json`。依刊期日期由新到舊排列索引，保留歷史刊期、週精華及下載對照。有活動變更才更新 `docs/events.json`。
+2. 執行 `node scripts/format-copy.mjs YYYY-MM-DD`，人工檢查繁中用字、中文與英數間距及全形標點。從儲存庫根目錄執行 `python3 scripts/build-workbooks.py . YYYY-MM-DD`（需要 python3、openpyxl 與 Node.js），產生中英日報與週報共四個 XLSX。每日建表也會重建兩份行事曆工作簿，將建表產生的檔案變更、舊版行事曆工作簿移除及索引雜湊一併納入。無法執行建表或建表失敗時，停止並回報，或採用下述草稿備援。禁止手寫或手改 XLSX 的位元組、ZIP 或 XML。
+3. 執行 `npm test`，核對雙語欄位齊全、XLSX 的 ZIP 與 XML 結構完整、下載檔與索引雜湊相符。全數通過後，用 aiwlulu 身分依 Conventional Commits 對 `main` 建立一筆原子提交，涵蓋刊期、週精華、索引、四份 XLSX、行事曆資料及工作簿的變更。提交時以 `expected_sha` 鎖定已核對的 HEAD。若 HEAD 已移動，讀取最新 `main`，重新整併刊期、週精華、索引與行事曆的並行變更，重建工作簿、重跑驗證，再以新的 `expected_sha` 送出。
+4. 查看 `pages.yml` 的 GitHub Actions 執行紀錄。確認部署日誌的 `Deploying published commit` 是最終內容提交，或已包含它的較新提交，且線上刊期 JSON 與下載檔通過驗證，再回報發布成功。
+
+### 草稿備援
+
+`publish-draft.yml` 尚未實際執行。需要備援時，從最新 `main` 建立 `drafts/YYYY-MM-DD`，提交根目錄的 `daily-draft.json`，包含完整的 `edition`、`week`，以及有變更時的完整 `events`。發布工作流程會建表、驗證、提交 `main`，並依 `AGENTS.md` 在推送完成後明確觸發 Pages。查核兩個工作流程及線上資產後再回報。
+
+## 回報格式
+
+- 刊期、篇數、指定日期的日報與週精華連結、產業行事曆連結。
+- 日報與週報的中英 Excel 連結，附索引中對應的版本雜湊。行事曆有更新時也附中英下載連結。
+- 30 秒速覽各點、影響讀者理解的查證限制，以及行事曆變更（無變更時註明）。
+- 部署狀態。仍在等待或失敗時附對應的 Actions 連結與卡住的步驟。若尚未送出提交，說明阻礙及目前完成的步驟。
