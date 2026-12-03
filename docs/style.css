@@ -631,3 +631,6 @@ body[data-view="week"] .hero { padding-top: 12px; }
 }
 @media (max-width: 350px) { body:not([data-view="how"]) .brand > span:last-child { display: none; } }
 @media (max-width: 800px) { .story.is-open .story-foot { flex-direction: column; gap: 0; } }
+button.text-link { padding: 0; border: 0; background: none; }
+button.text-link:hover { background: none; }
+@media print { #early { display: none; } }

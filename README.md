@@ -45,6 +45,7 @@
 ## 內容如何產生
 
 1. 維護者每天傍晚執行 ChatGPT「Daily News Brief」，準備台北時間隔天的刊期，納入當天已查證的新聞。每次都從最新的 `main` 讀取排程提示與 `AGENTS.md`。啟動指令見 [每日編採與發布](prompts/chatgpt-daily-brief.md)。
+   隔天早上可再執行「晨間更新」，只補前一晚定稿後的重大變化。
 2. 驗證通過後，以 aiwlulu 身分直接向 `main` 送出一筆原子提交，一次更新刊期、週精華、索引、四份中英日報與週報 Excel，以及行事曆資料與工作簿的變更。提交使用 `expected_sha`。如果 HEAD 已變動，先以最新 `main` 重新整併、建表並驗證。
 3. 推送後由 GitHub Actions 部署到 GitHub Pages。確認部署涵蓋最終內容提交，且線上刊期與下載通過檢查後，才回報發布成功。
 

@@ -108,6 +108,10 @@ function renderPeriod() {
   el('today').dataset.tooltip=zh?'回到今天':'Back to today';
   el('latest').textContent = zh ? '閱讀最新一期' : 'Latest edition';
   el('latest').hidden = selectedEditions.length > 0;
+  // The next edition is prepared the evening before; offer it once published.
+  const early=catalog[0]?.date>taipeiToday()&&selectedDate===taipeiToday()&&selectedEditions.length;
+  el('early').hidden=!early;
+  if(early)el('early').replaceChildren(node('span',zh?md(catalog[0].date)+' 刊期已可閱讀':md(catalog[0].date)+' edition is ready'),icon('next'));
   el('previous').setAttribute('aria-label',zh ? (period === 'day'?'上一日':'上一週') : (period === 'day'?'Previous day':'Previous week'));
   el('next').setAttribute('aria-label',zh ? (period === 'day'?'下一日':'下一週') : (period === 'day'?'Next day':'Next week'));
   el('previous').dataset.tooltip=el('previous').getAttribute('aria-label');
@@ -472,6 +476,7 @@ readJson('./editions/index.json').then(async manifest => {
   el('next').onclick=()=>{selectedDate=shiftDate(selectedDate,period==='day'?1:7);choosePeriod();};
   el('today').onclick=()=>{selectedDate=taipeiToday();choosePeriod();};
   el('latest').onclick=()=>{if(catalog.length){selectedDate=catalog[0].date;period='day';choosePeriod();}};
+  el('early').onclick=el('latest').onclick;
   choosePeriod();
 }).catch(()=>{setPageState('error');el('error').hidden=false;});
 
