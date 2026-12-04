@@ -1,21 +1,87 @@
 {
   "weekStart": "2026-11-29",
-  "generatedAt": "2026-12-03T10:49:15+00:00",
+  "generatedAt": "2026-12-04T13:13:47.927Z",
   "throughline": {
-    "zh": "本週台越半導體消息集中在園區用地、材料與封測，光互連公布設計定案與擴產規劃，資料中心則有供電及模組製造進展。",
-    "en": "The week brought science park, materials and packaging developments in Taiwan and Vietnam, optical link tape-out and expansion plans, and data center power and modular manufacturing updates."
+    "zh": "本週公開進度涵蓋高雄封測、龍潭科學園區及熊本影像感測器的投資核准，也有越南資料中心動土與馬來西亞光纖合作備忘錄。",
+    "en": "This week brought approvals for Kaohsiung testing, the Longtan science park and a Kumamoto sensor venture, alongside a Vietnamese data center groundbreaking and a Malaysian fiber memorandum."
   },
   "highlights": [
+    {
+      "id": "materials-and-chip-packaging",
+      "category": "tech",
+      "title": {
+        "zh": "高雄封測擴產、龍潭擴建與熊本影像感測器出資獲准",
+        "en": "Approvals cover Kaohsiung testing, Longtan expansion and TSMC’s Japan sensor investment"
+      },
+      "summary": {
+        "zh": "投資台灣事務所通過台灣福雷電子 1,158 億元擴產計畫，龍潭科學園區擴建案獲行政院核定。經濟部投審會另核准台積電出資 2,820 億日圓與索尼合資，本週也有富士軟片新竹材料廠竣工及越南興安封測廠動工。",
+        "en": "InvesTaiwan cleared ASE Test’s NT$115.8 billion plan and Taiwan’s Cabinet approved the Longtan park expansion. Taiwan also approved TSMC’s ¥282 billion investment in its Sony venture, while Fujifilm completed a Hsinchu materials plant and a packaging site broke ground in Vietnam’s Hung Yen province."
+      },
+      "references": [
+        {
+          "date": "2026-11-30",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-01",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-01",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-01",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-02",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-03",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-04",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-05",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-05",
+          "storyId": 2
+        }
+      ]
+    },
     {
       "id": "data-center-and-site-power",
       "category": "global",
       "title": {
-        "zh": "越南資料中心動土，泰國供電規劃及鴻海模組製造更新",
-        "en": "Vietnam data center breaks ground as Thai power and Foxconn modular plans advance"
+        "zh": "胡志明市資料中心動土，印尼、馬來西亞與台灣有基礎設施進展",
+        "en": "Data center updates span a Vietnam groundbreaking, Indonesian plans and Malaysia connectivity"
       },
       "summary": {
-        "zh": "StarMason 在胡志明市動土，首期規劃 60MW IT 負載；泰國羅勇府資料中心首期規劃 130MW 供電。輝達公布鴻海將在休士頓製造 DSX POD，洋基工程則披露廠務工程的在手未認列金額。",
-        "en": "StarMason broke ground in Ho Chi Minh City with 60 MW of initial IT load planned, while the Rayong project plans 130 MW of first-phase supply. NVIDIA named Foxconn to make DSX PODs in Houston, and Yankey disclosed its factory engineering backlog."
+        "zh": "StarMason 在胡志明市動土，首期規劃 60MW IT 負載，印尼數位部官員則說明 2028 年將加快資料中心園區開發。CelcomDigi 與馬星簽署光纖合作備忘錄，台灣另核准亞馬遜資料中心子公司增資 59 億元用於營運。",
+        "en": "StarMason broke ground in Ho Chi Minh City with 60 MW of initial IT load planned, and an Indonesian official outlined faster zone development in 2028. CelcomDigi and Mah Sing signed a fiber memorandum, while Taiwan cleared NT$5.9 billion for Amazon’s local data center operating expenses."
       },
       "references": [
         {
@@ -53,64 +119,18 @@
         {
           "date": "2026-12-04",
           "storyId": 9
-        }
-      ]
-    },
-    {
-      "id": "materials-and-chip-packaging",
-      "category": "tech",
-      "title": {
-        "zh": "龍潭園區擴建核定，台越新增材料及封測設施進度",
-        "en": "Longtan expansion gains approval as Taiwan and Vietnam report materials and packaging projects"
-      },
-      "summary": {
-        "zh": "竹科管理局稱龍潭已獲行政院核定，規劃開發約 104.65 公頃。富士軟片新竹材料廠竣工，台灣廠商公布封測長約與設備交易，越南興安省有封測廠動工，UMS 另簽約擬購胡志明市兩座廠房。",
-        "en": "The park bureau said the government approved a roughly 104.65-hectare Longtan expansion. Fujifilm completed its Hsinchu materials plant, Taiwan companies reported packaging and equipment transactions, a packaging plant broke ground in Hung Yen, and UMS signed for two Ho Chi Minh City factories."
-      },
-      "references": [
-        {
-          "date": "2026-11-30",
-          "storyId": 6
         },
         {
-          "date": "2026-12-01",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-01",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-01",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-02",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-02",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-02",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-03",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-03",
+          "date": "2026-12-05",
           "storyId": 4
         },
         {
-          "date": "2026-12-04",
-          "storyId": 1
+          "date": "2026-12-05",
+          "storyId": 6
         },
         {
-          "date": "2026-12-04",
-          "storyId": 6
+          "date": "2026-12-05",
+          "storyId": 8
         }
       ]
     },
@@ -118,12 +138,12 @@
       "id": "networking-photonics-and-testing",
       "category": "tech",
       "title": {
-        "zh": "光學引擎設計定案，越南新增高速光模組產線規劃",
-        "en": "Optical engines reach tape-out and Gemtek plans high-speed production in Vietnam"
+        "zh": "伺服器與光通訊供應鏈公布營收、設計及投資進展",
+        "en": "Server and optical supply chains report revenue, design and investment updates"
       },
       "summary": {
-        "zh": "聯發科與 Ayar Labs 在台積電平台完成設計定案，正文稱越南新廠預計於 2027 年下半年投入高速模組生產。智邦公布液冷交換器已出貨，中華精測稱高階測試介面營收占比提高。",
-        "en": "MediaTek and Ayar Labs taped out designs on TSMC’s platform, while Gemtek targets a second-half 2027 start for high-speed modules in Vietnam. Accton reported liquid-cooled switch shipments, and CHPT said advanced test interfaces made up a larger revenue share."
+        "zh": "臻鼎 11 月伺服器、光模組與載板合計營收占比逾 33%，聯發科與 Ayar Labs 在台積電平台完成光學引擎設計定案。緯穎獲准向美國子公司增資 2.5 億美元，正文則規劃於越南生產高速光收發模組。",
+        "en": "Zhen Ding reported servers, optics and substrates at over 33% of November revenue, while MediaTek and Ayar Labs taped out optical engines on TSMC’s platform. Wiwynn gained approval for US$250 million in U.S. subsidiary funding, and Gemtek plans to make high-speed optical modules in Vietnam."
       },
       "references": [
         {
@@ -153,6 +173,14 @@
         {
           "date": "2026-12-04",
           "storyId": 4
+        },
+        {
+          "date": "2026-12-05",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-05",
+          "storyId": 5
         }
       ]
     },
@@ -202,12 +230,12 @@
       "id": "manufacturing-and-memory-demand",
       "category": "taiwan",
       "title": {
-        "zh": "記憶體、電源及工廠設備供應商更新營收",
-        "en": "Memory, power and factory equipment suppliers update revenue"
+        "zh": "記憶體、電源及工廠設備營運更新",
+        "en": "Updates in memory, power and factory equipment"
       },
       "summary": {
-        "zh": "台灣 11 月製造業 PMI 為 58.6，集邦估第三季全球 DRAM 營收季增 24.5%。博大與亞德客 11 月營收分別年增 50.83% 與約 22.8%，兩家公司供應的產品涵蓋電源與氣動元件。",
-        "en": "Taiwan’s November manufacturing PMI was 58.6, and TrendForce estimated third-quarter global DRAM revenue rose 24.5% sequentially. November revenue rose 50.83% at power supplier P-DUKE and about 22.8% at pneumatic component supplier AirTAC."
+        "zh": "集邦估第三季全球 DRAM 營收季增 24.5%，博大與亞德客 11 月營收均年增。美光桃園第三次勞資調解未達協議，公司稱廠區營運正常。",
+        "en": "TrendForce estimated third-quarter global DRAM revenue rose 24.5% sequentially, and both P-DUKE and AirTAC posted year-over-year November revenue growth. Micron’s third Taoyuan mediation ended without agreement, with the company reporting normal site operations."
       },
       "references": [
         {
@@ -245,6 +273,10 @@
         {
           "date": "2026-12-04",
           "storyId": 8
+        },
+        {
+          "date": "2026-12-05",
+          "storyId": 7
         }
       ]
     }

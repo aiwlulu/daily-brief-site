@@ -1,0 +1,1340 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T13:13:47.927Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣及東南亞科技製造、封測與資料中心",
+      "en": "Taiwan and Southeast Asia technology manufacturing, testing and data centers"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台灣核准高雄封測擴產與台積電赴日合資出資，同日臻鼎公布伺服器、光模組及載板合計占 11 月營收逾三成。",
+    "en": "Taiwan cleared the Kaohsiung testing expansion and TSMC’s contribution to a venture in Japan, while Zhen Ding reported servers, optical modules and substrates at over 30% of November sales."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台灣福雷電子高雄擴產案獲准，規劃投資 1,158 億元。",
+        "en": "Taiwan cleared ASE Test’s planned NT$115.8 billion expansion at three Kaohsiung sites."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "台積電獲准出資 2,820 億日圓，與索尼在熊本開發手機影像感測器。",
+        "en": "Taiwan approved TSMC’s ¥282 billion contribution to a Sony sensor venture in Kumamoto."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "臻鼎 11 月營收年增 42.07%，伺服器、光模組與載板合計占比逾 33%。",
+        "en": "Zhen Ding’s November revenue rose 42.07% on year. Servers, optics and substrates topped 33% of sales."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "印尼數位部官員列出資料中心發展時程，規劃 2028 年加快園區開發。",
+        "en": "An Indonesian official outlined a data center timetable with faster zone development in 2028."
+      }
+    },
+    {
+      "id": 8,
+      "text": {
+        "zh": "亞馬遜台灣資料中心子公司獲准增資 59 億元，用於營運支出。",
+        "en": "Taiwan cleared NT$5.9 billion in new capital for Amazon’s local data center operating expenses."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "ase-test-kaohsiung-expansion",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣福雷電子高雄三廠封測擴產案獲准，規劃投資 1,158 億元",
+        "en": "ASE Test gains approval for NT$115.8 billion Kaohsiung expansion"
+      },
+      "summary": {
+        "zh": "中央社與經濟日報報導，投資台灣事務所 12 月 4 日通過台灣福雷電子在高雄規劃投資新台幣 1,158 億元的擴產案。計畫在楠梓、大社及仁武三座廠區增設高階封測產線，預計新增 1,556 名本國員工。",
+        "en": "InvesTaiwan approved ASE Test’s planned NT$115.8 billion expansion in Kaohsiung on Dec. 4, CNA and Economic Daily News reported. The plan adds advanced assembly and test lines at sites in Nanzi, Dashe and Renwu and is expected to create 1,556 jobs for Taiwanese workers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "台灣福雷電子隸屬日月光集團。依投資台灣事務所說明，公司提供晶圓測試和成品測試，與集團的封裝服務銜接。",
+            "en": "ASE Test is part of ASE Group. InvesTaiwan said its wafer and final testing services complement the group’s packaging operations."
+          }
+        },
+        {
+          "label": {
+            "zh": "公告內容",
+            "en": "Disclosure"
+          },
+          "text": {
+            "zh": "計畫包含產線自動化、智慧檢測與即時用電監控。投資台灣事務所將生成式 AI 和 GPU 應用列為高階封測需求的來源。",
+            "en": "The plan includes production automation, automated inspection and real-time electricity monitoring. InvesTaiwan cited generative AI and GPU applications as sources of demand for advanced assembly and test."
+          }
+        }
+      ],
+      "metric": "1,158 億元",
+      "metricLabel": {
+        "zh": "規劃投資",
+        "en": "Planned investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 高雄三廠投資案",
+            "en": "CNA · Kaohsiung expansion"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612040166.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "日月光投控 · 2025 年度申報的子公司及業務",
+            "en": "ASE Technology Holding · Subsidiaries and activities in the 2025 filing"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R49.htm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 根留台灣審查與廠區規劃",
+            "en": "Economic Daily News · Approval and site plans"
+          },
+          "url": "https://money.udn.com/money/story/7307/9920464?from=edn_editorrelated_story",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "計畫廠區位於台灣高雄市楠梓區、大社區及仁武區。",
+        "en": "Project sites are in Nanzi, Dashe and Renwu districts, Kaohsiung, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "高階封裝測試、工廠自動化",
+          "en": "Advanced packaging and test, factory automation"
+        },
+        "chain": {
+          "zh": "晶圓測試至封裝與成品測試",
+          "en": "Wafer sort through packaging and final test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "擴產案規劃投資新台幣 1,158 億元。",
+            "en": "The expansion plan calls for NT$115.8 billion."
+          },
+          "demand": {
+            "zh": "投資台灣事務所指出，高階封測需求受到生成式 AI 與 GPU 應用帶動。",
+            "en": "InvesTaiwan cited generative AI and GPU applications as demand drivers for advanced assembly and test."
+          },
+          "fdi": {
+            "zh": "未公布外資變動。",
+            "en": "No change in foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣福雷電子提供日月光集團後段測試服務。",
+            "en": "ASE Test provides back-end testing within ASE Group."
+          },
+          "timing": {
+            "zh": "投資台灣事務所於 12 月 4 日通過申請。",
+            "en": "InvesTaiwan approved the application on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "各廠投產日期、測試機台數和新增有效產能尚未公布。",
+            "en": "Start dates, tester counts and incremental effective capacity by site were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "規劃投資",
+            "en": "Planned investment"
+          },
+          "current": 115.8,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "投資台灣事務所，由中央社報導",
+            "en": "InvesTaiwan, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612040166.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "預計新增本國員工",
+            "en": "Expected new Taiwanese employees"
+          },
+          "current": 1556,
+          "unit": "人",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "投資台灣事務所，由中央社報導",
+            "en": "InvesTaiwan, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612040166.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "規劃擴產廠區",
+            "en": "Sites in the expansion plan"
+          },
+          "current": 3,
+          "unit": "處",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "投資台灣事務所，由中央社報導",
+            "en": "InvesTaiwan, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612040166.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測電源與量測設備供應商可向台灣福雷電子確認三廠各自的測試平台、供電規格與驗證時程。各廠設備數量和投產批次仍待公布，設備需求規模尚無從確認。",
+        "en": "Test power and instrumentation suppliers could ask ASE Test which platforms, power specifications and qualification schedules apply at each site. Equipment demand remains uncertain until tester counts and production phases are disclosed."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "tsmc-sony-kumamoto-image-sensor-jv",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台積電獲准出資 2,820 億日圓，與索尼在熊本合資開發影像感測器",
+        "en": "Taiwan clears TSMC’s ¥282 billion investment in Sony sensor venture"
+      },
+      "summary": {
+        "zh": "中央社報導，台灣經濟部投審會 12 月 4 日核准台積電出資 2,820 億日圓，與索尼半導體在日本熊本合志市合作。雙方 8 月簽署正式協議，規劃在 2029 年量產智慧型手機影像感測器。",
+        "en": "Taiwan’s investment review committee cleared TSMC’s ¥282 billion contribution to a sensor venture with Sony Semiconductor in Koshi, Kumamoto, on Dec. 4, CNA reported. The partners signed a definitive agreement in August and expect smartphone image sensor production to start in 2029."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "雙方 8 月 11 日公布，索尼負責核心影像感測技術及產品規劃設計，合資公司將運用台積電的製程與製造技術。索尼將是唯一具控制權的股東，並計畫將合資公司納入索尼集團合併報表。",
+            "en": "On Aug. 11, the companies said Sony would lead core sensor technology, product planning and design, while the venture would use TSMC’s process and manufacturing technology. Sony will be the sole controlling shareholder and plans to consolidate the venture."
+          }
+        },
+        {
+          "label": {
+            "zh": "公告內容",
+            "en": "Disclosure"
+          },
+          "text": {
+            "zh": "依 8 月協議，索尼計畫以現金及資產合計出資約 4,650 億日圓，台積電計畫以現金出資約 2,820 億日圓，雙方預計視市場與業務條件分期投入。",
+            "en": "Under the August agreement, Sony plans to contribute about ¥465 billion in cash and assets, and TSMC about ¥282 billion in cash. Both contributions are expected to be made in phases based on market and business conditions."
+          }
+        }
+      ],
+      "metric": "2,820 億日圓",
+      "metricLabel": {
+        "zh": "台積電獲准出資",
+        "en": "TSMC contribution approved in Taiwan"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 投審會對外投資核准案",
+            "en": "CNA · Outbound investment approvals"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612040198.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "索尼半導體與台積電 · 合資正式協議",
+            "en": "Sony Semiconductor and TSMC · Definitive joint venture agreement"
+          },
+          "url": "https://www.sony-semicon.com/en/news/2026/2026081101.html",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "計畫廠址位於日本熊本縣合志市，涉及索尼新建廠房。",
+        "en": "The project site involves Sony’s newly built fab in Koshi, Kumamoto Prefecture, Japan."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣、日本",
+          "en": "Taiwan, Japan"
+        },
+        "industries": {
+          "zh": "晶圓製造、智慧型手機影像感測器",
+          "en": "Wafer fabrication, smartphone image sensors"
+        },
+        "chain": {
+          "zh": "影像感測器設計至晶圓製造",
+          "en": "Image sensor design through wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "台積電獲准出資 2,820 億日圓，約 18.8 億美元。",
+            "en": "TSMC received approval to contribute ¥282 billion, equivalent to about US$1.88 billion."
+          },
+          "demand": {
+            "zh": "未公布量化變化。",
+            "en": "No quantified change was disclosed."
+          },
+          "fdi": {
+            "zh": "台灣核准台積電對日本投資。",
+            "en": "Taiwan approved TSMC’s outbound investment in Japan."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "合資公司結合索尼的感測器設計與台積電的製程技術。",
+            "en": "The venture combines Sony’s sensor design and TSMC’s process technology."
+          },
+          "timing": {
+            "zh": "12 月 4 日的進展是台灣投審會核准，2029 年量產為雙方 8 月公布的時程。",
+            "en": "Taiwan’s approval came on Dec. 4. The 2029 production target dates to the August announcement."
+          },
+          "unknowns": {
+            "zh": "正式協議仍列明交割條件。雙方尚未宣布完成交割或公布晶圓月產能。",
+            "en": "The definitive agreement remains subject to closing conditions. The partners have not announced completion or monthly wafer capacity."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "台積電獲准出資",
+            "en": "TSMC approved contribution"
+          },
+          "current": 282,
+          "unit": "JPY billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "經濟部投資審議會，由媒體報導",
+            "en": "MOEA Department of Investment Review, as reported by media"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612040198.aspx",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "台積電獲准出資折合美元",
+            "en": "TSMC approved contribution, USD equivalent"
+          },
+          "current": 1.88,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "經濟部投資審議會，由媒體報導",
+            "en": "MOEA Department of Investment Review, as reported by media"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612040198.aspx",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "索尼規劃現金及資產出資",
+            "en": "Sony planned cash and asset contribution"
+          },
+          "current": 465,
+          "unit": "JPY billion",
+          "period": {
+            "zh": "2026 年 8 月 11 日正式協議",
+            "en": "Aug. 11, 2026 definitive agreement"
+          },
+          "owner": {
+            "zh": "索尼半導體與台積電",
+            "en": "Sony Semiconductor and TSMC"
+          },
+          "sourceUrl": "https://www.sony-semicon.com/en/news/2026/2026081101.html",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "製程電源及量測設備供應商可向合資公司確認影像感測器製程、設備規格由誰核定，以及日本廠驗證時程。公開資料仍缺少晶圓產能與機台清單。",
+        "en": "Process power and metrology suppliers could ask the venture which sensor processes are planned, who approves equipment specifications and when qualification starts in Japan. Public disclosures do not specify wafer capacity or tool lists."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "zhen-ding-november-2026-revenue",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "臻鼎 11 月營收 257.45 億元，伺服器、光模組與載板合計占比逾 33%",
+        "en": "Zhen Ding November revenue rises 42.07% as three product lines exceed 33% of sales"
+      },
+      "summary": {
+        "zh": "臻鼎 12 月 4 日公布 11 月自結合併營收新台幣 257.45 億元，年增 42.07%、月減 5.34%。公司表示，伺服器、光模組與 IC 載板合計營收占比首度突破 33%，行動通訊客戶備貨轉淡則是整體營收月減的主要原因。",
+        "en": "Zhen Ding reported preliminary November revenue of NT$25.745 billion on Dec. 4, up 42.07% year over year and down 5.34% from October. Servers, optical modules and IC substrates together exceeded 33% of sales for the first time. The company attributed the overall monthly decline mainly to the end of peak mobile customer stocking."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "臻鼎供應印刷電路板、IC 載板等產品，應用包括伺服器、高速光通訊及行動裝置。公司說，伺服器、光模組與 IC 載板合計營收仍較 10 月上升。",
+            "en": "Zhen Ding supplies printed circuit boards and IC substrates used in servers, high-speed optical communications and mobile devices. The company said combined sales from servers, optical modules and IC substrates still rose from October."
+          }
+        },
+        {
+          "label": {
+            "zh": "公告內容",
+            "en": "Disclosure"
+          },
+          "text": {
+            "zh": "公司公告列出 2025 年 11 月營收 181.21 億元，2026 年 10 月營收 271.97 億元。2026 年前 11 個月累計 2,067.25 億元，年增 26.67%。",
+            "en": "The company reported NT$18.121 billion for November 2025 and NT$27.197 billion for October 2026. Revenue for January through November 2026 was NT$206.725 billion, up 26.67% from a year earlier."
+          }
+        }
+      ],
+      "metric": "257.45 億元",
+      "metricLabel": {
+        "zh": "11 月合併營收",
+        "en": "November consolidated revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "臻鼎 · 11 月營收報告與比較基期",
+            "en": "Zhen Ding · November revenue and comparison periods"
+          },
+          "url": "https://www.zdtco.com/download/upload2026_12_04220261204134417zvj3bxYEy1pdf#page=1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "印刷電路板、IC 載板、伺服器、光模組",
+          "en": "PCBs, IC substrates, servers and optical modules"
+        },
+        "chain": {
+          "zh": "印刷電路板與載板至伺服器整機",
+          "en": "Circuit boards and substrates through server integration"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "公司稱伺服器、光模組與載板合計營收月增，行動通訊產品備貨趨淡。",
+            "en": "The company reported higher combined sales for servers, optical modules and substrates and cooler mobile stocking."
+          },
+          "fdi": {
+            "zh": "未公布外資變動。",
+            "en": "No change in foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "數據涵蓋伺服器板件、光通訊與封裝載板。",
+            "en": "The release covers server boards, optical communications and package substrates."
+          },
+          "timing": {
+            "zh": "12 月 4 日公布 11 月自結數。",
+            "en": "The preliminary November figures were released Dec. 4."
+          },
+          "unknowns": {
+            "zh": "月報未分列三項產品的營收及毛利，最終營收以簽證財報為準。",
+            "en": "The monthly release does not break out sales or margins for the three product lines. Audited statements provide the final figures."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 25.745025,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov. 2026"
+          },
+          "owner": {
+            "zh": "臻鼎科技控股",
+            "en": "Zhen Ding Technology Holding"
+          },
+          "sourceUrl": "https://www.zdtco.com/download/upload2026_12_04220261204134417zvj3bxYEy1pdf#page=1",
+          "kind": "公司實績，自結",
+          "comparison": "YoY",
+          "base": 18.120795,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "Nov. 2025"
+          },
+          "reportedRate": 0.4207,
+          "baseStatus": "公司公告可比基期"
+        },
+        {
+          "name": {
+            "zh": "11 月營收月變動",
+            "en": "November monthly revenue change"
+          },
+          "current": -0.0534,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov. 2026"
+          },
+          "owner": {
+            "zh": "臻鼎科技控股",
+            "en": "Zhen Ding Technology Holding"
+          },
+          "sourceUrl": "https://www.zdtco.com/download/upload2026_12_04220261204134417zvj3bxYEy1pdf#page=1",
+          "kind": "公司實績，自結",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "月比，2026 年 10 月公布基期新台幣 271.97086 億元"
+        },
+        {
+          "name": {
+            "zh": "三項業務合計營收占比下限",
+            "en": "Combined revenue share threshold for three product lines"
+          },
+          "current": 0.33,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov. 2026"
+          },
+          "owner": {
+            "zh": "臻鼎科技控股",
+            "en": "Zhen Ding Technology Holding"
+          },
+          "sourceUrl": "https://www.zdtco.com/download/upload2026_12_04220261204134417zvj3bxYEy1pdf#page=1",
+          "kind": "公司實績，高於門檻",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司僅揭露高於此門檻"
+        },
+        {
+          "name": {
+            "zh": "前 11 個月合併營收",
+            "en": "Eleven-month consolidated revenue"
+          },
+          "current": 206.725394,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "Jan. to Nov. 2026"
+          },
+          "owner": {
+            "zh": "臻鼎科技控股",
+            "en": "Zhen Ding Technology Holding"
+          },
+          "sourceUrl": "https://www.zdtco.com/download/upload2026_12_04220261204134417zvj3bxYEy1pdf#page=1",
+          "kind": "公司實績，自結",
+          "comparison": "YoY",
+          "base": 163.200324,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "Jan. to Nov. 2025"
+          },
+          "reportedRate": 0.2667,
+          "baseStatus": "公司公告可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "供應臻鼎載板與高階板製程電源、量測及檢測設備的業者，可分別查證伺服器板件、光模組與 IC 載板採用的製程和認證進度。合計營收無法推知個別產品的設備需求。",
+        "en": "Power, metrology and inspection equipment suppliers could verify process requirements and qualification progress separately for server boards, optical modules and IC substrates. Combined revenue does not establish equipment demand for any individual line."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "indonesia-datacenter-development-stages-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "印尼數位部官員說明資料中心分階段規劃，2028 年著重園區開發",
+        "en": "Indonesian official outlines data center program, with zone development in 2028"
+      },
+      "summary": {
+        "zh": "印尼通訊與數位事務部官員 12 月 3 日在雅加達說明資料中心發展時程，規劃 2027 年先完善治理制度、2028 年加快園區開發。既有策略計畫將 2029 年人均資料中心容量目標訂為 6.87 瓦。",
+        "en": "An Indonesian digital ministry official outlined the country’s data center timetable in Jakarta on Dec. 3, with work on governance in 2027 and faster zone development in 2028. The existing strategic plan targets 6.87 watts of data center capacity per person in 2029."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "據 ANTARA 報導，數位基礎設施策略與政策主管 Denny Setiawan 將電力、網路、冷卻和土地列為發展條件。他表示，大雅加達地區將側重雲端服務、金融與低延遲推論，巴淡及民丹則著眼於區域和國際需求。",
+            "en": "ANTARA reported that digital infrastructure official Denny Setiawan cited electricity, connectivity, cooling and land as prerequisites. He said Greater Jakarta would focus on cloud services, finance and low-latency inference, while Batam and Bintan would target regional and international demand."
+          }
+        },
+        {
+          "label": {
+            "zh": "時程",
+            "en": "Timing"
+          },
+          "text": {
+            "zh": "官員說明的後兩階段是 2029 年推進中期發展目標，以及 2030 年鞏固區域布局。部會既有策略計畫列出 2024 年基準值為每人 0.74 瓦。",
+            "en": "The remaining stages he outlined were advancing national medium-term goals in 2029 and consolidating Indonesia’s regional position in 2030. The ministry’s existing strategy lists a 2024 baseline of 0.74 watts per person."
+          }
+        }
+      ],
+      "metric": "6.87 瓦／人",
+      "metricLabel": {
+        "zh": "2029 年既有規劃目標",
+        "en": "Existing 2029 capacity target"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "ANTARA · 印尼數位部官員說明",
+            "en": "ANTARA · Remarks by Indonesia’s digital infrastructure official"
+          },
+          "url": "https://www.antaranews.com/berita/5897507/pemerintah-kembangkan-ekosistem-pusat-data-nasional-secara-bertahap",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "印尼通訊與數位事務部 · 2025 至 2029 年策略計畫",
+            "en": "Indonesia’s Ministry of Communication and Digital Affairs · 2025 to 2029 strategic plan"
+          },
+          "url": "https://janjikinerja.layanan.go.id/janjikinerja/download.php?ZmlsZSUzRGRva18xX2ZpbGVfcmVuc3RyYV8yMDI1LnBkZg=%3D#page=131",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-03",
+        "countries": {
+          "zh": "印尼",
+          "en": "Indonesia"
+        },
+        "industries": {
+          "zh": "資料中心、供電與散熱",
+          "en": "Data centers, power and cooling"
+        },
+        "chain": {
+          "zh": "電力及冷卻基礎設施至資料中心",
+          "en": "Power and cooling infrastructure for data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布量化變化。",
+            "en": "No quantified change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資變動。",
+            "en": "No change in foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "規劃涵蓋資料中心園區與供電、冷卻等設施。",
+            "en": "The program covers data center zones and infrastructure including power and cooling."
+          },
+          "timing": {
+            "zh": "官員於 12 月 3 日說明分階段時程。",
+            "en": "The official outlined the stages on Dec. 3."
+          },
+          "unknowns": {
+            "zh": "分階段說明由 ANTARA 引述官員談話，未見同步公布個別專案的預算、核准文件或裝置容量。",
+            "en": "ANTARA reported the official’s remarks. No accompanying project budgets, approvals or installed capacities were disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "人均資料中心容量目標",
+            "en": "Data center capacity target per person"
+          },
+          "current": 6.87,
+          "unit": "W/person",
+          "period": {
+            "zh": "2029 年",
+            "en": "2029"
+          },
+          "owner": {
+            "zh": "印尼通訊與數位事務部",
+            "en": "Indonesia’s Ministry of Communication and Digital Affairs"
+          },
+          "sourceUrl": "https://janjikinerja.layanan.go.id/janjikinerja/download.php?ZmlsZSUzRGRva18xX2ZpbGVfcmVuc3RyYV8yMDI1LnBkZg=%3D#page=131",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": 0.74,
+          "basePeriod": {
+            "zh": "2024 年",
+            "en": "2024"
+          },
+          "reportedRate": null,
+          "baseStatus": "策略計畫明列基準"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心供電與冷卻供應商可向園區開發商確認電網接入、備援架構和機房設計時程。全國人均容量目標尚無法換算成特定園區的設備用量。",
+        "en": "Data center power and cooling suppliers could check grid connections, redundancy design and facility schedules with zone developers. The national per capita target cannot establish equipment requirements at individual sites."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "wiwynn-us-cloud-server-subsidiary-capital",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "緯穎獲准增資美國子公司 2.5 億美元，用於雲端伺服器業務",
+        "en": "Taiwan clears Wiwynn’s US$250 million capital injection into U.S. server unit"
+      },
+      "summary": {
+        "zh": "中央社及鉅亨網報導，經濟部投審會 12 月 4 日核准緯穎以 2.5 億美元增資美國子公司 Wiwynn Technology Corporation。核准用途涵蓋雲端伺服器產品的生產及配銷。",
+        "en": "Taiwan’s investment review committee cleared Wiwynn to inject US$250 million into its U.S. subsidiary on Dec. 4, CNA and Anue reported. The approved purpose covers cloud server production and distribution."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "緯穎董事會已於 11 月 6 日通過對美國子公司的增資案。這次投審會核准的用途涵蓋雲端伺服器製造及配銷。",
+            "en": "Wiwynn’s board approved funding for the U.S. subsidiary on Nov. 6. The Taiwanese regulator’s December approval covers cloud server manufacturing and distribution."
+          }
+        }
+      ],
+      "metric": "2.5 億美元",
+      "metricLabel": {
+        "zh": "獲准增資",
+        "en": "Approved capital injection"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 投審會對外投資核准案",
+            "en": "CNA · Outbound investment approvals"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612040198.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "緯穎 · 第三季財報新聞稿及增資決議",
+            "en": "Wiwynn · Third-quarter release and capital decision"
+          },
+          "url": "https://www.wiwynn.com/zh/news/wiwynn-reports-third-quarter-2026-financial-results?hs_amp=true",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "鉅亨網 · 投審會僑外與對外投資核准案",
+            "en": "Anue · Inbound and outbound investment approvals"
+          },
+          "url": "https://news.cnyes.com/news/id/6680703",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣、美國",
+          "en": "Taiwan, United States"
+        },
+        "industries": {
+          "zh": "ODM、雲端伺服器",
+          "en": "ODM, cloud servers"
+        },
+        "chain": {
+          "zh": "伺服器整機製造與配銷",
+          "en": "Server assembly and distribution"
+        },
+        "changes": {
+          "investment": {
+            "zh": "台灣核准 2.5 億美元增資。",
+            "en": "Taiwan approved the US$250 million capital injection."
+          },
+          "demand": {
+            "zh": "未公布量化變化。",
+            "en": "No quantified change was disclosed."
+          },
+          "fdi": {
+            "zh": "由台灣母公司對美國子公司增資。",
+            "en": "The Taiwanese parent will inject capital into its U.S. subsidiary."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "核准用途涉及台灣 ODM 的海外伺服器生產及配銷。",
+            "en": "The approval covers overseas server manufacturing and distribution by a Taiwanese ODM."
+          },
+          "timing": {
+            "zh": "監管核准日期為 12 月 4 日。",
+            "en": "Regulatory approval came on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "核准細節引自媒體報導，未見公告原文可核對，也未披露款項到位、指定產線或增產規模。",
+            "en": "The approval details come from media reports. The original notice was unavailable, and funding, specific lines and incremental output were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "核准增資",
+            "en": "Approved capital injection"
+          },
+          "current": 0.25,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "經濟部投資審議會，由媒體報導",
+            "en": "MOEA Department of Investment Review, as reported by media"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612040198.aspx",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "伺服器機櫃的電源供應商可向緯穎確認美國子公司負責哪些組裝及測試工序、機櫃規格是否有變。增資用途涵蓋生產及配銷，尚無細項可對照設備採購。",
+        "en": "Rack power suppliers could ask Wiwynn which assembly and test steps the U.S. subsidiary handles and whether rack specifications will change. The allocation between production and distribution is unknown, as are any equipment purchases."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "celcomdigi-mah-sing-fibre-memorandum",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "CelcomDigi 與馬星集團簽備忘錄，評估三處開發案的光纖連線",
+        "en": "CelcomDigi and Mah Sing to explore fiber connectivity across three developments"
+      },
+      "summary": {
+        "zh": "CelcomDigi 與馬星集團 12 月 4 日在馬來西亞公布合作備忘錄，評估雪蘭莪與柔佛三個開發案的光纖連線及數位服務。範圍涵蓋萬宜規劃中的資料中心園區，以及柔佛兩處有資料中心開發機會的基地。",
+        "en": "CelcomDigi and Mah Sing announced a collaboration memorandum in Malaysia on Dec. 4 to explore fiber and digital services at three developments in Selangor and Johor. It covers a planned data center hub in Bangi and two Johor sites where Mah Sing has identified potential data center developments."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "CelcomDigi 表示，雙方將研究專線上網、網際網路轉接與管理式密集波分多工服務。古來園區位於柔佛新加坡經濟特區，光纖服務也涵蓋園區內其他產業的連線需求。",
+            "en": "CelcomDigi said the partners would explore dedicated internet access, IP transit and managed dense wavelength division multiplexing. The Kulai site is in the Johor-Singapore Special Economic Zone, where fiber would also serve other industrial users."
+          }
+        }
+      ],
+      "metric": "3 處",
+      "metricLabel": {
+        "zh": "備忘錄涵蓋開發案",
+        "en": "Developments covered"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "CelcomDigi · 與馬星集團合作備忘錄",
+            "en": "CelcomDigi · Collaboration memorandum with Mah Sing"
+          },
+          "url": "https://corporate.celcomdigi.com/news/celcomdigi-mah-sing-advances-strategic-partnership-in-the-data-centre-ecosystem",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "開發基地位於馬來西亞雪蘭莪州萬宜的 Southville City，以及柔佛州新山的 Meridin East 和古來的 MS Industrial Park。",
+        "en": "The sites are Southville City in Bangi, Selangor, and Meridin East in Johor Bahru and MS Industrial Park in Kulai, Johor, Malaysia."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "資料中心光纖連網、工業園區",
+          "en": "Data center fiber connectivity, industrial parks"
+        },
+        "chain": {
+          "zh": "光纖網路至機房與工廠",
+          "en": "Fiber networks serving data centers and factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布量化變化。",
+            "en": "No quantified change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資變動。",
+            "en": "No change in foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "合作範圍是資料中心與工業開發案的光纖網路。",
+            "en": "The cooperation concerns fiber connectivity for data center and industrial developments."
+          },
+          "timing": {
+            "zh": "雙方於 12 月 4 日公布合作備忘錄。",
+            "en": "The memorandum was announced on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "公司尚未公布商用服務合約、建置日期、頻寬或資料中心電力容量。",
+            "en": "Commercial contracts, rollout dates, bandwidth and data center power capacity were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "涵蓋開發案",
+            "en": "Developments covered"
+          },
+          "current": 3,
+          "unit": "處",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "CelcomDigi",
+            "en": "CelcomDigi"
+          },
+          "sourceUrl": "https://corporate.celcomdigi.com/news/celcomdigi-mah-sing-advances-strategic-partnership-in-the-data-centre-ecosystem",
+          "kind": "公司實績，已簽備忘錄",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "機房供電與量測供應商可向馬星集團確認萬宜案的建置階段，以及柔佛兩地是否已確定資料中心租戶。備忘錄聚焦連網服務，三處的機房負載及電源規格仍待確認。",
+        "en": "Data center power and instrumentation suppliers could check the construction phase at Bangi and whether Mah Sing has identified tenants at the Johor sites. The memorandum concerns connectivity, with facility loads and electrical specifications still unconfirmed."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "micron-taoyuan-labor-mediation-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：美光與桃園工會第三次調解未達協議，12 月 18 日再談",
+        "en": "Follow-up: Micron and Taoyuan union set Dec. 18 talks after third mediation"
+      },
+      "summary": {
+        "zh": "美光與桃園工會 12 月 4 日在桃園進行第三次勞資調解，雙方未達協議，下一次調解訂於 12 月 18 日。美光表示，桃園廠區營運正常，並希望工會在 12 月 7 日前回覆獎酬方案。",
+        "en": "Micron and its Taoyuan union ended a third mediation session in Taoyuan on Dec. 4 without agreement, with another session set for Dec. 18. Micron said the site was operating normally and asked the union to reply to its compensation proposal by Dec. 7."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "據 Newtalk 引述桃園市勞動局，兩方在部分條文上縮小差距，仍對協商冷卻期和和平條款有分歧。中央社引述美光稱，方案涉及新增季度利潤獎金、擴大生產獎金適用範圍及調高輪班津貼。",
+            "en": "Newtalk, citing Taoyuan’s labor department, said the sides made progress on some provisions but differed on the cooling-off period and labor peace clause. CNA reported that Micron’s proposal included quarterly profit bonuses, broader production bonus eligibility and higher shift allowances."
+          }
+        }
+      ],
+      "metric": "12 月 18 日",
+      "metricLabel": {
+        "zh": "下次調解",
+        "en": "Next mediation"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 美光會後說明",
+            "en": "CNA · Micron’s statement after mediation"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612040181.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Newtalk · 工會訪問及桃園市勞動局說明",
+            "en": "Newtalk · Union interview and Taoyuan labor department account"
+          },
+          "url": "https://newtalk.tw/news/view/2026-12-04/1075459",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "記憶體晶圓製造",
+          "en": "Memory wafer fabrication"
+        },
+        "chain": {
+          "zh": "記憶體晶圓廠營運",
+          "en": "Memory fabrication operations"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布量化變化。",
+            "en": "No quantified change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資變動。",
+            "en": "No change in foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "協商涉及美光桃園廠區的獎酬與班別津貼。",
+            "en": "The talks concern compensation and shift allowances at Micron’s Taoyuan operations."
+          },
+          "timing": {
+            "zh": "第三次調解於 12 月 4 日舉行。",
+            "en": "The third mediation took place Dec. 4."
+          },
+          "unknowns": {
+            "zh": "雙方尚未簽署最終條款。廠區營運正常為美光說法，未有獨立的稼動率或出貨量資料。",
+            "en": "Final terms remain unsigned. The operating status is Micron’s account, with no independent utilization or shipment figures available."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "本次調解次序",
+            "en": "Mediation session number"
+          },
+          "current": 3,
+          "unit": "sessions",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "桃園市勞動局，由 Newtalk 報導",
+            "en": "Taoyuan labor department, reported by Newtalk"
+          },
+          "sourceUrl": "https://newtalk.tw/news/view/2026-12-04/1075459",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "美光桃園廠的電源、量測與維護供應商可區分例行廠務時程與獎酬協商進度，並向廠方核對既定驗收安排。公開報導未提供產線稼動率，協商進度也不足以推估設備需求。",
+        "en": "Power, metrology and service suppliers could confirm scheduled acceptance work with Micron’s Taoyuan sites while tracking labor talks separately. The reporting provides no line utilization data and the talks do not establish equipment demand."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "aws-taiwan-data-center-operating-capital",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣核准亞馬遜資料中心子公司增資 59 億元，用於營運支出",
+        "en": "Taiwan clears NT$5.9 billion capital injection for Amazon data center operations"
+      },
+      "summary": {
+        "zh": "自由財經和鉅亨網報導，經濟部投審會 12 月 4 日核准美商 A100 ROW 對台灣亞馬遜資料中心服務公司增資新台幣 59 億元。公開報導列出的用途為營運支出。",
+        "en": "Taiwan’s investment review committee cleared U.S. company A100 ROW to inject NT$5.9 billion into Amazon’s Taiwan data center services company on Dec. 4, Liberty Times and Anue reported. The stated use is operating expenses."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "亞馬遜於 2025 年 6 月宣布啟用 AWS 亞太（台北）區域，讓客戶在台灣執行工作負載及儲存資料。該公告提供既有服務背景。",
+            "en": "Amazon announced the AWS Asia Pacific (Taipei) Region in June 2025 to allow customers to run workloads and store data in Taiwan. The launch provides context for the existing cloud service footprint."
+          }
+        }
+      ],
+      "metric": "59 億元",
+      "metricLabel": {
+        "zh": "獲准增資",
+        "en": "Approved capital injection"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "鉅亨網 · 投審會僑外與對外投資核准案",
+            "en": "Anue · Inbound and outbound investment approvals"
+          },
+          "url": "https://news.cnyes.com/news/id/6680703",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "自由財經 · 僑外投資核准用途",
+            "en": "Liberty Times · Approved use of the capital injection"
+          },
+          "url": "https://stock.ltn.com.tw/article/akffwlcvd16u",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "亞馬遜 · 台北區域啟用公告",
+            "en": "Amazon · Taipei Region launch"
+          },
+          "url": "https://press.aboutamazon.com/2025/6/amazon-launches-infrastructure-region-in-taiwan",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "美國、台灣",
+          "en": "United States, Taiwan"
+        },
+        "industries": {
+          "zh": "資料中心與雲端基礎設施",
+          "en": "Data centers and cloud infrastructure"
+        },
+        "chain": {
+          "zh": "雲端資料中心營運",
+          "en": "Cloud data center operations"
+        },
+        "changes": {
+          "investment": {
+            "zh": "核准增資新台幣 59 億元，用於營運支出。",
+            "en": "The approved NT$5.9 billion capital injection is for operating expenses."
+          },
+          "demand": {
+            "zh": "未公布量化變化。",
+            "en": "No quantified change was disclosed."
+          },
+          "fdi": {
+            "zh": "由美商 A100 ROW 增資台灣子公司。",
+            "en": "U.S. company A100 ROW will inject capital into the Taiwan subsidiary."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "申請用途與台灣資料中心營運有關。",
+            "en": "The application concerns data center operations in Taiwan."
+          },
+          "timing": {
+            "zh": "媒體報導的核准日期為 12 月 4 日。",
+            "en": "Media reports place the approval on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "核准金額與用途據媒體報導。公開資料未列支出明細、擴建場址或新增 IT 負載。",
+            "en": "Media reports provide the approved amount and purpose. Public material does not specify spending items, expansion sites or incremental IT load."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "核准增資",
+            "en": "Approved capital injection"
+          },
+          "current": 5.9,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "經濟部投資審議會，由媒體報導",
+            "en": "MOEA Department of Investment Review, as reported by media"
+          },
+          "sourceUrl": "https://news.cnyes.com/news/id/6680703",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心電力及維護供應商可確認增資涵蓋的支出類別，以及是否涉及既有台灣機房的電源維護或汰換。核准用途只有營運支出，設備規格與採購時程仍無法確認。",
+        "en": "Data center power and maintenance suppliers could ask whether the operating funds include power maintenance or replacement at existing facilities. The approved purpose is operating expenses, with equipment specifications and procurement dates unconfirmed."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "高雄擴產案公布了哪些可量化的項目？",
+        "en": "What did the Kaohsiung expansion announcement quantify?"
+      },
+      "text": {
+        "zh": "投資台灣事務所披露整案投資額、三處廠區及預計新增員工人數，但未分列各廠產能。",
+        "en": "InvesTaiwan disclosed the project investment, three locations and expected hiring, with no site-level output targets."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "熊本案的出資方式與投產時程從何而來？",
+        "en": "Where do the Kumamoto funding terms and production timeline come from?"
+      },
+      "text": {
+        "zh": "索尼與台積電 8 月簽署的正式協議載有分期出資安排，雙方同月公布預計 2029 年量產。",
+        "en": "The definitive August agreement sets out phased capital contributions, and the companies announced a 2029 production target that month."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "為何臻鼎總營收月減，三項業務合計仍可月增？",
+        "en": "How could Zhen Ding’s overall sales fall while the three product lines grew?"
+      },
+      "text": {
+        "zh": "總營收包含行動通訊等業務。公司將整體月減主要歸因於手機備貨旺季尾聲，並另行揭露伺服器、光模組及載板合計營收月增。",
+        "en": "Total revenue includes mobile communications and other businesses. The company attributed the overall drop mainly to the end of peak smartphone stocking while reporting a monthly increase for servers, optical modules and substrates combined."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "核准增資、規劃投資與產能目標各有不同口徑。高雄案的新增封測產能、亞馬遜台灣案的機房負載，以及印尼個別園區的裝置容量尚未公布。",
+    "en": "Capital approvals, planned investment and capacity targets measure different things. Incremental testing capacity in Kaohsiung, IT load tied to Amazon’s Taiwan capital injection and installed capacity at individual Indonesian zones remain undisclosed."
+  }
+}
