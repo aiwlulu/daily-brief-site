@@ -12,11 +12,11 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
+    outputs:
+      commit: ${{ steps.published.outputs.commit }}
+      artifact: ${{ steps.published.outputs.artifact }}
     steps:
       - name: Checkout current published main
         uses: actions/checkout@v4
@@ -24,10 +24,12 @@ jobs:
           ref: main
           fetch-depth: 0
       - name: Resolve current main before validating and deploying
+        id: published
         run: |
           git fetch origin main
           git checkout --detach origin/main
-          echo "Deploying published commit $(git rev-parse HEAD)"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "artifact=github-pages-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - name: Validate content
         run: |
           node --check docs/app.js
@@ -48,9 +50,25 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+          name: ${{ steps.published.outputs.artifact }}
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the commit in the Pages artifact
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.build.outputs.commit }}
+      - name: Confirm the deployment commit
+        run: echo "Deploying published commit $(git rev-parse HEAD)"
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact }}
       - name: Verify current published edition and downloads are reachable
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
