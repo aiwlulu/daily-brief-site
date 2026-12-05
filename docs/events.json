@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "events": [
     {
       "id": "ocp-global-2026",
@@ -380,15 +380,15 @@
         "en": "Tokyo Big Sight, Ariake Central Tower Hall & Conference and TFT Building, Tokyo, Japan"
       },
       "focus": {
-        "zh": "半導體設備、材料與後段製程",
-        "en": "Semiconductor equipment, materials and back-end processes"
+        "zh": "半導體設備、材料與後段製程。主辦方另列台灣館位於東京國際展示場西 2 館。",
+        "en": "Semiconductor equipment, materials and back-end processes. The organizer lists the Taiwan Pavilion in Tokyo Big Sight West Hall 2."
       },
       "source": {
         "name": {
-          "zh": "SEMI · SEMICON Japan 活動概覽",
-          "en": "SEMI · SEMICON Japan event overview"
+          "zh": "SEMI · SEMICON Japan 台灣館與展期",
+          "en": "SEMI · SEMICON Japan dates and Taiwan Pavilion"
         },
-        "url": "https://www.semiconjapan.org/en/about"
+        "url": "https://www.semiconjapan.org/en/exhibits/regional-pavilions"
       }
     },
     {
@@ -896,8 +896,8 @@
         "en": "Data Center and Power Southeast Asia Summit 2027"
       },
       "place": {
-        "zh": "馬來西亞吉隆坡，主辦方尚未公布會場",
-        "en": "Kuala Lumpur, Malaysia; organizer has not listed a venue"
+        "zh": "馬來西亞吉隆坡 · Grand Mercure Kuala Lumpur Bukit Bintang",
+        "en": "Grand Mercure Kuala Lumpur Bukit Bintang, Kuala Lumpur, Malaysia"
       },
       "focus": {
         "zh": "議程涵蓋資料中心建置、電力供應及冷卻。",
@@ -905,10 +905,10 @@
       },
       "source": {
         "name": {
-          "zh": "The Landing Group · 活動日期與城市",
-          "en": "The Landing Group · Dates and host city"
+          "zh": "DCPSEA · 馬來西亞會場與日期",
+          "en": "DCPSEA · Malaysia venue and dates"
         },
-        "url": "https://www.aidcapac.com/event-details/data-center-and-power-southeast-asia-malaysia-2027"
+        "url": "https://malaysia.aidcapac.com/venue"
       }
     },
     {
@@ -961,6 +961,32 @@
           "en": "Economic Daily News · Energy Vision Summit agenda"
         },
         "url": "https://money.udn.com/ACT/2026/greenenergy/index.html"
+      }
+    },
+    {
+      "id": "ces-2027",
+      "start": "2027-01-06",
+      "end": "2027-01-09",
+      "type": "systems",
+      "region": "us",
+      "name": {
+        "zh": "CES 2027 國際消費性電子展",
+        "en": "CES 2027"
+      },
+      "place": {
+        "zh": "美國拉斯維加斯 · 拉斯維加斯會議中心、Venetian Expo 等展區",
+        "en": "Las Vegas Convention Center, Venetian Expo and other sites, Las Vegas, United States"
+      },
+      "focus": {
+        "zh": "智慧系統與電子應用。台灣科技新創基地籌組台灣科技新創館，展期為 1 月 6 日至 9 日。",
+        "en": "Smart systems and electronics. Taiwan Tech Arena is organizing a Taiwan startup pavilion for the Jan. 6 to 9 show."
+      },
+      "source": {
+        "name": {
+          "zh": "CTA · CES 官方展期",
+          "en": "CTA · Official CES dates"
+        },
+        "url": "https://www.ces.tech/plan-your-visit/dates-and-hours"
       }
     }
   ]

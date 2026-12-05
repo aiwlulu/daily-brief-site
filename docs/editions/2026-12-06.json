@@ -1,0 +1,1637 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T08:12:12.117Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞的晶圓製造、封裝、資料中心與電源散熱供應鏈",
+      "en": "Taiwan and Southeast Asia wafer fabrication, packaging, data centers, and power and cooling supply chains"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台積電確認鳳凰城第五座晶圓廠已動土，英特爾則說明檳城封裝廠的首階段營運與兩年裝機規劃。",
+    "en": "TSMC confirmed its fifth Arizona fab groundbreaking, while Intel described first-phase operations and a two-year equipment plan in Penang."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台積電第五座亞利桑那晶圓廠動土，對美投資仍為 2,650 億美元。",
+        "en": "TSMC broke ground on its fifth Arizona fab and confirmed its US$265 billion U.S. plan."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "英特爾稱檳城封裝廠啟動首階段營運，兩年擬投入約 27 億美元裝機。",
+        "en": "Intel said its Penang packaging site started its first phase and plans US$2.7 billion for equipment."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "印尼 Danantara 稱已簽巴淡資料中心備忘錄，投資方規劃 165 億美元。",
+        "en": "Danantara reported a Batam data center memorandum for US$16.5 billion in planned investment."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "日月光新加坡子公司向東京威力科創取得約 3,405 萬美元營業設備。",
+        "en": "ASE Singapore reported a US$34.05 million operating equipment purchase from Tokyo Electron."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "雙鴻 11 月營收達 41.86 億元，營收表列年增 71.32%。",
+        "en": "Auras reported NT$4.19 billion in November revenue, up 71.32% on the published table."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "tsmc-arizona-fifth-fab-south-campus-2026",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台積電鳳凰城第五座晶圓廠動土，對美投資維持 2,650 億美元",
+        "en": "TSMC breaks ground on fifth Arizona fab and confirms US$265 billion U.S. plan"
+      },
+      "summary": {
+        "zh": "台積電於美國當地時間 12 月 4 日在亞利桑那州鳳凰城舉行第五座晶圓廠動土儀式，並揭幕南方廠區的整體規劃。台積電會後向中央社澄清，已宣布的對美投資總額維持 2,650 億美元。",
+        "en": "TSMC broke ground on its fifth fab and presented its South Campus plan in Phoenix, Arizona, on Dec. 4 local time. It subsequently told CNA that its announced U.S. investment remained US$265 billion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "台積電表示，南北廠區合計約 2,000 英畝，整體規劃涵蓋 N4、N3、N2、A14 與在地先進封裝。AMD、蘋果、博通與高通高層到場。",
+            "en": "TSMC said its North and South campuses span about 2,000 acres and that its overall plans cover N4, N3, N2, A14 and local advanced packaging. Executives from AMD, Apple, Broadcom and Qualcomm attended."
+          }
+        },
+        {
+          "label": {
+            "zh": "揭露內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "美國總統川普在典禮上稱總額為 3,650 億美元。中央社報導，台積電會後確認典禮提到的 1,000 億美元已在 7 月宣布，包含於既有投資總額。",
+            "en": "U.S. President Donald Trump put the total at US$365 billion at the ceremony. CNA reported that TSMC later confirmed the US$100 billion mentioned at the ceremony was already included in the total announced in July."
+          }
+        }
+      ],
+      "metric": "2,650 億美元",
+      "metricLabel": {
+        "zh": "既有對美投資計畫",
+        "en": "Existing U.S. investment plan"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "台積電 · 第五座晶圓廠動土公告",
+            "en": "TSMC · Fifth fab groundbreaking release"
+          },
+          "url": "https://pr.tsmc.com/english/news/3358",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社英文網 · 投資總額澄清",
+            "en": "Focus Taiwan · Clarification of U.S. investment total"
+          },
+          "url": "https://focustaiwan.tw/business/202612050002",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "路透 · 台積電會後澄清，由 Investing.com 刊載",
+            "en": "Reuters · TSMC’s clarification, published by Investing.com"
+          },
+          "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "動土典禮及計畫廠址位於美國亞利桑那州鳳凰城台積電廠區。",
+        "en": "The ceremony and project site were at TSMC’s campus in Phoenix, Arizona, United States."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣、美國",
+          "en": "Taiwan, United States"
+        },
+        "industries": {
+          "zh": "晶圓代工、先進封裝、設備",
+          "en": "Wafer foundry, advanced packaging and equipment"
+        },
+        "chain": {
+          "zh": "晶圓製造至先進封裝",
+          "en": "Wafer fabrication through advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "台積電確認既有對美投資計畫總額維持 2,650 億美元。",
+            "en": "TSMC confirmed that its existing U.S. investment plan remains US$265 billion."
+          },
+          "demand": {
+            "zh": "台積電列出 AI、高效能運算和行動裝置為規劃應用。",
+            "en": "TSMC cited AI, high-performance computing and mobile devices as target applications."
+          },
+          "fdi": {
+            "zh": "台灣台積電在美國鳳凰城啟動其第五座晶圓廠建設。",
+            "en": "Taiwan’s TSMC began construction of its fifth Arizona fab in Phoenix."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "南北廠區規劃結合先進晶圓製造與封裝。",
+            "en": "The campuses combine planned advanced wafer fabrication and packaging."
+          },
+          "timing": {
+            "zh": "鳳凰城當地 12 月 4 日動土，中央社於台北時間 12 月 5 日報導金額澄清。",
+            "en": "The ceremony was Dec. 4 in Phoenix. CNA reported the clarification Dec. 5 Taipei time."
+          },
+          "unknowns": {
+            "zh": "台積電公告未逐廠列出投產時間、月產能與各期實際支出。",
+            "en": "The release did not break out production dates, monthly capacity or actual spending by fab."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "對美投資計畫總額",
+            "en": "Planned U.S. investment"
+          },
+          "current": 265,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "台積電，由中央社引述",
+            "en": "TSMC, quoted by CNA"
+          },
+          "sourceUrl": "https://focustaiwan.tw/business/202612050002",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "南北廠區合計面積",
+            "en": "Combined campus footprint"
+          },
+          "current": 2000,
+          "unit": "acres",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://pr.tsmc.com/english/news/3358",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "鳳凰城新動土晶圓廠次序",
+            "en": "Arizona fab sequence"
+          },
+          "current": 5,
+          "unit": "處",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://pr.tsmc.com/english/news/3358",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "製程電源與量測設備供應商可向台積電及設備商確認第五座廠的電漿、蝕刻及沉積設備驗證時程。南北廠區的製程規劃仍不足以確認單廠機台清單與供電要求。",
+        "en": "Process power and metrology suppliers could ask TSMC and tool makers about qualification for plasma etch and deposition equipment at the fifth fab. Campus-wide plans do not establish its tool list or power requirements."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "intel-penang-pg18-advanced-packaging-2026",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "英特爾稱檳城先進封裝廠啟動首階段營運，兩年擬投 27 億美元裝機",
+        "en": "Intel says Penang packaging site starts its first phase with US$2.7 billion in planned equipment spending"
+      },
+      "summary": {
+        "zh": "經濟日報與 ChosunBiz 報導，英特爾在 12 月 4 日簡報表示，馬來西亞檳城 PG18 封裝廠已開始首階段營運，預計在 2027 至 2028 年投入約 27 億美元裝設設備及自動化系統。新廠規劃導入 EMIB 與 Foveros Direct。",
+        "en": "Intel told a Dec. 4 briefing that its PG18 packaging plant in Penang, Malaysia, had begun its first operating phase and that it plans to spend about US$2.7 billion on equipment and automation in 2027 and 2028, Economic Daily News and ChosunBiz reported. The site is intended for EMIB and Foveros Direct."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "英特爾先前公布，檳城擴建於 2021 年底宣布，包含兩層生產空間與約 71 萬平方英尺無塵室。EMIB 以嵌入載板的矽橋連接多個晶粒，Foveros Direct 透過混合鍵合垂直堆疊晶粒。",
+            "en": "Intel previously disclosed that the Penang expansion, announced in late 2021, includes two manufacturing levels and about 710,000 square feet of cleanroom space. EMIB connects dies with bridges embedded in the substrate, while Foveros Direct stacks dies using hybrid bonding."
+          }
+        },
+        {
+          "label": {
+            "zh": "揭露內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "ChosunBiz 另引述英特爾表示，九倍光罩面積的 EMIB-T 封裝已啟動初期生產，三星電子、SK 海力士與美光的 HBM 均已通過驗證。",
+            "en": "ChosunBiz separately quoted Intel saying that initial production of a nine-reticle-area EMIB-T package had begun and that HBM from Samsung Electronics, SK hynix and Micron had been qualified."
+          }
+        }
+      ],
+      "metric": "27 億美元",
+      "metricLabel": {
+        "zh": "檳城兩年裝機規劃",
+        "en": "Planned Penang equipment spending"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 英特爾法說與檳城裝機",
+            "en": "Economic Daily News · Intel briefing and Penang equipment plans"
+          },
+          "url": "https://money.udn.com/money/story/5612/9920588?from=edn_previous_story",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "ChosunBiz · 封裝與記憶體驗證說明",
+            "en": "ChosunBiz · Packaging and memory qualification briefing"
+          },
+          "url": "https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/?outputType=amp",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "英特爾 · 檳城廠建置背景",
+            "en": "Intel · Penang construction background"
+          },
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/updates-intel-10-largest-construction-projects.html",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "計畫廠址為馬來西亞檳城英特爾 PG18 先進封裝廠。",
+        "en": "The project site is Intel’s PG18 advanced packaging facility in Penang, Malaysia."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "馬來西亞、美國",
+          "en": "Malaysia, United States"
+        },
+        "industries": {
+          "zh": "先進封裝、HBM、載板與自動化設備",
+          "en": "Advanced packaging, HBM, substrates and automation equipment"
+        },
+        "chain": {
+          "zh": "載板與記憶體整合至先進封裝",
+          "en": "Substrates and memory integration in advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公司簡報提出 2027 至 2028 年約 27 億美元裝機規劃。",
+            "en": "The company briefed on roughly US$2.7 billion in equipment spending in 2027 and 2028."
+          },
+          "demand": {
+            "zh": "未公布量化需求變動。",
+            "en": "No quantified demand change was disclosed."
+          },
+          "fdi": {
+            "zh": "美國英特爾在馬來西亞規劃後續裝機。",
+            "en": "U.S.-based Intel plans further equipment installation in Malaysia."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "設備投資涉及多晶粒封裝與垂直堆疊。",
+            "en": "Equipment plans cover multidie packaging and vertical stacking."
+          },
+          "timing": {
+            "zh": "12 月 4 日對外說明裝機與營運進度。",
+            "en": "Operational and equipment plans were discussed on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "首階段啟動的細節和裝機預算來自媒體對簡報的轉述。報導未說明九倍光罩封裝首批產品的生產地點，也未列出檳城的產量或客戶訂單。",
+            "en": "The startup and budget details come from media coverage of the briefing. The reports do not identify where the initial nine-reticle package was produced or give Penang output or customer orders."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "規劃設備與自動化支出",
+            "en": "Planned equipment and automation spending"
+          },
+          "current": 2.7,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 至 2028 年",
+            "en": "2027 to 2028"
+          },
+          "owner": {
+            "zh": "英特爾，由經濟日報引述",
+            "en": "Intel, quoted by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9920588?from=edn_previous_story",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "規劃無塵室面積",
+            "en": "Planned cleanroom area"
+          },
+          "current": 710000,
+          "unit": "平方英尺",
+          "period": {
+            "zh": "檳城既有廠區規劃",
+            "en": "Existing Penang site plan"
+          },
+          "owner": {
+            "zh": "英特爾",
+            "en": "Intel"
+          },
+          "sourceUrl": "https://www.intel.com/content/www/us/en/newsroom/news/updates-intel-10-largest-construction-projects.html",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "已通過驗證的 HBM 供應商",
+            "en": "Qualified HBM suppliers"
+          },
+          "current": 3,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "英特爾，由 ChosunBiz 引述",
+            "en": "Intel, quoted by ChosunBiz"
+          },
+          "sourceUrl": "https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/?outputType=amp",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "封裝相對光罩面積",
+            "en": "Package area relative to a reticle"
+          },
+          "current": 9,
+          "unit": "倍",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "英特爾，由 ChosunBiz 引述",
+            "en": "Intel, quoted by ChosunBiz"
+          },
+          "sourceUrl": "https://biz.chosun.com/en/en-it/2026/12/04/AOU3ISAUENEIRDNQGHO7QW6FRE/?outputType=amp",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "封裝設備電源及量測業者可向英特爾確認檳城矽橋整合、混合鍵合與自動化檢測的裝機批次。簡報未拆解各製程設備數，九倍光罩產品的首批生產也無法用來推估 PG18 的需求。",
+        "en": "Packaging tool power and metrology suppliers could ask Intel about installation phases for bridge integration, hybrid bonding and automated inspection in Penang. The briefing gives no tool counts by process, and first production of the nine-reticle package does not establish PG18 requirements."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "danantara-batam-datacenter-mou-2026",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "Danantara 稱已簽巴淡資料中心備忘錄，投資方規劃 165 億美元",
+        "en": "Danantara says investors signed a memorandum for a planned US$16.5 billion Batam data center investment"
+      },
+      "summary": {
+        "zh": "DealStreetAsia 報導，印尼主權基金 Danantara 負責人 12 月 4 日在峇里島表示，已與投資團隊簽署備忘錄，團隊規劃在巴淡島投入 165 億美元開發資料中心基礎設施。他表示，資金將由投資團隊提供。",
+        "en": "Indonesia’s Danantara said on Dec. 4 in Bali that it had signed a memorandum with an investor group planning to spend US$16.5 billion on data center infrastructure in Batam, DealStreetAsia reported. Its head said the investors would provide the capital."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "巴淡島已有其他業者公布資料中心計畫。Firmus 與新加坡 DayOne 先前公告合作開發採用 NVIDIA DSX 架構的巴淡園區，規劃容量 360MW。",
+            "en": "Other companies have announced data center projects in Batam. Firmus and Singapore’s DayOne previously announced a 360 MW campus using NVIDIA’s DSX architecture."
+          }
+        },
+        {
+          "label": {
+            "zh": "揭露內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "Danantara 負責人表示，開發及資金由投資團隊負責，基金本身不出資。印尼媒體 Kontan 引述稱備忘錄於 12 月 3 日在峇里島簽署。",
+            "en": "Danantara’s head said the investor group would handle development and funding without a contribution from the fund. Indonesian outlet Kontan reported that the memorandum was signed on Dec. 3 in Bali."
+          }
+        }
+      ],
+      "metric": "165 億美元",
+      "metricLabel": {
+        "zh": "投資方規劃額",
+        "en": "Investor group’s proposed investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "DealStreetAsia · Danantara 說明巴淡備忘錄",
+            "en": "DealStreetAsia · Danantara’s account of the Batam memorandum"
+          },
+          "url": "https://www.dealstreetasia.com/stories/blackstone-data-centre-investment-batam-503149",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Kontan · 峇里島論壇記者訪問，由 TradingView 刊載",
+            "en": "Kontan · New Asia Forum interview, published by TradingView"
+          },
+          "url": "https://id.tradingview.com/news/kontan:820e5ffc487ea:0/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Firmus · 巴淡資料中心計畫公告",
+            "en": "Firmus · Batam data center announcement"
+          },
+          "url": "https://firmus.co/newsroom/firmus-to-build-170-000-gpu-ai-factor-y-campus-with-nvidia-for-global-ai-natives",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "計畫開發地區為印尼廖內群島省巴淡島，對外說明在峇里島。",
+        "en": "The proposed project area is Batam in Indonesia’s Riau Islands. The announcement was made in Bali."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "印尼",
+          "en": "Indonesia"
+        },
+        "industries": {
+          "zh": "資料中心、基礎設施投資",
+          "en": "Data centers and infrastructure investment"
+        },
+        "chain": {
+          "zh": "機房與算力基礎設施",
+          "en": "Data center and compute infrastructure"
+        },
+        "changes": {
+          "investment": {
+            "zh": "Danantara 稱投資團隊規劃 165 億美元。",
+            "en": "Danantara cited a proposed US$16.5 billion investment by the group."
+          },
+          "demand": {
+            "zh": "未公布量化需求變動。",
+            "en": "No quantified demand change was disclosed."
+          },
+          "fdi": {
+            "zh": "報導涉及一個投資團隊，備忘錄全文未公開。",
+            "en": "The report describes an investor group. The full memorandum was unavailable."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "備忘錄涉及巴淡資料中心基礎設施開發。",
+            "en": "The memorandum concerns data center development in Batam."
+          },
+          "timing": {
+            "zh": "Danantara 負責人於 12 月 4 日對媒體說明。",
+            "en": "Danantara’s head described the plan to reporters on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "備忘錄原文、完整投資方名單、出資時程、電力容量，以及與 Firmus 已公告計畫的關係仍待確認。",
+            "en": "The full memorandum, investor list, funding schedule, power capacity and any overlap with the previously announced Firmus project remain unconfirmed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "備忘錄所涉規劃投資",
+            "en": "Proposed investment covered by the memorandum"
+          },
+          "current": 16.5,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "Danantara，由 DealStreetAsia 引述",
+            "en": "Danantara, quoted by DealStreetAsia"
+          },
+          "sourceUrl": "https://www.dealstreetasia.com/stories/blackstone-data-centre-investment-batam-503149",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "Firmus 巴淡既有計畫容量",
+            "en": "Previously announced Firmus Batam campus capacity"
+          },
+          "current": 360,
+          "unit": "MW",
+          "period": {
+            "zh": "Firmus 2026 年 6 月公告",
+            "en": "Firmus June 2026 announcement"
+          },
+          "owner": {
+            "zh": "Firmus",
+            "en": "Firmus"
+          },
+          "sourceUrl": "https://firmus.co/newsroom/firmus-to-build-170-000-gpu-ai-factor-y-campus-with-nvidia-for-global-ai-natives",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心電源與量測供應商可向開發方確認巴淡案的分期負載、變電容量及設備規格由誰負責。備忘錄尚無站點配置或採購時程，也無法判定與其他巴淡計畫是否重疊。",
+        "en": "Data center power and instrumentation suppliers could ask the developers about phased load, substation capacity and ownership of equipment specifications. The memorandum provides no site layout or procurement schedule and does not establish any overlap with other Batam projects."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "ase-singapore-tokyo-electron-equipment-december-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "日月光新加坡子公司向東京威力科創取得 3,405 萬美元設備",
+        "en": "ASE Singapore reports a US$34.05 million Tokyo Electron equipment purchase"
+      },
+      "summary": {
+        "zh": "日月光投控 12 月 4 日替新加坡子公司申報，該子公司於 8 月 24 日至 12 月 4 日向東京威力科創取得一批營業用機器設備，累計約 3,405 萬美元。申報揭露交易期間與金額，沒有列出機台型號。",
+        "en": "ASE Technology Holding disclosed on Dec. 4 that its Singapore subsidiary acquired a batch of operating equipment from Tokyo Electron for about US$34.05 million between Aug. 24 and Dec. 4. The filing gives the transaction period and value, with no model list."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "日月光新加坡子公司從事半導體封裝與測試。本次申報以美元列出設備總額，並以約新台幣 10.88 億元表達換算金額。",
+            "en": "ASE Singapore provides semiconductor assembly and test services. The filing gives the equipment value in U.S. dollars and an approximate equivalent of NT$1.088 billion."
+          }
+        }
+      ],
+      "metric": "3,405 萬美元",
+      "metricLabel": {
+        "zh": "設備取得金額",
+        "en": "Equipment acquisition value"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "日月光投控 · 設備交易申報全文，由 MoneyDJ 刊載",
+            "en": "ASE Technology Holding · Equipment filing reproduced by MoneyDJ"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=06e91cf8-ede6-40c6-b729-9ebfccd60c95",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 日月光新加坡設備交易",
+            "en": "CNA · ASE Singapore equipment transaction"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612043004.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣、新加坡、日本",
+          "en": "Taiwan, Singapore, Japan"
+        },
+        "industries": {
+          "zh": "封裝測試、半導體設備",
+          "en": "Assembly and test, semiconductor equipment"
+        },
+        "chain": {
+          "zh": "設備供應至封裝測試",
+          "en": "Equipment supply for semiconductor assembly and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "申報一批營業設備，交易總額約 3,405 萬美元。",
+            "en": "The disclosed equipment batch totals about US$34.05 million."
+          },
+          "demand": {
+            "zh": "未公布量化需求變動。",
+            "en": "No quantified demand change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資交易。",
+            "en": "No new foreign investment transaction was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "買方為新加坡封測子公司，賣方為日本設備商。",
+            "en": "The buyer is a Singapore assembly and test subsidiary, and the seller is a Japanese toolmaker."
+          },
+          "timing": {
+            "zh": "交易跨 8 月 24 日至 12 月 4 日，於 12 月 4 日申報。",
+            "en": "The transaction period runs from Aug. 24 to Dec. 4, with disclosure on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "未公布詳細安裝地點、對應製程、機台數或增加的產能。",
+            "en": "Installation sites, process assignments, tool counts and added capacity were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "設備取得金額",
+            "en": "Equipment acquisition value"
+          },
+          "current": 0.034047066,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 8 月 24 日至 12 月 4 日",
+            "en": "Aug. 24 to Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=06e91cf8-ede6-40c6-b729-9ebfccd60c95",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "申報折合新台幣金額",
+            "en": "Reported Taiwan dollar equivalent"
+          },
+          "current": 1.087766,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 8 月 24 日至 12 月 4 日",
+            "en": "Aug. 24 to Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=06e91cf8-ede6-40c6-b729-9ebfccd60c95",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "精密電源及量測設備供應商可確認東京威力科創交付的設備類別與日月光新加坡端的驗收範圍。申報只列一批設備與合計金額，無法據此辨識電源或量測模組規格。",
+        "en": "Precision power and metrology suppliers could confirm the tool classes and ASE Singapore’s acceptance scope with Tokyo Electron. A batch value alone cannot identify power or measurement module specifications."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "auras-november-2026-revenue-liquid-cooling",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "雙鴻 11 月合併營收 41.86 億元，公告列年增 71.32%",
+        "en": "Auras reports NT$4.19 billion in November sales, up 71.32% on its reported basis"
+      },
+      "summary": {
+        "zh": "雙鴻於 12 月 4 日公布 11 月合併營收新台幣 41.86 億元，公告列年增 71.32%。經濟日報引述公司稱，AI 伺服器液冷出貨包含 GPU 水冷分歧管，雲端客戶的客製晶片散熱產品亦開始放量。",
+        "en": "Auras reported November consolidated revenue of NT$4.19 billion on Dec. 4, with a published annual gain of 71.32%. Economic Daily News quoted the company on shipments of GPU liquid-cooling manifolds and a volume increase in custom-chip cooling products for cloud customers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "水冷分歧管將冷卻液分配至機櫃內支路，水冷板負責自晶片取熱。報導引述公司說法，兩類零組件均涉及 AI 伺服器液冷產品。",
+            "en": "Manifolds distribute coolant across rack branches, and cold plates remove heat from chips. The reports identify both parts in the company’s AI server liquid-cooling portfolio."
+          }
+        },
+        {
+          "label": {
+            "zh": "揭露內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "MoneyDJ 刊載的營收資料列前 11 個月合計 345.98 億元，年增 69.12%。公布的年增率在不同媒體報導有小幅差異，數字欄採用同一份申報數據轉載所列營收、基期和年增率。",
+            "en": "The monthly figures published by MoneyDJ show NT$34.60 billion for the first eleven months, up 69.12%. Published year-over-year rates vary slightly across reports. The figures here use the sales amounts, comparison periods and growth rates in the same reproduced table."
+          }
+        }
+      ],
+      "metric": "41.86 億元",
+      "metricLabel": {
+        "zh": "11 月合併營收",
+        "en": "November consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 雙鴻月營收公告數據",
+            "en": "MoneyDJ · Auras reported monthly revenue figures"
+          },
+          "url": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=c8d214bc-acc3-49bb-9977-a340cc4185e7",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 雙鴻散熱產品出貨",
+            "en": "Economic Daily News · Auras cooling shipments"
+          },
+          "url": "https://money.udn.com/money/story/11074/9920904?from=edn_previous_story",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 雙鴻營收報導",
+            "en": "CNA · Auras revenue coverage"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612040260.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "伺服器、散熱零組件、液冷",
+          "en": "Servers, thermal components and liquid cooling"
+        },
+        "chain": {
+          "zh": "液冷分歧管及水冷板至伺服器機櫃",
+          "en": "Manifolds and cold plates through server racks"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未另公布新投資金額。",
+            "en": "No additional investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "公司稱雲端客戶的客製晶片散熱產品開始放量。",
+            "en": "The company reported a volume increase in custom-chip cooling products for cloud customers."
+          },
+          "fdi": {
+            "zh": "未公布新的外資交易。",
+            "en": "No new foreign investment transaction was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "公告包含伺服器散熱供應商的合併營收。",
+            "en": "The release provides consolidated revenue for a server thermal supplier."
+          },
+          "timing": {
+            "zh": "12 月 4 日公布 11 月營收。",
+            "en": "November revenue was reported Dec. 4."
+          },
+          "unknowns": {
+            "zh": "月營收資料未單列液冷、GPU 與客製晶片產品的營收及毛利。",
+            "en": "The monthly disclosure does not break out revenue or margin for liquid cooling, GPU or custom-chip products."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 4.186386,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov. 2026"
+          },
+          "owner": {
+            "zh": "雙鴻，由 MoneyDJ 刊載",
+            "en": "Auras, figures published by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=c8d214bc-acc3-49bb-9977-a340cc4185e7",
+          "kind": "公司實績，自結",
+          "comparison": "YoY",
+          "base": 2.443608,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "Nov. 2025"
+          },
+          "reportedRate": 0.7132,
+          "baseStatus": "來源列示可比基期"
+        },
+        {
+          "name": {
+            "zh": "前 11 個月合併營收",
+            "en": "Eleven-month consolidated revenue"
+          },
+          "current": 34.597972,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "Jan. to Nov. 2026"
+          },
+          "owner": {
+            "zh": "雙鴻，由 MoneyDJ 刊載",
+            "en": "Auras, figures published by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=c8d214bc-acc3-49bb-9977-a340cc4185e7",
+          "kind": "公司實績，自結",
+          "comparison": "YoY",
+          "base": 20.458196,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "Jan. to Nov. 2025"
+          },
+          "reportedRate": 0.6912,
+          "baseStatus": "來源列示可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "機櫃電源與測試供應商可向雙鴻或系統客戶確認散熱零件的驗證狀態、接口和機櫃電力條件。合併營收未拆分各產品，無法推知單一平台的出貨數。",
+        "en": "Rack power and test suppliers could ask Auras or its system customers about thermal component qualification, interfaces and rack power conditions. Consolidated revenue cannot establish shipments for individual platforms."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "foxconn-utech-guishan-factory-lease-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "鴻海取得桃園龜山廠房使用權，五年含稅租金約 4.25 億元",
+        "en": "Foxconn secures use of a Guishan factory with NT$425 million in five-year rent"
+      },
+      "summary": {
+        "zh": "鴻海 12 月 4 日公告向鈺德科技取得桃園龜山約 7,486.69 坪廠房的使用權，認列的使用權資產交易金額約新台幣 3.87 億元。申報列五年含稅租金約 4.25 億元，取得目的為營運需求。",
+        "en": "Foxconn disclosed on Dec. 4 that it acquired the right to use about 7,486.69 ping of factory space from U-Tech Media in Guishan, Taoyuan, with a reported right-of-use asset of about NT$386.9 million. Five-year rent totals about NT$425.4 million including tax, and Foxconn cited operating needs."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "租金總額涵蓋五年付款期，使用權資產金額則是本次不動產使用權的公告數值，兩者口徑不同。申報列明交易相對人與鴻海無關係人關係。",
+            "en": "Total rent covers the five-year payment period. The right-of-use asset is the separately disclosed accounting amount. The filing says the counterparty is unrelated to Foxconn."
+          }
+        }
+      ],
+      "metric": "4.25 億元",
+      "metricLabel": {
+        "zh": "五年含稅租金",
+        "en": "Five-year rent including tax"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "鴻海 · 使用權資產申報全文，由 MoneyDJ 刊載",
+            "en": "Hon Hai · Right-of-use asset filing reproduced by MoneyDJ"
+          },
+          "url": "https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_074CFA16-9C04-467A-AEEA-6F11765DC03C.djhtm",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "租賃標的位於台灣桃園市龜山區華亞二路 222 號。",
+        "en": "The premises are at 222 Huaya 2nd Road, Guishan District, Taoyuan, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電子製造、工廠營運",
+          "en": "Electronics manufacturing and factory operations"
+        },
+        "chain": {
+          "zh": "電子製造廠房與工廠營運",
+          "en": "Electronics factory premises and operations"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公告使用權資產約 3.87 億元，五年含稅租金約 4.25 億元。",
+            "en": "The reported right-of-use asset is about NT$386.9 million and five-year rent is about NT$425.4 million including tax."
+          },
+          "demand": {
+            "zh": "未公布量化需求變動。",
+            "en": "No quantified demand change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資交易。",
+            "en": "No new foreign investment transaction was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "交易為電子製造業者取得廠房營運空間。",
+            "en": "The transaction secures factory space for an electronics manufacturer."
+          },
+          "timing": {
+            "zh": "交易事實發生日為 12 月 4 日。",
+            "en": "The transaction date is Dec. 4."
+          },
+          "unknowns": {
+            "zh": "鴻海未揭露產品線、設備導入、用電需求或投產日期。",
+            "en": "Foxconn did not disclose product lines, tool installation, power requirements or a production start."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "含稅租金總額",
+            "en": "Total rent including tax"
+          },
+          "current": 0.425357124,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "契約五年",
+            "en": "Five-year contract"
+          },
+          "owner": {
+            "zh": "鴻海",
+            "en": "Hon Hai"
+          },
+          "sourceUrl": "https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_074CFA16-9C04-467A-AEEA-6F11765DC03C.djhtm",
+          "kind": "公司實績，契約",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "使用權資產交易金額",
+            "en": "Right-of-use asset value"
+          },
+          "current": 0.386901925,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "鴻海",
+            "en": "Hon Hai"
+          },
+          "sourceUrl": "https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_074CFA16-9C04-467A-AEEA-6F11765DC03C.djhtm",
+          "kind": "公司實績，申報",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "租賃廠房面積",
+            "en": "Leased factory area"
+          },
+          "current": 7486.69,
+          "unit": "ping",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "鴻海",
+            "en": "Hon Hai"
+          },
+          "sourceUrl": "https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_074CFA16-9C04-467A-AEEA-6F11765DC03C.djhtm",
+          "kind": "公司實績，申報",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        },
+        {
+          "name": {
+            "zh": "契約付款期間",
+            "en": "Contract payment period"
+          },
+          "current": 5,
+          "unit": "年",
+          "period": {
+            "zh": "2026 年 12 月 4 日",
+            "en": "Dec. 4, 2026"
+          },
+          "owner": {
+            "zh": "鴻海",
+            "en": "Hon Hai"
+          },
+          "sourceUrl": "https://tcfhcsec.moneydj.com/z/zf/zfz/zfz_074CFA16-9C04-467A-AEEA-6F11765DC03C.djhtm",
+          "kind": "公司實績，契約",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "廠務電源與量測設備供應商可向鴻海確認場地用途、供電配置和現場驗收需求。租賃公告只列營運用途，尚無產品或產線資訊可供比對。",
+        "en": "Facility power and instrumentation suppliers could ask Foxconn about site usage, electrical layout and acceptance requirements. The lease disclosure does not specify a product or production line."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "viettel-semiexpo-chip-design-and-packaging-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "Viettel 在胡志明市展示四項自研產品，說明封測與和樂晶圓廠布局",
+        "en": "Viettel displays four designs in Ho Chi Minh City and describes packaging and fab plans"
+      },
+      "summary": {
+        "zh": "越南政府新聞網報導，Viettel 半導體中心在 12 月 3 日開幕的胡志明市 SEMIEXPO 展出四項自行研發設計的產品。展示涵蓋 5G 晶片、射頻前端模組與安全晶片，並說明封裝、測試及和樂晶圓廠計畫。",
+        "en": "Vietnam Government News reported that Viettel’s semiconductor center exhibited four in-house designs at SEMIEXPO, which opened Dec. 3 in Ho Chi Minh City. The display covered 5G chips, an RF front-end module and a security chip, alongside updates on packaging, testing and a Hoa Lac fab project."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "展品包含 5G 數位前端晶片與射頻積體電路、X 波段前端模組，以及 VGC v1.0 安全晶片。官方報導指 Viettel 同時投資封裝與測試，並推進位於和樂的晶片製造廠計畫。",
+            "en": "The display included a 5G digital front end chip and an RF integrated circuit, an X-band front-end module and the VGC v1.0 security chip. The government report said Viettel is investing in packaging and testing while pursuing a chip fabrication project in Hoa Lac."
+          }
+        }
+      ],
+      "metric": "4 項",
+      "metricLabel": {
+        "zh": "自行研發設計展品",
+        "en": "In-house designs exhibited"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "越南政府新聞網 · Viettel 展示及投資項目",
+            "en": "Vietnam Government News · Viettel exhibits and investment projects"
+          },
+          "url": "https://baochinhphu.vn/tu-thiet-ke-den-che-tao-viettel-dau-tu-dai-han-vao-nganh-ban-dan-viet-nam-102261204100102216.htm",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "SEMI · 越南展會日期與場地",
+            "en": "SEMI · Vietnam exhibition dates and venue"
+          },
+          "url": "https://www.semi.org/sea/event/SEMIEXPO-Viet-Nam-2026",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Viettel · 和樂晶圓廠動土公告",
+            "en": "Viettel · Hoa Lac fab groundbreaking release"
+          },
+          "url": "https://www.prnewswire.com/apac/news-releases/viettel-breaks-ground-on-vietnams-first-semiconductor-chip-fabrication-plant-302663902.html",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "展會場地為越南胡志明市 Thiskyhall Sala 會議中心。另述晶圓廠計畫位於河內和樂高科技園區。",
+        "en": "The exhibition was at Thiskyhall Sala Convention Center in Ho Chi Minh City, Vietnam. The separate fab project is at Hoa Lac Hi-Tech Park in Hanoi."
+      },
+      "market": {
+        "eventDate": "2026-12-03",
+        "countries": {
+          "zh": "越南",
+          "en": "Vietnam"
+        },
+        "industries": {
+          "zh": "晶片設計、晶圓製造、封裝測試",
+          "en": "Chip design, wafer fabrication, assembly and test"
+        },
+        "chain": {
+          "zh": "晶片設計至晶圓製造與封裝測試",
+          "en": "Chip design through fabrication, assembly and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "越南政府新聞網報導公司正投資封裝、測試並推進和樂晶圓廠計畫。",
+            "en": "Vietnam Government News reported investments in packaging and test and work on the Hoa Lac fab project."
+          },
+          "demand": {
+            "zh": "未公布量化需求變動。",
+            "en": "No quantified demand change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資交易。",
+            "en": "No new foreign investment transaction was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "展示連結越南的晶片設計與製造計畫。",
+            "en": "The exhibit connects Vietnamese chip design with local manufacturing plans."
+          },
+          "timing": {
+            "zh": "展會於 12 月 3 日開幕，越南政府新聞網於 12 月 4 日報導。",
+            "en": "The show opened Dec. 3. Vietnam Government News reported the exhibits Dec. 4."
+          },
+          "unknowns": {
+            "zh": "報導未提供展品出貨或量產資料，也未公布晶圓廠新增設備清單。",
+            "en": "The report did not disclose shipments, volume production status or a new fab equipment list."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "自行研發設計展品",
+            "en": "In-house designs exhibited"
+          },
+          "current": 4,
+          "unit": "項",
+          "period": {
+            "zh": "SEMIEXPO 2026 展期",
+            "en": "SEMIEXPO 2026 exhibition"
+          },
+          "owner": {
+            "zh": "越南政府新聞網",
+            "en": "Vietnam Government News"
+          },
+          "sourceUrl": "https://baochinhphu.vn/tu-thiet-ke-den-che-tao-viettel-dau-tu-dai-han-vao-nganh-ban-dan-viet-nam-102261204100102216.htm",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測電源與量測供應商可向 Viettel 確認產品由哪些設備完成電性測試，以及封裝產線的驗證範圍。展出品項與製造計畫仍不足以確認量產設備數。",
+        "en": "Test power and metrology suppliers could ask Viettel which tools will handle electrical testing and which steps require packaging line qualification. The exhibits and project plans do not establish production tool counts."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "zankore-indonesia-data-center-chip-license-financing",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "路透稱印尼 Zankore 聯貸作業放緩，貸款方追問晶片出口許可",
+        "en": "Reuters reports Zankore loan syndication stalled amid chip license questions"
+      },
+      "summary": {
+        "zh": "路透 12 月 4 日引述知情人士報導，印尼 AI 算力業者 Zankore 的部分貸款方，正查核先進晶片能否輸往印尼及供遠端運算使用。報導稱聯貸安排進度受阻，至多 31 億美元的既有授信尚未動用。",
+        "en": "Reuters reported on Dec. 4 that some lenders to Indonesia’s Zankore were examining whether advanced chips could be shipped to Indonesia and used for remote computing. Its sources said syndication had stalled and the existing facility of up to US$3.1 billion remained undrawn."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "Zankore 於 9 月 9 日宣布簽署最高 31 億美元的優先定期貸款額度，用於 NVIDIA GPU 運算基礎設施。美國 11 月 19 日生效的規則為輸往印尼、馬來西亞、新加坡與泰國等市場的部分先進晶片增加許可要求，並對特定遠端算力用途另設限制。",
+            "en": "On Sept. 9, Zankore announced a senior term facility of up to US$3.1 billion for NVIDIA GPU infrastructure. A U.S. rule effective Nov. 19 added license requirements for certain advanced semiconductors sent to markets including Indonesia, Malaysia, Singapore and Thailand, with separate restrictions for certain remote compute uses."
+          }
+        }
+      ],
+      "metric": "最高 31 億美元",
+      "metricLabel": {
+        "zh": "9 月公告授信上限",
+        "en": "September facility ceiling"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透 · 印度尼西亞資料中心融資報導，由 The Business Times 刊載",
+            "en": "Reuters · Indonesian data center financing, published by The Business Times"
+          },
+          "url": "https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Zankore · 9 月融資公告",
+            "en": "Zankore · September financing announcement"
+          },
+          "url": "https://zankore.com/zankore-expands-southeast-asias-ai-compute-infrastructure-with-nvidia",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "美國聯邦公報 · 11 月 19 日先進晶片規則",
+            "en": "Federal Register · Nov. 19 advanced semiconductor rule"
+          },
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf#page=1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "印尼、馬來西亞、新加坡、泰國、美國",
+          "en": "Indonesia, Malaysia, Singapore, Thailand, United States"
+        },
+        "industries": {
+          "zh": "資料中心、伺服器晶片、融資",
+          "en": "Data centers, server chips and financing"
+        },
+        "chain": {
+          "zh": "先進晶片供應至資料中心算力",
+          "en": "Advanced chip supply through data center compute"
+        },
+        "changes": {
+          "investment": {
+            "zh": "路透報導既有貸款額度尚未動用。",
+            "en": "Reuters reported the existing facility was still undrawn."
+          },
+          "demand": {
+            "zh": "未公布量化需求變動。",
+            "en": "No quantified demand change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資交易。",
+            "en": "No new foreign investment transaction was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "報導涉及 GPU 採購融資與出口許可的查核。",
+            "en": "The report concerns credit review for GPU purchases and export licenses."
+          },
+          "timing": {
+            "zh": "路透於 12 月 4 日披露貸款方近期查核。",
+            "en": "Reuters published the lenders’ recent checks on Dec. 4."
+          },
+          "unknowns": {
+            "zh": "放款進度引自匿名消息。路透表示，Zankore 未回應置評要求，相關許可及撥款決定仍待確認。",
+            "en": "The funding status came from unnamed sources. Reuters said Zankore did not respond to a request for comment, and license and drawdown decisions remain unconfirmed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "既有定期貸款額度上限",
+            "en": "Existing senior term facility ceiling"
+          },
+          "current": 3.1,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 9 月 9 日公告",
+            "en": "Sept. 9, 2026 announcement"
+          },
+          "owner": {
+            "zh": "Zankore",
+            "en": "Zankore"
+          },
+          "sourceUrl": "https://zankore.com/zankore-expands-southeast-asias-ai-compute-infrastructure-with-nvidia",
+          "kind": "公司實績，已簽授信",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "資料中心電源及量測供應商可向 Zankore 或主機房業者確認已排定的交付、設備驗證與供電里程碑。融資消息尚未獲借款方確認，不能據此推算設備出貨時間。",
+        "en": "Data center power and measurement suppliers could check scheduled delivery, qualification and power milestones with Zankore or its hosting providers. The borrower has not confirmed the reported financing status, which cannot establish equipment delivery dates."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "bizlink-november-2026-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "貿聯 11 月合併營收 3.38 億美元，按美元計價年增 61.09%",
+        "en": "BizLink reports US$338 million in November sales, up 61.09% year over year"
+      },
+      "summary": {
+        "zh": "貿聯 12 月 4 日公告 11 月自結合併營收約 3.38 億美元，美元計價年增 61.09%。貿聯今年 9 月完成收購的 Interplex Datacom 已納入合併報表，業務包含伺服器機櫃結構件。",
+        "en": "BizLink reported preliminary November consolidated revenue of about US$338 million on Dec. 4, up 61.09% in U.S. dollars. The consolidated figures include Interplex Datacom, acquired in September, whose products include server rack structures."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "貿聯官網以美元列示 2025 年 11 月營收約 2.10 億美元、2026 年 10 月約 3.69 億美元。公司公告 2026 年前 11 個月約 29.75 億美元，年增 43.58%。",
+            "en": "BizLink’s monthly table shows about US$210 million for November 2025 and US$369 million for October 2026. The company reported US$2.975 billion for January through November 2026, up 43.58%."
+          }
+        }
+      ],
+      "metric": "3.38 億美元",
+      "metricLabel": {
+        "zh": "11 月美元合併營收",
+        "en": "November consolidated revenue in U.S. dollars"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "貿聯 · 月營收與比較基期",
+            "en": "BizLink · Monthly revenue and comparison periods"
+          },
+          "url": "https://www.bizlinktech.com/financial-information",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "貿聯 · 美元營收申報全文，由 MoneyDJ 刊載",
+            "en": "BizLink · U.S. dollar revenue filing reproduced by MoneyDJ"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3fe9051a-f4c7-4130-92f8-96f5b511243c",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "貿聯 · 完成收購 Interplex Datacom",
+            "en": "BizLink · Completion of Interplex Datacom acquisition"
+          },
+          "url": "https://www.bizlinktech.com/news/bizlink-completes-acquisition-of-interplex-datacom-expanding-global-market-presence-and-deepening-customer-partnerships",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 新台幣營收與產品出貨",
+            "en": "CNA · Taiwan dollar revenue and product shipments"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612040193.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "伺服器線束、半導體設備、工業零組件",
+          "en": "Server interconnects, semiconductor equipment and industrial components"
+        },
+        "chain": {
+          "zh": "線材與零組件至伺服器及設備",
+          "en": "Cables and components for servers and equipment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未另公布新投資金額。",
+            "en": "No additional investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布量化需求變動。",
+            "en": "No quantified demand change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新的外資交易。",
+            "en": "No new foreign investment transaction was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "合併營收涵蓋高速互連及工業應用。",
+            "en": "Consolidated sales include high-speed interconnect and industrial applications."
+          },
+          "timing": {
+            "zh": "公司於 12 月 4 日公布 11 月自結營收。",
+            "en": "The company released preliminary November revenue Dec. 4."
+          },
+          "unknowns": {
+            "zh": "月營收總額未分列 Interplex Datacom 的貢獻，無法從合計數字單獨辨識併購與原有業務的成長。",
+            "en": "The monthly total does not break out Interplex Datacom’s contribution, so it cannot isolate growth in the existing businesses."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 0.338042,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov. 2026"
+          },
+          "owner": {
+            "zh": "貿聯",
+            "en": "BizLink"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3fe9051a-f4c7-4130-92f8-96f5b511243c",
+          "kind": "公司實績，自結",
+          "comparison": "YoY",
+          "base": 0.209853,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "Nov. 2025"
+          },
+          "reportedRate": 0.6109,
+          "baseStatus": "公司月營收表列出去年同月"
+        },
+        {
+          "name": {
+            "zh": "前 11 個月合併營收",
+            "en": "Eleven-month consolidated revenue"
+          },
+          "current": 2.974822,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "Jan. to Nov. 2026"
+          },
+          "owner": {
+            "zh": "貿聯",
+            "en": "BizLink"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3fe9051a-f4c7-4130-92f8-96f5b511243c",
+          "kind": "公司實績，自結",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.4358,
+          "baseStatus": "來源未提供可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "精密電源與測試設備業者可向貿聯確認高速線束及半導體設備線材對耐壓、訊號完整性和測試治具的要求。合併數字未分產品，尚無法辨識單一客戶或平台的供應量。",
+        "en": "Power and test equipment suppliers could ask BizLink about voltage withstand, signal integrity and fixture requirements for server and semiconductor equipment interconnects. The consolidated figures do not establish volumes for individual customers or platforms."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "為什麼動土典禮上出現兩個對美投資總額？",
+        "en": "Why did two U.S. investment totals appear around the groundbreaking?"
+      },
+      "text": {
+        "zh": "川普在典禮上提到 3,650 億美元。台積電會後向中央社說明，當日談到的 1,000 億美元已包含在 7 月宣布的 2,650 億美元總額。",
+        "en": "Trump cited US$365 billion at the ceremony. TSMC later told CNA the US$100 billion discussed at the event was already included in the US$265 billion total announced in July."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "檳城裝機和九倍光罩封裝的生產進度各指什麼？",
+        "en": "What do the Penang equipment plan and the nine-reticle production update describe?"
+      },
+      "text": {
+        "zh": "27 億美元是 2027 至 2028 年檳城裝機及自動化規劃。九倍光罩封裝啟動初期生產也是英特爾在簡報披露的進展，報導未指明首批生產地點。",
+        "en": "The US$2.7 billion figure covers planned equipment and automation in Penang in 2027 and 2028. Intel also reported initial nine-reticle package production, with no site identified in the coverage."
+      }
+    },
+    {
+      "id": 6,
+      "question": {
+        "zh": "龜山廠房公告中的兩個金額有什麼差異？",
+        "en": "How do the two amounts in the Guishan factory filing differ?"
+      },
+      "text": {
+        "zh": "約 3.87 億元為申報的使用權資產交易金額，約 4.25 億元則為五年契約的含稅租金總額。",
+        "en": "About NT$386.9 million is the reported right-of-use asset amount. About NT$425.4 million is the rent payable over five years including tax."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "鳳凰城投資總額採台積電會後澄清的口徑。檳城裝機與巴淡備忘錄細節依媒體引述，巴淡案未公開出資時程及電力規模。",
+    "en": "The Arizona total follows TSMC’s post-event clarification. Media reports provide the Penang spending and Batam memorandum details. Batam funding dates and power capacity remain undisclosed."
+  }
+}
