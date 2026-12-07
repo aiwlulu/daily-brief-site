@@ -1,0 +1,1032 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T16:23:10.574Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣和東南亞半導體、電源、伺服器與資料中心供應鏈",
+      "en": "Semiconductor, power, server and data center supply chains in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first",
+    "reconstructed": true
+  },
+  "throughline": {
+    "zh": "台灣業者與政府回應先進晶片出貨查核，馬來西亞則交辦半導體產業影響評估。",
+    "en": "Taiwanese companies and officials addressed advanced chip shipment reviews, while Malaysia ordered an industry impact assessment."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "華碩、仁寶稱伺服器業務正常，NVIDIA 仍在重新檢視台灣部分受管制產品出貨。",
+        "en": "ASUS and Compal say server operations are normal while NVIDIA reviews certain controlled-product shipments in Taiwan."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "經濟部研議擴大高階晶片出口管制配套，稱部分可能違規轉運案已進入司法調查。",
+        "en": "Taiwan is reviewing broader chip export controls and says some possible transshipment cases are under judicial investigation."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "馬來西亞首相要求兩位部長向半導體製造商評估美方晶片出口管制的影響。",
+        "en": "Malaysia’s prime minister asked two ministers to consult chipmakers on U.S. export restrictions."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "韓國產業研究院資料經媒體披露，2025 年韓國對越南半導體出口 246 億美元，占韓國同類出口 14.2%。",
+        "en": "Media reporting on KIET research puts South Korea’s 2025 chip exports to Vietnam at US$24.6 billion, 14.2% of its chip exports."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：華碩、仁寶回應停出貨報導，稱伺服器業務正常",
+        "en": "Follow-up: ASUS and Compal say server operations are normal after shipment halt reports"
+      },
+      "summary": {
+        "zh": "華碩與仁寶 12 月 6 日在台灣回應搭載 NVIDIA 先進晶片的伺服器暫停出貨的報導，稱各自的伺服器業務正常。NVIDIA 先前向美國證管會申報，正在重新檢視涉及台灣的部分受管制產品出貨。",
+        "en": "ASUS and Compal said on December 6 in Taiwan that their server operations were normal, responding to reports of a halt in shipments of servers with advanced NVIDIA chips. NVIDIA previously told the SEC it was reviewing certain shipments of controlled products in Taiwan."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "NVIDIA 於美國時間 12 月 4 日提交延遲季報通知，表示同時評估出貨相關的會計、財務報導及內控影響。兩家台廠各自就自身業務發出說明。",
+            "en": "In its December 4 U.S. filing, NVIDIA said its review also covered accounting, reporting and control implications. Each Taiwanese manufacturer made a separate statement about its own operations."
+          }
+        }
+      ],
+      "metric": "Update",
+      "metricLabel": {
+        "zh": "進度",
+        "en": "Update"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 華碩與仁寶回應出貨報導",
+            "en": "CNA · ASUS and Compal responses to shipment reports"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612060063.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "NVIDIA · 向美國證管會提交的季報延遲通知",
+            "en": "NVIDIA · Late quarterly filing notice filed with the SEC"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 兩家公司重大訊息內容",
+            "en": "Liberty Times · Text of both companies’ disclosures"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5664608",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-06",
+        "countries": {
+          "zh": "台灣、美國",
+          "en": "Taiwan, United States"
+        },
+        "industries": {
+          "zh": "AI 伺服器、出口管理、資料中心",
+          "en": "AI servers, export controls, data centers"
+        },
+        "chain": {
+          "zh": "伺服器 ODM 至資料中心",
+          "en": "Server ODM shipments to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "晶片供應商的合規複查與組裝廠的伺服器出貨是不同環節。",
+            "en": "Chip supplier compliance reviews and server assembler shipments concern different stages."
+          },
+          "timing": {
+            "zh": "NVIDIA 於美國時間 12 月 4 日申報，兩家台廠於台灣時間 12 月 6 日回應。",
+            "en": "NVIDIA filed on December 4 U.S. time. The Taiwanese companies responded on December 6 local time."
+          },
+          "unknowns": {
+            "zh": "兩家台廠未公布涵蓋的機型、目的地或個別出貨狀態，NVIDIA 亦未公布受查核的數量或結論。",
+            "en": "The assemblers did not disclose models, destinations or individual shipment status. NVIDIA did not disclose the size or outcome of its review."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "機櫃電源業者可向華碩與仁寶確認，哪些驗收批次或交付場址涉及額外文件。兩家的聲明缺少機型與出貨明細，無法據此推估設備需求。",
+        "en": "Rack power suppliers would ask ASUS and Compal which acceptance batches or delivery sites require additional paperwork. Their statements leave model-level shipment and equipment demand unclear."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "taiwan-art-advanced-chip-export-control-review",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "經濟部研議高階晶片出口管制配套，稱部分轉運案已進入司法調查",
+        "en": "Taiwan reviews advanced chip export controls and says some transshipment cases are under investigation"
+      },
+      "summary": {
+        "zh": "台灣經濟部 12 月 6 日表示，正依台美對等貿易協定及《貿易法》授權，研議擴大高階晶片等高科技貨品的出口管制配套。經濟部稱，已與美方就可能違規轉運的案件合作，部分案件已進入司法調查。",
+        "en": "Taiwan’s economic ministry said on December 6 it was considering broader export controls for advanced chips and other high-tech goods under the Taiwan-U.S. trade agreement and Trade Act. It said it was working with U.S. authorities on possible diversion and that some cases had entered judicial investigation."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "經濟部說明，關注高階 AI 伺服器經第三地赴中國的可能轉運，並持續向業者說明出口管制與盡職調查。",
+            "en": "The ministry said it was looking at possible rerouting of advanced AI servers to China through third countries and continued to brief companies on export compliance and due diligence."
+          }
+        }
+      ],
+      "metric": "Update",
+      "metricLabel": {
+        "zh": "進度",
+        "en": "Update"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 經濟部出口管制說明，由聯合新聞網刊載",
+            "en": "CNA · Taiwan economic ministry statement, published by UDN"
+          },
+          "url": "https://udn.com/news/story/7238/9923701",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 經濟部說明研議中的配套",
+            "en": "Liberty Times · Proposed export control measures"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5664779",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-06",
+        "countries": {
+          "zh": "台灣、美國",
+          "en": "Taiwan, United States"
+        },
+        "industries": {
+          "zh": "AI 伺服器、出口管理、資料中心",
+          "en": "AI servers, export controls, data centers"
+        },
+        "chain": {
+          "zh": "伺服器 ODM 至資料中心",
+          "en": "Server ODM shipments to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "配套涉及高階晶片交易與伺服器終端用途查核。",
+            "en": "The proposed measures concern advanced chip transactions and server end-use checks."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-06。",
+            "en": "The event date was 2026-12-06."
+          },
+          "unknowns": {
+            "zh": "經濟部未公布品項清單、生效日、案件身分或司法結果。",
+            "en": "The ministry did not give a product list, effective date, case identities or judicial outcomes."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "精密電源供應商會向伺服器代工客戶確認，交付排程是否需等候用途文件或出口核准。品項清單與生效時間尚待公布，無法判定管制會涵蓋哪些專案。",
+        "en": "Precision power suppliers would ask server ODM customers which deliveries depend on end-use paperwork or export approvals. Project coverage remains uncertain without a product list or effective date."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "malaysia-us-chip-controls-industry-assessment",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "馬來西亞首相要求向半導體製造商查詢美方晶片管制影響",
+        "en": "Malaysia’s prime minister orders consultation with chipmakers on U.S. restrictions"
+      },
+      "summary": {
+        "zh": "馬來西亞首相安華 12 月 6 日在吉隆坡表示，已請投資、貿易暨工業部長與第二財政部長直接向半導體製造商了解美方出口管制的影響。安華同時說，他曾就此與新加坡總理黃循財討論。",
+        "en": "Malaysian Prime Minister Anwar Ibrahim said in Kuala Lumpur on December 6 that he had asked the trade and second finance ministers to consult semiconductor manufacturers about U.S. export restrictions. He said he had also discussed the issue with Singapore’s prime minister, Lawrence Wong."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "Bernama 與 Malay Mail 引述現場發言，兩位部長將蒐集業界意見，以評估管制對製造活動和就業的可能影響。",
+            "en": "Bernama and Malay Mail reported that the ministers would seek industry input on potential effects on manufacturing and jobs."
+          }
+        }
+      ],
+      "metric": "Update",
+      "metricLabel": {
+        "zh": "進度",
+        "en": "Update"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Bernama · 安華說明部會評估工作",
+            "en": "Bernama · Anwar’s instructions for an impact assessment"
+          },
+          "url": "https://web26.bernama.com/en/general/news.php?id=2644440",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Malay Mail · 吉隆坡公開發言",
+            "en": "Malay Mail · Kuala Lumpur remarks on chip restrictions"
+          },
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/06/us-chip-export-curbs-anwar-orders-miti-finance-ministry-to-assess-impact-as-thousands-of-workers-could-feel-the-pinch/246190",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "發言場地為馬來西亞吉隆坡獨立廣場的 Yakin Madani 活動。",
+        "en": "Event venue: Yakin Madani program, Dataran Merdeka, Kuala Lumpur, Malaysia."
+      },
+      "market": {
+        "eventDate": "2026-12-06",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "半導體工廠、出口管理、就業",
+          "en": "Semiconductor plants, export controls, jobs"
+        },
+        "chain": {
+          "zh": "半導體製造與出口政策",
+          "en": "Semiconductor manufacturing and export policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "評估涵蓋馬來西亞半導體製造及就業。",
+            "en": "The assessment covers semiconductor manufacturing and employment in Malaysia."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-06。",
+            "en": "The event date was 2026-12-06."
+          },
+          "unknowns": {
+            "zh": "兩家媒體引述首相發言，尚無部會完成的影響評估、明確涵蓋對象或實際就業數據。",
+            "en": "The reports quote the prime minister. Completed agency findings, precise coverage and observed employment effects were unavailable."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "測試及供電設備業者可確認馬來西亞客戶的專案是否已列入調查。部會仍在徵詢意見，公開資料不足以判定客戶出貨或驗收變動。",
+        "en": "Test and power equipment suppliers would ask Malaysian customers whether their projects are part of the assessment. The early consultation leaves shipment and acceptance effects unknown."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "kiet-vietnam-semiconductor-export-study",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "韓國產業研究院報告：2025 年對越南半導體出口 246 億美元",
+        "en": "KIET study puts South Korea’s 2025 chip exports to Vietnam at US$24.6 billion"
+      },
+      "summary": {
+        "zh": "Aju Press 12 月 6 日引述韓國產業研究院研究，南韓 2025 年對越南半導體出口約 246 億美元，占南韓同類出口總值 14.2%。其中，對越南的記憶體半導體出口約 113 億美元。",
+        "en": "Aju Press reported on December 6 that a KIET study put South Korea’s 2025 chip exports to Vietnam at US$24.6 billion, or 14.2% of its semiconductor exports. Memory chip exports to Vietnam were about US$11.3 billion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "同一研究列出南韓對馬來西亞半導體出口約 50 億美元，占 2.9%，對菲律賓約 30 億美元，占 1.7%。越南的製造環節涵蓋晶片後段處理、智慧型手機及家電組裝。",
+            "en": "The study put chip exports to Malaysia at US$5 billion, or 2.9%, and exports to the Philippines at US$3 billion, or 1.7%. Vietnam has operations spanning semiconductor back-end processing, handset assembly and home appliances."
+          }
+        }
+      ],
+      "metric": "24.6",
+      "metricLabel": {
+        "zh": "對越南半導體出口",
+        "en": "Chip exports to Vietnam"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Aju Press · 韓國產業研究院出口資料",
+            "en": "Aju Press · KIET export data for Southeast Asia"
+          },
+          "url": "https://www.ajupress.com/view/20261206095270092",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "KBS World · 越南半導體出口占比",
+            "en": "KBS World · Vietnam’s share of Korean chip exports"
+          },
+          "url": "https://world.kbs.co.kr/service/news_view.htm?Seq_Code=91457&lang=c",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-06",
+        "countries": {
+          "zh": "越南、馬來西亞、菲律賓、韓國",
+          "en": "Vietnam, Malaysia, Philippines, South Korea"
+        },
+        "industries": {
+          "zh": "半導體、記憶體、封裝測試、終端製造",
+          "en": "Semiconductors, memory, packaging and test, end-use manufacturing"
+        },
+        "chain": {
+          "zh": "記憶體晶片至封裝測試及終端工廠",
+          "en": "Memory chips through packaging and test to end-use factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "出口目的地提供跨境供應鏈資料，越南同時有後段加工及終端電子製造。",
+            "en": "Export destinations provide a view of supply flows into Vietnam’s back-end and downstream electronics industries."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-06。",
+            "en": "The event date was 2026-12-06."
+          },
+          "unknowns": {
+            "zh": "數字來自媒體轉述研究，未按終端用途、客戶或再出口拆分。",
+            "en": "The figures come from media coverage of the study and are not split by end use, customer or re-export."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "對越南半導體出口",
+            "en": "Chip exports to Vietnam"
+          },
+          "current": 24.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "韓國產業研究院，由 Aju Press 轉述",
+            "en": "KIET, reported by Aju Press"
+          },
+          "sourceUrl": "https://www.ajupress.com/view/20261206095270092",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "越南占韓國同類出口比重",
+            "en": "Vietnam’s share of chip exports"
+          },
+          "current": 0.142,
+          "unit": "%",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "韓國產業研究院，由 Aju Press 轉述",
+            "en": "KIET, reported by Aju Press"
+          },
+          "sourceUrl": "https://www.ajupress.com/view/20261206095270092",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "對馬來西亞半導體出口",
+            "en": "Chip exports to Malaysia"
+          },
+          "current": 5,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "韓國產業研究院，由 Aju Press 轉述",
+            "en": "KIET, reported by Aju Press"
+          },
+          "sourceUrl": "https://www.ajupress.com/view/20261206095270092",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞占韓國同類出口比重",
+            "en": "Malaysia’s share of chip exports"
+          },
+          "current": 0.029,
+          "unit": "%",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "韓國產業研究院，由 Aju Press 轉述",
+            "en": "KIET, reported by Aju Press"
+          },
+          "sourceUrl": "https://www.ajupress.com/view/20261206095270092",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "對菲律賓半導體出口",
+            "en": "Chip exports to the Philippines"
+          },
+          "current": 3,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "韓國產業研究院，由 Aju Press 轉述",
+            "en": "KIET, reported by Aju Press"
+          },
+          "sourceUrl": "https://www.ajupress.com/view/20261206095270092",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "菲律賓占韓國同類出口比重",
+            "en": "Philippines’ share of chip exports"
+          },
+          "current": 0.017,
+          "unit": "%",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "韓國產業研究院，由 Aju Press 轉述",
+            "en": "KIET, reported by Aju Press"
+          },
+          "sourceUrl": "https://www.ajupress.com/view/20261206095270092",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "對越南記憶體出口",
+            "en": "Memory chip exports to Vietnam"
+          },
+          "current": 11.3,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "韓國產業研究院，由 Aju Press 轉述",
+            "en": "KIET, reported by Aju Press"
+          },
+          "sourceUrl": "https://www.ajupress.com/view/20261206095270092",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測和電源設備供應商會確認對越南的來料中，哪些在當地完成組裝測試。出口額未拆分加工用途，無法對應機台數量。",
+        "en": "Test and power equipment suppliers would ask which chip flows into Vietnam undergo local assembly and test. Export values alone do not identify equipment counts."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "ap-memory-november-2026-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "愛普 11 月合併營收 11.54 億元，年增 112.82%",
+        "en": "AP Memory’s November revenue rises 112.82% to NT$1.15 billion"
+      },
+      "summary": {
+        "zh": "愛普在台灣公布 11 月合併營收約新台幣 11.54 億元，年增 112.82%。12 月 5 日刊載的營收表列出，前 11 月合併營收約 102.41 億元，年增 112.00%。",
+        "en": "Taiwan’s AP Memory reported November consolidated revenue of approximately NT$1.15 billion, up 112.82% year over year. Its revenue table published December 5 showed NT$10.24 billion for January to November, up 112.00%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "公司在營收表將年增歸因於市場需求增加。單月去年比較基期約為新台幣 5.42 億元，前 11 月基期約 48.31 億元。",
+            "en": "The company’s revenue table attributed the increase to higher demand. The prior-year figures were about NT$542 million for November and NT$4.83 billion for January to November."
+          }
+        }
+      ],
+      "metric": "1.153633",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 愛普合併營收表",
+            "en": "MoneyDJ · AP Memory consolidated revenue table"
+          },
+          "url": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_67645690-2A0E-4EEF-8F45-544692289FD0.djhtm",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-05",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "記憶體、晶片設計",
+          "en": "Memory, chip design"
+        },
+        "chain": {
+          "zh": "記憶體晶片設計與供應",
+          "en": "Memory chip design and supply"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "愛普為記憶體晶片設計商，營收涵蓋公司整體產品組合。",
+            "en": "AP Memory designs memory chips and reports revenue across its product portfolio."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-05。",
+            "en": "The event date was 2026-12-05."
+          },
+          "unknowns": {
+            "zh": "表內未拆分產品營收、出貨量、平均售價或毛利。",
+            "en": "The table does not break out revenue by product, shipment volumes, selling prices or gross margin."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 1.153633,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "愛普，由 MoneyDJ 刊載",
+            "en": "AP Memory, published by MoneyDJ"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_67645690-2A0E-4EEF-8F45-544692289FD0.djhtm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 0.542079,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 1.1282,
+          "baseStatus": "比較值依來源公布。"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 10.240698,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "愛普，由 MoneyDJ 刊載",
+            "en": "AP Memory, published by MoneyDJ"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_67645690-2A0E-4EEF-8F45-544692289FD0.djhtm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 4.830623,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 1.12,
+          "baseStatus": "比較值依來源公布。"
+        }
+      ],
+      "ceoView": {
+        "zh": "記憶體測試與量測供應商會向愛普確認成長來自哪些產品及測試平台。總營收不足以判定驗證需求或設備驗收批次。",
+        "en": "Memory test and measurement suppliers would ask AP Memory which products and test platforms account for the change. Total revenue leaves validation demand and tool acceptance batches unknown."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "fsp-apaq-november-2026-power-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "全漢 11 月營收年增 7.59%，鈺邦同月年減 8.93%",
+        "en": "FSP’s November sales rise 7.59% while APAQ’s fall 8.93%"
+      },
+      "summary": {
+        "zh": "台灣電源供應器商全漢與電容廠鈺邦 12 月 6 日公布 11 月合併營收，分別約新台幣 10.17 億元與 3.74 億元。全漢年增 7.59%，鈺邦年減 8.93%。",
+        "en": "Taiwanese power-supply maker FSP and capacitor manufacturer APAQ disclosed November consolidated revenue of about NT$1.02 billion and NT$374 million, respectively, on December 6. FSP rose 7.59% year over year and APAQ fell 8.93%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "前 11 月全漢累計營收約新台幣 115.66 億元，年減 4.71%，鈺邦累計約 47.85 億元，年增 18.93%。兩張表分別涵蓋各公司整體業務。",
+            "en": "January to November revenue was about NT$11.57 billion for FSP, down 4.71%, and about NT$4.78 billion for APAQ, up 18.93%. Each figure covers the respective company’s consolidated business."
+          }
+        }
+      ],
+      "metric": "1.016685",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 全漢合併營收表",
+            "en": "MoneyDJ · FSP consolidated revenue table"
+          },
+          "url": "https://5850web.moneydj.com/z/zf/zufzVIP_056F8817-BBE5-4C27-849E-4D6FD295869F_E_.djhtm",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · 鈺邦合併營收表",
+            "en": "MoneyDJ · APAQ consolidated revenue table"
+          },
+          "url": "https://moneydj.emega.com.tw/z/zf/zfz/zfz_66CE11CE-B6A7-4561-AD98-39353D0A63D6.djhtm",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-06",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電容、電源轉換、電源供應器",
+          "en": "Capacitors, power conversion, power supplies"
+        },
+        "chain": {
+          "zh": "被動零組件與電源供應",
+          "en": "Passive components and power supplies"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "電容屬電源轉換電路的零組件，電源供應器則為整合系統。",
+            "en": "Capacitors are components in power conversion circuits, while power supplies are integrated systems."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-06。",
+            "en": "The event date was 2026-12-06."
+          },
+          "unknowns": {
+            "zh": "營收表未揭露資料中心或伺服器相關占比，也未揭露兩家公司間的供應關係。",
+            "en": "The statements do not disclose data center or server shares or a supplier relationship between the firms."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 1.016685,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "全漢，由 MoneyDJ 刊載",
+            "en": "FSP, published by MoneyDJ"
+          },
+          "sourceUrl": "https://5850web.moneydj.com/z/zf/zufzVIP_056F8817-BBE5-4C27-849E-4D6FD295869F_E_.djhtm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 0.944976,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.0759,
+          "baseStatus": "比較值依來源公布。"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 11.566027,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "全漢，由 MoneyDJ 刊載",
+            "en": "FSP, published by MoneyDJ"
+          },
+          "sourceUrl": "https://5850web.moneydj.com/z/zf/zufzVIP_056F8817-BBE5-4C27-849E-4D6FD295869F_E_.djhtm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 12.138102,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": -0.0471,
+          "baseStatus": "比較值依來源公布。"
+        },
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 0.374278,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "鈺邦，由 MoneyDJ 刊載",
+            "en": "APAQ, published by MoneyDJ"
+          },
+          "sourceUrl": "https://moneydj.emega.com.tw/z/zf/zfz/zfz_66CE11CE-B6A7-4561-AD98-39353D0A63D6.djhtm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 0.410995,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": -0.0893,
+          "baseStatus": "比較值依來源公布。"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 4.784874,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "鈺邦，由 MoneyDJ 刊載",
+            "en": "APAQ, published by MoneyDJ"
+          },
+          "sourceUrl": "https://moneydj.emega.com.tw/z/zf/zfz/zfz_66CE11CE-B6A7-4561-AD98-39353D0A63D6.djhtm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 4.023316,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.1893,
+          "baseStatus": "比較值依來源公布。"
+        }
+      ],
+      "ceoView": {
+        "zh": "電源與量測業者會確認全漢與鈺邦各自的應用組合和出貨批次。兩份合併營收表無法辨識資料中心需求的變動。",
+        "en": "Power and measurement suppliers would look for each company’s application mix and shipment batches. The consolidated figures leave changes in data center demand unresolved."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "NVIDIA 申報的複查涵蓋哪些事項？",
+        "en": "What did NVIDIA say was under review?"
+      },
+      "text": {
+        "zh": "申報提到特定受管制產品出貨、相關會計和內控，並未公布涉及的產品數量、客戶或結果。",
+        "en": "The filing covered certain controlled-product shipments and related accounting and controls. It did not give quantities, customers or findings."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "配套與個案調查是否已有定案？",
+        "en": "Have the rules or individual investigations been finalized?"
+      },
+      "text": {
+        "zh": "經濟部說配套仍在研議，部分案件已進司法調查，兩者均未公布結果。",
+        "en": "The ministry says the measures are under review and some cases are under judicial investigation. It announced neither final rules nor case outcomes."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "產業與就業影響是否已有統計？",
+        "en": "Have industry or employment effects been quantified?"
+      },
+      "text": {
+        "zh": "首相公布的是交辦評估，兩家報導未提供已發生的就業變動或受影響廠商統計。",
+        "en": "The prime minister ordered an assessment. The reports give no observed job losses or count of affected manufacturers."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "本版為 12 月 7 日補刊。台灣業者未公布逐筆出貨資料，兩國主管機關也未公開個案或完成的影響評估。",
+    "en": "This is a reconstructed December 7 edition. Taiwanese assemblers did not give shipment-level data, and the two governments have not published individual cases or completed assessments."
+  }
+}

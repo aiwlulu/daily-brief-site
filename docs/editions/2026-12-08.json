@@ -1,0 +1,1384 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T16:23:10.574Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣和東南亞半導體、電源、伺服器與資料中心供應鏈",
+      "en": "Semiconductor, power, server and data center supply chains in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "馬來西亞更新資料中心核准與效率查核，台灣同日公開苗栗設備零組件新廠與高雄封測園區的投資規模。",
+    "en": "Malaysia updated data center approvals and efficiency checks, while Taiwan reported new equipment-component investment in Miaoli and packaging and test plans in Kaohsiung."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "馬來西亞公布 60 項資料中心案獲准，相關核准投資達 3,683.9 億令吉，水電效率仍須投運後查核。",
+        "en": "Malaysia reported 60 approved data center projects and RM368.39 billion in approved investment. Power and water efficiency will be assessed after commissioning."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "信邦苗栗銅鑼廠動土，規劃投資 45 億元擴先進半導體設備線束產能，目標 2029 年投產。",
+        "en": "SINBON broke ground on a NT$4.5 billion Tongluo plant for semiconductor equipment wiring, targeting a 2029 production start."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "經濟部園管局公布，日月光投控、穎崴與竑騰在高雄仁武園區的累計投資規模逾 3,700 億元。",
+        "en": "Taiwan’s park bureau put aggregate Renwu investment by ASE Technology Holding, WinWay and HTT above NT$370 billion."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "英業達 11 月營收約 851.36 億元，年增 63.2%，公司稱第四季伺服器以 ASIC 和通用型產品為主。",
+        "en": "Inventec reported NT$85.14 billion in November revenue, up 63.2%, and said ASIC and general-purpose systems were its main fourth-quarter server products."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "經濟部公布，台灣前九月工業用化學製品產值年增 17.3%，光阻劑產值年增 18.7%。",
+        "en": "Taiwan reported 17.3% growth in industrial chemical output value and 18.7% growth in photoresists for the first nine months."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "malaysia-data-center-efficiency-incentive-review",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "馬來西亞公布 60 項資料中心案獲准，營運後查核水電效率",
+        "en": "Malaysia reports 60 approved data center projects and post-opening efficiency checks"
+      },
+      "summary": {
+        "zh": "馬來西亞投資、貿易暨工業部副部長沈志勤 12 月 7 日在國會表示，資料中心專案小組已核准 60 項專案，多數仍在施工。Bernama 引述部會資料，相關核准投資為 3,683.9 億令吉。",
+        "en": "Malaysia’s deputy trade and industry minister Sim Tze Tzin told Parliament on December 7 that the data center task force had approved 60 projects, most still under construction. Bernama reported RM368.39 billion in approved investment, citing ministry figures."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "副部長表示，業者在設計階段須符合用電與用水效率要求，馬來西亞投資發展局每半年檢視已核准案的執行進度，並在投運後完整評估。",
+            "en": "Sim said projects had to meet power and water efficiency requirements at the design stage. The Malaysian Investment Development Authority will review progress every six months and assess operating performance after completion."
+          }
+        }
+      ],
+      "metric": "368390",
+      "metricLabel": {
+        "zh": "資料中心核准投資金額",
+        "en": "Approved data center investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Bernama · 馬來西亞下議院答詢",
+            "en": "Bernama · Malaysian lower-house response on data centers"
+          },
+          "url": "https://web27.bernama.com/bernamabiz/news.php?id=2644809",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Bernama Radio · 投資核准金額與時點",
+            "en": "Bernama Radio · Approved investment and cutoff"
+          },
+          "url": "https://web26.bernama.com/radio/news.php?id=2645177",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "鉅亨網 · 資料中心水電效率與投資優惠",
+            "en": "Anue · Data center efficiency and investment incentives"
+          },
+          "url": "https://news.cnyes.com/news/id/6683022",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "資料中心、投資審查、供電與冷卻",
+          "en": "Data centers, investment approvals, power and cooling"
+        },
+        "chain": {
+          "zh": "供電與散熱設備至資料中心",
+          "en": "Power and cooling equipment for data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "部會答詢列核准投資 3,683.9 億令吉。",
+            "en": "The ministry reported RM368.39 billion in approved investment."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "用電及用水效率涉及供電系統、冷卻設備與機房運轉。",
+            "en": "Power and water efficiency depend on site power, cooling equipment and operations."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-07。",
+            "en": "The event date was 2026-12-07."
+          },
+          "unknowns": {
+            "zh": "不同答詢分別使用截至 10 月及截至 11 月 1 日的口徑，未公布個案實際支出、容量或營運效率。",
+            "en": "The oral and written answers use October and November 1 cutoffs, respectively. They do not list actual spending, capacity or operating efficiency for individual projects."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "資料中心核准投資金額",
+            "en": "Approved data center investment"
+          },
+          "current": 368390,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2025 年專案小組成立至 2026 年 11 月 1 日",
+            "en": "From task force formation in 2025 to November 1, 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資、貿易暨工業部，由 Bernama 報導",
+            "en": "Malaysia MITI, reported by Bernama"
+          },
+          "sourceUrl": "https://web26.bernama.com/radio/news.php?id=2645177",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "獲核准資料中心專案",
+            "en": "Approved data center projects"
+          },
+          "current": 60,
+          "unit": "項",
+          "period": {
+            "zh": "截至 2026 年 10 月",
+            "en": "Through October 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資、貿易暨工業部，由 Bernama 報導",
+            "en": "Malaysia MITI, reported by Bernama"
+          },
+          "sourceUrl": "https://web27.bernama.com/bernamabiz/news.php?id=2644809",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "機房供電與量測業者會確認專案如何量測運轉中的用電與用水效率，以及驗收使用哪些基準。核准件數和金額無法對應採購規格或確定訂單。",
+        "en": "Site power and measurement suppliers would ask how each project will meter operational energy and water use and which baselines will be used at acceptance. Approval counts and values cannot establish procurement specifications or orders."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "sinbon-tongluo-equipment-wiring-plant",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "信邦苗栗銅鑼廠動土，規劃投資 45 億元擴半導體設備線束產能",
+        "en": "SINBON breaks ground in Tongluo with NT$4.5 billion planned for equipment wiring capacity"
+      },
+      "summary": {
+        "zh": "台灣信邦 12 月 7 日在苗栗銅鑼科學園區為新廠動土。公司公布總投資規劃約新台幣 45 億元，將擴充先進半導體設備相關線束產能，預計 2028 年完工、2029 年投產。",
+        "en": "Taiwan’s SINBON broke ground at Tongluo Science Park, Miaoli, on December 7. It disclosed about NT$4.5 billion in planned investment for semiconductor equipment wiring harnesses, with completion targeted for 2028 and production for 2029."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "新廠規劃以半導體設備商的線束和連接器零組件為主。信邦另有位於苗栗中興工業區的既有廠房，該據點預計於 2027 年第二季投產。",
+            "en": "The new facility is planned around equipment makers’ wiring harnesses and connectors. SINBON separately targets a second-quarter 2027 start at a factory it acquired in Miaoli’s Zhongxing Industrial Park."
+          }
+        }
+      ],
+      "metric": "4.5",
+      "metricLabel": {
+        "zh": "銅科新廠規劃投資",
+        "en": "Planned Tongluo facility investment"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "苗栗縣政府 · 信邦銅科新廠動土公告",
+            "en": "Miaoli County Government · SINBON Tongluo groundbreaking"
+          },
+          "url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1024554",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 銅科廠工期與地方水電說明",
+            "en": "Liberty Times · Tongluo schedule and local utility plans"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665292",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 信邦銅科廠動土報導，由經濟日報刊載",
+            "en": "CNA · SINBON groundbreaking, published by Economic Daily News"
+          },
+          "url": "https://money.udn.com/money/story/5612/9925024",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案場址為台灣苗栗縣銅鑼鄉銅鑼科學園區。",
+        "en": "Project site: Tongluo Science Park, Tongluo Township, Miaoli County, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體設備、線束、連接器、工廠投資",
+          "en": "Semiconductor equipment, wiring, connectors, factory investment"
+        },
+        "chain": {
+          "zh": "線束與連接器零組件至半導體設備",
+          "en": "Wiring harnesses and connectors for semiconductor equipment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "銅鑼科學園區新廠規劃投資約新台幣 45 億元。",
+            "en": "Planned investment at the new Tongluo site is about NT$4.5 billion."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "線束與精密連接器用於半導體設備，規劃涉及台灣在地製造。",
+            "en": "The plant adds local manufacturing for equipment wiring harnesses and connectors."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-07。",
+            "en": "The event date was 2026-12-07."
+          },
+          "unknowns": {
+            "zh": "縣府公布投資規劃與工期，未公布新廠實際產量、客戶合約或水電用量。",
+            "en": "The county disclosed the planned investment and schedule. Actual output, customer contracts and utility requirements were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "銅科新廠規劃投資",
+            "en": "Planned Tongluo facility investment"
+          },
+          "current": 4.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "銅科新廠投資規劃",
+            "en": "Tongluo project plan"
+          },
+          "owner": {
+            "zh": "苗栗縣政府",
+            "en": "Miaoli County Government"
+          },
+          "sourceUrl": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1024554",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "製程電源供應商會向信邦與設備原廠確認銅科廠線束的電流、耐壓及驗收條件。投產目標尚不足以判定機台數量或客戶認證進度。",
+        "en": "Process power suppliers would ask SINBON and tool OEMs about current ratings, voltage ratings and acceptance criteria. The target start date leaves tool counts and customer qualification open."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "renwu-advanced-packaging-test-park-investment",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "園管局公布高雄仁武園區三家半導體業者投資規模逾 3,700 億元",
+        "en": "Taiwan park bureau puts three Renwu semiconductor projects above NT$370 billion"
+      },
+      "summary": {
+        "zh": "台灣經濟部產業園區管理局 12 月 7 日表示，日月光投控、穎崴與竑騰在高雄仁武產業園區的累計投資規模逾新台幣 3,700 億元。園管局並估計相關布局可帶來每年逾 1,200 億元營收與約 3,400 個就業機會。",
+        "en": "Taiwan’s Industrial Park Administration said on December 7 that investment by ASE Technology Holding, WinWay and HTT in Kaohsiung’s Renwu Industrial Park exceeded NT$370 billion in aggregate. It estimated annual revenue above NT$120 billion and about 3,400 jobs from the projects."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "仁武布局串聯封裝測試、測試介面與設備。日月光在 2026 年 4 月已另行公告仁武新廠動土，並說明與穎崴、竑騰的在地合作。",
+            "en": "Renwu brings together packaging and test, test interfaces and equipment. In April 2026 ASE separately announced a groundbreaking and described local collaboration with WinWay and HTT."
+          }
+        }
+      ],
+      "metric": "370",
+      "metricLabel": {
+        "zh": "三家業者累計投資下限",
+        "en": "Lower bound of combined investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 園管局公布仁武投資規模",
+            "en": "Economic Daily News · Industrial park bureau’s Renwu estimates"
+          },
+          "url": "https://money.udn.com/money/story/5612/9925318",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "太報 · 園管局記者會與產業用地規劃",
+            "en": "TaiSounds · Bureau briefing and land plans"
+          },
+          "url": "https://www.taisounds.com/news/content/78/313984",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "日月光 · 2026 年 4 月仁武廠動土公告",
+            "en": "ASE · April 2026 Renwu groundbreaking announcement"
+          },
+          "url": "https://www.aseglobal.com/press-room/ase-breaks-ground-on-new-renwu-plant-to-build-hi-tech-testing-cluster",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案場址為台灣高雄市仁武區仁武產業園區。",
+        "en": "Project site: Renwu Industrial Park, Renwu District, Kaohsiung, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "先進封裝、測試介面、設備、園區投資",
+          "en": "Advanced packaging, test interfaces, equipment, industrial park investment"
+        },
+        "chain": {
+          "zh": "封裝測試設備與零組件至測試產線",
+          "en": "Packaging and test equipment and components through test lines"
+        },
+        "changes": {
+          "investment": {
+            "zh": "園管局公布三家業者累計投資規模逾新台幣 3,700 億元。",
+            "en": "The agency put the three companies’ combined investment above NT$370 billion."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新披露的是主管機關彙整的園區規模與估算。",
+            "en": "The new disclosure is the agency’s aggregate of park investment and its estimates."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-07。",
+            "en": "The event date was 2026-12-07."
+          },
+          "unknowns": {
+            "zh": "未揭露各公司的分項金額、已撥付支出或同步投產日期。營收及就業為園管局估算。",
+            "en": "The bureau did not break out commitments or spending by company or give a shared production date. Revenue and employment are agency estimates."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "三家業者累計投資下限",
+            "en": "Lower bound of combined investment"
+          },
+          "current": 370,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "園管局 12 月 7 日彙整",
+            "en": "Bureau update on December 7"
+          },
+          "owner": {
+            "zh": "經濟部產業園區管理局，由經濟日報報導",
+            "en": "MOEA Industrial Park Administration, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9925318",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "估計年營收下限",
+            "en": "Lower bound of annual revenue estimate"
+          },
+          "current": 120,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "園區營運估算",
+            "en": "Park operating estimate"
+          },
+          "owner": {
+            "zh": "經濟部產業園區管理局，由經濟日報報導",
+            "en": "MOEA Industrial Park Administration, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9925318",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "估計就業機會",
+            "en": "Estimated jobs"
+          },
+          "current": 3400,
+          "unit": "個職缺",
+          "period": {
+            "zh": "園區營運估算",
+            "en": "Park operating estimate"
+          },
+          "owner": {
+            "zh": "經濟部產業園區管理局，由經濟日報報導",
+            "en": "MOEA Industrial Park Administration, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9925318",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測與量測設備供應商會向日月光、穎崴及竑騰分別確認廠房、裝機與驗收時程。園區合計投資無法拆解為特定設備採購或已承諾需求。",
+        "en": "Test and measurement suppliers would confirm site, installation and acceptance milestones separately with ASE, WinWay and HTT. Aggregate park investment leaves equipment purchasing and committed demand unresolved."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "inventec-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "英業達 11 月合併營收 851.36 億元，年增 63.2%",
+        "en": "Inventec’s November revenue rises 63.2% to NT$85.14 billion"
+      },
+      "summary": {
+        "zh": "台灣伺服器代工廠英業達 12 月 7 日公布，11 月合併營收約新台幣 851.36 億元，年增 63.2%、月增約 6.5%。公司表示，第四季伺服器出貨以 ASIC 與通用型產品為主。",
+        "en": "Taiwanese server maker Inventec disclosed November consolidated revenue of about NT$85.14 billion on December 7, up 63.2% from a year earlier and about 6.5% from October. It said its fourth-quarter server mix was mainly ASIC and general-purpose systems."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "公司 2025 年 11 月營收約新台幣 521.56 億元，2026 年 10 月約 799.66 億元。中央社引述公司，前 11 月營收約 9,073.64 億元，年增 44.8%，東南亞客戶的伺服器出貨比重低於 5%。",
+            "en": "Inventec reported about NT$52.16 billion in November 2025 and NT$79.97 billion in October 2026. CNA reported about NT$907.36 billion in January to November revenue, up 44.8%, and quoted the company as putting Southeast Asian customers below 5% of server shipments."
+          }
+        }
+      ],
+      "metric": "85.136",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 英業達公布營收及出貨組合",
+            "en": "CNA · Inventec monthly revenue and server mix"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612070274.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "英業達 · 公司營收歷史表",
+            "en": "Inventec · Historical monthly revenue"
+          },
+          "url": "https://www.inventec.com/en/investor/9/10",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 英業達 11 月營收比較",
+            "en": "Economic Daily News · Inventec November comparisons"
+          },
+          "url": "https://money.udn.com/money/story/5710/9925569",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "伺服器、ODM、ASIC、資料中心",
+          "en": "Servers, ODM, ASIC, data centers"
+        },
+        "chain": {
+          "zh": "伺服器 ODM 至資料中心",
+          "en": "Server ODM shipments to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "伺服器出貨是公司列舉的營收因素之一。",
+            "en": "The company cited server shipments as a factor in sales."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-07。",
+            "en": "The event date was 2026-12-07."
+          },
+          "unknowns": {
+            "zh": "資料未公布伺服器分部毛利或各晶片平台的機櫃交付量。",
+            "en": "The reports did not give server segment margins or rack deliveries by chip platform."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 85.136,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "英業達，由中央社報導",
+            "en": "Inventec, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070274.aspx",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 52.156348,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.632,
+          "baseStatus": "比較值依來源公布。"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 907.364,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "英業達，由中央社報導",
+            "en": "Inventec, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070274.aspx",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.448,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "2026 年 10 月合併營收",
+            "en": "October 2026 consolidated revenue"
+          },
+          "current": 79.966204,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "英業達",
+            "en": "Inventec"
+          },
+          "sourceUrl": "https://www.inventec.com/en/investor/9/10",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "機櫃電源供應商會確認英業達的 ASIC 與通用型平台各自的電源規格及交付批次。合併營收不足以判定個別機櫃的採購。",
+        "en": "Rack power suppliers would ask Inventec about power specifications and delivery milestones for its ASIC and general-purpose platforms. Consolidated sales cannot establish individual rack orders."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "taiwan-industrial-chemicals-sep-2026-output",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "經濟部稱台灣前九月工業用化學製品產值 1,419 億元，光阻劑年增 18.7%",
+        "en": "Taiwan reports NT$141.9 billion in nine-month industrial chemical output, with photoresists up 18.7%"
+      },
+      "summary": {
+        "zh": "台灣經濟部 12 月 7 日公布，2026 年前九月工業用化學製品產值為新台幣 1,419 億元，年增 17.3%。同期光阻劑及其他電子工業用化學處理劑產值分別年增 18.7% 與 25%。",
+        "en": "Taiwan’s economic ministry reported on December 7 that industrial chemical output value reached NT$141.9 billion in the first nine months of 2026, up 17.3% year over year. Photoresist output value rose 18.7% and other electronic processing chemicals rose 25%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "光阻劑及電子工業用化學處理劑用於晶圓、印刷電路板與其他電子零組件製程。依經濟部統計處資料，2025 年電子工業用化學處理劑產值為新台幣 1,072 億元，包含光阻劑 220 億元與其他處理劑 852 億元。",
+            "en": "Photoresists and electronic treatment chemicals are used in wafer, printed circuit board and component manufacturing. The ministry put full-year 2025 electronic processing chemical output at NT$107.2 billion, comprising NT$22 billion in photoresists and NT$85.2 billion in other chemicals."
+          }
+        }
+      ],
+      "metric": "141.9",
+      "metricLabel": {
+        "zh": "工業用化學製品產值",
+        "en": "Industrial chemical output value"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 經濟部統計處工業化學製品統計",
+            "en": "CNA · Taiwan economic ministry’s industrial chemicals statistics"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612070227.aspx",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "光阻劑、電子化學材料、半導體製程",
+          "en": "Photoresists, electronic chemicals, semiconductor processes"
+        },
+        "chain": {
+          "zh": "電子化學材料至晶圓與電路板製造",
+          "en": "Electronic chemicals for wafer and circuit board manufacturing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "產值是按金額計算的製造資料。",
+            "en": "Output is measured in monetary value."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-07。",
+            "en": "The event date was 2026-12-07."
+          },
+          "unknowns": {
+            "zh": "品項成長率來自統計處的媒體轉述，未拆分物量、價格或客戶應用比重。",
+            "en": "The category growth rates come from media reporting of official data, without a split between volumes, prices or end uses."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "工業用化學製品產值",
+            "en": "Industrial chemical output value"
+          },
+          "current": 141.9,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 9 月",
+            "en": "January to September 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Statistics Department, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070227.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.173,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "光阻劑產值年增率",
+            "en": "Photoresist output value growth"
+          },
+          "current": 0.187,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 9 月",
+            "en": "January to September 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Statistics Department, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070227.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "其他電子工業用化學處理劑產值年增率",
+            "en": "Other electronic treatment chemical output growth"
+          },
+          "current": 0.25,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 9 月",
+            "en": "January to September 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Statistics Department, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070227.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "電子工業用化學處理劑產值",
+            "en": "Electronic treatment chemicals output"
+          },
+          "current": 107.2,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Statistics Department, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070227.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "光阻劑產值",
+            "en": "Photoresist output"
+          },
+          "current": 22,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Statistics Department, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070227.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        },
+        {
+          "name": {
+            "zh": "其他電子工業用化學處理劑產值",
+            "en": "Other electronic treatment chemicals output"
+          },
+          "current": 85.2,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Statistics Department, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612070227.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "電漿製程電源業者可與晶圓及印刷電路板客戶確認，新材料是否伴隨製程配方或設備改版。產值增幅無法拆解為設備數量或驗收時程。",
+        "en": "Plasma process power suppliers would ask wafer and PCB customers whether material changes come with process recipe or tool changes. Output values cannot establish equipment counts or acceptance schedules."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "macronix-november-2026-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "旺宏 11 月營收 79.80 億元，年增 226.49%",
+        "en": "Macronix’s November revenue rises 226.49% to NT$7.98 billion"
+      },
+      "summary": {
+        "zh": "台灣非揮發性記憶體廠旺宏 12 月 7 日公布，11 月合併營收約新台幣 79.80 億元，年增 226.49%、月減約 5.1%。前 11 月累計約 702.24 億元，年增 167.55%。",
+        "en": "Taiwanese nonvolatile memory maker Macronix disclosed November consolidated revenue of NT$7.98 billion on December 7, up 226.49% year over year and down about 5.1% from October. January to November revenue rose 167.55% to NT$70.22 billion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "去年同月及前 11 月的比較基期分別約新台幣 24.44 億元及 262.48 億元。旺宏的產品涵蓋非揮發性快閃記憶體。",
+            "en": "The prior-year bases were about NT$2.44 billion for November and NT$26.25 billion year to date. Macronix makes nonvolatile flash memory."
+          }
+        }
+      ],
+      "metric": "7.980369",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "鉅亨網 · 旺宏 11 月營收申報數字",
+            "en": "Anue · Macronix November revenue figures"
+          },
+          "url": "https://news.cnyes.com/news/id/6683080",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "太報 · 旺宏月營收與 10 月法說背景",
+            "en": "TaiSounds · Macronix monthly figures and October context"
+          },
+          "url": "https://www.taisounds.com/news/content/75/313939",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "非揮發性記憶體、快閃記憶體",
+          "en": "Nonvolatile memory, flash memory"
+        },
+        "chain": {
+          "zh": "記憶體晶圓至封裝與終端",
+          "en": "Memory wafers through packaging to end uses"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "單月營收能對照歷年金額，產品層級的供需仍需另外資料。",
+            "en": "Monthly results show company sales over time. Product-level volumes require additional disclosures."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-07。",
+            "en": "The event date was 2026-12-07."
+          },
+          "unknowns": {
+            "zh": "營收資料未拆分平均售價、出貨量、產品組合和毛利。",
+            "en": "The figures do not break out selling prices, shipments, product mix or margins."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 7.980369,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "旺宏，由鉅亨網刊載",
+            "en": "Macronix, published by Anue"
+          },
+          "sourceUrl": "https://news.cnyes.com/news/id/6683080",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 2.444318,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 2.2649,
+          "baseStatus": "比較值依來源公布。"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 70.224395,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "旺宏，由鉅亨網刊載",
+            "en": "Macronix, published by Anue"
+          },
+          "sourceUrl": "https://news.cnyes.com/news/id/6683080",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 26.24765,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 1.6755,
+          "baseStatus": "比較值依來源公布。"
+        }
+      ],
+      "ceoView": {
+        "zh": "記憶體製程電源與測試供應商會向旺宏確認產品組合和產線利用率。合併營收資料無法對應設備擴充或製程變更。",
+        "en": "Memory process power and test suppliers would ask Macronix about product mix and line utilization. Consolidated sales do not establish tool expansion or process changes."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "nccc-neihu-data-center-groundbreaking",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "聯卡中心公布內湖資料中心已動土，設計目標 PUE 低於 1.55",
+        "en": "NCCC says Neihu data center broke ground with a PUE target below 1.55"
+      },
+      "summary": {
+        "zh": "聯合信用卡處理中心 12 月 7 日公開台北內湖資料中心設計與建置進度，新案於 12 月 4 日動土。該中心以機房 PUE 低於 1.55 及取得 Uptime Institute Tier III 設計與設施認證為目標。",
+        "en": "Taiwan’s National Credit Card Center disclosed design and construction details for its Taipei Neihu data center on December 7. The project broke ground on December 4 and targets a PUE below 1.55 and Uptime Institute Tier III design and facility certification."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "完工後規劃串聯既有頂埔與竹北資訊中心。公告列出地上四層、地下兩層，機房樓層採鋼構，耐震設計目標為七級。",
+            "en": "The new site is intended to complement existing Dingpu and Zhubei centers. The design calls for four levels above grade and two below, with steel structure for data hall floors and a seismic design target of level 7."
+          }
+        }
+      ],
+      "metric": "1.55",
+      "metricLabel": {
+        "zh": "設計 PUE 上限",
+        "en": "Design PUE upper bound"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "聯卡中心 · 內湖資料中心動土與設計規格",
+            "en": "NCCC · Neihu data center groundbreaking and design targets"
+          },
+          "url": "https://www.nccc.com.tw/wps/wcm/connect/zh/home/AboutNCCC/News/20261204-1",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 聯卡中心內湖資料中心工期進度",
+            "en": "United Daily News · Neihu data center groundbreaking"
+          },
+          "url": "https://udn.com/news/story/7239/9924836?from=udn-catelistnews_ch2",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案場址為台灣台北市內湖區聯卡中心資料中心。",
+        "en": "Project site: NCCC data center, Neihu District, Taipei, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-04",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "資料中心、能源效率、支付資訊基礎設施",
+          "en": "Data centers, energy efficiency, payment infrastructure"
+        },
+        "chain": {
+          "zh": "供電與散熱至金融資料中心",
+          "en": "Power and cooling for a financial data center"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新案屬支付服務資訊基礎設施，設計涉及機房能源效率及持續營運能力。",
+            "en": "The project provides payment infrastructure, with energy efficiency and concurrent maintenance in the design."
+          },
+          "timing": {
+            "zh": "12 月 4 日動土，12 月 7 日公開設計資料。",
+            "en": "The site broke ground December 4. Design information was published December 7."
+          },
+          "unknowns": {
+            "zh": "聯卡中心未公布 IT 負載、實際營運 PUE、總投資或明確投運日期。",
+            "en": "NCCC did not disclose IT load, measured PUE, total investment or a firm opening date."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "設計 PUE 上限",
+            "en": "Design PUE upper bound"
+          },
+          "current": 1.55,
+          "unit": "倍",
+          "period": {
+            "zh": "內湖機房設計",
+            "en": "Neihu data center design"
+          },
+          "owner": {
+            "zh": "聯卡中心",
+            "en": "NCCC"
+          },
+          "sourceUrl": "https://www.nccc.com.tw/wps/wcm/connect/zh/home/AboutNCCC/News/20261204-1",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列相同口徑的比較值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "供電轉換和量測設備商會向聯卡中心確認可同時維護的配電架構、用電計量與驗收邊界。IT 負載與實際設備清單尚未公開。",
+        "en": "Power conversion and measurement suppliers would ask NCCC about concurrently maintainable distribution, energy metering and acceptance boundaries. IT load and the equipment list remain undisclosed."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "nan-ya-ls-electric-ul-switchgear",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "南亞公布與 LS Electric 簽高壓配電盤技術合作協議",
+        "en": "Nan Ya announces a high-voltage switchgear agreement with LS Electric"
+      },
+      "summary": {
+        "zh": "台灣南亞塑膠 12 月 7 日公告，已於 12 月 2 日與韓國 LS Electric 簽署 UL 標準高壓配電盤技術合作。雙方另將評估在美國合作建立產能的方案，供應電力工程市場。",
+        "en": "Taiwan’s Nan Ya Plastics said on December 7 it signed a December 2 agreement with South Korea’s LS Electric on high-voltage switchgear designed for UL standards. The partners will also assess joint U.S. manufacturing options for power engineering customers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "南亞與 LS Electric 於 2026 年 10 月已合資成立南亞樂星，聚焦台灣重電業務。南亞在 12 月公告指出，新協議涵蓋台灣製造、工程整合與 LS Electric 的高壓設備技術。",
+            "en": "Nan Ya and LS Electric formed a Taiwan power equipment joint venture in October 2026. Nan Ya said the new deal combines Taiwanese manufacturing and engineering integration with LS Electric’s high-voltage technology."
+          }
+        }
+      ],
+      "metric": "Update",
+      "metricLabel": {
+        "zh": "進度",
+        "en": "Update"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "南亞塑膠 · 高壓配電盤技術合作公告",
+            "en": "Nan Ya Plastics · High-voltage switchgear partnership"
+          },
+          "url": "https://www.npc.com.tw/npcfile/public/news/pic/F20261207121803655.pdf#page=1",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 配電盤合作與北美產能評估",
+            "en": "CNA · Switchgear partnership and North America capacity assessment"
+          },
+          "url": "https://udn.com/news/story/7241/9924781",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-02",
+        "countries": {
+          "zh": "台灣、韓國、美國",
+          "en": "Taiwan, South Korea, United States"
+        },
+        "industries": {
+          "zh": "重電設備、配電盤、供電、資料中心",
+          "en": "Power equipment, switchgear, power supply, data centers"
+        },
+        "chain": {
+          "zh": "高壓配電設備至工廠與資料中心供電",
+          "en": "High-voltage switchgear for factory and data center power"
+        },
+        "changes": {
+          "investment": {
+            "zh": "兩家公司將評估美國產能合作方案，未確認投資金額。",
+            "en": "The partners will assess U.S. capacity options without an announced investment amount."
+          },
+          "demand": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "高壓配電盤涉及電網與大型用電設施的配電鏈。",
+            "en": "High-voltage switchgear is used in grid and large-site power distribution."
+          },
+          "timing": {
+            "zh": "12 月 2 日簽約，12 月 7 日公告。",
+            "en": "The agreement was signed December 2 and disclosed December 7."
+          },
+          "unknowns": {
+            "zh": "公告未列合作產能的金額或場址，也未公布共同機型的認證結果和開始出貨日。",
+            "en": "The announcement gave no investment amount or site, certification outcome for a jointly developed model, or shipment date."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "供電與量測供應商會向南亞及 LS Electric 核對電壓等級、保護測試和認證範圍。現有公告無法確認美國產線的裝機時程。",
+        "en": "Power and measurement suppliers would ask Nan Ya and LS Electric about voltage ratings, protection testing and certification scope. The announcement leaves a U.S. tool installation schedule open."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "設計階段核准後，營運商還須接受什麼查核？",
+        "en": "What will operators face after design-stage approval?"
+      },
+      "text": {
+        "zh": "主管機關會定期追蹤進度，並在營運後評估實際用電和用水效率，再依規範處理投資優惠。",
+        "en": "The authority will monitor progress and assess actual power and water efficiency after opening, with investment incentives subject to the applicable rules."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "信邦在苗栗的兩處新產能，時程有何不同？",
+        "en": "How do SINBON’s two Miaoli site schedules differ?"
+      },
+      "text": {
+        "zh": "銅科廠於 12 月 7 日動土，規劃於 2029 年投產；中興工業區廠房則是另一處據點，預定 2027 年第二季投產。",
+        "en": "Tongluo broke ground December 7, with production targeted for 2029. The Zhongxing Industrial Park site is separate, with production planned for the second quarter of 2027."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "仁武的 3,700 億元屬於什麼口徑？",
+        "en": "What does the Renwu NT$370 billion figure measure?"
+      },
+      "text": {
+        "zh": "數字為園管局彙整的三家業者累計投資規模，個別企業的資本支出與付現進度未公布。",
+        "en": "It represents the bureau’s aggregate for three companies. No individual capex or cash spending timetable was disclosed."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "馬來西亞公布的是核准投資，高雄園管局提供的是園區合計規模與營運估計，兩者皆未列已支出金額。聯卡中心的能源效率為設計目標。",
+    "en": "Malaysia reported approved investment, and Taiwan’s park bureau gave a site aggregate and operating estimates. Neither supplied actual spending; NCCC’s efficiency figure is a design target."
+  }
+}

@@ -1,45 +1,31 @@
 {
   "weekStart": "2026-12-06",
-  "generatedAt": "2026-12-05T08:12:12.117Z",
+  "generatedAt": "2026-12-07T16:23:10.574Z",
   "throughline": {
-    "zh": "新一週先收錄鳳凰城晶圓廠動土、東南亞封裝與資料中心投資，以及台灣設備與零組件供應商的最新公告。",
-    "en": "The week opens with the Arizona fab groundbreaking, Southeast Asian packaging and data center developments, and disclosures by Taiwan-linked equipment and component suppliers."
+    "zh": "本週聚焦晶圓與封測產能、先進伺服器的出口查核，以及資料中心投資和效率要求。",
+    "en": "This week covers chip production and testing capacity, export reviews for advanced servers, and data center investment and efficiency requirements."
   },
   "highlights": [
-    {
-      "id": "advanced-fabs",
-      "category": "tech",
-      "title": {
-        "zh": "台積電第五座亞利桑那廠動土，越南 Viettel 展示自研晶片",
-        "en": "TSMC breaks ground on fifth Arizona fab while Viettel shows in-house designs"
-      },
-      "summary": {
-        "zh": "台積電公開鳳凰城南方廠區規劃，會後確認已宣布的對美投資總額維持 2,650 億美元。Viettel 在胡志明市展出四項自研產品，介紹和樂晶圓廠與封測布局。",
-        "en": "TSMC presented its Phoenix South Campus plan and confirmed existing U.S. investment of US$265 billion. Viettel showed four in-house designs in Ho Chi Minh City and described its Hoa Lac fab, packaging and test plans."
-      },
-      "references": [
-        {
-          "date": "2026-12-06",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 7
-        }
-      ]
-    },
     {
       "id": "packaging-and-tools",
       "category": "tech",
       "title": {
-        "zh": "檳城封裝廠啟動首階段，新加坡日月光揭露設備採購",
-        "en": "Penang packaging startup and ASE Singapore’s equipment purchase"
+        "zh": "仁武封測布局、苗栗設備零件廠及東南亞後段產能",
+        "en": "Renwu packaging and test plans, Miaoli tool components and Southeast Asian capacity"
       },
       "summary": {
-        "zh": "英特爾稱 PG18 已開始首階段營運，預計兩年投入約 27 億美元裝機。日月光新加坡子公司向東京威力科創取得約 3,405 萬美元營業設備。",
-        "en": "Intel said PG18 had begun its first phase and outlined about US$2.7 billion in equipment spending over two years. ASE Singapore disclosed approximately US$34.05 million in operating equipment purchased from Tokyo Electron."
+        "zh": "園管局公布高雄仁武三家公司累計投資規模逾 3,700 億元，信邦苗栗銅鑼新廠則於 12 月 7 日動土。英特爾稱檳城 PG18 啟動首階段營運，日月光新加坡子公司揭露設備採購。",
+        "en": "Taiwan’s park bureau put aggregate Renwu investment above NT$370 billion, and SINBON broke ground in Tongluo. Intel reported the first operating phase at its Penang plant and ASE Singapore disclosed an equipment purchase."
       },
       "references": [
+        {
+          "date": "2026-12-08",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 2
+        },
         {
           "date": "2026-12-06",
           "storyId": 2
@@ -51,19 +37,27 @@
       ]
     },
     {
-      "id": "indonesia-digital-infrastructure",
+      "id": "server-shipment-compliance",
       "category": "global",
       "title": {
-        "zh": "印尼巴淡新備忘錄與 Zankore 聯貸查核",
-        "en": "Indonesia’s Batam memorandum and Zankore financing checks"
+        "zh": "台灣與馬來西亞回應先進晶片出口審查",
+        "en": "Taiwan and Malaysia address advanced chip export reviews"
       },
       "summary": {
-        "zh": "Danantara 稱巴淡資料中心備忘錄涉及 165 億美元規劃投資。路透另報導，Zankore 部分貸款方開始查核美國晶片許可，既有額度尚未動用的說法來自知情人士。",
-        "en": "Danantara reported a Batam memorandum involving US$16.5 billion in proposed investment. Separately, Reuters reported license checks by Zankore lenders and cited unnamed people on the undrawn facility."
+        "zh": "台灣經濟部研議管制配套，華碩與仁寶各自說明伺服器業務正常。馬來西亞交辦產業影響評估，路透也報導印尼部分資料中心貸款方查核晶片許可。",
+        "en": "Taiwan is reviewing export controls, and ASUS and Compal said their server operations were normal. Malaysia ordered an industry assessment, while Reuters reported license checks by some data center lenders in Indonesia."
       },
       "references": [
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-07",
           "storyId": 3
         },
         {
@@ -73,42 +67,104 @@
       ]
     },
     {
+      "id": "indonesia-digital-infrastructure",
+      "category": "global",
+      "title": {
+        "zh": "東南亞機房投資核准、台灣機房與配電設備",
+        "en": "Data center approvals in Southeast Asia and power infrastructure in Taiwan"
+      },
+      "summary": {
+        "zh": "馬來西亞披露 60 項資料中心案獲准，並將在營運後查核水電效率；印尼巴淡另有資料中心投資備忘錄。聯卡中心公開內湖新機房設計，南亞亦公布與 LS Electric 的高壓配電盤合作。",
+        "en": "Malaysia reported 60 data center approvals and plans for operational efficiency checks, while Indonesia reported a Batam investment memorandum. NCCC detailed its Neihu facility design, and Nan Ya announced a switchgear agreement with LS Electric."
+      },
+      "references": [
+        {
+          "date": "2026-12-08",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 3
+        }
+      ]
+    },
+    {
+      "id": "advanced-fabs",
+      "category": "tech",
+      "title": {
+        "zh": "鳳凰城晶圓廠、越南自研晶片與台灣材料產值",
+        "en": "Arizona fab, Vietnam’s chip development and Taiwanese materials output"
+      },
+      "summary": {
+        "zh": "台積電在鳳凰城為第五座晶圓廠動土，Viettel 則公布自研產品及越南製程布局。韓國產業研究院資料顯示越南為南韓半導體的重要出口地，台灣經濟部公布前九月光阻劑產值年增 18.7%。",
+        "en": "TSMC broke ground on its fifth Phoenix fab and Viettel showed in-house chip designs and discussed manufacturing plans. KIET data identify Vietnam as a major destination for South Korean chips, and Taiwan reported 18.7% growth in nine-month photoresist output value."
+      },
+      "references": [
+        {
+          "date": "2026-12-06",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 5
+        }
+      ]
+    },
+    {
       "id": "server-components-revenue",
       "category": "taiwan",
       "title": {
-        "zh": "雙鴻及貿聯更新 11 月營收",
-        "en": "Auras and BizLink update November revenue"
+        "zh": "伺服器、記憶體及電源零組件營收",
+        "en": "Server, memory and power component sales"
       },
       "summary": {
-        "zh": "雙鴻 11 月合併營收 41.86 億元，MoneyDJ 刊載的營收表列年增 71.32%。貿聯以美元公告 11 月自結合併營收約 3.38 億美元，年增 61.09%。",
-        "en": "Auras reported NT$4.19 billion in November revenue, up 71.32% on the table published by MoneyDJ. BizLink reported preliminary November sales of US$338 million, up 61.09% in U.S. dollars."
+        "zh": "英業達、旺宏與愛普公布 11 月合併營收年增，全漢與鈺邦同月年比方向不同。雙鴻及貿聯也更新營收，鴻海另揭露桃園龜山廠房使用權。",
+        "en": "Inventec, Macronix and AP Memory reported year-over-year revenue gains in November, while FSP and APAQ moved in different directions. Auras and BizLink updated sales, and Foxconn disclosed rights to use factory space in Guishan."
       },
       "references": [
+        {
+          "date": "2026-12-08",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 6
+        },
         {
           "date": "2026-12-06",
           "storyId": 5
         },
         {
           "date": "2026-12-06",
-          "storyId": 9
-        }
-      ]
-    },
-    {
-      "id": "electronics-factory-space",
-      "category": "taiwan",
-      "title": {
-        "zh": "鴻海取得桃園龜山廠房使用權",
-        "en": "Foxconn secures use of a Guishan factory"
-      },
-      "summary": {
-        "zh": "鴻海公告向鈺德科技取得桃園龜山約 7,486.69 坪廠房的使用權。五年含稅租金約 4.25 億元，公告用途為營運需求。",
-        "en": "Foxconn disclosed rights to use about 7,486.69 ping of factory space in Guishan from U-Tech Media. Five-year rent totals about NT$425.4 million including tax, and the filing cites operating needs."
-      },
-      "references": [
+          "storyId": 6
+        },
         {
           "date": "2026-12-06",
-          "storyId": 6
+          "storyId": 9
         }
       ]
     }
