@@ -16,8 +16,8 @@
     {
       "id": 1,
       "text": {
-        "zh": "馬來西亞公布 60 項資料中心案獲准，相關核准投資達 3,683.9 億令吉，水電效率仍須投運後查核。",
-        "en": "Malaysia reported 60 approved data center projects and RM368.39 billion in approved investment. Power and water efficiency will be assessed after commissioning."
+        "zh": "據 Bernama 引述馬來西亞貿工部書面答覆，馬來西亞半島 60 項獲准資料中心案中，43 項規劃中、13 項施工中、4 項已營運。",
+        "en": "Bernama, citing Malaysia’s trade ministry, reported that of 60 approved data center projects in Peninsular Malaysia, 43 were in planning, 13 under construction and four operational."
       }
     },
     {
@@ -57,12 +57,12 @@
       "pick": true,
       "depth": "lead",
       "title": {
-        "zh": "馬來西亞公布 60 項資料中心案獲准，營運後查核水電效率",
-        "en": "Malaysia reports 60 approved data center projects and post-opening efficiency checks"
+        "zh": "馬來西亞半島 60 項資料中心案獲准，43 項仍在規劃",
+        "en": "Of 60 approved data center projects in Peninsular Malaysia, 43 are still in planning"
       },
       "summary": {
-        "zh": "馬來西亞投資、貿易暨工業部副部長沈志勤 12 月 7 日在國會表示，資料中心專案小組已核准 60 項專案，多數仍在施工。Bernama 引述部會資料，相關核准投資為 3,683.9 億令吉。",
-        "en": "Malaysia’s deputy trade and industry minister Sim Tze Tzin told Parliament on December 7 that the data center task force had approved 60 projects, most still under construction. Bernama reported RM368.39 billion in approved investment, citing ministry figures."
+        "zh": "據 Bernama 引述馬來西亞投資、貿易暨工業部書面答覆，截至 11 月 1 日，馬來西亞半島共核准 60 項資料中心案，核准投資合計 3,683.9 億令吉。其中 43 項規劃中、13 項施工中、4 項已營運。",
+        "en": "Bernama, citing a written reply from Malaysia’s trade and industry ministry, reported that 60 data center projects in Peninsular Malaysia had been approved as of November 1, representing RM368.39 billion in approved investment. Of those, 43 were in planning, 13 under construction and four operational."
       },
       "sections": [
         {
@@ -71,15 +71,15 @@
             "en": "Supply chain context"
           },
           "text": {
-            "zh": "副部長表示，業者在設計階段須符合用電與用水效率要求，馬來西亞投資發展局每半年檢視已核准案的執行進度，並在投運後完整評估。",
-            "en": "Sim said projects had to meet power and water efficiency requirements at the design stage. The Malaysian Investment Development Authority will review progress every six months and assess operating performance after completion."
+            "zh": "在另一場口頭答詢中，副部長沈志勤表示，業者在設計階段須符合用電與用水效率要求，馬來西亞投資發展局每半年檢視已核准案的執行進度，並在投運後完整評估。",
+            "en": "In a separate oral response, Deputy Minister Sim Tze Tzin said projects must meet power and water efficiency requirements at the design stage. The Malaysian Investment Development Authority reviews progress every six months and fully assesses efficiency once projects are operational."
           }
         }
       ],
       "metric": "368390",
       "metricLabel": {
-        "zh": "資料中心核准投資金額",
-        "en": "Approved data center investment"
+        "zh": "馬來西亞半島資料中心核准投資金額",
+        "en": "Approved data center investment in Peninsular Malaysia"
       },
       "confidence": {
         "zh": "中",
@@ -88,19 +88,19 @@
       "sources": [
         {
           "name": {
+            "zh": "Bernama Radio · 部會書面答覆：核准投資與專案進度",
+            "en": "Bernama Radio · Ministry’s written reply on investment and project status"
+          },
+          "url": "https://web26.bernama.com/radio/news.php?id=2645177",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
             "zh": "Bernama · 馬來西亞下議院答詢",
             "en": "Bernama · Malaysian lower-house response on data centers"
           },
           "url": "https://web27.bernama.com/bernamabiz/news.php?id=2644809",
           "type": "Source-limited"
-        },
-        {
-          "name": {
-            "zh": "Bernama Radio · 投資核准金額與時點",
-            "en": "Bernama Radio · Approved investment and cutoff"
-          },
-          "url": "https://web26.bernama.com/radio/news.php?id=2645177",
-          "type": "Second-hand"
         },
         {
           "name": {
@@ -127,8 +127,8 @@
         },
         "changes": {
           "investment": {
-            "zh": "部會答詢列核准投資 3,683.9 億令吉。",
-            "en": "The ministry reported RM368.39 billion in approved investment."
+            "zh": "據 Bernama 引述部會書面答覆，馬來西亞半島核准投資合計 3,683.9 億令吉。",
+            "en": "Bernama, citing the ministry’s written reply, reported RM368.39 billion in approved investment in Peninsular Malaysia."
           },
           "demand": {
             "zh": "未揭露變動。",
@@ -145,20 +145,20 @@
             "en": "Power and water efficiency depend on site power, cooling equipment and operations."
           },
           "timing": {
-            "zh": "事件日期為 2026-12-07。",
-            "en": "The event date was 2026-12-07."
+            "zh": "書面答覆統計截至 2026 年 11 月 1 日；口頭答詢於 12 月 7 日進行。",
+            "en": "The written figures were as of November 1, 2026; the oral response was given on December 7."
           },
           "unknowns": {
-            "zh": "不同答詢分別使用截至 10 月及截至 11 月 1 日的口徑，未公布個案實際支出、容量或營運效率。",
-            "en": "The oral and written answers use October and November 1 cutoffs, respectively. They do not list actual spending, capacity or operating efficiency for individual projects."
+            "zh": "口頭答詢以截至 10 月為口徑；兩份答覆未公布個案實際支出、容量或營運效率。",
+            "en": "The oral response covered approvals through October. Neither response disclosed actual spending, capacity or operating efficiency for individual projects."
           }
         }
       },
       "metrics": [
         {
           "name": {
-            "zh": "資料中心核准投資金額",
-            "en": "Approved data center investment"
+            "zh": "馬來西亞半島資料中心核准投資金額",
+            "en": "Approved data center investment in Peninsular Malaysia"
           },
           "current": 368390,
           "unit": "MYR million",
@@ -180,20 +180,20 @@
         },
         {
           "name": {
-            "zh": "獲核准資料中心專案",
-            "en": "Approved data center projects"
+            "zh": "馬來西亞半島獲准資料中心案",
+            "en": "Approved data center projects in Peninsular Malaysia"
           },
           "current": 60,
           "unit": "項",
           "period": {
-            "zh": "截至 2026 年 10 月",
-            "en": "Through October 2026"
+            "zh": "截至 2026 年 11 月 1 日",
+            "en": "As of November 1, 2026"
           },
           "owner": {
             "zh": "馬來西亞投資、貿易暨工業部，由 Bernama 報導",
             "en": "Malaysia MITI, reported by Bernama"
           },
-          "sourceUrl": "https://web27.bernama.com/bernamabiz/news.php?id=2644809",
+          "sourceUrl": "https://web26.bernama.com/radio/news.php?id=2645177",
           "kind": "官方統計",
           "comparison": "無",
           "base": null,
