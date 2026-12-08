@@ -1,0 +1,1294 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T14:08:20+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞的半導體、伺服器、精密設備及資料中心供應鏈",
+      "en": "Semiconductor, server, precision equipment and data center supply chains in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "美國眾院公布的逐字稿新增東南亞客戶審查資訊，台灣的緯創與廣達則公布 11 月整體營收，兩家公司均未按伺服器類別揭露出貨量。",
+    "en": "The U.S. House transcript added details on Southeast Asian customer reviews, while Taiwan’s Wistron and Quanta reported November consolidated sales without disclosing shipments by server type."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "美國眾院公開 NVIDIA 法務長訪談，逐字稿揭露新加坡與馬來西亞客戶審查。",
+        "en": "A U.S. House transcript of NVIDIA’s counsel interview details customer reviews in Singapore and Malaysia."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "馬來西亞副部長稱，供水不足或可能影響既有用戶的地點，新資料中心申請將不予受理。",
+        "en": "Malaysia’s deputy minister said new data center applications would be screened out where water supplies are inadequate or could affect current users."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "緯創 11 月合併營收 5,608.67 億元創新高，年增 99.86%。",
+        "en": "Wistron’s consolidated November revenue reached a record NT$560.87 billion, up 99.86%."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "群聯 11 月合併營收 302.16 億元，年增 330.32%，月減約 4.2%。",
+        "en": "Phison’s November sales were NT$30.22 billion, up 330.32% year over year and down about 4.2% from October."
+      }
+    },
+    {
+      "id": 6,
+      "text": {
+        "zh": "南亞 11 月合併營收 381.3 億元，電子材料營收年增 118.9%。",
+        "en": "Nan Ya Plastics reported NT$38.13 billion in November sales, with electronic materials revenue up 118.9%."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：美國眾院公開 NVIDIA 法務主管訪談，揭露新加坡與馬來西亞客戶審查",
+        "en": "Follow-up: U.S. House releases NVIDIA counsel interview on Singapore and Malaysia customer checks"
+      },
+      "summary": {
+        "zh": "美國眾議院兩個委員會 12 月 7 日公開 NVIDIA 法務長 Tim Teter 的宣誓訪談逐字稿，路透於台灣時間 12 月 8 日報導。Teter 說，NVIDIA 無法掌握每一顆銷往海外的受管制 GPU 所在位置，公司稱已有超過 10 萬顆 GPU 登錄至其追蹤系統。",
+        "en": "Two U.S. House committees published NVIDIA General Counsel Tim Teter’s sworn interview on December 7, and Reuters reported on it on December 8 Taiwan time. Teter said NVIDIA could not locate every export-controlled GPU shipped overseas and that more than 100,000 GPUs had been enrolled in its tracking system."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "兩委員會於 12 月 2 日進行訪談。Teter 談到新加坡客戶 Megaspeed 的審查，並表示 NVIDIA 已阻止向其馬來西亞關聯企業 Speedmatrix 出口。依其說法，GPU 本身沒有內建追蹤機制，且產品經多種通路銷售。",
+            "en": "The committees conducted the interview on December 2. Teter discussed NVIDIA’s review of Singapore customer Megaspeed and said NVIDIA had blocked exports to its Malaysian affiliate Speedmatrix. He said the GPUs lacked an inherent tracking mechanism and were sold through multiple channels."
+          }
+        }
+      ],
+      "metric": "逾 10 萬顆 GPU",
+      "metricLabel": {
+        "zh": "公司稱已登錄追蹤系統",
+        "en": "GPUs enrolled, according to NVIDIA"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "美國眾院委員會 · 公布逐字稿",
+            "en": "U.S. House committees · Transcript release"
+          },
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "美國眾院委員會 · 宣誓訪談逐字稿",
+            "en": "U.S. House committees · Sworn interview transcript"
+          },
+          "url": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "路透 · 逐字稿重點",
+            "en": "Reuters · Key points from the transcript"
+          },
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "美國、台灣、新加坡、馬來西亞",
+          "en": "United States, Taiwan, Singapore and Malaysia"
+        },
+        "industries": {
+          "zh": "AI 伺服器、GPU、資料中心",
+          "en": "AI servers, GPUs and data centers"
+        },
+        "chain": {
+          "zh": "伺服器供貨與資料中心設備的出口合規",
+          "en": "Export compliance for servers and data center equipment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的需求變化。",
+            "en": "No quantified change in demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "伺服器供貨與資料中心設備的出口合規",
+            "en": "Export compliance for servers and data center equipment"
+          },
+          "timing": {
+            "zh": "12 月 7 日為美國正式公布逐字稿的日期。",
+            "en": "December 7 is the U.S. date of the formal transcript release."
+          },
+          "unknowns": {
+            "zh": "登錄數量由公司陳述。逐字稿未列所有受管制出貨及其目的地，也未公布其他台灣組裝廠逐筆出貨的審查結果。",
+            "en": "The enrollment count came from the company. The transcript did not list all controlled shipments and destinations or give shipment-level review results for other Taiwanese assemblers."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "追蹤系統登錄數下限",
+            "en": "Tracking enrollment lower bound"
+          },
+          "current": 100000,
+          "unit": "GPUs",
+          "period": {
+            "zh": "2026 年 12 月 2 日訪談",
+            "en": "December 2, 2026 interview"
+          },
+          "owner": {
+            "zh": "NVIDIA 法務長 Tim Teter，由路透報導",
+            "en": "NVIDIA General Counsel Tim Teter, reported by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/",
+          "kind": "媒體引述, 公司宣誓訪談",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司表示超過此數，未給精確值或前期基數"
+        }
+      ],
+      "ceoView": {
+        "zh": "為伺服器與機櫃供應電源及量測設備時，可先確認哪些硬體序號和終端場址資料會由組裝商與客戶留存。已登錄 GPU 數量仍不足以判定個別設備出貨是否受影響。",
+        "en": "Suppliers of server and rack power or measurement equipment would ask which serial numbers and end-site records are retained by assemblers and customers. The GPU enrollment count gives too little information to assess individual equipment shipments."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "malaysia-data-center-efficiency-incentive-review",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：馬來西亞稱供水不足地點的資料中心申請將不予受理",
+        "en": "Follow-up: Malaysia says data center sites with inadequate water supply will be screened out"
+      },
+      "summary": {
+        "zh": "馬來西亞能源轉型及水務轉型部副部長 Abdul Rahman Mohamad 12 月 8 日在吉隆坡國會答詢時表示，供水不足或可能影響現有用戶的地點，新資料中心申請將不予受理。他說，審查會納入既有淨水廠設計產能和供水備用餘裕。",
+        "en": "Malaysia’s deputy energy transition and water transformation minister told parliament in Kuala Lumpur on December 8 that new data center applications would be screened out at sites with insufficient supply or where existing water users could be affected. He said reviews would consider treatment plants’ design capacity and local supply reserves."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "據 Bernama 引述，貿工部轄下資料中心專案小組會與相關機關共同審查。The Star 報導，同場答詢也觸及回收水等替代水源，以及州政府制定相關政策與費率的可能性，副部長表示可納入研究。",
+            "en": "Bernama reported that the trade ministry’s data center task force would review applications with other agencies. The Star reported that the session also covered alternatives such as recycled water, and that the ministry could study whether states should set related policies and tariffs."
+          }
+        }
+      ],
+      "metric": "供水審查",
+      "metricLabel": {
+        "zh": "資料中心設址審查",
+        "en": "Data center site review"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Bernama · 資料中心用水國會答詢",
+            "en": "Bernama · Parliamentary reply on data center water"
+          },
+          "url": "https://web26.bernama.com/en/news.php?id=2645362",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "The Star · 替代水源與費率答詢",
+            "en": "The Star · Parliamentary reply on alternative water and tariffs"
+          },
+          "url": "https://www.thestar.com.my/news/nation/2026/12/08/states-could-gain-authority-to-set-data-centre-water-policies-tariffs-says-deputy-minister",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "資料中心、冷卻、供水政策",
+          "en": "Data centers, cooling and water policy"
+        },
+        "chain": {
+          "zh": "資料中心冷卻至場址公用設施",
+          "en": "Data center cooling and site utilities"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的需求變化。",
+            "en": "No quantified change in demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "資料中心冷卻至場址公用設施",
+            "en": "Data center cooling and site utilities"
+          },
+          "timing": {
+            "zh": "副部長於 12 月 8 日下議院答詢說明。",
+            "en": "The deputy minister described the review during December 8 lower house question time."
+          },
+          "unknowns": {
+            "zh": "報導未列出因這項審查被拒的個案或各場址可用水量。州政府權限與替代水費率仍待研究。",
+            "en": "The reports did not identify rejected applications or available water at individual sites. State authority and alternative-water tariffs remain under study."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對機房電源轉換及冷卻設備供應商而言，值得確認場址的補水來源、備援供水和冷卻設計條件。個案審查和替代水費率尚未公布，可用的散熱方案仍取決於場址。",
+        "en": "Data center power conversion and cooling suppliers would ask what makeup-water sources and backup supplies are available at each site and what the cooling design requires. Site decisions and alternative-water tariffs remain undisclosed, leaving viable cooling options site-specific."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "wistron-november-2026-revenue",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "緯創 11 月合併營收 5,608.67 億元，年增 99.86%",
+        "en": "Wistron’s November consolidated revenue rises 99.86% to NT$560.87 billion"
+      },
+      "summary": {
+        "zh": "緯創 12 月 8 日在台灣公布 11 月合併營收約 5,608.67 億元，創單月新高，年增 99.86%。公司表示，仍預期 11 月與 12 月的 AI 伺服器業務表現優於 10 月。",
+        "en": "Wistron reported November consolidated revenue of about NT$560.87 billion in Taiwan on December 8, a monthly record and up 99.86% year over year. The company maintained its expectation that its AI server business would perform better in November and December than in October."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "申報表列前 11 月合併營收約 3.85 兆元，年增 99.57%。緯創另表示，第四季筆電出貨預期季減兩位數，桌上型電腦及顯示器出貨預期與第三季持平。單月比較採用申報表千元原數。",
+            "en": "The filing table put first-eleven-month consolidated revenue at about NT$3.85 trillion, up 99.57%. Wistron expects a double-digit sequential decline in fourth-quarter laptop shipments and flat desktop and display shipments. Monthly comparisons use the original figures in thousands of New Taiwan dollars."
+          }
+        }
+      ],
+      "metric": "5,608.67 億元",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 緯創月營收申報表",
+            "en": "MoneyDJ · Wistron monthly revenue filing table"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bbb11d03-67ae-4b99-a6fd-3bc936d2e319",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 緯創營收與伺服器說明",
+            "en": "Economic Daily News · Wistron revenue and server commentary"
+          },
+          "url": "https://money.udn.com/money/story/5710/9927477?from=edn_related_storybottom",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "財訊快報 · 緯創月營收精確值",
+            "en": "Investment News · Wistron exact monthly revenue"
+          },
+          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2454850002",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "伺服器 ODM、整機、電腦",
+          "en": "Server ODMs, systems and PCs"
+        },
+        "chain": {
+          "zh": "伺服器與電腦整機組裝",
+          "en": "Server and PC system assembly"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "緯創維持 AI 伺服器業務 11、12 月優於 10 月的展望。",
+            "en": "Wistron maintained its outlook for stronger AI server business in November and December than in October."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "伺服器與電腦整機組裝",
+            "en": "Server and PC system assembly"
+          },
+          "timing": {
+            "zh": "公司於 12 月 8 日公布 11 月營收。",
+            "en": "The company released November revenue on December 8."
+          },
+          "unknowns": {
+            "zh": "此次未公布 AI 伺服器單月營收、機櫃出貨量或個別客戶數字。",
+            "en": "The release did not give monthly AI server revenue, rack shipments or customer-level figures."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 560.866508,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "緯創，由 MoneyDJ 轉載",
+            "en": "Wistron, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bbb11d03-67ae-4b99-a6fd-3bc936d2e319",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 280.624451,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.9986,
+          "baseStatus": "來源列有比較基期"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 3854.317351,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 月至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "緯創，由 MoneyDJ 轉載",
+            "en": "Wistron, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bbb11d03-67ae-4b99-a6fd-3bc936d2e319",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 1931.267819,
+          "basePeriod": {
+            "zh": "2025 年 1 月至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.9957,
+          "baseStatus": "來源列有比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對伺服器電源轉換與測試設備供應商而言，可向緯創確認整機與機櫃的交付組合及各平台的驗收時程。合併營收不足以換算各平台所需的電源模組數量。",
+        "en": "Suppliers of server power conversion and test equipment would ask Wistron about the mix of system and rack deliveries and acceptance schedules by platform. Consolidated revenue cannot establish the number of power modules needed for each platform."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "phison-november-2026-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "群聯 11 月合併營收 302.16 億元，年增 330.32%",
+        "en": "Phison reports NT$30.22 billion in November revenue, up 330.32%"
+      },
+      "summary": {
+        "zh": "群聯 12 月 8 日在台灣公布 11 月合併營收 302.16 億元，年增 330.32%，較 10 月減少約 4.2%。群聯的業務包含 NAND 控制晶片及 SSD 儲存解決方案。",
+        "en": "Phison reported November consolidated revenue of NT$30.22 billion in Taiwan on December 8, up 330.32% year over year and down about 4.2% from October. Its business includes NAND controllers and SSD storage solutions."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "去年同月合併營收約 70.22 億元。群聯前 11 月合併營收約 2,566.77 億元，年增 301.36%。公司對 2027 年 AI 與伺服器需求的說法屬於展望。",
+            "en": "The prior-year month was about NT$7.02 billion. Consolidated revenue for the first eleven months reached about NT$256.68 billion, up 301.36%. Management’s comments on AI and server demand in 2027 were an outlook."
+          }
+        }
+      ],
+      "metric": "302.16 億元",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 群聯月營收申報表",
+            "en": "MoneyDJ · Phison monthly revenue filing table"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f16b3658-f69c-4bc7-b7d7-88d118d114f4",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 群聯營收與產品說明",
+            "en": "Economic Daily News · Phison revenue and products"
+          },
+          "url": "https://money.udn.com/money/amp/story/11074/9927387",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "科技新報 · 群聯月營收比較",
+            "en": "TechNews · Phison monthly revenue comparisons"
+          },
+          "url": "https://finance.technews.tw/2026/12/08/phison-8299-202611-financial-report/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "NAND、SSD、儲存控制晶片",
+          "en": "NAND, SSDs and storage controllers"
+        },
+        "chain": {
+          "zh": "NAND 控制晶片至 SSD 儲存",
+          "en": "NAND controllers and SSD storage"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的需求變化。",
+            "en": "No quantified change in demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "NAND 控制晶片至 SSD 儲存",
+            "en": "NAND controllers and SSD storage"
+          },
+          "timing": {
+            "zh": "12 月 8 日公布 11 月實績。",
+            "en": "November results were released on December 8."
+          },
+          "unknowns": {
+            "zh": "公開月營收資料未區分控制晶片、企業級 SSD 或其他產品的出貨數量與售價。",
+            "en": "The monthly disclosure did not break out unit shipments or prices for controllers, enterprise SSDs or other products."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 30.215566,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "群聯，由 MoneyDJ 轉載",
+            "en": "Phison, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f16b3658-f69c-4bc7-b7d7-88d118d114f4",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 7.021586,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 3.3032,
+          "baseStatus": "來源列有比較基期"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 256.677491,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 月至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "群聯，由 MoneyDJ 轉載",
+            "en": "Phison, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f16b3658-f69c-4bc7-b7d7-88d118d114f4",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 63.952345,
+          "basePeriod": {
+            "zh": "2025 年 1 月至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 3.0136,
+          "baseStatus": "來源列有比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "SSD 測試與量測設備供應商可向群聯確認新品驗證、量產測試及功耗測試的規格和時點。單月合併營收不足以估計需要多少測試產能。",
+        "en": "SSD test and measurement suppliers would ask Phison about specifications and timing for product qualification, production testing and power testing. A consolidated monthly result gives too little information to estimate test capacity needs."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "quanta-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "廣達 11 月合併營收 3,702.44 億元，年增 91.89%",
+        "en": "Quanta’s November consolidated revenue rises 91.89% to NT$370.24 billion"
+      },
+      "summary": {
+        "zh": "廣達 12 月 8 日在台灣公布 11 月合併營收 3,702.44 億元，年增 91.89%，月增約 4.8%。公司此前預期第四季 AI 伺服器營收增加，通用型伺服器出貨也持續成長。",
+        "en": "Quanta reported November consolidated revenue of NT$370.24 billion in Taiwan on December 8, up 91.89% year over year and about 4.8% from October. The company had previously expected higher fourth-quarter AI server revenue and rising general-purpose server shipments."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "前 11 月合併營收約 3.68 兆元，依千元申報表年增 99.05%。公司官網以百萬元呈報，成長率顯示至小數一位。",
+            "en": "Consolidated revenue for the first eleven months was about NT$3.68 trillion, up 99.05% on the filing table. Quanta’s website presents sales in millions of New Taiwan dollars and rounds growth rates to one decimal place."
+          }
+        }
+      ],
+      "metric": "3,702.44 億元",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "廣達 · 每月營收表",
+            "en": "Quanta · Monthly sales table"
+          },
+          "url": "https://www.quantatw.com/Quanta/english/investment/financials_ms.aspx",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · 廣達月營收千元數",
+            "en": "MoneyDJ · Quanta monthly revenue figures"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1d765dcf-b062-4dc6-a6c0-db5a5125888a",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 廣達月營收及伺服器說明",
+            "en": "Economic Daily News · Quanta sales and server commentary"
+          },
+          "url": "https://money.udn.com/money/story/5710/9927380?from=edn_editorrelated_story",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "伺服器 ODM、整機、電腦",
+          "en": "Server ODMs, systems and PCs"
+        },
+        "chain": {
+          "zh": "伺服器與電腦整機組裝",
+          "en": "Server and PC system assembly"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的需求變化。",
+            "en": "No quantified change in demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "伺服器與電腦整機組裝",
+            "en": "Server and PC system assembly"
+          },
+          "timing": {
+            "zh": "廣達於 12 月 8 日公告 11 月營收。",
+            "en": "Quanta posted November revenue on December 8."
+          },
+          "unknowns": {
+            "zh": "月營收表未拆分 AI 伺服器、通用型伺服器或筆電，也未提供機櫃交付量。",
+            "en": "The monthly report did not separate AI servers, general-purpose servers or laptops, or give rack delivery volumes."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 370.243708,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "廣達，由 MoneyDJ 轉載",
+            "en": "Quanta, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1d765dcf-b062-4dc6-a6c0-db5a5125888a",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 192.946811,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.9189,
+          "baseStatus": "來源列有比較基期"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 3684.85241,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 月至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "廣達，由 MoneyDJ 轉載",
+            "en": "Quanta, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1d765dcf-b062-4dc6-a6c0-db5a5125888a",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 1851.194627,
+          "basePeriod": {
+            "zh": "2025 年 1 月至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.9905,
+          "baseStatus": "來源列有比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "電源模組與測試設備供應商可向廣達確認通用型與 AI 伺服器各自的機櫃驗收和電力規格。合併營收與機櫃交付量之間仍缺少產品別資料。",
+        "en": "Power module and test equipment suppliers would ask Quanta about rack acceptance schedules and power specifications for general-purpose and AI servers. Product-level information is needed to connect consolidated revenue to rack deliveries."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "nan-ya-plastics-november-2026-materials-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "南亞 11 月合併營收 381.3 億元，電子材料營收年增 118.9%",
+        "en": "Nan Ya Plastics posts NT$38.13 billion in November revenue as electronic materials rise 118.9%"
+      },
+      "summary": {
+        "zh": "南亞塑膠 12 月 8 日在台灣公布 11 月合併營收 381.3 億元，年增 80.5%，創單月新高。公司表示，電子材料營收年增 118.9%，銅箔基板、預浸基材與玻纖布等產品營收均增加。",
+        "en": "Nan Ya Plastics reported record November consolidated revenue of NT$38.13 billion in Taiwan on December 8, up 80.5%. It said electronic materials revenue rose 118.9%, with gains in products including copper-clad laminates, prepregs and glass fiber cloth."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "公司把電子材料營收成長部分歸因於售價上升及產品組合變化。公司也表示，德州廠部分乙二醇訂單延至 11 月出貨，使化工業務收入增加。",
+            "en": "The company attributed part of the materials gain to higher selling prices and changes in product mix. It also said delayed ethylene glycol shipments from its Texas plant raised chemical sales in November."
+          }
+        }
+      ],
+      "metric": "381.3 億元",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "南亞 · 月營收說明，由媒體轉載",
+            "en": "Nan Ya Plastics · Monthly disclosure, reproduced by MoneyDJ"
+          },
+          "url": "https://kgieworld.moneydj.com/z/zf/zfz/zfz_B33FDB21-09BA-479F-8302-A9DE498A98CA.djhtm",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 南亞營收與材料產品",
+            "en": "Economic Daily News · Nan Ya Plastics sales and materials"
+          },
+          "url": "https://money.udn.com/money/story/5710/9927258?from=edn_hottestlist_rank",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電子材料、銅箔基板、印刷電路板",
+          "en": "Electronic materials, copper-clad laminates and printed circuit boards"
+        },
+        "chain": {
+          "zh": "玻纖與樹脂材料至銅箔基板和電路板",
+          "en": "Glass fiber and resin materials through laminates and circuit boards"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的需求變化。",
+            "en": "No quantified change in demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "玻纖與樹脂材料至銅箔基板和電路板",
+            "en": "Glass fiber and resin materials through laminates and circuit boards"
+          },
+          "timing": {
+            "zh": "公司 12 月 8 日說明 11 月合併營收。",
+            "en": "The company discussed November consolidated sales on December 8."
+          },
+          "unknowns": {
+            "zh": "公司未逐項公布銅箔基板、預浸基材與玻纖布的出貨量和平均售價。",
+            "en": "It did not publish separate volumes and average selling prices for copper-clad laminates, prepregs and glass fiber cloth."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 38.13,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "南亞，由 MoneyDJ 轉載",
+            "en": "Nan Ya Plastics, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://kgieworld.moneydj.com/z/zf/zfz/zfz_B33FDB21-09BA-479F-8302-A9DE498A98CA.djhtm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.805,
+          "baseStatus": "本次說明提供年增額，未直接列示去年同月金額"
+        },
+        {
+          "name": {
+            "zh": "電子材料營收年增率",
+            "en": "Electronic materials revenue growth"
+          },
+          "current": 1.189,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "南亞，由 MoneyDJ 轉載",
+            "en": "Nan Ya Plastics, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://kgieworld.moneydj.com/z/zf/zfz/zfz_B33FDB21-09BA-479F-8302-A9DE498A98CA.djhtm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司未公布該產品別的去年同月營收"
+        }
+      ],
+      "ceoView": {
+        "zh": "對材料製程電源與量測設備業者而言，可向南亞確認高階材料產線的認證或檢測規格是否調整。揭露的電子材料營收增速不足以估算新增設備需求。",
+        "en": "Process power and measurement suppliers would ask Nan Ya Plastics whether qualification or inspection specifications for higher-grade materials lines have changed. Electronic materials revenue growth alone provides too little information to estimate additional tool demand."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "aurotek-november-2026-automation-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "和椿 11 月合併營收年增 61.49%，部分設備交付及驗收遞延",
+        "en": "Aurotek’s November revenue rises 61.49% as some deliveries and acceptance slip"
+      },
+      "summary": {
+        "zh": "和椿 12 月 8 日在台灣公布 11 月自結合併營收 3.05 億元，年增 61.49%，月減 12%。公司把月減部分歸因於客製設備出貨及驗收推遲。",
+        "en": "Aurotek reported preliminary consolidated revenue of NT$305.2 million in Taiwan on December 8, up 61.49% year over year and down 12% from October. It attributed part of the monthly decline to later shipments and acceptance for custom equipment."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "和椿前 11 月合併營收約 34.41 億元，年增 55.56%。公司稱 SMT 精密分板設備與測試設備次系統持續交付多家客戶，並表示在手訂單支撐出貨能見度至 2027 年第二季。",
+            "en": "Aurotek reported about NT$3.44 billion for the first eleven months, up 55.56%. The company said it continued to deliver precision SMT depaneling tools and test equipment subsystems to multiple customers and saw orders extending shipment visibility into the second quarter of 2027."
+          }
+        }
+      ],
+      "metric": "3.05 億元",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 和椿月營收申報表",
+            "en": "MoneyDJ · Aurotek monthly revenue filing table"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=44eae085-f66f-4ad3-86ad-7fc6c4e593d6",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 和椿設備交付及驗收說明",
+            "en": "CNA · Aurotek equipment deliveries and acceptance"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612080162.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "自動化、分板設備、半導體測試",
+          "en": "Automation, depaneling tools and semiconductor test"
+        },
+        "chain": {
+          "zh": "測試設備與電路板組裝工廠自動化",
+          "en": "Test equipment and circuit board assembly automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "公司稱在手訂單延伸至 2027 年第二季，未公布金額。",
+            "en": "The company said its order book supported visibility into the second quarter of 2027 and did not disclose its value."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "測試設備與電路板組裝工廠自動化",
+            "en": "Test equipment and circuit board assembly automation"
+          },
+          "timing": {
+            "zh": "12 月 8 日公布自結營收及交付說明。",
+            "en": "The company published preliminary sales and delivery commentary on December 8."
+          },
+          "unknowns": {
+            "zh": "公司未揭露遞延金額、涉及客戶及完成驗收的確切時點。",
+            "en": "Aurotek did not disclose the value of the delayed shipments, the customers involved or the exact acceptance dates."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 0.305202,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "和椿，由 MoneyDJ 轉載",
+            "en": "Aurotek, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=44eae085-f66f-4ad3-86ad-7fc6c4e593d6",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 0.188992,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.6149,
+          "baseStatus": "來源列有比較基期"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 3.4405,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 月至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "和椿，由 MoneyDJ 轉載",
+            "en": "Aurotek, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=44eae085-f66f-4ad3-86ad-7fc6c4e593d6",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 2.211757,
+          "basePeriod": {
+            "zh": "2025 年 1 月至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.5556,
+          "baseStatus": "來源列有比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "測試次系統的電源與量測供應商可向和椿確認交貨、整機驗收及營收認列各自的時點。客製設備遞延金額及後續驗收時程仍待確認。",
+        "en": "Power and measurement suppliers for test subsystems would ask Aurotek to distinguish delivery, final system acceptance and sales recognition dates. The value of the delayed equipment and its acceptance schedule remain unclear."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "kyec-november-2026-test-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "京元電子 11 月合併營收 44.70 億元，年增 35.77%",
+        "en": "King Yuan Electronics reports NT$4.47 billion in November revenue, up 35.77%"
+      },
+      "summary": {
+        "zh": "京元電子 12 月 7 日在台灣公布 11 月合併營收 44.70 億元，為單月新高，年增 35.77%。公司主要承接晶圓與成品晶片測試。",
+        "en": "King Yuan Electronics reported record November consolidated revenue of NT$4.47 billion in Taiwan on December 7, up 35.77% year over year. The company primarily provides wafer and final chip testing."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業與供應鏈背景",
+            "en": "Industry and supply chain"
+          },
+          "text": {
+            "zh": "前 11 月合併營收 423.72 億元，年增 33.75%。月報涵蓋公司合併營收，未按測試平台或晶片種類拆分。",
+            "en": "Consolidated revenue for January to November was NT$42.37 billion, up 33.75%. The monthly report covers the consolidated business."
+          }
+        }
+      ],
+      "metric": "44.70 億元",
+      "metricLabel": {
+        "zh": "單月合併營收",
+        "en": "Monthly consolidated revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "京元電子 · 每月營收",
+            "en": "King Yuan Electronics · Monthly revenue"
+          },
+          "url": "https://www.kyec.com.tw/zh-tw/Ir/Revenue",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · 京元電子月營收申報表",
+            "en": "MoneyDJ · King Yuan Electronics monthly filing table"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b0bc842f-8af6-4273-bc18-c9387492aabf",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由財經 · 封測業月營收",
+            "en": "Liberty Times · Packaging and test revenue"
+          },
+          "url": "https://ec.ltn.com.tw/amp/article/paper/1781438",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-07",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓測試、成品測試、半導體封測",
+          "en": "Wafer testing, final test, and semiconductor packaging and test"
+        },
+        "chain": {
+          "zh": "晶圓測試至成品晶片測試",
+          "en": "Wafer testing through final chip test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment figure was disclosed."
+          },
+          "demand": {
+            "zh": "未公布可量化的需求變化。",
+            "en": "No quantified change in demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布新增外資金額。",
+            "en": "No new foreign investment figure was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "晶圓測試至成品晶片測試",
+            "en": "Wafer testing through final chip test"
+          },
+          "timing": {
+            "zh": "公司 12 月 7 日申報，自由財經 12 月 8 日報導。",
+            "en": "The company filed on December 7 and Liberty Times covered the results on December 8."
+          },
+          "unknowns": {
+            "zh": "此次未公布各種晶片的測試量、機台稼動率或單一客戶的委測收入。",
+            "en": "The release did not give test volumes by chip type, tester utilization or revenue by customer."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "單月合併營收",
+            "en": "Monthly consolidated revenue"
+          },
+          "current": 4.470154,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "京元電子，由 MoneyDJ 轉載",
+            "en": "King Yuan Electronics, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b0bc842f-8af6-4273-bc18-c9387492aabf",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 3.292565,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.3577,
+          "baseStatus": "來源列有比較基期"
+        },
+        {
+          "name": {
+            "zh": "累計合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 42.372311,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 月至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "京元電子，由 MoneyDJ 轉載",
+            "en": "King Yuan Electronics, reproduced by MoneyDJ"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b0bc842f-8af6-4273-bc18-c9387492aabf",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 31.679282,
+          "basePeriod": {
+            "zh": "2025 年 1 月至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.3375,
+          "baseStatus": "來源列有比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對測試電源、負載板及量測設備供應商而言，可向京元電子確認新增測試平台的電流與量測規格。單月營收不足以判斷機台擴充或特定測試平台的採購規模。",
+        "en": "Suppliers of test power, load boards and measurement equipment would ask King Yuan Electronics about current and measurement specifications for new test platforms. Monthly sales cannot establish the scale of tester expansion or purchases tied to a platform."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "登錄追蹤系統的 GPU 數量代表什麼？",
+        "en": "What does the reported tracking enrollment measure?"
+      },
+      "text": {
+        "zh": "這是 NVIDIA 法務長所述的系統登錄數量下限。逐字稿未列出所有受管制 GPU 的出貨地與所在地。",
+        "en": "This is a lower bound on tracking enrollment provided by NVIDIA’s counsel. The transcript did not list the shipping destinations and locations of all controlled GPUs."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "資料中心供水審查有哪些已知條件？",
+        "en": "What is known about how water supplies are reviewed for data centers?"
+      },
+      "text": {
+        "zh": "副部長點名既有淨水廠設計產能和供水備用餘裕。替代水源與州政府費率權限仍可納入研究。",
+        "en": "The deputy minister identified treatment plants’ design capacity and reserve margins. Alternative supplies and state control over water tariffs remain subjects for study."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "緯創的月營收表涵蓋哪些業務？",
+        "en": "What does Wistron’s monthly figure cover?"
+      },
+      "text": {
+        "zh": "它涵蓋合併營收。公司談到 AI 伺服器業務與電腦出貨展望，未公布各類伺服器出貨數。",
+        "en": "It covers consolidated sales. The company discussed its AI server business and its PC shipment outlook without giving shipment totals by server category."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "美國眾院公布的是宣誓訪談內容，所述 GPU 登錄數和客戶審查來自 NVIDIA。馬來西亞供水審查依國會答詢報導。台廠月營收採公司申報口徑，部分數字取自媒體轉載，並保留不同產品的出貨資料缺口。",
+    "en": "The House released a sworn interview. The GPU enrollment count and customer checks were described by NVIDIA. Malaysia’s water review was reported from parliamentary replies. Taiwanese sales follow company reporting, sometimes through reproduced disclosures, and product shipment breakdowns remain unavailable."
+  }
+}

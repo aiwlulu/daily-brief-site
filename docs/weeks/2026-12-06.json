@@ -1,53 +1,27 @@
 {
   "weekStart": "2026-12-06",
-  "generatedAt": "2026-12-07T16:23:10.574Z",
+  "generatedAt": "2026-12-08T14:08:20+00:00",
   "throughline": {
-    "zh": "本週聚焦晶圓與封測產能、先進伺服器的出口查核，以及資料中心投資和效率要求。",
-    "en": "This week covers chip production and testing capacity, export reviews for advanced servers, and data center investment and efficiency requirements."
+    "zh": "本週聚焦先進伺服器出口審查、資料中心供水，以及台灣與東南亞的設備、封測和材料進展。",
+    "en": "This week covers advanced server export reviews, water supply for data centers, and progress in equipment, chip testing and materials in Taiwan and Southeast Asia."
   },
   "highlights": [
-    {
-      "id": "packaging-and-tools",
-      "category": "tech",
-      "title": {
-        "zh": "仁武封測布局、苗栗設備零件廠及東南亞後段產能",
-        "en": "Renwu packaging and test plans, Miaoli tool components and Southeast Asian capacity"
-      },
-      "summary": {
-        "zh": "園管局公布高雄仁武三家公司累計投資規模逾 3,700 億元，信邦苗栗銅鑼新廠則於 12 月 7 日動土。英特爾稱檳城 PG18 啟動首階段營運，日月光新加坡子公司揭露設備採購。",
-        "en": "Taiwan’s park bureau put aggregate Renwu investment above NT$370 billion, and SINBON broke ground in Tongluo. Intel reported the first operating phase at its Penang plant and ASE Singapore disclosed an equipment purchase."
-      },
-      "references": [
-        {
-          "date": "2026-12-08",
-          "storyId": 3
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 4
-        }
-      ]
-    },
     {
       "id": "server-shipment-compliance",
       "category": "global",
       "title": {
-        "zh": "台灣與馬來西亞回應先進晶片出口審查",
-        "en": "Taiwan and Malaysia address advanced chip export reviews"
+        "zh": "先進伺服器出口查核與東南亞客戶",
+        "en": "Advanced server export checks and Southeast Asian customers"
       },
       "summary": {
-        "zh": "台灣經濟部研議管制配套，華碩與仁寶各自說明伺服器業務正常。馬來西亞交辦產業影響評估，路透也報導印尼部分資料中心貸款方查核晶片許可。",
-        "en": "Taiwan is reviewing export controls, and ASUS and Compal said their server operations were normal. Malaysia ordered an industry assessment, while Reuters reported license checks by some data center lenders in Indonesia."
+        "zh": "美國眾院公開 NVIDIA 法務長訪談，新增新加坡與馬來西亞客戶的審查資訊。台灣研議高階晶片管制配套，馬來西亞首相交辦產業影響評估。",
+        "en": "The U.S. House released NVIDIA’s counsel interview with new information on checks involving Singapore and Malaysia customers. Taiwan is reviewing advanced chip export measures and Malaysia ordered an industry assessment."
       },
       "references": [
+        {
+          "date": "2026-12-09",
+          "storyId": 1
+        },
         {
           "date": "2026-12-07",
           "storyId": 1
@@ -59,36 +33,28 @@
         {
           "date": "2026-12-07",
           "storyId": 3
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 8
         }
       ]
     },
     {
-      "id": "indonesia-digital-infrastructure",
+      "id": "datacenter-utilities-and-investment",
       "category": "global",
       "title": {
-        "zh": "東南亞機房投資核准、台灣機房與配電設備",
-        "en": "Data center approvals in Southeast Asia and power infrastructure in Taiwan"
+        "zh": "東南亞資料中心投資進度與供水審查",
+        "en": "Southeast Asian data center investments and water review"
       },
       "summary": {
-        "zh": "據 Bernama 引述部會書面答覆，馬來西亞半島 60 項獲准資料中心案中，43 項仍在規劃；印尼巴淡另有資料中心投資備忘錄。聯卡中心公開內湖新機房設計，南亞公布與 LS Electric 的高壓配電盤合作。",
-        "en": "Bernama, citing a ministry reply, reported that 43 of 60 approved data center projects in Peninsular Malaysia were still in planning. Indonesia reported a Batam investment memorandum. NCCC detailed its Neihu facility design, and Nan Ya announced a switchgear agreement with LS Electric."
+        "zh": "馬來西亞稱將依供水產能與備用餘裕審查場址，先前披露半島 60 項獲准案中 43 項仍規劃中。印尼巴淡另公布資料中心投資備忘錄。",
+        "en": "Malaysia said site reviews would consider water treatment capacity and reserves, after reporting that 43 of 60 approved projects in the peninsula were still in planning. Indonesia reported a data center investment memorandum for Batam."
       },
       "references": [
         {
+          "date": "2026-12-09",
+          "storyId": 2
+        },
+        {
           "date": "2026-12-08",
           "storyId": 1
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 8
         },
         {
           "date": "2026-12-06",
@@ -97,15 +63,91 @@
       ]
     },
     {
-      "id": "advanced-fabs",
+      "id": "packaging-and-tools",
       "category": "tech",
       "title": {
-        "zh": "鳳凰城晶圓廠、越南自研晶片與台灣材料產值",
-        "en": "Arizona fab, Vietnam’s chip development and Taiwanese materials output"
+        "zh": "苗栗設備新廠、高雄仁武及海外封測進展",
+        "en": "Miaoli equipment plant, Renwu investments and overseas chip packaging"
       },
       "summary": {
-        "zh": "台積電在鳳凰城為第五座晶圓廠動土，Viettel 則公布自研產品及越南製程布局。韓國產業研究院資料顯示越南為南韓半導體的重要出口地，台灣經濟部公布前九月光阻劑產值年增 18.7%。",
-        "en": "TSMC broke ground on its fifth Phoenix fab and Viettel showed in-house chip designs and discussed manufacturing plans. KIET data identify Vietnam as a major destination for South Korean chips, and Taiwan reported 18.7% growth in nine-month photoresist output value."
+        "zh": "信邦銅鑼線束廠動土，園管局公布高雄仁武三家業者投資規模逾 3,700 億元。英特爾稱檳城先進封裝廠已啟動首階段營運，京元電子公布 11 月營收年增 35.77%。",
+        "en": "SINBON broke ground on a wiring plant in Tongluo, and Taiwan’s park bureau put aggregate Renwu investments by three firms above NT$370 billion. Intel reported initial operations at its Penang packaging plant, and King Yuan Electronics posted 35.77% November revenue growth."
+      },
+      "references": [
+        {
+          "date": "2026-12-08",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 8
+        }
+      ]
+    },
+    {
+      "id": "server-and-storage-sales",
+      "category": "taiwan",
+      "title": {
+        "zh": "伺服器代工與儲存業者公布 11 月營收",
+        "en": "Server manufacturers and storage suppliers report November sales"
+      },
+      "summary": {
+        "zh": "緯創 11 月合併營收 5,608.67 億元、廣達 3,702.44 億元，皆較去年同月成長。群聯、旺宏與愛普也公布營收年增，群聯 11 月較前月下滑。",
+        "en": "Wistron and Quanta reported November revenue of NT$560.87 billion and NT$370.24 billion respectively, both up year over year. Phison, Macronix and AP Memory also reported annual growth, while Phison’s monthly sales fell from October."
+      },
+      "references": [
+        {
+          "date": "2026-12-09",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 5
+        }
+      ]
+    },
+    {
+      "id": "advanced-fabs-and-materials",
+      "category": "tech",
+      "title": {
+        "zh": "晶圓產能與台灣電子材料揭露",
+        "en": "Wafer capacity and electronics materials disclosures"
+      },
+      "summary": {
+        "zh": "台積電於鳳凰城為第五座晶圓廠動土，越南 Viettel 展出自研產品並說明製造布局。南亞稱 11 月電子材料營收年增 118.9%，台灣經濟部另公布前九月光阻劑產值年增 18.7%。",
+        "en": "TSMC broke ground on its fifth Phoenix fab, while Vietnam’s Viettel presented in-house products and discussed manufacturing plans. Nan Ya Plastics reported 118.9% November electronics materials revenue growth, and Taiwan reported 18.7% growth in nine-month photoresist output value."
       },
       "references": [
         {
@@ -117,54 +159,12 @@
           "storyId": 7
         },
         {
-          "date": "2026-12-07",
-          "storyId": 4
+          "date": "2026-12-09",
+          "storyId": 6
         },
         {
           "date": "2026-12-08",
           "storyId": 5
-        }
-      ]
-    },
-    {
-      "id": "server-components-revenue",
-      "category": "taiwan",
-      "title": {
-        "zh": "伺服器、記憶體及電源零組件營收",
-        "en": "Server, memory and power component sales"
-      },
-      "summary": {
-        "zh": "英業達、旺宏與愛普公布 11 月合併營收年增，全漢與鈺邦同月年比方向不同。雙鴻及貿聯也更新營收，鴻海另揭露桃園龜山廠房使用權。",
-        "en": "Inventec, Macronix and AP Memory reported year-over-year revenue gains in November, while FSP and APAQ moved in different directions. Auras and BizLink updated sales, and Foxconn disclosed rights to use factory space in Guishan."
-      },
-      "references": [
-        {
-          "date": "2026-12-08",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 6
-        },
-        {
-          "date": "2026-12-07",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-07",
-          "storyId": 6
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 6
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 9
         }
       ]
     }
