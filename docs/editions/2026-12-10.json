@@ -1,0 +1,1865 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T15:51:21.379Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞半導體、伺服器及供電供應鏈",
+      "en": "Semiconductor, server and power supply chains across Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "SEMI 將台灣列為至 2028 年的前三大半導體設備支出市場，日月光投控則公布 11 月封測與材料營收年增 66.1%。",
+    "en": "SEMI expects Taiwan to remain a top-three semiconductor equipment market through 2028, while ASE Technology Holding reported a 66.1% increase in November packaging, testing and materials revenue."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "SEMI 估 2028 年全球半導體設備銷售 2,790 億美元，台灣至 2028 年仍列設備支出前三大市場。",
+        "en": "SEMI forecasts US$279 billion in global chip equipment sales in 2028 and expects Taiwan to remain a top-three spending market."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "台灣 11 月出口 927.3 億美元，年增 44.8%；電子零組件出口年增 54.8%。",
+        "en": "Taiwan’s November exports rose 44.8% to US$92.73 billion, with electronic components up 54.8%."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "Megaspeed 否認曾授權 Shuwei Shao 代表公司，美方伺服器轉運案仍待法院審理。",
+        "en": "Megaspeed denied authorizing Shao to represent it after the U.S. unsealed a server diversion indictment."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "日月光投控 11 月合併營收 950.3 億元，封裝、測試及材料年增 66.1%。",
+        "en": "ASE Technology Holding reported NT$95.03 billion in November revenue, with assembly, test and materials up 66.1%."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "台達 11 月合併營收 719.59 億元，年增 42.4%，電源及零組件占 53%。",
+        "en": "Delta’s November sales rose 42.4% to NT$71.96 billion, with power and components contributing 53%."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "semi-december-2026-equipment-forecast",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "SEMI 估 2028 年全球半導體設備銷售 2,790 億美元，台灣仍居前三",
+        "en": "SEMI forecasts US$279 billion in 2028 chip equipment sales, with Taiwan in the top three"
+      },
+      "summary": {
+        "zh": "SEMI 12 月 9 日在日本東京發布年底預測，估 2026 年全球半導體製造設備銷售達 1,820 億美元，較 2025 年增 35.1%，2028 年估達 2,790 億美元。SEMI 預期台灣至 2028 年仍列設備支出前三大市場。",
+        "en": "SEMI released its year-end outlook in Tokyo on December 9, forecasting US$182 billion in semiconductor manufacturing equipment sales in 2026, up 35.1% from 2025, and US$279 billion in 2028. It expects Taiwan to remain among the three largest equipment markets through 2028."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "SEMI 將台灣設備支出連結至先進邏輯製程的擴產。全球晶圓廠設備估由 2026 年的 1,567 億美元增至 2028 年的 2,396 億美元，全球測試及組裝封裝設備 2028 年分別估達 279 億和 112 億美元。",
+            "en": "SEMI links Taiwanese equipment spending with leading-edge logic expansion. It expects global wafer fab equipment sales to rise from US$156.7 billion in 2026 to US$239.6 billion in 2028, with 2028 test and assembly and packaging equipment sales reaching US$27.9 billion and US$11.2 billion, respectively."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "SEMI 估 2027 年整體設備銷售為 2,400 億美元。晶圓廠設備 2026 年預測較年中上修，先進 DRAM 與邏輯製程是 SEMI 列出的因素。",
+            "en": "SEMI projects US$240 billion in total sales for 2027. It raised its 2026 wafer fab equipment forecast and cited advanced DRAM and leading-edge logic spending."
+          }
+        }
+      ],
+      "metric": "US$279B",
+      "metricLabel": {
+        "zh": "全球設備銷售預測",
+        "en": "Global equipment sales forecast"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "SEMI · 年底半導體設備市場預測",
+            "en": "SEMI · Year-end equipment market forecast"
+          },
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Bits&Chips · 年中與年底預測比較",
+            "en": "Bits&Chips · Midyear and year-end forecasts"
+          },
+          "url": "https://bits-chips.com/article/semi-raises-chip-equipment-forecasts/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "SEMI · 日本半導體展日期及場地",
+            "en": "SEMI · SEMICON Japan dates and venue"
+          },
+          "url": "https://www.semiconjapan.org/en/about",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "發表場地為日本東京，SEMICON Japan 東京國際展示場。",
+        "en": "Announcement venue: SEMICON Japan, Tokyo Big Sight, Tokyo, Japan."
+      },
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "台灣、日本、全球",
+          "en": "Taiwan, Japan, global"
+        },
+        "industries": {
+          "zh": "半導體設備、晶圓、DRAM、封裝測試",
+          "en": "Semiconductor equipment, wafers, DRAM, packaging and test"
+        },
+        "chain": {
+          "zh": "設備至晶圓製造、記憶體與封裝測試",
+          "en": "Tools through wafer fabrication, memory, and packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "SEMI 估全球前段及後段設備至 2028 年持續成長。",
+            "en": "SEMI projects growth in front-end and back-end equipment through 2028."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "SEMI 將台灣設備支出連結至先進邏輯製程的擴產。全球晶圓廠設備估由 2026 年的 1,567 億美元增至 2028 年的 2,396 億美元，全球測試及組裝封裝設備 2028 年分別估達 279 億和 112 億美元。",
+            "en": "SEMI links Taiwanese equipment spending with leading-edge logic expansion. It expects global wafer fab equipment sales to rise from US$156.7 billion in 2026 to US$239.6 billion in 2028, with 2028 test and assembly and packaging equipment sales reaching US$27.9 billion and US$11.2 billion, respectively."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-09。",
+            "en": "Event date: 2026-12-09."
+          },
+          "unknowns": {
+            "zh": "公開預測未列台灣各公司訂單、設備交付批次或實際支出。",
+            "en": "The release gives no Taiwan company-level orders, tool delivery milestones or actual spending."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "全球設備銷售預測",
+            "en": "Global equipment sales forecast"
+          },
+          "current": 279,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2028 年",
+            "en": "2028"
+          },
+          "owner": {
+            "zh": "SEMI",
+            "en": "SEMI"
+          },
+          "sourceUrl": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "全球設備銷售預測",
+            "en": "Global equipment sales forecast"
+          },
+          "current": 240,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "SEMI",
+            "en": "SEMI"
+          },
+          "sourceUrl": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "全球設備銷售預測",
+            "en": "Global equipment sales forecast"
+          },
+          "current": 182,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "SEMI",
+            "en": "SEMI"
+          },
+          "sourceUrl": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "kind": "預測",
+          "comparison": "YoY",
+          "base": 134.7,
+          "basePeriod": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "reportedRate": 0.351,
+          "baseStatus": "依來源公布值比較。"
+        },
+        {
+          "name": {
+            "zh": "晶圓廠設備預測",
+            "en": "Wafer fab equipment forecast"
+          },
+          "current": 156.7,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "SEMI",
+            "en": "SEMI"
+          },
+          "sourceUrl": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "kind": "預測",
+          "comparison": "預測修訂",
+          "base": 143.9,
+          "basePeriod": {
+            "zh": "2026 年年中預測",
+            "en": "2026 midyear forecast"
+          },
+          "reportedRate": null,
+          "baseStatus": "依來源公布值比較。"
+        },
+        {
+          "name": {
+            "zh": "晶圓廠設備預測",
+            "en": "Wafer fab equipment forecast"
+          },
+          "current": 239.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2028 年",
+            "en": "2028"
+          },
+          "owner": {
+            "zh": "SEMI",
+            "en": "SEMI"
+          },
+          "sourceUrl": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "測試設備預測",
+            "en": "Test equipment forecast"
+          },
+          "current": 27.9,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2028 年",
+            "en": "2028"
+          },
+          "owner": {
+            "zh": "SEMI",
+            "en": "SEMI"
+          },
+          "sourceUrl": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "組裝及封裝設備預測",
+            "en": "Assembly and packaging equipment forecast"
+          },
+          "current": 11.2,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2028 年",
+            "en": "2028"
+          },
+          "owner": {
+            "zh": "SEMI",
+            "en": "SEMI"
+          },
+          "sourceUrl": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "製程電源與量測供應商會向設備商確認，台灣先進邏輯產線排程涉及哪些沉積、蝕刻與測試平台。市場預測未揭露機台驗收或訂單。",
+        "en": "Process power and measurement suppliers would ask OEMs which deposition, etch and test platforms are scheduled for Taiwan’s leading-edge lines. The forecast does not establish equipment orders or acceptance."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "taiwan-november-2026-customs-trade",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣 11 月出口 927.3 億美元，電子零組件出口年增 54.8%",
+        "en": "Taiwan’s November exports reach US$92.73 billion as electronic components rise 54.8%"
+      },
+      "summary": {
+        "zh": "台灣財政部 12 月 9 日公布，11 月出口 927.3 億美元，年增 44.8%、月減 4.2%。同期電子零組件出口 334.9 億美元，年增 54.8%，資通與視聽產品出口 418 億美元，年增 47.4%。",
+        "en": "Taiwan’s Ministry of Finance reported on December 9 that November exports reached US$92.73 billion, up 44.8% from a year earlier and down 4.2% from October. Electronic components rose 54.8% to US$33.49 billion, while ICT and audiovisual products rose 47.4% to US$41.8 billion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "積體電路列在電子零組件類。財政部統計處將高效能運算需求及部分電子產品價格上漲列為影響出口金額的因素。",
+            "en": "Integrated circuits are classified as electronic components. The ministry cited high-performance computing demand and higher prices for some electronics among factors in export values."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "11 月進口 768.4 億美元，年增 59.9%。前 11 月出口 8,510.2 億美元、進口 6,465.5 億美元，分別年增 47.4% 與 46.3%。",
+            "en": "November imports rose 59.9% to US$76.84 billion. Exports and imports for January to November were US$851.02 billion and US$646.55 billion, up 47.4% and 46.3%, respectively."
+          }
+        }
+      ],
+      "metric": "US$92.73B",
+      "metricLabel": {
+        "zh": "出口總額",
+        "en": "Total exports"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "財政部 · 11 月海關進出口初步統計",
+            "en": "Taiwan MOF · Preliminary November merchandise trade"
+          },
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 財政部出口貨類與統計說明",
+            "en": "CNA · Taiwan trade by product group"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612090258.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電子零組件、積體電路、資通產品",
+          "en": "Electronic components, integrated circuits, ICT equipment"
+        },
+        "chain": {
+          "zh": "晶片與電子零組件至資通整機出口",
+          "en": "Chip and component exports through ICT systems"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "積體電路列在電子零組件類。財政部統計處將高效能運算需求及部分電子產品價格上漲列為影響出口金額的因素。",
+            "en": "Integrated circuits are classified as electronic components. The ministry cited high-performance computing demand and higher prices for some electronics among factors in export values."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-09。",
+            "en": "Event date: 2026-12-09."
+          },
+          "unknowns": {
+            "zh": "資料為海關初步統計，貨類出口金額未拆分台數、平均售價或個別企業出貨。",
+            "en": "These preliminary customs data do not break out shipment volumes, average selling prices or individual companies."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "出口總額",
+            "en": "Total exports"
+          },
+          "current": 92.73,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台灣財政部",
+            "en": "Taiwan Ministry of Finance"
+          },
+          "sourceUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.448,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "電子零組件出口",
+            "en": "Electronic components exports"
+          },
+          "current": 33.49,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台灣財政部",
+            "en": "Taiwan Ministry of Finance"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612090258.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.548,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "資通與視聽產品出口",
+            "en": "ICT and audiovisual exports"
+          },
+          "current": 41.8,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台灣財政部",
+            "en": "Taiwan Ministry of Finance"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612090258.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.474,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "進口總額",
+            "en": "Total imports"
+          },
+          "current": 76.84,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台灣財政部",
+            "en": "Taiwan Ministry of Finance"
+          },
+          "sourceUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.599,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "累計出口",
+            "en": "Year-to-date exports"
+          },
+          "current": 851.02,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "台灣財政部",
+            "en": "Taiwan Ministry of Finance"
+          },
+          "sourceUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.474,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "累計進口",
+            "en": "Year-to-date imports"
+          },
+          "current": 646.55,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "台灣財政部",
+            "en": "Taiwan Ministry of Finance"
+          },
+          "sourceUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=718d8f98a9444e04a7bdf995b5f44169",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.463,
+          "baseStatus": "來源未列同口徑基期值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "電源及量測設備業者會向台灣零組件商與整機廠確認，哪些出口品項對應實際出貨或售價變動。海關金額無法拆出機櫃配置或設備驗收量。",
+        "en": "Power and measurement suppliers would ask component and systems firms which exports reflect shipment or price changes. Customs values cannot establish rack configurations or accepted tool volumes."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：Megaspeed 否認授權 Shuwei Shao 代理，美國解封伺服器轉運案起訴書",
+        "en": "Follow-up: Megaspeed denies authorizing Shao after U.S. unseals server diversion indictment"
+      },
+      "summary": {
+        "zh": "新加坡 Megaspeed 12 月 9 日向路透表示，從未授權 Shuwei Shao 代表公司。美國司法部前一日宣布紐約聯邦法院解封補充起訴書，指控 Shuwei Shao 和另外兩名被告串謀將搭載 NVIDIA 晶片的伺服器轉運至中國。",
+        "en": "Singapore’s Megaspeed told Reuters on December 9 it had never authorized Shuwei Shao to act on its behalf. A day earlier the U.S. Justice Department announced the unsealing of a superseding indictment in New York that charges Shao and two other defendants with conspiring to divert NVIDIA-equipped servers to China."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "美方指控涉及新加坡雲端業者 Megaspeed 及美國伺服器製造商的供應鏈，另有一名被告曾任該製造商台灣辦公室主管。路透報導，Megaspeed 未在此案被起訴。",
+            "en": "The allegations involve Singapore cloud provider Megaspeed and a U.S. server maker’s supply chain. Another defendant formerly managed the server maker’s Taiwan office. Reuters reported that Megaspeed was not charged in the case."
+          }
+        }
+      ],
+      "metric": "Megaspeed",
+      "metricLabel": {
+        "zh": "公司回應與補充起訴",
+        "en": "Company response and superseding indictment"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "美國司法部 · 補充起訴書解封公告",
+            "en": "U.S. DOJ · Announcement of unsealed superseding indictment"
+          },
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "路透 · 起訴內容與公司身分",
+            "en": "Reuters · Indictment and company responses"
+          },
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "路透 · Megaspeed 回應授權問題",
+            "en": "Reuters · Megaspeed response on authorization"
+          },
+          "url": "https://www.reuters.com/technology/megaspeed-says-chinese-businessman-shuwei-shao-has-never-been-an-employee-2026-12-09/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "新加坡、台灣、美國、中國",
+          "en": "Singapore, Taiwan, United States, China"
+        },
+        "industries": {
+          "zh": "AI 伺服器、資料中心、出口管理",
+          "en": "AI servers, data centers, export controls"
+        },
+        "chain": {
+          "zh": "伺服器供應與資料中心交付",
+          "en": "Server supply and data center deliveries"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "美方指控涉及新加坡雲端業者 Megaspeed 及美國伺服器製造商的供應鏈，另有一名被告曾任該製造商台灣辦公室主管。路透報導，Megaspeed 未在此案被起訴。",
+            "en": "The allegations involve Singapore cloud provider Megaspeed and a U.S. server maker’s supply chain. Another defendant formerly managed the server maker’s Taiwan office. Reuters reported that Megaspeed was not charged in the case."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-09。",
+            "en": "Event date: 2026-12-09."
+          },
+          "unknowns": {
+            "zh": "起訴內容屬檢方指控，法院尚未就三名被告的責任作出判決。",
+            "en": "The charges are prosecutors’ allegations. The court has not ruled on the defendants’ liability."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "機櫃電源供應商會確認伺服器原廠與雲端買方如何界定驗收及交付責任。個案的公開資訊不足以推估其他專案的訂單或交付變動。",
+        "en": "Rack power suppliers would ask server makers and cloud buyers how they document acceptance and delivery responsibility. Public case information cannot establish changes in other projects."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "aseh-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "日月光投控 11 月合併營收 950.3 億元，封測與材料年增 66.1%",
+        "en": "ASE Technology Holding reports NT$95.03 billion in November sales, with ATM up 66.1%"
+      },
+      "summary": {
+        "zh": "日月光投控 12 月 9 日在台灣公告，11 月自結合併營收新台幣 950.3 億元，年增 61.6%、月增 7.2%。封裝、測試及材料事業營收為 599.14 億元，年增 66.1%、月增 5.4%。",
+        "en": "ASE Technology Holding reported preliminary November revenue of NT$95.03 billion in Taiwan on December 9, up 61.6% year over year and 7.2% from October. Assembly, test and materials revenue reached NT$59.91 billion, up 66.1% year over year and 5.4% sequentially."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "封測與材料為集團揭露的事業口徑。集團合併營收亦涵蓋電子製造服務，兩項金額有包含關係。",
+            "en": "Assembly, test and materials is a business measure disclosed by ASE. Consolidated revenue includes that business and electronic manufacturing services."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "中央社報導，集團前 11 月自結營收為新台幣 7,925.32 億元，年增 35%。",
+            "en": "CNA reported preliminary year-to-date revenue of NT$792.53 billion, up 35%."
+          }
+        }
+      ],
+      "metric": "95.03",
+      "metricLabel": {
+        "zh": "合併營收",
+        "en": "Consolidated revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "日月光投控 · 11 月自結營收 Form 6-K",
+            "en": "ASE Technology Holding · November revenue Form 6-K"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 日月光投控 11 月營收",
+            "en": "CNA · ASE Technology Holding November revenue"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612090222.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "封裝測試、電子材料、電子製造服務",
+          "en": "Assembly and test, electronic materials, electronics manufacturing services"
+        },
+        "chain": {
+          "zh": "封裝與測試至電子整機代工",
+          "en": "Packaging and test through electronics manufacturing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "封測與材料為集團揭露的事業口徑。集團合併營收亦涵蓋電子製造服務，兩項金額有包含關係。",
+            "en": "Assembly, test and materials is a business measure disclosed by ASE. Consolidated revenue includes that business and electronic manufacturing services."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-09。",
+            "en": "Event date: 2026-12-09."
+          },
+          "unknowns": {
+            "zh": "月營收表未列先進封裝單獨營收、封裝良率、利用率或毛利率。",
+            "en": "The monthly release did not give standalone advanced packaging revenue, yields, utilization or gross margins."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "合併營收",
+            "en": "Consolidated revenue"
+          },
+          "current": 95.03,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 58.82,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.616,
+          "baseStatus": "依來源公布值比較。"
+        },
+        {
+          "name": {
+            "zh": "封裝、測試及材料營收",
+            "en": "Assembly, test and materials revenue"
+          },
+          "current": 59.914,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 36.082,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.661,
+          "baseStatus": "依來源公布值比較。"
+        },
+        {
+          "name": {
+            "zh": "前 11 月合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 792.532,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612090222.aspx",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.35,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "10 月合併營收",
+            "en": "October consolidated revenue"
+          },
+          "current": 88.615,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "10 月封裝、測試及材料營收",
+            "en": "October assembly, test and materials revenue"
+          },
+          "current": 56.84,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "日月光投控",
+            "en": "ASE Technology Holding"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測電源及量測業者會向日月光確認封裝、測試設備的裝機和驗收批次。月營收資料無法拆出特定先進封裝工序的產能。",
+        "en": "Packaging power and measurement suppliers would ask ASE about installation and acceptance milestones. Monthly sales do not resolve capacity for individual advanced packaging processes."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "delta-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台達 11 月合併營收 719.59 億元，電源及零組件占 53%",
+        "en": "Delta reports NT$71.96 billion in November sales, with power and components at 53%"
+      },
+      "summary": {
+        "zh": "台達電子 12 月 9 日在台灣公告，11 月自結合併營收新台幣 719.59 億元，年增 42.4%、月減 3.6%。電源及零組件占當月營收 53%，基礎設施占 34%。",
+        "en": "Delta Electronics reported preliminary November revenue of NT$71.96 billion in Taiwan on December 9, up 42.4% from a year earlier and down 3.6% from October. Power and components made up 53% of sales, and infrastructure accounted for 34%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "台達以四大業務範疇公布組合。其餘兩項為自動化 8%、交通 5%；公告另列其他項為 0%。",
+            "en": "Delta reports four business groups. Automation contributed 8% and mobility 5%, with the table showing 0% for other sales."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "前 11 月合併營收為新台幣 6,862.93 億元，年增 36.9%。10 月合併營收為 746.66 億元。",
+            "en": "Sales for January to November reached NT$686.29 billion, up 36.9%. October revenue was NT$74.67 billion."
+          }
+        }
+      ],
+      "metric": "71.959",
+      "metricLabel": {
+        "zh": "合併營收",
+        "en": "Consolidated revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "台達電子 · 11 月自結營收及業務組合",
+            "en": "Delta · Preliminary November revenue and business mix"
+          },
+          "url": "https://www.deltaww.com/zh-TW/press/41275",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 台達 11 月營收及產品背景",
+            "en": "CNA · Delta November revenue and product context"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612090187.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電源轉換、零組件、基礎設施、工業自動化",
+          "en": "Power conversion, components, infrastructure, factory automation"
+        },
+        "chain": {
+          "zh": "電源與零組件至基礎設施及自動化",
+          "en": "Power and components for infrastructure and automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台達以四大業務範疇公布組合。其餘兩項為自動化 8%、交通 5%；公告另列其他項為 0%。",
+            "en": "Delta reports four business groups. Automation contributed 8% and mobility 5%, with the table showing 0% for other sales."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-09。",
+            "en": "Event date: 2026-12-09."
+          },
+          "unknowns": {
+            "zh": "公告未拆分資料中心、機櫃電源或散熱產品的單獨營收與毛利。",
+            "en": "The release gave no separate revenue or margin figures for data centers, rack power or thermal products."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "合併營收",
+            "en": "Consolidated revenue"
+          },
+          "current": 71.959,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台達電子",
+            "en": "Delta Electronics"
+          },
+          "sourceUrl": "https://www.deltaww.com/zh-TW/press/41275",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 50.543,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.424,
+          "baseStatus": "依來源公布值比較。"
+        },
+        {
+          "name": {
+            "zh": "前 11 月合併營收",
+            "en": "Year-to-date consolidated revenue"
+          },
+          "current": 686.293,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "台達電子",
+            "en": "Delta Electronics"
+          },
+          "sourceUrl": "https://www.deltaww.com/zh-TW/press/41275",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 501.199,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.369,
+          "baseStatus": "依來源公布值比較。"
+        },
+        {
+          "name": {
+            "zh": "10 月合併營收",
+            "en": "October consolidated revenue"
+          },
+          "current": 74.666,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "台達電子",
+            "en": "Delta Electronics"
+          },
+          "sourceUrl": "https://www.deltaww.com/zh-TW/press/41275",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "電源及零組件占比",
+            "en": "Power and components share"
+          },
+          "current": 0.53,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台達電子",
+            "en": "Delta Electronics"
+          },
+          "sourceUrl": "https://www.deltaww.com/zh-TW/press/41275",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "基礎設施占比",
+            "en": "Infrastructure share"
+          },
+          "current": 0.34,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台達電子",
+            "en": "Delta Electronics"
+          },
+          "sourceUrl": "https://www.deltaww.com/zh-TW/press/41275",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "自動化占比",
+            "en": "Automation share"
+          },
+          "current": 0.08,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台達電子",
+            "en": "Delta Electronics"
+          },
+          "sourceUrl": "https://www.deltaww.com/zh-TW/press/41275",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "交通占比",
+            "en": "Mobility share"
+          },
+          "current": 0.05,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台達電子",
+            "en": "Delta Electronics"
+          },
+          "sourceUrl": "https://www.deltaww.com/zh-TW/press/41275",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "精密電源供應商會確認台達的機櫃電源與基礎設施產品採用哪些模組和系統測試條件。四個業務範疇的比重無法判定特定平台出貨。",
+        "en": "Precision power suppliers would ask which modules and system tests Delta uses in rack power and infrastructure. The business mix does not establish shipments for specific platforms."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "nanya-pingtung-3d-packaging-fab",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "南亞科公告屏東 3D 晶圓封測廠工程，本次金額 7.72 億元",
+        "en": "Nanya discloses NT$772.26 million contract for Pingtung 3D packaging and test plant"
+      },
+      "summary": {
+        "zh": "南亞科技 12 月 9 日公告，將向關係人台塑工程取得廠房興建工程，預計投入新台幣 7 億 7,226 萬元。公司對媒體說明，工程屬屏東 3D 晶圓封裝測試廠，兩筆工程累計 7 億 8,826 萬元。",
+        "en": "Nanya Technology disclosed a construction contract with a related construction company on December 9, with planned spending of NT$772.26 million. Nanya told media the work is for its Pingtung 3D wafer packaging and test plant and brings the total for two contracts to NT$788.26 million."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "南亞科 12 月 3 日公告，已取得屏東科學園區土地租賃，新廠支援 3D 晶圓封裝與測試。12 月 9 日新增披露的是工程契約，供日後生產營運使用。",
+            "en": "Nanya announced a Pingtung Science Park lease on December 3 for its 3D wafer packaging and test plant. The December 9 filing gives a new construction contract to support future operations."
+          }
+        }
+      ],
+      "metric": "0.77226",
+      "metricLabel": {
+        "zh": "本次工程預計投入",
+        "en": "New construction contract"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "非凡新聞 · 南亞科重大訊息全文",
+            "en": "USTV · Text of Nanya’s material disclosure"
+          },
+          "url": "https://news.ustv.com.tw/companynews/275347",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "太報 · 南亞科說明屏東工程累計金額",
+            "en": "TaiSounds · Nanya’s Pingtung contract total"
+          },
+          "url": "https://www.taisounds.com/news/content/75/314361",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "南亞科 · 12 月 3 日屏東封測廠租地公告",
+            "en": "Nanya Technology · December 3 Pingtung site announcement"
+          },
+          "url": "https://www.nanya.com/en/IR/16/Press%20Release?IRId=14216",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案場址為台灣屏東縣屏東市屏東科學園區。",
+        "en": "Project site: Pingtung Science Park, Pingtung City, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "DRAM、3D 晶圓封裝、封裝測試、廠房工程",
+          "en": "DRAM, 3D wafer packaging, packaging and test, plant construction"
+        },
+        "chain": {
+          "zh": "記憶體晶圓至 3D 封裝測試",
+          "en": "Memory wafers through 3D packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "本次工程預計投入新台幣 7.72 億元。",
+            "en": "The new contract is valued at approximately NT$772 million."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "南亞科 12 月 3 日公告，已取得屏東科學園區土地租賃，新廠支援 3D 晶圓封裝與測試。12 月 9 日新增披露的是工程契約，供日後生產營運使用。",
+            "en": "Nanya announced a Pingtung Science Park lease on December 3 for its 3D wafer packaging and test plant. The December 9 filing gives a new construction contract to support future operations."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-09。",
+            "en": "Event date: 2026-12-09."
+          },
+          "unknowns": {
+            "zh": "本案已由董事長核決，後續將提審計委員會及董事會。披露未列實際撥款、裝機清單或新廠產量。",
+            "en": "The chair approved the contract, which is due to go to the audit committee and board. Actual disbursements, installed tool lists and output were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "本次工程預計投入",
+            "en": "New construction contract"
+          },
+          "current": 0.77226,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "12 月 9 日公告",
+            "en": "December 9 disclosure"
+          },
+          "owner": {
+            "zh": "南亞科",
+            "en": "Nanya Technology"
+          },
+          "sourceUrl": "https://news.ustv.com.tw/companynews/275347",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "兩筆工程累計價款",
+            "en": "Total value of two contracts"
+          },
+          "current": 0.78826,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "10 月 21 日至 12 月 9 日",
+            "en": "October 21 to December 9"
+          },
+          "owner": {
+            "zh": "南亞科",
+            "en": "Nanya Technology"
+          },
+          "sourceUrl": "https://www.taisounds.com/news/content/75/314361",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測電源及量測業者會向南亞科確認基樁工程後的廠務交接、裝機與測試規格。工程契約尚不足以推估製程設備訂單。",
+        "en": "Packaging power and measurement suppliers would ask Nanya about site handover, installation and test specifications after foundation work. The construction contract does not establish process equipment orders."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "ctsp-2026-october-turnover",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "中科園區前 10 月營業額約 1.15 兆元，管理局估全年逾 1.3 兆元",
+        "en": "Central Taiwan Science Park reports NT$1.15 trillion through October and forecasts over NT$1.3 trillion for 2026"
+      },
+      "summary": {
+        "zh": "中部科學園區管理局 12 月 9 日在台中表示，園區 2026 年前 10 月營業額約新台幣 1.15 兆元，較去年同期成長 26.25%。管理局估全年營業額將超過 1.3 兆元。",
+        "en": "The Central Taiwan Science Park Bureau said in Taichung on December 9 that park turnover reached about NT$1.15 trillion in the first ten months of 2026, up 26.25% year over year. It forecasts more than NT$1.3 trillion for the full year."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "管理局同場說明台中園區污水處理廠導入數位監測及輔助操作。營業額資料則涵蓋園區廠商，屬整體統計。",
+            "en": "At the same briefing, the bureau described digital monitoring and assisted operations at the park’s wastewater plant. Turnover covers the park’s tenants in aggregate."
+          }
+        }
+      ],
+      "metric": "1150",
+      "metricLabel": {
+        "zh": "園區前 10 月營業額",
+        "en": "Park turnover through October"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中科管理局 · 園區前 10 月營業額與廠務監測",
+            "en": "CTSP Bureau · Park revenue through October and utility monitoring"
+          },
+          "url": "https://www.ctsp.gov.tw/CHINESE/01-News/01-online_view.aspx?fr=1045&no=1073&sn=16779&v=1",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 中科營業額與園區說明",
+            "en": "CNA · Central Taiwan Science Park turnover"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612090175.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "發表場地為台灣台中市中科台中園區污水處理廠。",
+        "en": "Briefing venue: Central Taiwan Science Park wastewater treatment plant, Taichung, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "科學園區、半導體工廠、廠務設備與水資源",
+          "en": "Science parks, semiconductor plants, utility equipment and water"
+        },
+        "chain": {
+          "zh": "園區廠務設備至半導體工廠",
+          "en": "Park utilities for semiconductor plants"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "管理局同場說明台中園區污水處理廠導入數位監測及輔助操作。營業額資料則涵蓋園區廠商，屬整體統計。",
+            "en": "At the same briefing, the bureau described digital monitoring and assisted operations at the park’s wastewater plant. Turnover covers the park’s tenants in aggregate."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-09。",
+            "en": "Event date: 2026-12-09."
+          },
+          "unknowns": {
+            "zh": "全年數字為預估，管理局未在同一公告拆分各類產業或廠商營業額。",
+            "en": "The full-year figure is a forecast. The release did not break out turnover by sector or tenant."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "園區前 10 月營業額",
+            "en": "Park turnover through October"
+          },
+          "current": 1150,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 10 月",
+            "en": "January to October 2026"
+          },
+          "owner": {
+            "zh": "中科管理局",
+            "en": "Central Taiwan Science Park Bureau"
+          },
+          "sourceUrl": "https://www.ctsp.gov.tw/CHINESE/01-News/01-online_view.aspx?fr=1045&no=1073&sn=16779&v=1",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.2625,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "全年營業額預估下限",
+            "en": "Lower bound of annual turnover forecast"
+          },
+          "current": 1300,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "中科管理局",
+            "en": "Central Taiwan Science Park Bureau"
+          },
+          "sourceUrl": "https://www.ctsp.gov.tw/CHINESE/01-News/01-online_view.aspx?fr=1045&no=1073&sn=16779&v=1",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "工廠供電和量測業者會向中科管理局及園區廠商確認擴建用電與現場監測的需求。園區營業額無法分配到個別設備採購案。",
+        "en": "Factory power and measurement suppliers would ask the bureau and its tenants about utility and monitoring needs at expanding sites. Aggregate turnover does not identify individual equipment purchases."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "ase-bga-inline-failure-localization",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "日月光半導體在堆疊 BGA 產線導入開短路定位流程",
+        "en": "ASE deploys open and short localization workflow on stacked BGA lines"
+      },
+      "summary": {
+        "zh": "日月光半導體 12 月 8 日公布，已在多晶片堆疊球柵陣列封裝的打線產線導入失效定位流程。公司稱，可在一秒內找出低功耗元件封裝內疑似開路或短路的位置，定位準確率從約 50% 升至 90% 以上。",
+        "en": "ASE said on December 8 that it had deployed a fault localization workflow on wire-bonded multichip stacked BGA lines. It said the process finds likely open or short locations in low-power packages in under a second, lifting localization accuracy from about 50% to more than 90%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "新流程利用測試機台資料縮短分析前置作業。公司表示，原本被取代的前置步驟約需 100 分鐘。",
+            "en": "The process uses tester data to shorten setup for analysis. ASE said the preparation step it replaces took about 100 minutes."
+          }
+        }
+      ],
+      "metric": "90%+",
+      "metricLabel": {
+        "zh": "導入後失效定位準確率下限",
+        "en": "Lower bound of post-deployment localization accuracy"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "日月光半導體 · 打線封裝失效分析公告",
+            "en": "ASE · Wire-bond package failure analysis announcement"
+          },
+          "url": "https://ase.aseglobal.com/ch/press-room/ase-brings-new-efficiency-and-precision-to-semiconductor-failure-analysis/",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "BGA、封裝測試、失效分析",
+          "en": "BGA, packaging and test, failure analysis"
+        },
+        "chain": {
+          "zh": "測試機台資料至封裝失效分析",
+          "en": "Tester data through packaging failure analysis"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新流程利用測試機台資料縮短分析前置作業。公司表示，原本被取代的前置步驟約需 100 分鐘。",
+            "en": "The process uses tester data to shorten setup for analysis. ASE said the preparation step it replaces took about 100 minutes."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-08。",
+            "en": "Event date: 2026-12-08."
+          },
+          "unknowns": {
+            "zh": "公司未公布樣本數、適用廠別或整段分析用時。準確率指失效位置辨識。",
+            "en": "ASE did not disclose sample size, sites or the time for complete analysis. The accuracy figure applies to fault localization."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "導入後失效定位準確率下限",
+            "en": "Lower bound of post-deployment localization accuracy"
+          },
+          "current": 0.9,
+          "unit": "%",
+          "period": {
+            "zh": "堆疊 BGA 產線驗證",
+            "en": "Stacked BGA production line validation"
+          },
+          "owner": {
+            "zh": "日月光半導體",
+            "en": "ASE"
+          },
+          "sourceUrl": "https://ase.aseglobal.com/ch/press-room/ase-brings-new-efficiency-and-precision-to-semiconductor-failure-analysis/",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": 0.5,
+          "basePeriod": {
+            "zh": "傳統前置流程",
+            "en": "Conventional workflow"
+          },
+          "reportedRate": null,
+          "baseStatus": "依來源公布值比較。"
+        }
+      ],
+      "ceoView": {
+        "zh": "測試及量測業者會確認日月光的定位流程採用哪些測試機資料和夾具。已公布的準確率尚不能外推至其他封裝結構。",
+        "en": "Test and measurement suppliers would ask ASE which tester data and fixtures support localization. The published accuracy does not establish performance on other package designs."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "zhen-ding-thailand-prachinburi-land",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "臻鼎泰國子公司公告購地，交易金額約 1.35 億泰銖",
+        "en": "Zhen Ding Thai subsidiary discloses THB135.1 million land purchase"
+      },
+      "summary": {
+        "zh": "臻鼎科技控股 12 月 8 日代泰國子公司 Peng Shen 公告，向合資方 Saha Pathana Inter-Holding 取得巴真府 SAHA 工業園區土地，交易金額 1 億 3,510 萬 2,625 泰銖。標的面積約 61,761 平方公尺。",
+        "en": "Zhen Ding disclosed on December 8 that Thai subsidiary Peng Shen was acquiring land from joint venture partner Saha Pathana Inter-Holding at SAHA Industrial Park in Prachinburi, for THB135,102,625. The parcel measures about 61,761 square meters."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "臻鼎的 11 月法說資料已列巴真廠區布局。這次公告列出交易土地、對手方及金額，供後續營運用途。",
+            "en": "Zhen Ding outlined its Prachinburi operations in November. The new filing specifies the land, counterparty and purchase value for future operations."
+          }
+        }
+      ],
+      "metric": "THB 135.1M",
+      "metricLabel": {
+        "zh": "土地交易金額",
+        "en": "Land transaction value"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 臻鼎泰國子公司土地交易",
+            "en": "CNA · Zhen Ding’s Thailand land transaction"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612083008.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "nStock · 臻鼎重大訊息全文",
+            "en": "nStock · Text of Zhen Ding’s material disclosure"
+          },
+          "url": "https://www.nstock.tw/news/article_m?id=577173",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "臻鼎 · 11 月法說會泰國巴真廠區規劃",
+            "en": "Zhen Ding · Prachinburi site plan in November briefing"
+          },
+          "url": "https://www.zdtco.com/download/upload2026_11_102202611100842156j1qb3uXv1pdf#page=23",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "交易標的位於泰國巴真府 SAHA 工業園區，公告未列市鎮。",
+        "en": "Site: SAHA Industrial Park, Prachinburi Province, Thailand. The filing did not state a municipality."
+      },
+      "market": {
+        "eventDate": "2026-12-08",
+        "countries": {
+          "zh": "台灣、泰國",
+          "en": "Taiwan, Thailand"
+        },
+        "industries": {
+          "zh": "印刷電路板、園區土地、工廠投資",
+          "en": "Printed circuit boards, industrial land, factory investment"
+        },
+        "chain": {
+          "zh": "電路板零組件製造與工廠投資",
+          "en": "Circuit board manufacturing and factory investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "泰國子公司公告約 1.35 億泰銖購地。",
+            "en": "The Thai subsidiary disclosed a land purchase of approximately THB135.1 million."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No change was disclosed."
+          },
+          "fdi": {
+            "zh": "臻鼎透過泰國子公司取得土地。",
+            "en": "Zhen Ding is acquiring the land through its Thai subsidiary."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "臻鼎的 11 月法說資料已列巴真廠區布局。這次公告列出交易土地、對手方及金額，供後續營運用途。",
+            "en": "Zhen Ding outlined its Prachinburi operations in November. The new filing specifies the land, counterparty and purchase value for future operations."
+          },
+          "timing": {
+            "zh": "事件日期為 2026-12-08。",
+            "en": "Event date: 2026-12-08."
+          },
+          "unknowns": {
+            "zh": "公告未公布這筆土地的新增產線、機台驗收或產量。",
+            "en": "The disclosure did not specify new lines, tool acceptance or output for this parcel."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "土地交易金額",
+            "en": "Land transaction value"
+          },
+          "current": 135102625,
+          "unit": "泰銖",
+          "period": {
+            "zh": "12 月 8 日公告",
+            "en": "December 8 disclosure"
+          },
+          "owner": {
+            "zh": "臻鼎科技控股",
+            "en": "Zhen Ding Technology Holding"
+          },
+          "sourceUrl": "https://www.nstock.tw/news/article_m?id=577173",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        },
+        {
+          "name": {
+            "zh": "土地面積",
+            "en": "Parcel area"
+          },
+          "current": 61761.2,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "12 月 8 日公告",
+            "en": "December 8 disclosure"
+          },
+          "owner": {
+            "zh": "臻鼎科技控股",
+            "en": "Zhen Ding Technology Holding"
+          },
+          "sourceUrl": "https://www.nstock.tw/news/article_m?id=577173",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "電路板製程電源與量測業者會向臻鼎確認新增土地的廠務需求及預計導入設備。土地交易資料尚未揭露製程或投產時間。",
+        "en": "Circuit board process power and measurement suppliers would ask Zhen Ding what utility and tool requirements it has for the plot. The land filing leaves production processes and timing undisclosed."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "設備市場預測與台灣實際採購有何資料可核對？",
+        "en": "What does the forecast disclose about Taiwan’s equipment purchases?"
+      },
+      "text": {
+        "zh": "SEMI 公開全球設備類別金額及台灣支出排名展望，未列台灣個別晶圓廠的採購與交付。",
+        "en": "SEMI published global figures by equipment category and its outlook for Taiwan’s ranking, without individual Taiwanese fab purchases or deliveries."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "兩項貨類的出口成長率能否比照出貨量？",
+        "en": "Do the product-group growth rates measure shipment volumes?"
+      },
+      "text": {
+        "zh": "兩者皆為以美元計的出口金額，包含價格和貨品組合的影響。",
+        "en": "Both are U.S. dollar export values, which reflect prices and product mix as well as volume."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "起訴書與 Megaspeed 回應各自說了什麼？",
+        "en": "What do the charges and Megaspeed’s response each say?"
+      },
+      "text": {
+        "zh": "檢方指控 Shuwei Shao 等人參與轉運，Megaspeed 則稱從未授權 Shuwei Shao 代表公司。法院尚未認定被告責任。",
+        "en": "Prosecutors allege Shao and others participated in diversion. Megaspeed says it never authorized Shao to act on its behalf. The court has not ruled on liability."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "資料備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "SEMI 的 2026 至 2028 年數字為市場預測。新加坡伺服器轉運案仍在司法程序中，內文標示檢方指控與 Megaspeed 的回應。",
+    "en": "SEMI’s 2026 through 2028 figures are forecasts. The Singapore server-shipment case remains before the court, with allegations and Megaspeed’s response attributed in the story."
+  }
+}

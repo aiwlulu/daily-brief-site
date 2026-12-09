@@ -1,9 +1,9 @@
 {
   "weekStart": "2026-12-06",
-  "generatedAt": "2026-12-08T14:08:20+00:00",
+  "generatedAt": "2026-12-09T15:51:21.261Z",
   "throughline": {
-    "zh": "本週聚焦先進伺服器出口審查、資料中心供水，以及台灣與東南亞的設備、封測和材料進展。",
-    "en": "This week covers advanced server export reviews, water supply for data centers, and progress in equipment, chip testing and materials in Taiwan and Southeast Asia."
+    "zh": "本週台灣公布出口與多家供應商營收，SEMI 更新半導體設備預測，東南亞則有資料中心、印刷電路板用地與伺服器流向的新揭露。",
+    "en": "This week brought Taiwan export and supplier revenue figures, a revised SEMI equipment forecast, and Southeast Asian disclosures on data centers, circuit board manufacturing land and server shipments."
   },
   "highlights": [
     {
@@ -14,10 +14,14 @@
         "en": "Advanced server export checks and Southeast Asian customers"
       },
       "summary": {
-        "zh": "美國眾院公開 NVIDIA 法務長訪談，新增新加坡與馬來西亞客戶的審查資訊。台灣研議高階晶片管制配套，馬來西亞首相交辦產業影響評估。",
-        "en": "The U.S. House released NVIDIA’s counsel interview with new information on checks involving Singapore and Malaysia customers. Taiwan is reviewing advanced chip export measures and Malaysia ordered an industry assessment."
+        "zh": "美國眾議院公布 NVIDIA 法務人員就新加坡及馬來西亞客戶查核所作的訪談。美國法院另解封一起伺服器轉運案的補充起訴書，Megaspeed 否認曾授權涉案人士代表公司。",
+        "en": "The U.S. House released an interview with NVIDIA counsel on customer checks in Singapore and Malaysia. A U.S. court separately unsealed a superseding indictment in a server diversion case, and Megaspeed denied authorizing a defendant to represent it."
       },
       "references": [
+        {
+          "date": "2026-12-10",
+          "storyId": 3
+        },
         {
           "date": "2026-12-09",
           "storyId": 1
@@ -33,6 +37,10 @@
         {
           "date": "2026-12-07",
           "storyId": 3
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 8
         }
       ]
     },
@@ -44,8 +52,8 @@
         "en": "Southeast Asian data center investments and water review"
       },
       "summary": {
-        "zh": "馬來西亞稱將依供水產能與備用餘裕審查場址，先前披露半島 60 項獲准案中 43 項仍規劃中。印尼巴淡另公布資料中心投資備忘錄。",
-        "en": "Malaysia said site reviews would consider water treatment capacity and reserves, after reporting that 43 of 60 approved projects in the peninsula were still in planning. Indonesia reported a data center investment memorandum for Batam."
+        "zh": "馬來西亞公布半島資料中心核准案的規劃進度，並說明水源審查條件。印尼巴淡島揭露投資備忘錄，台灣國網中心則公布內湖機房動土及用電效率目標。",
+        "en": "Malaysia reported the planning status of approved data centers in the peninsula and clarified its water supply screening criteria. A Batam investment memorandum was disclosed in Indonesia, while Taiwan’s NCCC announced groundbreaking and a power efficiency target for its Neihu site."
       },
       "references": [
         {
@@ -55,6 +63,14 @@
         {
           "date": "2026-12-08",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 8
         },
         {
           "date": "2026-12-06",
@@ -70,10 +86,34 @@
         "en": "Miaoli equipment plant, Renwu investments and overseas chip packaging"
       },
       "summary": {
-        "zh": "信邦銅鑼線束廠動土，園管局公布高雄仁武三家業者投資規模逾 3,700 億元。英特爾稱檳城先進封裝廠已啟動首階段營運，京元電子公布 11 月營收年增 35.77%。",
-        "en": "SINBON broke ground on a wiring plant in Tongluo, and Taiwan’s park bureau put aggregate Renwu investments by three firms above NT$370 billion. Intel reported initial operations at its Penang packaging plant, and King Yuan Electronics posted 35.77% November revenue growth."
+        "zh": "SEMI 估 2028 年全球半導體設備銷售達 2,790 億美元，台灣仍為前三大設備支出市場之一。日月光投控公布封測與材料營收，南亞科揭露屏東工程合約，日月光半導體另公布封裝產線失效定位流程。",
+        "en": "SEMI forecasts US$279 billion in global chip equipment sales for 2028, with Taiwan among the three largest markets. ASE Technology Holding reported packaging, test and materials revenue, Nanya disclosed a Pingtung construction contract, and ASE described a fault localization workflow on packaging lines."
       },
       "references": [
+        {
+          "date": "2026-12-10",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 8
+        },
         {
           "date": "2026-12-08",
           "storyId": 2
@@ -89,14 +129,6 @@
         {
           "date": "2026-12-06",
           "storyId": 4
-        },
-        {
-          "date": "2026-12-09",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-09",
-          "storyId": 8
         }
       ]
     },
@@ -108,13 +140,21 @@
         "en": "Server manufacturers and storage suppliers report November sales"
       },
       "summary": {
-        "zh": "緯創 11 月合併營收 5,608.67 億元、廣達 3,702.44 億元，皆較去年同月成長。群聯、旺宏與愛普也公布營收年增，群聯 11 月較前月下滑。",
-        "en": "Wistron and Quanta reported November revenue of NT$560.87 billion and NT$370.24 billion respectively, both up year over year. Phison, Macronix and AP Memory also reported annual growth, while Phison’s monthly sales fell from October."
+        "zh": "台灣伺服器、儲存與電源供應商陸續公布 11 月營收。台達營收為新台幣 719.59 億元，電源及零組件占 53%，基礎設施占 34%。",
+        "en": "Taiwanese server, storage and power suppliers released November sales. Delta reported NT$71.959 billion in revenue, with power electronics accounting for 53% and infrastructure for 34%."
       },
       "references": [
         {
+          "date": "2026-12-10",
+          "storyId": 5
+        },
+        {
           "date": "2026-12-09",
           "storyId": 3
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 4
         },
         {
           "date": "2026-12-09",
@@ -122,10 +162,6 @@
         },
         {
           "date": "2026-12-08",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-09",
           "storyId": 4
         },
         {
@@ -135,6 +171,22 @@
         {
           "date": "2026-12-07",
           "storyId": 5
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 9
         }
       ]
     },
@@ -146,17 +198,21 @@
         "en": "Wafer capacity and electronics materials disclosures"
       },
       "summary": {
-        "zh": "台積電於鳳凰城為第五座晶圓廠動土，越南 Viettel 展出自研產品並說明製造布局。南亞稱 11 月電子材料營收年增 118.9%，台灣經濟部另公布前九月光阻劑產值年增 18.7%。",
-        "en": "TSMC broke ground on its fifth Phoenix fab, while Vietnam’s Viettel presented in-house products and discussed manufacturing plans. Nan Ya Plastics reported 118.9% November electronics materials revenue growth, and Taiwan reported 18.7% growth in nine-month photoresist output value."
+        "zh": "財政部公布 11 月出口 927.3 億美元，中科管理局另公布前 10 月園區營業額 1.15 兆元。臻鼎泰國子公司公告巴真府購地，交易約 1.35 億泰銖。",
+        "en": "Taiwan reported US$92.73 billion in November exports, while the Central Taiwan Science Park reported NT$1.15 trillion in sales for the first ten months. Zhen Ding’s Thai subsidiary disclosed a Prachinburi land purchase of around THB135.1 million."
       },
       "references": [
         {
-          "date": "2026-12-06",
-          "storyId": 1
+          "date": "2026-12-10",
+          "storyId": 2
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-10",
           "storyId": 7
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 9
         },
         {
           "date": "2026-12-09",
@@ -165,6 +221,18 @@
         {
           "date": "2026-12-08",
           "storyId": 5
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 7
         }
       ]
     }
