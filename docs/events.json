@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "events": [
     {
       "id": "ocp-global-2026",
@@ -380,8 +380,8 @@
         "en": "Tokyo Big Sight, Ariake Central Tower Hall & Conference and TFT Building, Tokyo, Japan"
       },
       "focus": {
-        "zh": "半導體設備、材料與後段製程。主辦方另列台灣館位於東京國際展示場西 2 館。",
-        "en": "Semiconductor equipment, materials and back-end processes. The organizer lists the Taiwan Pavilion in Tokyo Big Sight West Hall 2."
+        "zh": "半導體設備、材料與後段製程。主辦方 2026 年展館清單將台灣館列於東京國際展示場東 7 館。",
+        "en": "Semiconductor equipment, materials and back-end processes. The organizer’s 2026 pavilion list places the Taiwan Pavilion in Tokyo Big Sight East Hall 7."
       },
       "source": {
         "name": {
@@ -987,6 +987,32 @@
           "en": "CTA · Official CES dates"
         },
         "url": "https://www.ces.tech/plan-your-visit/dates-and-hours"
+      }
+    },
+    {
+      "id": "itri-ces-2027-trends-seminar",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "type": "systems",
+      "region": "tw",
+      "name": {
+        "zh": "工研院 CES 2027 重點趨勢研討會",
+        "en": "ITRI Seminar on CES 2027 Trends"
+      },
+      "place": {
+        "zh": "台灣台北 · 臺大醫院國際會議中心 402 室，另有線上場",
+        "en": "Room 402, NTUH International Convention Center, Taipei, Taiwan, and online"
+      },
+      "focus": {
+        "zh": "議程涵蓋 AI 終端、關鍵零組件、AI 晶片、記憶體及機器人。主辦頁面的活動日期為 1 月 14 日；報名截止資訊有不同標示。",
+        "en": "The program covers edge AI devices, key components, AI chips, memory and robotics. The organizer lists Jan. 14 as the event date and gives conflicting registration deadlines."
+      },
+      "source": {
+        "name": {
+          "zh": "工研院產科國際所 · 活動日期、會場與議程",
+          "en": "ITRI IEK · Date, venue and agenda"
+        },
+        "url": "https://iekweb2.iek.org.tw/IEKConf/Client/confinfo.aspx?conf_no=734175433&mode=confinfo"
       }
     }
   ]

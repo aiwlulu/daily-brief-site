@@ -1,23 +1,81 @@
 {
   "weekStart": "2026-12-06",
-  "generatedAt": "2026-12-09T15:51:21.261Z",
+  "generatedAt": "2026-12-10T12:48:29.000Z",
   "throughline": {
-    "zh": "本週台灣公布出口與多家供應商營收，SEMI 更新半導體設備預測，東南亞則有資料中心、印刷電路板用地與伺服器流向的新揭露。",
-    "en": "This week brought Taiwan export and supplier revenue figures, a revised SEMI equipment forecast, and Southeast Asian disclosures on data centers, circuit board manufacturing land and server shipments."
+    "zh": "台灣本週公布晶圓代工營收、出口與製造業投資數據；台灣及東南亞的半導體後段、資料中心建置與伺服器交付也有新揭露。",
+    "en": "Taiwan released foundry revenue, exports and manufacturing investment data this week, alongside disclosures on semiconductor back-end operations, data center projects and server deliveries across Taiwan and Southeast Asia."
   },
   "highlights": [
+    {
+      "id": "advanced-fabs-and-materials",
+      "category": "tech",
+      "title": {
+        "zh": "晶圓代工營收、台灣製造業投資與出口",
+        "en": "Foundry revenue, Taiwan manufacturing investment and exports"
+      },
+      "summary": {
+        "zh": "台積電 11 月營收為 5,619.07 億元，年增 63.5%。台灣第 3 季製造業國內固定資產增購 9,268 億元，電子零組件業占八成，11 月全台出口則達 927.3 億美元。",
+        "en": "TSMC’s November revenue rose 63.5% to NT$561.91 billion. Taiwan manufacturers acquired NT$926.8 billion in domestic fixed assets in Q3, with electronic components makers accounting for 80%, and November exports reached US$92.73 billion."
+      },
+      "references": [
+        {
+          "date": "2026-12-11",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 9
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-07",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 7
+        }
+      ]
+    },
     {
       "id": "server-shipment-compliance",
       "category": "global",
       "title": {
-        "zh": "先進伺服器出口查核與東南亞客戶",
-        "en": "Advanced server export checks and Southeast Asian customers"
+        "zh": "受管制伺服器交付與跨境查核",
+        "en": "Controlled server deliveries and cross-border reviews"
       },
       "summary": {
-        "zh": "美國眾議院公布 NVIDIA 法務人員就新加坡及馬來西亞客戶查核所作的訪談。美國法院另解封一起伺服器轉運案的補充起訴書，Megaspeed 否認曾授權涉案人士代表公司。",
-        "en": "The U.S. House released an interview with NVIDIA counsel on customer checks in Singapore and Malaysia. A U.S. court separately unsealed a superseding indictment in a server diversion case, and Megaspeed denied authorizing a defendant to represent it."
+        "zh": "NVIDIA 季報揭露正在查核涉及一家客戶的台灣交付，經濟部表示已聯繫公司。美國眾議院先前公開 NVIDIA 對東南亞客戶的查核訪談，美國法院另解封一宗伺服器轉運案的補充起訴書。",
+        "en": "NVIDIA disclosed a review of Taiwan deliveries involving one customer, and Taiwan’s economy ministry said it was in contact with the company. The U.S. House released an interview about NVIDIA’s Southeast Asian customer checks, and a U.S. court separately unsealed a superseding indictment in a server diversion case."
       },
       "references": [
+        {
+          "date": "2026-12-11",
+          "storyId": 3
+        },
         {
           "date": "2026-12-10",
           "storyId": 3
@@ -48,14 +106,26 @@
       "id": "datacenter-utilities-and-investment",
       "category": "global",
       "title": {
-        "zh": "東南亞資料中心投資進度與供水審查",
-        "en": "Southeast Asian data center investments and water review"
+        "zh": "資料中心投資與供電、供水審查",
+        "en": "Data center investment, power and water screening"
       },
       "summary": {
-        "zh": "馬來西亞公布半島資料中心核准案的規劃進度，並說明水源審查條件。印尼巴淡島揭露投資備忘錄，台灣國網中心則公布內湖機房動土及用電效率目標。",
-        "en": "Malaysia reported the planning status of approved data centers in the peninsula and clarified its water supply screening criteria. A Batam investment memorandum was disclosed in Indonesia, while Taiwan’s NCCC announced groundbreaking and a power efficiency target for its Neihu site."
+        "zh": "Sea 規劃十年內投入逾 12 億新加坡元建資料中心；馬來西亞先公布供水審查條件，投資發展局主席再說明將核對用電配額是否有客戶支持。印尼另公布巴淡島資料中心投資備忘錄。",
+        "en": "Sea plans to commit more than S$1.2 billion over a decade to a Singapore data center. After Malaysia clarified water screening, its investment agency chairman outlined proposed checks on customer commitments behind power allocations, while Indonesia saw an investment memorandum disclosed for a Batam project."
       },
       "references": [
+        {
+          "date": "2026-12-11",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 8
+        },
         {
           "date": "2026-12-09",
           "storyId": 2
@@ -82,14 +152,22 @@
       "id": "packaging-and-tools",
       "category": "tech",
       "title": {
-        "zh": "苗栗設備新廠、高雄仁武及海外封測進展",
-        "en": "Miaoli equipment plant, Renwu investments and overseas chip packaging"
+        "zh": "先進封裝、光電測試與半導體設備",
+        "en": "Advanced packaging, optical testing and chip equipment"
       },
       "summary": {
-        "zh": "SEMI 估 2028 年全球半導體設備銷售達 2,790 億美元，台灣仍為前三大設備支出市場之一。日月光投控公布封測與材料營收，南亞科揭露屏東工程合約，日月光半導體另公布封裝產線失效定位流程。",
-        "en": "SEMI forecasts US$279 billion in global chip equipment sales for 2028, with Taiwan among the three largest markets. ASE Technology Holding reported packaging, test and materials revenue, Nanya disclosed a Pingtung construction contract, and ASE described a fault localization workflow on packaging lines."
+        "zh": "SEMI 估 2028 年全球半導體設備銷售達 2,790 億美元；頎邦稱第 4 季開始量產矽光子測試與切割服務。SK 海力士證實評估馬來西亞後段廠，南亞科則公布屏東封測工程合約。",
+        "en": "SEMI forecasts US$279 billion in global chip equipment sales for 2028, and Chipbond said it began volume silicon photonics testing and dicing in Q4. SK hynix is assessing a Malaysian back-end facility, while Nanya disclosed a packaging and test construction contract in Pingtung."
       },
       "references": [
+        {
+          "date": "2026-12-11",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 7
+        },
         {
           "date": "2026-12-10",
           "storyId": 1
@@ -136,12 +214,12 @@
       "id": "server-and-storage-sales",
       "category": "taiwan",
       "title": {
-        "zh": "伺服器代工與儲存業者公布 11 月營收",
-        "en": "Server manufacturers and storage suppliers report November sales"
+        "zh": "伺服器、記憶體與電源業者公布 11 月營收",
+        "en": "Server, memory and power suppliers report November revenue"
       },
       "summary": {
-        "zh": "台灣伺服器、儲存與電源供應商陸續公布 11 月營收。台達營收為新台幣 719.59 億元，電源及零組件占 53%，基礎設施占 34%。",
-        "en": "Taiwanese server, storage and power suppliers released November sales. Delta reported NT$71.959 billion in revenue, with power electronics accounting for 53% and infrastructure for 34%."
+        "zh": "緯創與廣達公布 11 月合併營收分別年增 99.86% 與 91.89%，群聯同月營收年增 330.32%。台達公布 11 月合併營收 719.59 億元，電源及零組件占 53%。",
+        "en": "Wistron and Quanta reported November revenue growth of 99.86% and 91.89% year on year, respectively, while Phison posted 330.32% growth. Delta reported NT$71.959 billion in November revenue, with power electronics accounting for 53%."
       },
       "references": [
         {
@@ -187,52 +265,6 @@
         {
           "date": "2026-12-06",
           "storyId": 9
-        }
-      ]
-    },
-    {
-      "id": "advanced-fabs-and-materials",
-      "category": "tech",
-      "title": {
-        "zh": "晶圓產能與台灣電子材料揭露",
-        "en": "Wafer capacity and electronics materials disclosures"
-      },
-      "summary": {
-        "zh": "財政部公布 11 月出口 927.3 億美元，中科管理局另公布前 10 月園區營業額 1.15 兆元。臻鼎泰國子公司公告巴真府購地，交易約 1.35 億泰銖。",
-        "en": "Taiwan reported US$92.73 billion in November exports, while the Central Taiwan Science Park reported NT$1.15 trillion in sales for the first ten months. Zhen Ding’s Thai subsidiary disclosed a Prachinburi land purchase of around THB135.1 million."
-      },
-      "references": [
-        {
-          "date": "2026-12-10",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-10",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-10",
-          "storyId": 9
-        },
-        {
-          "date": "2026-12-09",
-          "storyId": 6
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-07",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 7
         }
       ]
     }

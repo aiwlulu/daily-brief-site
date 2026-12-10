@@ -1,0 +1,1797 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T12:48:29.000Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞半導體、伺服器、資料中心及廠務供電",
+      "en": "Semiconductors, servers, data centers and facility power in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台積電和台灣經濟部分別公布晶圓代工業者營收與製造業資產增購，東南亞則有新加坡資料中心投資計畫及馬來西亞用電審查的最新說法。",
+    "en": "TSMC and Taiwan’s economy ministry disclosed foundry revenue and manufacturing asset acquisitions, while Singapore saw a new data center investment plan and Malaysia outlined proposed power allocation checks."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台積電 11 月營收 5,619.07 億元，年增 63.5%、月減 4.3%。",
+        "en": "TSMC’s November revenue reached NT$561.91 billion, up 63.5% year on year and down 4.3% from October."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "台灣第 3 季製造業固定資產增購 9,268 億元，電子零組件業占八成。",
+        "en": "Taiwan manufacturers acquired NT$926.8 billion in Q3 fixed assets. Electronic components makers accounted for 80%."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "NVIDIA 查核涉及一家客戶的台灣交付，台灣經濟部表示已與公司聯繫。",
+        "en": "Taiwan’s economy ministry said it was in contact with NVIDIA about its review of deliveries involving one customer."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "Sea 稱擬投入逾 12 億新加坡元在新加坡建資料中心，規劃 2029 年營運。",
+        "en": "Sea said it would commit more than S$1.2 billion to a Singapore data center and plans to start operating in 2029."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "馬來西亞投資發展局主席稱，資料中心開發商若無法證明已有客戶，可能被收回用電配額。",
+        "en": "Malaysia’s investment agency chairman said data center developers that cannot show they have secured customers could lose power allocations."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "tsmc-november-2026-revenue",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台積電 11 月營收 5,619.07 億元，年增 63.5%、月減 4.3%",
+        "en": "TSMC November revenue rises 63.5% year on year to NT$561.91 billion"
+      },
+      "summary": {
+        "zh": "台積電 12 月 10 日在新竹公布，11 月合併營收為新台幣 5,619.07 億元，年增 63.5%、月減 4.3%。前 11 月累計營收約 5.05 兆元，年增 45.3%。",
+        "en": "TSMC reported in Hsinchu on Dec. 10 that November consolidated revenue reached NT$561.91 billion, up 63.5% year on year and down 4.3% from October. Revenue in the first eleven months rose 45.3% to NT$5.05 trillion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "台積電公布的比較基期是 2025 年 11 月的 3,436.14 億元，以及 2026 年 10 月的 5,868.90 億元。2025 年前 11 月營收為 3.47 兆元。",
+            "en": "The reported comparators were NT$343.61 billion in November 2025 and NT$586.89 billion in October 2026. Revenue totaled NT$3.47 trillion in the first eleven months of 2025."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "台積電 10 月發布的第 3 季財報顯示，2 奈米及 3 奈米分別占當季晶圓銷售金額的 8% 與 33%。財務長黃仁昭當時在第 4 季展望中提到 2 奈米量產爬坡；這些資料的期間與 11 月營收不同。",
+            "en": "In its October quarterly release, TSMC said 2 nm and 3 nm products accounted for 8% and 33% of Q3 wafer revenue, respectively. CFO Wendell Huang cited the 2 nm production ramp in the Q4 outlook. Those disclosures cover different periods from November sales."
+          }
+        }
+      ],
+      "metric": "5,619.07 億元",
+      "metricLabel": {
+        "zh": "11 月合併營收",
+        "en": "November consolidated revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "台積電 · 11 月營收原表",
+            "en": "TSMC · November revenue table"
+          },
+          "url": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf#page=1",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "路透 · 台積電 11 月營收報導",
+            "en": "Reuters · November revenue coverage"
+          },
+          "url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "台積電 · 10 月公布的第 3 季財報與展望",
+            "en": "TSMC · October release on Q3 results and outlook"
+          },
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓代工、先進製程",
+          "en": "Foundry services and advanced process nodes"
+        },
+        "chain": {
+          "zh": "晶圓製造",
+          "en": "Wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露新增訂單或需求量。",
+            "en": "No new orders or quantified demand were disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露新增外人直接投資。",
+            "en": "No new foreign direct investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "單月合併營收涵蓋台積電各業務，製程比重另由季度財報揭露。",
+            "en": "Monthly consolidated sales span TSMC operations. Node mix is reported separately in quarterly results."
+          },
+          "timing": {
+            "zh": "12 月 10 日公布 11 月及前 11 月營收。",
+            "en": "The Dec. 10 release covers November and the first eleven months."
+          },
+          "unknowns": {
+            "zh": "月報未列當月製程或客戶組合、晶圓出貨量及產能利用率。",
+            "en": "The monthly release gives no breakdown by node or customer, and no wafer shipment or utilization figures."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated revenue"
+          },
+          "current": 561.907,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 343.614,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.635,
+          "baseStatus": "來源明列基期值"
+        },
+        {
+          "name": {
+            "zh": "10 月合併營收",
+            "en": "October consolidated revenue"
+          },
+          "current": 586.89,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "11 月合併營收月變動率",
+            "en": "November month-on-month revenue change"
+          },
+          "current": -0.043,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "前 11 月合併營收",
+            "en": "Eleven-month consolidated revenue"
+          },
+          "current": 5047.524,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 3474.051,
+          "basePeriod": {
+            "zh": "2025 年 1 至 11 月",
+            "en": "January to November 2025"
+          },
+          "reportedRate": 0.453,
+          "baseStatus": "來源明列基期值"
+        },
+        {
+          "name": {
+            "zh": "2 奈米占晶圓營收",
+            "en": "2 nm share of wafer revenue"
+          },
+          "current": 0.08,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "3 奈米占晶圓營收",
+            "en": "3 nm share of wafer revenue"
+          },
+          "current": 0.33,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "供應晶圓廠蝕刻及沉積設備用射頻電源的業者，可向設備客戶確認台積電各製程的裝機與驗收時程。單月營收涵蓋不同製程與業務，仍無法估算電源設備的採購數量。",
+        "en": "Suppliers of RF power for fab etch and deposition tools would ask equipment customers about installation and acceptance timelines across TSMC nodes. Monthly consolidated sales offer too little detail to estimate purchases of power equipment."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "taiwan-manufacturing-fixed-assets-2026-q3",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣第 3 季製造業增購固定資產 9,268 億元，電子零組件業占八成",
+        "en": "Taiwan manufacturers acquire NT$926.8 billion in Q3 fixed assets, 80% in electronic components"
+      },
+      "summary": {
+        "zh": "經濟部 12 月 10 日公布，台灣製造業第 3 季國內固定資產增購為新台幣 9,268 億元，年增 56.2%、季減 3.1%。電子零組件業增購 7,411 億元、年增 73.0%，占製造業總額八成。",
+        "en": "Taiwan’s Ministry of Economic Affairs reported on Dec. 10 that manufacturers acquired NT$926.8 billion in domestic fixed assets in Q3, up 56.2% year on year and down 3.1% from Q2. Electronic components makers spent NT$741.1 billion, up 73.0% year on year and equal to 80% of the total."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "機械及雜項設備增購 7,042 億元，占固定資產增購的 76.0%，年增 53.8%。房屋及營建工程增購 2,195 億元，占 23.7%，年增 65.6%。前 3 季製造業固定資產增購 2 兆 5,843 億元，年增 41.5%。",
+            "en": "Machinery and miscellaneous equipment acquisitions totaled NT$704.2 billion, or 76.0% of the total, and rose 53.8% year on year. Buildings and construction accounted for NT$219.5 billion, or 23.7%, up 65.6%. Manufacturing fixed asset acquisitions totaled NT$2.584 trillion in the first three quarters, up 41.5%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "經濟部將電子零組件增購的成長歸於晶圓代工、記憶體及封測業者擴產。電腦電子及光學製品業增購 287 億元、年增 43.9%，經濟部點出伺服器代工及晶片檢測設備業者擴產。電力設備及配備業增購 115 億元，年增 12.0%。",
+            "en": "The ministry attributed the rise in electronic components investment to expansion by foundries, memory makers, and packaging and test firms. Computer, electronics and optical products acquisitions rose 43.9% to NT$28.7 billion, with the ministry pointing to server manufacturers and chip inspection tool suppliers. Electrical equipment manufacturers increased acquisitions 12.0% to NT$11.5 billion."
+          }
+        },
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "製造業同季營業收入為 12 兆 190 億元，年增 36.3%、季增 9.1%。營收與固定資產增購採不同統計口徑。",
+            "en": "Manufacturing operating revenue was NT$12.019 trillion in the same quarter, up 36.3% year on year and 9.1% from Q2. Revenue and fixed asset acquisitions measure different activities."
+          }
+        }
+      ],
+      "metric": "9,268 億元",
+      "metricLabel": {
+        "zh": "製造業國內固定資產增購",
+        "en": "Domestic manufacturing fixed asset acquisitions"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟部統計處 · 製造業投資及營運調查",
+            "en": "MOEA Department of Statistics · Manufacturing investment and operations survey"
+          },
+          "url": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電子零組件、晶圓代工、記憶體、先進封裝、伺服器、電力設備",
+          "en": "Electronic components, foundries, memory, advanced packaging, servers and electrical equipment"
+        },
+        "chain": {
+          "zh": "設備、晶圓製造、記憶體、封裝測試、伺服器、電力與工廠投資",
+          "en": "Equipment, wafer fabrication, memory, packaging and test, servers, power and factory investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "製造業第 3 季國內固定資產增購年增 56.2%。",
+            "en": "Domestic manufacturing fixed asset acquisitions rose 56.2% year on year in Q3."
+          },
+          "demand": {
+            "zh": "經濟部稱高階晶片、伺服器及零組件銷售支撐資訊電子營收。",
+            "en": "The ministry said sales of advanced chips, servers and components supported electronics revenue."
+          },
+          "fdi": {
+            "zh": "未揭露新增外人直接投資。",
+            "en": "No new foreign direct investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "調查可比對設備、廠房等資產類型及各中行業的投資。",
+            "en": "The survey breaks investment down by asset type and industry."
+          },
+          "timing": {
+            "zh": "12 月 10 日公布第 3 季調查。",
+            "en": "The Q3 survey was released on Dec. 10."
+          },
+          "unknowns": {
+            "zh": "固定資產增購不含土地。產業統計未拆到個別公司、設備型號或投產日期。",
+            "en": "Fixed asset acquisitions exclude land. Industry totals do not identify individual companies, equipment models or production start dates."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "製造業國內固定資產增購",
+            "en": "Domestic manufacturing fixed asset acquisitions"
+          },
+          "current": 926.8,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 全製造業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.562,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "機械及雜項設備增購",
+            "en": "Machinery and miscellaneous equipment acquisitions"
+          },
+          "current": 704.2,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按資產類型",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.538,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "房屋及營建工程增購",
+            "en": "Buildings and construction acquisitions"
+          },
+          "current": 219.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按資產類型",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.656,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "交通及運輸設備增購",
+            "en": "Transport equipment acquisitions"
+          },
+          "current": 3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按資產類型",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.046,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "電子零組件業固定資產增購",
+            "en": "Electronic components industry fixed asset acquisitions"
+          },
+          "current": 741.1,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.73,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "電腦電子及光學製品業固定資產增購",
+            "en": "Computers, electronics and optical products industry fixed asset acquisitions"
+          },
+          "current": 28.7,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.439,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "化學材料及肥料業固定資產增購",
+            "en": "Chemicals and fertilizer industry fixed asset acquisitions"
+          },
+          "current": 25.9,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.095,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "金屬製品業固定資產增購",
+            "en": "Fabricated metals industry fixed asset acquisitions"
+          },
+          "current": 17.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.387,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "石油及煤製品業固定資產增購",
+            "en": "Petroleum and coal products industry fixed asset acquisitions"
+          },
+          "current": 14.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": -0.112,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "機械設備業固定資產增購",
+            "en": "Machinery industry fixed asset acquisitions"
+          },
+          "current": 12.4,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.396,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "電力設備及配備業固定資產增購",
+            "en": "Electrical equipment industry fixed asset acquisitions"
+          },
+          "current": 11.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.12,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "基本金屬業固定資產增購",
+            "en": "Basic metals industry fixed asset acquisitions"
+          },
+          "current": 11.3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 按產業",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": -0.187,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "固定資產增購季變動率",
+            "en": "Quarter-on-quarter change in fixed asset acquisitions"
+          },
+          "current": -0.031,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "電子零組件業占製造業增購比重",
+            "en": "Electronic components share of manufacturing acquisitions"
+          },
+          "current": 0.8,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "機械及雜項設備占增購比重",
+            "en": "Machinery and miscellaneous equipment share of acquisitions"
+          },
+          "current": 0.76,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "房屋及營建工程占增購比重",
+            "en": "Buildings and construction share of acquisitions"
+          },
+          "current": 0.237,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "前三季製造業國內固定資產增購",
+            "en": "Nine-month domestic manufacturing fixed asset acquisitions"
+          },
+          "current": 2584.3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年前 3 季",
+            "en": "First three quarters of 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.415,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "製造業營業收入",
+            "en": "Manufacturing operating revenue"
+          },
+          "current": 12019,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計, 營收",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.363,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "製造業營業收入季變動率",
+            "en": "Quarter-on-quarter change in manufacturing revenue"
+          },
+          "current": 0.091,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129100#page=1",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "供應晶圓廠製程電源、封測量測設備或伺服器電源的業者，可向各自設備客戶確認增購項目、驗收時程及新線規格。產業合計數未拆出設備類別與公司明細，仍不能據此估算單一供應商訂單。",
+        "en": "Suppliers of fab process power, packaging and test instrumentation, or server power would ask equipment customers which assets were added, when acceptance is due and what the new lines require. Industry totals cannot establish orders for any individual supplier."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：NVIDIA 查核涉及一家客戶的台灣交付，經濟部稱已聯繫",
+        "en": "Follow-up: Taiwan contacts NVIDIA over a review of deliveries involving one customer"
+      },
+      "summary": {
+        "zh": "台灣經濟部 12 月 10 日表示，已就 NVIDIA 查核台灣部分受管制產品交付一事與公司聯繫。NVIDIA 在美國申報的季報中稱查核涉及一家客戶，如確認違規將主動通報。",
+        "en": "Taiwan’s Ministry of Economic Affairs said on Dec. 10 that it was in contact with NVIDIA over its review of certain deliveries involving controlled products in Taiwan. NVIDIA’s U.S. quarterly filing says the review involves one customer and the company would self-report any violation it finds."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "NVIDIA 在季報附註 10 表示，仍在檢視相關交付是否符合美國出口規則，可能的罰款具有重大性，但案件處於早期，尚無法估計損失或區間。",
+            "en": "In Note 10 of its quarterly filing, NVIDIA says it is continuing to assess compliance with U.S. export rules. It says possible penalties could be material and that the early-stage review prevents it from estimating a loss or range."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "經濟部表示，依公開資訊初步判斷，查核可能與台灣業者的 AI 伺服器疑經第三地轉運至中國的報導有關。技嘉另表示未收到 NVIDIA 就出口管制違規疑慮的通知；經濟部的初步說法及技嘉的聲明由路透報導。",
+            "en": "Taiwan’s ministry told Reuters that a preliminary reading of public information suggested the review could be connected to reports of AI servers suspected of being diverted to China via a third jurisdiction. Gigabyte separately said it had received no notice from NVIDIA raising export compliance concerns."
+          }
+        }
+      ],
+      "metric": "1 家客戶",
+      "metricLabel": {
+        "zh": "季報所述查核範圍",
+        "en": "Customers covered by the disclosed review"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "NVIDIA · 向美國證管會提交的季報，附註 10",
+            "en": "NVIDIA · SEC quarterly filing, Note 10"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "路透 · 台灣經濟部與技嘉回應",
+            "en": "Reuters · Taiwan ministry and Gigabyte responses"
+          },
+          "url": "https://www.reuters.com/world/asia-pacific/taiwan-says-it-is-contact-with-nvidia-over-review-deliveries-2026-12-10/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "台灣英文新聞 · 技嘉回應",
+            "en": "Taiwan News · Gigabyte response"
+          },
+          "url": "https://www.taiwannews.com.tw/zh/news/6487037",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "台灣、美國",
+          "en": "Taiwan and the United States"
+        },
+        "industries": {
+          "zh": "受管制晶片、AI 伺服器、出口管制",
+          "en": "Controlled chips, AI servers and export controls"
+        },
+        "chain": {
+          "zh": "晶片設計至伺服器出口",
+          "en": "Chip design through server exports"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露新增訂單或需求量。",
+            "en": "No new orders or quantified demand were disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露新增外人直接投資。",
+            "en": "No new foreign direct investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "查核涉及受管制產品的交付和供應鏈交易對象。",
+            "en": "The review concerns deliveries of controlled products and a supply chain counterparty."
+          },
+          "timing": {
+            "zh": "NVIDIA 於美國時間 12 月 9 日提交季報，台灣經濟部 12 月 10 日回應。",
+            "en": "NVIDIA filed its report on Dec. 9 U.S. time, and Taiwan’s ministry responded on Dec. 10."
+          },
+          "unknowns": {
+            "zh": "季報未公開客戶名稱、受影響交付數量或查核結論。經濟部評估仍屬初步。",
+            "en": "The filing gives no customer name, number of deliveries or review outcome. The ministry’s assessment remains preliminary."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "查核涉及客戶數",
+            "en": "Companies involved as customers in the review"
+          },
+          "current": 1,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 12 月 9 日季報",
+            "en": "Dec. 9, 2026 filing"
+          },
+          "owner": {
+            "zh": "NVIDIA",
+            "en": "NVIDIA"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "kind": "公司實績, 季報揭露",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "AI 伺服器機櫃電源業者可向系統代工與整合客戶核對，受查核批次是否涉及自家供貨，以及交付、最終用戶查驗與驗收文件是否有新要求。客戶身分和批次數量尚未公開，無法判斷波及哪些產線或訂單。",
+        "en": "Rack power suppliers would ask server manufacturing and integration customers which shipments, if any, contain their products and what delivery, end-user and acceptance documentation has changed. With the customer and shipment count undisclosed, the scope for any individual production line or order is unknown."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "sea-singapore-ai-data-center-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "Sea 稱將投入逾 12 億新加坡元在新加坡興建資料中心",
+        "en": "Sea says it will commit more than S$1.2 billion to a Singapore data center"
+      },
+      "summary": {
+        "zh": "路透 12 月 10 日引述 Sea 表示，集團將在未來十年投入逾 12 億新加坡元，在新加坡興建一座資料中心。公司預計 2027 年初動工、2029 年開始營運。",
+        "en": "Sea said on Dec. 10 that it would commit more than S$1.2 billion over the next decade to a data center in Singapore, Reuters reported. The company expects to break ground in early 2027 and begin operations in 2029."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "路透將投資額換算為約 9.29 億美元。公告所述為跨十年的承諾金額，動工與營運日期均為公司規劃。",
+            "en": "Reuters put the commitment at about US$929 million. The amount covers a decade, and the construction and operating dates are company plans."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "Sea 在 11 月法說會表示，Sea Cloud 著重軟體及客戶關係，專用算力基礎設施將視客戶承諾，並以合作方及客戶預付款作為主要籌資管道。該場法說說明的是雲端業務原則，未交代這座資料中心的融資安排。",
+            "en": "Sea said in its November earnings call that Sea Cloud would focus on software and customer relationships. For dedicated infrastructure, it said it would look for customer commitments and rely mainly on partners and customer prepayments. Those comments described the cloud business, with no financing breakdown for this facility."
+          }
+        }
+      ],
+      "metric": "逾 12 億新加坡元",
+      "metricLabel": {
+        "zh": "十年投資承諾",
+        "en": "Ten-year investment commitment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透 · 引述 Sea 的資料中心投資聲明",
+            "en": "Reuters · Sea data center investment statement"
+          },
+          "url": "https://www.reuters.com/world/asia-pacific/singapores-sea-group-commits-over-900-million-build-data-center-2026-12-10/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "Sea · 11 月第三季法說會逐字稿",
+            "en": "Sea · November Q3 earnings call transcript"
+          },
+          "url": "https://cdn.sea.com/investor/3Q2026/VZJl6wXWX76O8otphvf6/2026.11.10%20Sea%20Third%20Quarter%202026%20Earnings%20Call%20Transcript.pdf#page=7",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "新加坡，資料中心規劃地點；報導未列園區或地址。",
+        "en": "Singapore, planned project site. The report gives no industrial park or street address."
+      },
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "新加坡",
+          "en": "Singapore"
+        },
+        "industries": {
+          "zh": "資料中心、運算基礎設施、雲端服務",
+          "en": "Data centers, computing infrastructure and cloud services"
+        },
+        "chain": {
+          "zh": "資料中心與投資",
+          "en": "Data centers and investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "Sea 擬在十年內承諾逾 12 億新加坡元。",
+            "en": "Sea intends to commit more than S$1.2 billion over a decade."
+          },
+          "demand": {
+            "zh": "未揭露新增訂單或需求量。",
+            "en": "No new orders or quantified demand were disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露新增外人直接投資。",
+            "en": "No new foreign direct investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "Sea 列出新加坡資料中心的規劃時程。",
+            "en": "Sea gave a proposed timeline for its Singapore data center."
+          },
+          "timing": {
+            "zh": "12 月 10 日由路透報導，規劃 2027 年初動工、2029 年營運。",
+            "en": "Reuters reported the plan on Dec. 10, with construction planned for early 2027 and operations for 2029."
+          },
+          "unknowns": {
+            "zh": "建置金額與時程來自路透引述的公司聲明。可取得的公開資料未列電力容量、機櫃密度、冷卻方式或指定設備商。",
+            "en": "Reuters attributed the amount and timetable to a company statement. Available disclosures give no power capacity, rack density, cooling design or equipment suppliers."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "投資承諾，路透折算",
+            "en": "Investment commitment, Reuters conversion"
+          },
+          "current": 0.929,
+          "unit": "USD billion",
+          "period": {
+            "zh": "未來十年",
+            "en": "Next ten years"
+          },
+          "owner": {
+            "zh": "Sea，由路透折算",
+            "en": "Sea, converted by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/world/asia-pacific/singapores-sea-group-commits-over-900-million-build-data-center-2026-12-10/",
+          "kind": "媒體引述, 換算約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "面向 Sea 或工程承包商的資料中心電源業者，可確認機房電力分期、機櫃負載及備援配置。投資總額涵蓋十年，機電系統規格和各期容量未公開，尚不能換算採購量。",
+        "en": "Data center power suppliers would ask Sea or its contractors about power delivery phases, rack loads and redundancy. The commitment spans a decade, and undisclosed equipment specifications and phase capacities prevent a unit estimate."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "malaysia-data-center-efficiency-incentive-review",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：馬來西亞投資發展局主席稱將查核資料中心客戶承諾",
+        "en": "Follow-up: Malaysia’s investment agency chairman says data center operators must show customer commitments"
+      },
+      "summary": {
+        "zh": "路透 12 月 10 日刊出馬來西亞投資發展局主席 Zafrul Aziz 專訪。他說，預留用電容量的資料中心開發商須證明已有客戶，否則可能被收回配額，並稱政府擬以評分方式決定供電優先順序。",
+        "en": "In a Reuters interview published Dec. 10, Malaysian Investment Development Authority chairman Zafrul Aziz said data center developers that reserve power must show they have secured customers or risk losing the allocation. He said the government plans to use a scorecard to prioritize access to power."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "路透引述副首相 Fadillah Yusof 說，截至 8 月，資料中心實際用電為 1,374MW，已簽約容量為 2,346MW，前者相當於後者的 58.5%。",
+            "en": "Reuters cited Deputy Prime Minister Fadillah Yusof as saying data centers were drawing 1,374 MW against 2,346 MW of contracted capacity as of August, or 58.5% of the contracted figure."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "馬來西亞投資發展局 11 月公布，前九月資料中心與雲端運算核准投資為 1,235 億馬來西亞令吉，年增 44.5%，涵蓋 86 件計畫。核准投資金額與實際用電各自反映不同進度。",
+            "en": "MIDA reported in November that approved data center and cloud computing investment totaled MYR123.5 billion across 86 projects in the first nine months, up 44.5% year on year. Approved investment and actual power draw describe different stages of development."
+          }
+        }
+      ],
+      "metric": "1,374MW",
+      "metricLabel": {
+        "zh": "截至 8 月實際用電",
+        "en": "Actual draw as of August"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透 · 馬來西亞投資發展局主席專訪",
+            "en": "Reuters · Interview with the MIDA chairman"
+          },
+          "url": "https://www.reuters.com/business/energy/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-2026-12-10/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞投資發展局 · 11 月公布的前九月核准投資",
+            "en": "MIDA · November release on nine-month approved investment"
+          },
+          "url": "https://www.mida.gov.my/media-release/malaysia-records-rm350-4-billion-in-approved-investments-in-the-first-nine-months-of-2026-up-20-7/",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "資料中心、電力、投資審查",
+          "en": "Data centers, power and investment review"
+        },
+        "chain": {
+          "zh": "資料中心供電與投資審查",
+          "en": "Data center power and investment review"
+        },
+        "changes": {
+          "investment": {
+            "zh": "前九月資料中心及雲端運算核准投資 1,235 億令吉。",
+            "en": "Data center and cloud computing investment approvals reached MYR123.5 billion in the first nine months."
+          },
+          "demand": {
+            "zh": "副首相所述截至 8 月的實際用電為 1,374MW。",
+            "en": "The deputy prime minister put actual draw as of August at 1,374 MW."
+          },
+          "fdi": {
+            "zh": "未揭露新增外人直接投資。",
+            "en": "No new foreign direct investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "查核對象為替資料中心保留的電力容量及對應的實際客戶。",
+            "en": "The proposed checks concern reserved electrical capacity and the customers behind it."
+          },
+          "timing": {
+            "zh": "12 月 10 日刊出主席訪談；用電基準為截至 8 月。",
+            "en": "The interview was published on Dec. 10. The power figures are as of August."
+          },
+          "unknowns": {
+            "zh": "主席的說法來自路透專訪，訪談未列生效日期、評分細則或實際收回的個案。",
+            "en": "The chairman’s remarks come from the Reuters interview, which gives no effective date, scorecard details or instances of allocations already reclaimed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "資料中心實際用電",
+            "en": "Data center power draw"
+          },
+          "current": 1374,
+          "unit": "MW",
+          "period": {
+            "zh": "截至 2026 年 8 月",
+            "en": "As of August 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞副首相 Fadillah Yusof，由路透引述",
+            "en": "Malaysian Deputy Prime Minister Fadillah Yusof, quoted by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/business/energy/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-2026-12-10/",
+          "kind": "官方陳述, 路透引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "資料中心已簽約容量",
+            "en": "Contracted data center capacity"
+          },
+          "current": 2346,
+          "unit": "MW",
+          "period": {
+            "zh": "截至 2026 年 8 月",
+            "en": "As of August 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞副首相 Fadillah Yusof，由路透引述",
+            "en": "Malaysian Deputy Prime Minister Fadillah Yusof, quoted by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/business/energy/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-2026-12-10/",
+          "kind": "官方陳述, 路透引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "實際用電占已簽約容量",
+            "en": "Power draw as a share of contracted capacity"
+          },
+          "current": 0.585,
+          "unit": "%",
+          "period": {
+            "zh": "截至 2026 年 8 月",
+            "en": "As of August 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞副首相 Fadillah Yusof，由路透引述",
+            "en": "Malaysian Deputy Prime Minister Fadillah Yusof, quoted by Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/business/energy/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid-2026-12-10/",
+          "kind": "官方陳述, 路透引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "資料中心與雲端運算核准投資",
+            "en": "Approved data center and cloud computing investment"
+          },
+          "current": 123500,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年前九月",
+            "en": "First nine months of 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "MIDA"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/malaysia-records-rm350-4-billion-in-approved-investments-in-the-first-nine-months-of-2026-up-20-7/",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.445,
+          "baseStatus": "來源未列精確可比基期值"
+        },
+        {
+          "name": {
+            "zh": "資料中心與雲端運算核准案",
+            "en": "Approved data center and cloud computing projects"
+          },
+          "current": 86,
+          "unit": "件",
+          "period": {
+            "zh": "2026 年前九月",
+            "en": "First nine months of 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "MIDA"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/malaysia-records-rm350-4-billion-in-approved-investments-in-the-first-nine-months-of-2026-up-20-7/",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "供應資料中心配電、備援電源或量測設備的業者，可向開發商確認客戶合約、配額核准及分期併網三項進度。主席尚未公布執行細則，簽約容量也無法換算個案的設備裝機時程。",
+        "en": "Suppliers of electrical distribution, backup power or measurement systems would ask developers about customer contracts, allocations and phased grid connections. The chairman did not give implementation details, and contracted capacity cannot establish an individual site’s equipment schedule."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "sk-hynix-malaysia-memory-back-end-evaluation",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "SK 海力士確認評估在馬來西亞設半導體後段廠",
+        "en": "SK hynix says it is considering a Malaysian chip back-end facility"
+      },
+      "summary": {
+        "zh": "SK 海力士 12 月 10 日向路透表示，正在評估於馬來西亞設半導體後段廠，以因應記憶體市場及供應鏈變化。公司表示尚未定址，對外未公布投資額或廠房規模。",
+        "en": "SK hynix told Reuters on Dec. 10 it was considering a Malaysian chip back-end facility in response to changes in the memory market and supply chain. It said it had yet to select a site and gave no investment amount or facility size."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "後段製造涵蓋晶片封裝、測試或模組組裝。路透報導，SK 海力士目前在韓國與中國設有後段廠。韓國產業媒體 The Elec 引述業界消息稱，馬來西亞廠可能處理一般記憶體的封裝、測試及模組組裝，並報導 2028 年為初步營運目標。",
+            "en": "Back-end manufacturing can include packaging, testing and module assembly. Reuters reported that SK hynix operates back-end facilities in South Korea and China. Trade publication The Elec, citing industry sources, reported that the Malaysian plant could handle those steps for conventional memory and target initial operations in 2028."
+          }
+        }
+      ],
+      "metric": "評估設廠",
+      "metricLabel": {
+        "zh": "公司回應所述進度",
+        "en": "Status given by the company"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透 · SK 海力士回應馬來西亞設廠評估",
+            "en": "Reuters · SK hynix response on the Malaysia site review"
+          },
+          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-considers-chip-back-end-processing-facility-malaysia-2026-12-10/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "The Elec · 引述業界消息的後段廠報導",
+            "en": "The Elec · Back-end plant report citing industry sources"
+          },
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16330",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "馬來西亞，評估中的設廠地點；城市與廠址未定。",
+        "en": "Malaysia, proposed project location. No city or site has been selected."
+      },
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "馬來西亞、韓國",
+          "en": "Malaysia and South Korea"
+        },
+        "industries": {
+          "zh": "記憶體、封裝測試、模組組裝",
+          "en": "Memory, packaging and test, and module assembly"
+        },
+        "chain": {
+          "zh": "記憶體至封裝測試",
+          "en": "Memory through packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公司證實評估海外設廠，未公布投資額。",
+            "en": "The company confirmed an overseas facility is under consideration and disclosed no investment amount."
+          },
+          "demand": {
+            "zh": "未揭露新增訂單或需求量。",
+            "en": "No new orders or quantified demand were disclosed."
+          },
+          "fdi": {
+            "zh": "韓國記憶體業者評估赴馬來西亞設廠；資本承諾尚未公布。",
+            "en": "The South Korean memory maker is assessing a Malaysian facility. No capital commitment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "評估案關乎記憶體製造後段的地點與分工。",
+            "en": "The review concerns where the company could locate memory back-end work."
+          },
+          "timing": {
+            "zh": "12 月 10 日答覆媒體；2028 年為 The Elec 引述的時程。",
+            "en": "The company responded on Dec. 10. The 2028 date comes from The Elec’s reporting."
+          },
+          "unknowns": {
+            "zh": "公司尚未公開地點、規模、產品範圍或時程；一般記憶體的工序及 2028 年目標為媒體引述，未獲公司證實。",
+            "en": "The company has disclosed no location, size, product scope or schedule. It has not confirmed the reported conventional-memory processes or 2028 target."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "供應記憶體封裝與測試設備的精密電源、量測廠商，可先釐清 SK 海力士是否將測試及模組組裝納入本案，以及哪些設備型號需重新認證。廠址、實際工序及預算尚未公開，設備採購仍無法估量。",
+        "en": "Precision power and measurement suppliers to memory packaging and test equipment makers would ask SK hynix whether testing and module assembly are in scope and which platforms would need qualification. The site, actual processes and budget remain too uncertain to estimate purchases."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "chipbond-silicon-photonics-test-dicing-2026",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "頎邦稱第 4 季開始量產矽光子測試與切割服務",
+        "en": "Chipbond says it began volume silicon photonics testing and dicing in Q4"
+      },
+      "summary": {
+        "zh": "頎邦 12 月 9 日在台北凱基證券投資論壇表示，第 4 季開始量產矽光子測試與切割服務。公司在會上估計，矽光子約占 2026 全年營收 6%。",
+        "en": "Chipbond said at a KGI Securities investor forum in Taipei on Dec. 9 that it began volume silicon photonics testing and dicing in Q4. Management estimated that silicon photonics would contribute nearly 6% of full-year 2026 revenue."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "頎邦以金凸塊加工切入光收發模組零件，包括光偵測器和跨阻放大器。根據法說會發言，公司在既有金凸塊加工之外加入測試與晶圓切割，將服務延伸至更多封測工序。",
+            "en": "Chipbond supplies gold bumping for optical transceiver components such as photodetectors and transimpedance amplifiers. Its forum remarks described adding testing and wafer dicing to gold bumping, extending its back-end services."
+          }
+        },
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "公司也提到，部分矽光子客戶的訂單已排至 2028 年；會上提到的全年營收比重仍為管理層估計。",
+            "en": "Management also said some silicon photonics customer orders extended into 2028. The annual revenue share cited at the forum was an estimate."
+          }
+        }
+      ],
+      "metric": "近 6%",
+      "metricLabel": {
+        "zh": "矽光子營收占比，公司估計",
+        "en": "Estimated silicon photonics share of revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "頎邦 · 投資論壇簡報",
+            "en": "Chipbond · Investor forum presentation"
+          },
+          "url": "https://mopsov.twse.com.tw/nas/STR/614720261208M001.pdf",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "財報狗 · 頎邦法說會發言與問答",
+            "en": "StatementDog · Chipbond investor forum remarks and Q&A"
+          },
+          "url": "https://statementdog.com/analysis/6147/earnings-calls/584",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · 轉載頎邦法說會申報",
+            "en": "MoneyDJ · Chipbond forum filing as republished"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4b0ff8fe-ef20-45be-9ccd-9b202612849b",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "台灣台北，台北晶華酒店四樓，為投資論壇會場。",
+        "en": "Taipei, Taiwan, fourth floor of Regent Taipei, the investor forum venue."
+      },
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "矽光子、光通訊、封裝測試",
+          "en": "Silicon photonics, optical communications and packaging and test"
+        },
+        "chain": {
+          "zh": "矽光子封裝、測試與切割",
+          "en": "Silicon photonics packaging, testing and dicing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "管理層稱部分矽光子客戶已下單至 2028 年。",
+            "en": "Management said some silicon photonics customers have placed orders extending into 2028."
+          },
+          "fdi": {
+            "zh": "未揭露新增外人直接投資。",
+            "en": "No new foreign direct investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新量產服務涵蓋矽光子晶片的測試與切割。",
+            "en": "The new volume services cover testing and dicing of silicon photonics chips."
+          },
+          "timing": {
+            "zh": "12 月 9 日法說，測試及切割量產起點為 2026 年第 4 季。",
+            "en": "The Dec. 9 forum identified Q4 2026 as the start of volume testing and dicing."
+          },
+          "unknowns": {
+            "zh": "量產進度、訂單及營收占比來自會中發言。公司未公開客戶名稱、訂單數量、測試產能或良率。",
+            "en": "The production update, order horizon and revenue share came from forum remarks. The company gave no customer names, order volumes, test capacity or yields."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "矽光子占全年營收近 6%",
+            "en": "Silicon photonics share of annual revenue, nearly 6%"
+          },
+          "current": 0.06,
+          "unit": "%",
+          "period": {
+            "zh": "2026 全年",
+            "en": "Full-year 2026"
+          },
+          "owner": {
+            "zh": "頎邦管理層，由財報狗整理",
+            "en": "Chipbond management, reported by StatementDog"
+          },
+          "sourceUrl": "https://statementdog.com/analysis/6147/earnings-calls/584",
+          "kind": "預測, 管理層估計約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單期數字，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "提供光電測試儀器、偏壓電源或切割設備電源的業者，可向頎邦確認量產線的測試條件及設備驗收規格。客戶數、產能與良率未揭露，仍無法用營收比重推算裝機需求。",
+        "en": "Suppliers of optoelectronic testers, bias supplies or dicing tool power would ask Chipbond about production test conditions and equipment acceptance criteria. Customer counts, capacity and yields are undisclosed, so the sales share gives no basis for estimating installations."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "taipower-semiconductor-grid-planning-december-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台電稱將調整電源及電網建設規劃，以因應半導體用電",
+        "en": "Taipower says it is adjusting grid and generation plans for semiconductor demand"
+      },
+      "summary": {
+        "zh": "台電 12 月 10 日表示，將持續調整電源及電網建設規劃，加速布建、改善設備效能並保留備用機組，以因應台灣半導體及 AI 用電。當日說明未公布特定廠區的新增供電量或併網日期。",
+        "en": "Taipower said on Dec. 10 it would continue adjusting generation and grid plans, accelerate deployment, improve equipment efficiency and retain reserve units to meet semiconductor and AI demand in Taiwan. It gave no new power capacity or grid connection date for any individual site."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry context"
+          },
+          "text": {
+            "zh": "聯合報引述台電表示，台電與台積電、經濟部與國科會維持定期溝通，也已分別與台灣半導體產業協會及 SEMI 研商用電需求、供電期程與供電品質。",
+            "en": "United Daily News quoted Taipower as saying it holds regular discussions with TSMC and government agencies, and has discussed power demand, supply timing and power quality with the Taiwan Semiconductor Industry Association and SEMI."
+          }
+        },
+        {
+          "label": {
+            "zh": "公告細節",
+            "en": "Disclosure details"
+          },
+          "text": {
+            "zh": "台電聲明發布前，台積電創辦人張忠謀在 12 月 8 日上架的《哈佛商業評論》專訪中談及台灣供電吃緊及台積電海外布局。",
+            "en": "Before the utility’s statement, TSMC founder Morris Chang discussed constraints on Taiwan’s electricity supply and the company’s overseas expansion in a Harvard Business Review interview released on Dec. 8."
+          }
+        }
+      ],
+      "metric": "供電規劃",
+      "metricLabel": {
+        "zh": "台電說明範圍",
+        "en": "Scope of Taipower statement"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "聯合報 · 引述台電供電聲明",
+            "en": "United Daily News · Taipower statement on electricity supply"
+          },
+          "url": "https://money.udn.com/money/story/5612/9932341?from=udnamp-referralnews_ch1001artbottom",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "哈佛商業評論 · 張忠謀專訪逐字稿",
+            "en": "Harvard Business Review · Morris Chang interview transcript"
+          },
+          "url": "https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on?ab=HP-bottom-podcast-text-1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電力、晶圓製造、AI 產業",
+          "en": "Power, wafer fabrication and AI infrastructure"
+        },
+        "chain": {
+          "zh": "電力及電網到晶圓製造",
+          "en": "Generation and grid through wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "台電稱半導體及 AI 應用推高用電需求，未公布新增負載。",
+            "en": "Taipower cited rising demand from semiconductor and AI applications without quantifying incremental load."
+          },
+          "fdi": {
+            "zh": "未揭露新增外人直接投資。",
+            "en": "No new foreign direct investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "電源與電網須配合晶圓廠供電期程和供電品質。",
+            "en": "Generation and grid planning affect power delivery timelines and power quality for fabs."
+          },
+          "timing": {
+            "zh": "台電於 12 月 10 日發布說明。",
+            "en": "Taipower issued its statement on Dec. 10."
+          },
+          "unknowns": {
+            "zh": "公開說明沒有列出可核對的新增容量、專案預算或各廠接電日期。",
+            "en": "The statement gave no specific incremental capacity, project budgets or factory connection dates."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "供應晶圓廠電力轉換、備援裝置或電能品質量測的業者，可向台電與廠務單位核對新廠接電階段及電壓、備援規格。聲明未指定廠址、容量或時程，仍無法定位個別專案需求。",
+        "en": "Suppliers of fab power conversion, backup systems or power quality measurement would ask Taipower and fab facilities teams about connection phases, voltage and redundancy requirements. With no named projects, capacity or dates, the statement gives no project-level demand."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "台積電月營收採用哪兩個比較基期？",
+        "en": "Which periods does TSMC use as comparators for November sales?"
+      },
+      "text": {
+        "zh": "年增以 2025 年 11 月為基期，月減則以 2026 年 10 月為基期。公司營收表分別列出兩筆基期。",
+        "en": "The year-on-year figure compares November 2025, and the month-on-month figure compares October 2026. The company’s table reports both comparator values."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "設備占 76.0% 和電子零組件業占 80.0% 各指什麼？",
+        "en": "How do the 76.0% equipment share and 80.0% electronics share differ?"
+      },
+      "text": {
+        "zh": "機械及雜項設備按資產型態分組，電子零組件業按購買業者的產業別分組。兩項都以當季製造業國內固定資產增購額為分母。",
+        "en": "The machinery figure groups purchases by asset type, while the electronic components figure groups buyers by industry. Both use quarterly domestic fixed asset acquisitions by manufacturers as the denominator."
+      }
+    },
+    {
+      "id": 5,
+      "question": {
+        "zh": "馬來西亞資料中心的已簽約容量與實際用電相差多少？",
+        "en": "How do contracted power and actual draw compare at Malaysian data centers?"
+      },
+      "text": {
+        "zh": "路透引述副首相說法，截至 8 月簽約容量為 2,346MW，實際用電為 1,374MW，約為簽約容量的 58.5%。",
+        "en": "Reuters quoted the deputy prime minister as putting contracted capacity at 2,346 MW and draw at 1,374 MW as of August, about 58.5% of contracted capacity."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考備忘",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "馬來西亞用電審查來自主管機關主席受訪，實施日期尚未公布。Sea 資料中心的金額及時程來自路透引述的公司聲明，SK 海力士廠的 2028 年時程則為媒體引述。NVIDIA 尚未公布台灣交付查核結果。",
+    "en": "Malaysia’s power screening proposal comes from the investment agency chairman’s interview, with no implementation date disclosed. Reuters attributed Sea’s investment and timetable to the company, while the SK hynix project’s reported 2028 target comes from media sources. NVIDIA has not released the results of its Taiwan delivery review."
+  }
+}
