@@ -1,23 +1,77 @@
 {
   "weekStart": "2026-12-06",
-  "generatedAt": "2026-12-10T12:48:29.000Z",
+  "generatedAt": "2026-12-11T12:19:20+00:00",
   "throughline": {
-    "zh": "台灣本週公布晶圓代工營收、出口與製造業投資數據；台灣及東南亞的半導體後段、資料中心建置與伺服器交付也有新揭露。",
-    "en": "Taiwan released foundry revenue, exports and manufacturing investment data this week, alongside disclosures on semiconductor back-end operations, data center projects and server deliveries across Taiwan and Southeast Asia."
+    "zh": "本週公布的數據涵蓋台灣晶圓代工、工廠投資與電子出口，企業另披露半導體設備、封測以及台灣和東南亞機房的建置進度。",
+    "en": "The week brought data on Taiwan’s foundry revenue, factory investment and electronics exports, alongside equipment, packaging and data center project updates in Taiwan and Southeast Asia."
   },
   "highlights": [
+    {
+      "id": "datacenter-utilities-and-investment",
+      "category": "global",
+      "title": {
+        "zh": "台灣與東南亞資料中心建置及用電審查",
+        "en": "Data center construction and power reviews in Taiwan and Southeast Asia"
+      },
+      "summary": {
+        "zh": "台南沙崙算力中心動土，宜蘭龍德披露 80MW 資料中心意向書，土城 GAIFA 啟用。馬來西亞 KUL12 啟動場地開發，當地投資發展局主席也說明將查核用電配額背後的客戶承諾；新加坡 Sea 與印尼巴淡另有建置計畫。",
+        "en": "Tainan’s Shalun center broke ground, Yilan’s Longde project disclosed an 80 MW letter of intent, and GAIFA opened in Tucheng. Malaysia’s KUL12 entered site development as MIDA’s chairman outlined planned power allocation checks, while further projects were disclosed in Singapore and Batam."
+      },
+      "references": [
+        {
+          "date": "2026-12-12",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-12",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-12",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-12",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 3
+        }
+      ]
+    },
     {
       "id": "advanced-fabs-and-materials",
       "category": "tech",
       "title": {
-        "zh": "晶圓代工營收、台灣製造業投資與出口",
-        "en": "Foundry revenue, Taiwan manufacturing investment and exports"
+        "zh": "晶圓代工營收、工廠調查與台灣出口",
+        "en": "Foundry revenue, factory activity and Taiwan exports"
       },
       "summary": {
-        "zh": "台積電 11 月營收為 5,619.07 億元，年增 63.5%。台灣第 3 季製造業國內固定資產增購 9,268 億元，電子零組件業占八成，11 月全台出口則達 927.3 億美元。",
-        "en": "TSMC’s November revenue rose 63.5% to NT$561.91 billion. Taiwan manufacturers acquired NT$926.8 billion in domestic fixed assets in Q3, with electronic components makers accounting for 80%, and November exports reached US$92.73 billion."
+        "zh": "台積電 11 月營收新台幣 5,619.07 億元，年增 63.5%，集邦估全球前十大晶圓代工業者第 3 季合計營收 609.4 億美元。台灣 11 月出口達 927.3 億美元，經濟部另公布 2025 年工廠營收初估為新台幣 24.3 兆元。",
+        "en": "TSMC’s November revenue rose 63.5% to NT$561.907 billion, and TrendForce estimated Q3 sales of US$60.94 billion for the ten largest foundries. Taiwan’s November exports reached US$92.73 billion, and its preliminary 2025 factory survey puts revenue at NT$24.3 trillion."
       },
       "references": [
+        {
+          "date": "2026-12-12",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-12",
+          "storyId": 8
+        },
         {
           "date": "2026-12-11",
           "storyId": 1
@@ -35,14 +89,6 @@
           "storyId": 7
         },
         {
-          "date": "2026-12-10",
-          "storyId": 9
-        },
-        {
-          "date": "2026-12-09",
-          "storyId": 6
-        },
-        {
           "date": "2026-12-08",
           "storyId": 5
         },
@@ -53,6 +99,72 @@
         {
           "date": "2026-12-06",
           "storyId": 1
+        }
+      ]
+    },
+    {
+      "id": "packaging-and-tools",
+      "category": "tech",
+      "title": {
+        "zh": "半導體設備、二維材料及先進封測",
+        "en": "Semiconductor tools, two-dimensional materials and advanced packaging"
+      },
+      "summary": {
+        "zh": "SEMI 估 2028 年全球半導體設備銷售達 2,790 億美元，Nexstrom 公布在工研院的沉積設備已試運轉，馬來西亞將供應商培育延伸至電機電子及機械設備。封測方面，SK 海力士確認評估馬來西亞後段廠，南亞科公布屏東封測工程合約。",
+        "en": "SEMI forecasts US$279 billion in global equipment sales for 2028. Nexstrom disclosed early operation of its ITRI deposition tool, Malaysia is expanding its local vendor program, and packaging disclosures included SK hynix’s assessment of a Malaysian facility and Nanya’s construction contract in Pingtung."
+      },
+      "references": [
+        {
+          "date": "2026-12-12",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-12",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-11",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-10",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-09",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-08",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-06",
+          "storyId": 4
         },
         {
           "date": "2026-12-06",
@@ -68,10 +180,14 @@
         "en": "Controlled server deliveries and cross-border reviews"
       },
       "summary": {
-        "zh": "NVIDIA 季報揭露正在查核涉及一家客戶的台灣交付，經濟部表示已聯繫公司。美國眾議院先前公開 NVIDIA 對東南亞客戶的查核訪談，美國法院另解封一宗伺服器轉運案的補充起訴書。",
-        "en": "NVIDIA disclosed a review of Taiwan deliveries involving one customer, and Taiwan’s economy ministry said it was in contact with the company. The U.S. House released an interview about NVIDIA’s Southeast Asian customer checks, and a U.S. court separately unsealed a superseding indictment in a server diversion case."
+        "zh": "NVIDIA 季報揭露正在查核涉及一家客戶的台灣交付，台灣經濟部表示已聯繫公司。美國法院另解封一宗伺服器轉運案的補充起訴書，馬來西亞貿易部長則向路透表示，MSFusion 未獲資料中心營運核准。",
+        "en": "NVIDIA disclosed a review of Taiwan deliveries involving one customer, and Taiwan’s economy ministry said it was in contact with the company. A U.S. court separately unsealed a superseding indictment in a server diversion case, and Malaysia’s trade minister told Reuters that MSFusion has no data center operating approval."
       },
       "references": [
+        {
+          "date": "2026-12-12",
+          "storyId": 10
+        },
         {
           "date": "2026-12-11",
           "storyId": 3
@@ -99,114 +215,6 @@
         {
           "date": "2026-12-06",
           "storyId": 8
-        }
-      ]
-    },
-    {
-      "id": "datacenter-utilities-and-investment",
-      "category": "global",
-      "title": {
-        "zh": "資料中心投資與供電、供水審查",
-        "en": "Data center investment, power and water screening"
-      },
-      "summary": {
-        "zh": "Sea 規劃十年內投入逾 12 億新加坡元建資料中心；馬來西亞先公布供水審查條件，投資發展局主席再說明將核對用電配額是否有客戶支持。印尼另公布巴淡島資料中心投資備忘錄。",
-        "en": "Sea plans to commit more than S$1.2 billion over a decade to a Singapore data center. After Malaysia clarified water screening, its investment agency chairman outlined proposed checks on customer commitments behind power allocations, while Indonesia saw an investment memorandum disclosed for a Batam project."
-      },
-      "references": [
-        {
-          "date": "2026-12-11",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-11",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-11",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-09",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 3
-        }
-      ]
-    },
-    {
-      "id": "packaging-and-tools",
-      "category": "tech",
-      "title": {
-        "zh": "先進封裝、光電測試與半導體設備",
-        "en": "Advanced packaging, optical testing and chip equipment"
-      },
-      "summary": {
-        "zh": "SEMI 估 2028 年全球半導體設備銷售達 2,790 億美元；頎邦稱第 4 季開始量產矽光子測試與切割服務。SK 海力士證實評估馬來西亞後段廠，南亞科則公布屏東封測工程合約。",
-        "en": "SEMI forecasts US$279 billion in global chip equipment sales for 2028, and Chipbond said it began volume silicon photonics testing and dicing in Q4. SK hynix is assessing a Malaysian back-end facility, while Nanya disclosed a packaging and test construction contract in Pingtung."
-      },
-      "references": [
-        {
-          "date": "2026-12-11",
-          "storyId": 6
-        },
-        {
-          "date": "2026-12-11",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-10",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-10",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-10",
-          "storyId": 6
-        },
-        {
-          "date": "2026-12-10",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-09",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-09",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-08",
-          "storyId": 3
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 4
         }
       ]
     },
@@ -214,14 +222,18 @@
       "id": "server-and-storage-sales",
       "category": "taiwan",
       "title": {
-        "zh": "伺服器、記憶體與電源業者公布 11 月營收",
-        "en": "Server, memory and power suppliers report November revenue"
+        "zh": "伺服器、記憶體、電源與晶片設計業者公布 11 月營收",
+        "en": "November sales at server, memory, power and chip design companies"
       },
       "summary": {
-        "zh": "緯創與廣達公布 11 月合併營收分別年增 99.86% 與 91.89%，群聯同月營收年增 330.32%。台達公布 11 月合併營收 719.59 億元，電源及零組件占 53%。",
-        "en": "Wistron and Quanta reported November revenue growth of 99.86% and 91.89% year on year, respectively, while Phison posted 330.32% growth. Delta reported NT$71.959 billion in November revenue, with power electronics accounting for 53%."
+        "zh": "緯創與廣達 11 月合併營收分別年增 99.86% 與 91.89%，群聯年增 330.32%。台達 11 月合併營收新台幣 719.59 億元，電源及零組件占 53%；聯發科同月公布營收新台幣 715.05 億元。",
+        "en": "Wistron and Quanta reported November revenue growth of 99.86% and 91.89% year on year, and Phison posted 330.32% growth. Delta reported NT$71.959 billion in sales, with power electronics accounting for 53%, and MediaTek reported NT$71.505 billion."
       },
       "references": [
+        {
+          "date": "2026-12-12",
+          "storyId": 9
+        },
         {
           "date": "2026-12-10",
           "storyId": 5
@@ -257,10 +269,6 @@
         {
           "date": "2026-12-06",
           "storyId": 5
-        },
-        {
-          "date": "2026-12-06",
-          "storyId": 6
         },
         {
           "date": "2026-12-06",

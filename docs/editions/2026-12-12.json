@@ -1,0 +1,2209 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T12:19:20+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞的半導體、製造與資料中心供應鏈",
+      "en": "Semiconductor, manufacturing and data center supply chains in Taiwan and Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台南沙崙動土、宜蘭龍德揭露合作意向書，馬來西亞賽城則啟動 KUL12 場地開發，三案分別披露了公共工程、供水供電及園區擴建的進度。",
+    "en": "Shalun broke ground, Yilan’s Longde project disclosed a letter of intent, and Malaysia’s KUL12 entered site development, marking distinct milestones for public works, utility planning and campus expansion."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台南沙崙智慧創新算力中心動土，預定 2029 年啟用，將與南科既有的國網中心設施串聯。",
+        "en": "Shalun’s public computing center broke ground in Tainan, targets a 2029 opening and is planned to link with NCHC’s existing science park site."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "台化與富邦子公司簽合作意向書，宜蘭龍德案規劃 80MW、基建新台幣 300 億元。",
+        "en": "Formosa Chemicals and a Fubon subsidiary signed a letter of intent for an 80 MW Yilan data center with planned infrastructure investment of NT$30 billion."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "Digital Realty 啟動馬來西亞 KUL12 場地開發，規劃 14MW，預計 2028 年下半年完工。",
+        "en": "Digital Realty began site development for its planned 14 MW KUL12 facility in Malaysia, with completion expected in the second half of 2028."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "新加坡 Nexstrom 公布，裝在工研院新竹據點的沉積設備已試運轉，雙方將驗證 300 毫米晶圓的二維材料製程。",
+        "en": "Singapore’s Nexstrom disclosed early operation of its deposition tool at ITRI in Hsinchu, where the partners plan to qualify two-dimensional material processes for 300 mm wafers."
+      }
+    },
+    {
+      "id": 10,
+      "text": {
+        "zh": "馬來西亞貿易部長向路透表示，MSFusion 未獲資料中心營運核准；柔佛官員表示未下停工令。",
+        "en": "Malaysia’s trade minister told Reuters MSFusion has no data center operating approval, and a Johor official said there was no stop-work order."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "nchc-shalun-computing-center",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "國網中心在台南沙崙動土，預定 2029 年啟用",
+        "en": "NCHC breaks ground on Shalun computing center, targets 2029 opening"
+      },
+      "summary": {
+        "zh": "國網中心 12 月 11 日在台南沙崙為智慧創新算力中心動土，預定 2029 年啟用。台南市府表示，新中心將與 2025 年 12 月啟用的南科國網雲端算力中心串聯。",
+        "en": "Taiwan’s National Center for High-performance Computing broke ground on the Smart Innovation Computing Center in Shalun, Tainan, on Dec. 11, with an opening planned for 2029. The city says the site will link with the NCHC cloud computing center at Southern Taiwan Science Park, which opened in December 2025."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "工程由國科會主導、國研院國網中心建造。沙崙和南科是兩處設施，市府公布的是建成後串聯的規劃。",
+            "en": "The National Science and Technology Council leads the project, with NCHC overseeing construction. The city describes a planned link between the separate Shalun and science park sites."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "經濟日報報導，沙崙工程採逾新台幣 40 億元公共建設投資，規劃規模為 120MW，電力使用效率指標 PUE 的設計上限為 1.25。",
+            "en": "Economic Daily News reported public works investment of more than NT$4 billion, a planned scale of 120 MW and a design ceiling of 1.25 for power usage effectiveness (PUE)."
+          }
+        }
+      ],
+      "metric": "120MW",
+      "metricLabel": {
+        "zh": "規劃規模",
+        "en": "Planned scale"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "台南市政府 · 沙崙動土與南科串聯",
+            "en": "Tainan City Government · Shalun groundbreaking and NCHC link"
+          },
+          "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8851186&sms=9748",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 沙崙工程與設計目標",
+            "en": "Economic Daily News · Shalun project and design targets"
+          },
+          "url": "https://udn.com/news/story/7240/9934488?from=udn-referralnews_ch2artbottom",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "資料中心；電力；公共投資",
+          "en": "Data centers, power, public investment"
+        },
+        "chain": {
+          "zh": "電力與散熱至資料中心",
+          "en": "Power and cooling to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "經濟日報報導公共建設投資逾新台幣 40 億元。",
+            "en": "Economic Daily News reported more than NT$4 billion in public works investment."
+          },
+          "demand": {
+            "zh": "未公布客戶承諾或訂單規模。",
+            "en": "No customer commitments or order volumes were disclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "沙崙新機房規劃與南科既有算力設施互聯。",
+            "en": "The new Shalun site is planned to link with an existing NCHC facility."
+          },
+          "timing": {
+            "zh": "12 月 11 日動土，預定 2029 年啟用。",
+            "en": "Groundbreaking took place Dec. 11, with opening planned for 2029."
+          },
+          "unknowns": {
+            "zh": "公開資料未交代 120MW 的電力計算邊界、分期容量及採購時程。",
+            "en": "The disclosures leave the measurement boundary of the 120 MW figure, phased capacity and procurement schedule unspecified."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "規劃規模",
+            "en": "Planned scale"
+          },
+          "current": 120,
+          "unit": "MW",
+          "period": {
+            "zh": "沙崙工程規劃",
+            "en": "Shalun project plan"
+          },
+          "owner": {
+            "zh": "國網中心計畫，由經濟日報報導",
+            "en": "NCHC project, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9934488?from=udn-referralnews_ch2artbottom",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單案規劃，未列比較基期"
+        },
+        {
+          "name": {
+            "zh": "公共建設投資下限",
+            "en": "Public works investment threshold"
+          },
+          "current": 4,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "沙崙工程規劃",
+            "en": "Shalun project plan"
+          },
+          "owner": {
+            "zh": "國網中心計畫，由經濟日報報導",
+            "en": "NCHC project, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9934488?from=udn-referralnews_ch2artbottom",
+          "kind": "規劃估算, 逾此金額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導僅提供下限"
+        },
+        {
+          "name": {
+            "zh": "PUE 設計上限",
+            "en": "PUE design ceiling"
+          },
+          "current": 1.25,
+          "unit": "PUE",
+          "period": {
+            "zh": "沙崙工程規劃",
+            "en": "Shalun project plan"
+          },
+          "owner": {
+            "zh": "國網中心計畫，由經濟日報報導",
+            "en": "NCHC project, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9934488?from=udn-referralnews_ch2artbottom",
+          "kind": "規劃估算, 公共設施設計上限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "設計目標尚無營運基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "機房備援電源與量測設備業者會先確認各期機房的 IT 負載口徑、配電分界和 PUE 驗收條件。設備規格與招標時程仍待公開。",
+        "en": "Data center backup power and measurement suppliers would ask how each phase defines IT load, distribution boundaries and PUE acceptance. Equipment specifications and tender dates remain open."
+      },
+      "location": {
+        "zh": "台灣台南市歸仁區，沙崙人工智慧產業專區工程案址。",
+        "en": "Project site: Shalun AI Industrial Zone, Guiren District, Tainan, Taiwan."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "formosa-fubon-longde-data-center",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台化與富邦子公司簽意向書，規劃在宜蘭興建 80MW 資料中心",
+        "en": "Formosa Chemicals and Fubon subsidiary outline 80 MW data center in Yilan"
+      },
+      "summary": {
+        "zh": "台化 12 月 11 日表示，已與富邦金控旗下子公司簽署投資合作意向書，並將與南亞在宜蘭龍德廠區合作規劃 80MW 資料中心，估基礎設施投資新台幣 300 億元。台化預計 2027 年底供水、供電。",
+        "en": "Formosa Chemicals said on Dec. 11 that it had signed a letter of intent with a Fubon Financial subsidiary for a planned 80 MW data center at its Longde plant in Yilan, with Nan Ya also involved. Planned infrastructure investment is NT$30 billion, and Formosa Chemicals targets water and power service by the end of 2027."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "台化負責供水與供電的規劃和建置，擬將廠內汽電共生系統與台電電網併聯。合作夥伴規劃導入新一代 GPU。",
+            "en": "Formosa Chemicals would design and build the water and power systems and plans to connect on-site cogeneration with Taipower’s grid. Project partners plan to install next-generation GPUs."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "台化董事會同日通過以新台幣 30 億元認購富邦智能運算 3 億股，每股新台幣 10 元，持股比例 10%。南亞公告擬以新台幣 13.5 億元認購 1.35 億股，每股新台幣 10 元，持股比例 4.5%，預定 12 月 16 日提董事會討論。",
+            "en": "Formosa Chemicals’ board approved a NT$3 billion subscription for 300 million Fubon Intelligent Computing shares at NT$10 a share, equivalent to a 10% stake. Nan Ya proposed a 4.5% stake for NT$1.35 billion, or 135 million shares at NT$10 each, with board consideration scheduled for Dec. 16."
+          }
+        }
+      ],
+      "metric": "80MW",
+      "metricLabel": {
+        "zh": "資料中心規劃規模",
+        "en": "Planned data center scale"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 台化說明龍德資料中心規劃",
+            "en": "CNA · Formosa Chemicals’ Longde project details"
+          },
+          "url": "https://udn.com/news/story/7238/9934790",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 台化與南亞合作案",
+            "en": "United Daily News · Formosa Chemicals and Nan Ya project"
+          },
+          "url": "https://udn.com/news/story/7238/9934489?from=udn-ch1_breaknews-1-0-news",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "台化 · 董事會重大訊息，由 MoneyDJ 刊載",
+            "en": "Formosa Chemicals · Board filing via MoneyDJ"
+          },
+          "url": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_CBFB89A6-7528-44FB-84F6-327398125462.djhtm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "南亞 · 現金增資重大訊息，由 MoneyDJ 刊載",
+            "en": "Nan Ya · Subscription filing via MoneyDJ"
+          },
+          "url": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_0EC711B8-580D-44AC-BB99-468DD6B40395.djhtm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "台塑企業 · 龍德廠區地址",
+            "en": "Formosa Plastics Group · Longde plant location"
+          },
+          "url": "https://www.fpg.com.tw/uploads/images/about/download/%E5%8F%B0%E5%A1%91%E4%BC%81%E6%A5%AD%E5%85%A8%E7%90%83%E7%94%9F%E7%94%A2%E6%93%9A%E9%BB%9E%28%E7%B9%81%29%20%E6%9B%B4%E6%96%B0.pdf#page=3",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "資料中心；供電；汽電共生；投資",
+          "en": "Data centers, power supply, cogeneration, investment"
+        },
+        "chain": {
+          "zh": "廠區供水與電力至資料中心",
+          "en": "Industrial utilities and power to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "台化公布的基礎設施規劃為新台幣 300 億元，股權認購另列。",
+            "en": "Formosa Chemicals outlined NT$30 billion in infrastructure and disclosed equity subscriptions separately."
+          },
+          "demand": {
+            "zh": "未公布客戶承諾或訂單規模。",
+            "en": "No customer commitments or order volumes were disclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台化規劃由廠內汽電共生和台電電網併聯供電。",
+            "en": "The project plan combines on-site cogeneration with a Taipower grid connection."
+          },
+          "timing": {
+            "zh": "12 月 11 日揭露意向書，供水、供電目標為 2027 年底。",
+            "en": "Letter of intent disclosed Dec. 11, with water and power targeted by the end of 2027."
+          },
+          "unknowns": {
+            "zh": "台化公開說明未細分 80MW 的計算口徑，也未公布 GPU 型號、機櫃密度或商轉日。",
+            "en": "The disclosure does not specify the basis of the 80 MW figure, GPU models, rack density or the commercial opening date."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "資料中心規劃規模",
+            "en": "Planned data center scale"
+          },
+          "current": 80,
+          "unit": "MW",
+          "period": {
+            "zh": "龍德機房基礎設施規劃",
+            "en": "Longde facility infrastructure plan"
+          },
+          "owner": {
+            "zh": "台化，由中央社報導",
+            "en": "Formosa Chemicals, reported by CNA"
+          },
+          "sourceUrl": "https://udn.com/news/story/7238/9934790",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "規劃基礎設施投資",
+            "en": "Planned infrastructure investment"
+          },
+          "current": 30,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "龍德機房基礎設施規劃",
+            "en": "Longde facility infrastructure plan"
+          },
+          "owner": {
+            "zh": "台化，由中央社報導",
+            "en": "Formosa Chemicals, reported by CNA"
+          },
+          "sourceUrl": "https://udn.com/news/story/7238/9934790",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "台化獲董事會通過的認購金額",
+            "en": "Formosa Chemicals’ approved subscription amount"
+          },
+          "current": 3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "台化 12 月 11 日董事會決議",
+            "en": "Formosa Chemicals board decision, Dec. 11"
+          },
+          "owner": {
+            "zh": "台化",
+            "en": "Formosa Chemicals"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_CBFB89A6-7528-44FB-84F6-327398125462.djhtm",
+          "kind": "官方陳述, 董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "台化認購股數",
+            "en": "Formosa Chemicals’ approved shares"
+          },
+          "current": 300000000,
+          "unit": "股",
+          "period": {
+            "zh": "台化 12 月 11 日董事會決議",
+            "en": "Formosa Chemicals board decision, Dec. 11"
+          },
+          "owner": {
+            "zh": "台化",
+            "en": "Formosa Chemicals"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_CBFB89A6-7528-44FB-84F6-327398125462.djhtm",
+          "kind": "官方陳述, 董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "台化公告每股認購價",
+            "en": "Formosa Chemicals’ subscription price per share"
+          },
+          "current": 10,
+          "unit": "元",
+          "period": {
+            "zh": "台化 12 月 11 日董事會決議",
+            "en": "Formosa Chemicals board decision, Dec. 11"
+          },
+          "owner": {
+            "zh": "台化",
+            "en": "Formosa Chemicals"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_CBFB89A6-7528-44FB-84F6-327398125462.djhtm",
+          "kind": "官方陳述, 董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "台化認購持股比例",
+            "en": "Formosa Chemicals’ subscription stake"
+          },
+          "current": 0.1,
+          "unit": "%",
+          "period": {
+            "zh": "台化 12 月 11 日董事會決議",
+            "en": "Formosa Chemicals board decision, Dec. 11"
+          },
+          "owner": {
+            "zh": "台化",
+            "en": "Formosa Chemicals"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_CBFB89A6-7528-44FB-84F6-327398125462.djhtm",
+          "kind": "官方陳述, 董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "南亞擬認購金額",
+            "en": "Nan Ya’s proposed subscription amount"
+          },
+          "current": 1.35,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "南亞 12 月 11 日提案",
+            "en": "Nan Ya proposal, Dec. 11"
+          },
+          "owner": {
+            "zh": "南亞",
+            "en": "Nan Ya"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_0EC711B8-580D-44AC-BB99-468DD6B40395.djhtm",
+          "kind": "公司目標, 待董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "南亞擬認購股數",
+            "en": "Nan Ya’s proposed shares"
+          },
+          "current": 135000000,
+          "unit": "股",
+          "period": {
+            "zh": "南亞 12 月 11 日提案",
+            "en": "Nan Ya proposal, Dec. 11"
+          },
+          "owner": {
+            "zh": "南亞",
+            "en": "Nan Ya"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_0EC711B8-580D-44AC-BB99-468DD6B40395.djhtm",
+          "kind": "公司目標, 待董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "南亞公告每股認購價",
+            "en": "Nan Ya’s proposed subscription price per share"
+          },
+          "current": 10,
+          "unit": "元",
+          "period": {
+            "zh": "南亞 12 月 11 日提案",
+            "en": "Nan Ya proposal, Dec. 11"
+          },
+          "owner": {
+            "zh": "南亞",
+            "en": "Nan Ya"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_0EC711B8-580D-44AC-BB99-468DD6B40395.djhtm",
+          "kind": "公司目標, 待董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "南亞擬認購持股比例",
+            "en": "Nan Ya’s proposed subscription stake"
+          },
+          "current": 0.045,
+          "unit": "%",
+          "period": {
+            "zh": "南亞 12 月 11 日提案",
+            "en": "Nan Ya proposal, Dec. 11"
+          },
+          "owner": {
+            "zh": "南亞",
+            "en": "Nan Ya"
+          },
+          "sourceUrl": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_0EC711B8-580D-44AC-BB99-468DD6B40395.djhtm",
+          "kind": "公司目標, 待董事會決議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "機房配電與電源轉換業者會先確認廠內汽電共生與台電併聯的分工，以及機櫃側的負載與備援規格。意向書和供水供電目標尚未提供設備下單或驗收日期。",
+        "en": "Data center distribution and power conversion suppliers would ask how cogeneration and the grid connection divide the load and what rack power and redundancy the project requires. The letter of intent and utility target leave equipment order and acceptance dates open."
+      },
+      "location": {
+        "zh": "台灣宜蘭縣，台化龍德廠區工程案址，機房地塊未公布。",
+        "en": "Project site: Formosa Chemicals’ Longde plant complex, Yilan County, Taiwan. The facility plot was not disclosed."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "digital-realty-cyberjaya-kul12",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "Digital Realty 啟動馬來西亞 KUL12 場地開發，規劃容量 14MW",
+        "en": "Digital Realty starts site development for 14 MW KUL12 in Malaysia"
+      },
+      "summary": {
+        "zh": "Digital Realty 在內文署期 12 月 10 日、官網標示 12 月 11 日的公告中，表示已啟動馬來西亞賽城 KUL12 場地開發。該設施規劃新增 14MW，預計 2028 年下半年完工。",
+        "en": "Digital Realty announced the start of site development for KUL12 in Cyberjaya, Malaysia, in a release dated Dec. 10 in its text and Dec. 11 on its website. The facility is planned to add 14 MW and is expected to be completed in the second half of 2028."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "KUL12 是賽城互聯園區規劃中的第三處機房。依公司說法，KUL10 承擔網路互聯功能，KUL11 面向 AI 與高效能運算，加入 KUL12 後，園區合計規劃容量為 32MW。",
+            "en": "KUL12 is the third facility planned for the interconnected Cyberjaya campus. Digital Realty identifies KUL10 as its connectivity hub and KUL11 as its AI and high-performance computing site, with planned combined capacity reaching 32 MW with KUL12."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "DataCenterNews Asia 於 2026 年 6 月已報導園區約 32MW 的規劃。Digital Realty 這次揭露 KUL12 已進入場地開發及前期設計，並表示將導入冷卻系統以支援高密度部署。",
+            "en": "DataCenterNews Asia reported the approximately 32 MW campus plan in June 2026. Digital Realty’s latest release identifies early site development and design at KUL12 and says the facility will incorporate cooling systems for high-density deployments."
+          }
+        }
+      ],
+      "metric": "14MW",
+      "metricLabel": {
+        "zh": "KUL12 規劃容量",
+        "en": "Planned KUL12 capacity"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Digital Realty · KUL12 開發進度",
+            "en": "Digital Realty · KUL12 development update"
+          },
+          "url": "https://www.digitalrealty.com/about/newsroom/press-releases/3419716/digital-realty-advances-development-on-kul12-extending-platformdigital-s-global-connectivity-in-malaysia",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "DataCenterNews Asia · 6 月園區規劃報導",
+            "en": "DataCenterNews Asia · June campus coverage"
+          },
+          "url": "https://datacenternews.asia/story/digital-realty-expands-malaysia-footprint-with-cyberjaya-hub",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "資料中心；電力；散熱；外資",
+          "en": "Data centers, power, cooling, foreign investment"
+        },
+        "chain": {
+          "zh": "機房電力與散熱至區域資料中心",
+          "en": "Facility power and cooling to regional data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "已啟動場地開發，資本支出未公布。",
+            "en": "Early site development has started, with capital spending undisclosed."
+          },
+          "demand": {
+            "zh": "未公布客戶承諾或訂單規模。",
+            "en": "No customer commitments or order volumes were disclosed."
+          },
+          "fdi": {
+            "zh": "美國業者推動馬來西亞案，未公布外資金額。",
+            "en": "The U.S. operator is developing the Malaysian project and did not disclose an investment amount."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "KUL12 將與 KUL10 和 KUL11 組成賽城互聯園區。",
+            "en": "KUL12 is planned to join KUL10 and KUL11 in the Cyberjaya campus."
+          },
+          "timing": {
+            "zh": "公告內文署期 12 月 10 日，官網頁首標示 12 月 11 日。",
+            "en": "The release text is dated Dec. 10, and the company page is dated Dec. 11."
+          },
+          "unknowns": {
+            "zh": "公司未公布首批客戶、分期投運或機櫃功率；32MW 為全園區規劃值。",
+            "en": "The company did not identify initial customers, commissioning phases or rack power levels. The 32 MW figure covers the entire planned campus."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "KUL12 規劃容量",
+            "en": "Planned KUL12 capacity"
+          },
+          "current": 14,
+          "unit": "MW",
+          "period": {
+            "zh": "KUL12 開發規劃",
+            "en": "KUL12 development plan"
+          },
+          "owner": {
+            "zh": "Digital Realty",
+            "en": "Digital Realty"
+          },
+          "sourceUrl": "https://www.digitalrealty.com/about/newsroom/press-releases/3419716/digital-realty-advances-development-on-kul12-extending-platformdigital-s-global-connectivity-in-malaysia",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "賽城園區規劃容量",
+            "en": "Planned Cyberjaya campus capacity"
+          },
+          "current": 32,
+          "unit": "MW",
+          "period": {
+            "zh": "賽城全園區規劃",
+            "en": "Cyberjaya campus plan"
+          },
+          "owner": {
+            "zh": "Digital Realty",
+            "en": "Digital Realty"
+          },
+          "sourceUrl": "https://www.digitalrealty.com/about/newsroom/press-releases/3419716/digital-realty-advances-development-on-kul12-extending-platformdigital-s-global-connectivity-in-malaysia",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "高密度機櫃的電源轉換及冷卻設備業者會向開發團隊確認首期機櫃功率、冷卻方式與電力驗收節點。場地開發公告尚未提供租戶部署或設備採購的細節。",
+        "en": "Rack power conversion and cooling suppliers would ask the development team about first-phase rack density, cooling design and electrical acceptance milestones. The announcement leaves tenant deployment and equipment procurement details open."
+      },
+      "location": {
+        "zh": "馬來西亞雪蘭莪州賽城，Digital Realty KUL12 工程案址。",
+        "en": "Project site: Digital Realty KUL12, Cyberjaya, Selangor, Malaysia."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "nexstrom-itri-2d-materials-cvd",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "Nexstrom 公布新竹沉積設備已試運轉，將與工研院驗證二維材料製程",
+        "en": "Nexstrom discloses early operation of its deposition tool at ITRI in Hsinchu"
+      },
+      "summary": {
+        "zh": "新加坡 Nexstrom 12 月 11 日公布，首套海外晶圓級冷壁式化學氣相沉積設備已裝設在工研院新竹據點，自 2026 年 11 月起初步運轉。雙方將合作驗證適用於 300 毫米晶圓產線的二維材料製程。",
+        "en": "Singapore’s Nexstrom said on Dec. 11 that its first overseas wafer-scale cold-wall chemical vapor deposition tool had entered initial operation at ITRI in Hsinchu in November 2026. The partners plan to qualify two-dimensional material processes for 300 mm wafer lines."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "冷壁式化學氣相沉積是這次合作使用的薄膜製備方法。Nexstrom 表示，雙方將利用工研院既有設施優化設備及驗證製程，目標是相容於標準 300 毫米晶圓代工產線。",
+            "en": "Cold-wall chemical vapor deposition is the film growth method used in the collaboration. Nexstrom says ITRI will host tool optimization and process qualification aimed at compatibility with standard 300 mm foundry lines."
+          }
+        }
+      ],
+      "metric": "300 毫米",
+      "metricLabel": {
+        "zh": "平台設計晶圓尺寸",
+        "en": "Platform wafer-size specification"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Nexstrom · 工研院設備安裝與合作聲明",
+            "en": "Nexstrom · ITRI tool installation and partnership release"
+          },
+          "url": "https://www.prnewswire.com/apac/news-releases/nexstrom-expands-into-taiwan-partnering-with-itri-to-deploy-2d-semiconductor-technology-towards-foundry-adoption-302962553.html",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "新加坡；台灣",
+          "en": "Singapore and Taiwan"
+        },
+        "industries": {
+          "zh": "半導體設備；二維材料；晶圓代工",
+          "en": "Semiconductor equipment, two-dimensional materials, foundries"
+        },
+        "chain": {
+          "zh": "材料與沉積設備至晶圓代工製程驗證",
+          "en": "Materials and deposition tools to foundry process qualification"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公司公布首套海外設備落地新竹，未披露支出。",
+            "en": "The company disclosed its first overseas tool installation, with spending undisclosed."
+          },
+          "demand": {
+            "zh": "公司未揭露晶圓廠採用或採購承諾。",
+            "en": "The company disclosed no foundry adoption or procurement commitment."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "設備用途為晶圓級二維材料沉積與製程驗證。",
+            "en": "The tool supports wafer-scale deposition and qualification of two-dimensional materials."
+          },
+          "timing": {
+            "zh": "12 月 11 日首度公布在台安裝；公司稱 11 月已開始初步運轉。",
+            "en": "Taiwan installation was disclosed Dec. 11, with initial operation dating to November."
+          },
+          "unknowns": {
+            "zh": "目前披露來自 Nexstrom，尚無量產良率、薄膜均勻度或晶圓廠驗收數字。",
+            "en": "The current disclosure comes from Nexstrom and gives no production yield, film uniformity or foundry acceptance figures."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "平台設計晶圓直徑",
+            "en": "Platform design wafer diameter"
+          },
+          "current": 300,
+          "unit": "mm",
+          "period": {
+            "zh": "設備平台設計",
+            "en": "Equipment platform design"
+          },
+          "owner": {
+            "zh": "Nexstrom",
+            "en": "Nexstrom"
+          },
+          "sourceUrl": "https://www.prnewswire.com/apac/news-releases/nexstrom-expands-into-taiwan-partnering-with-itri-to-deploy-2d-semiconductor-technology-towards-foundry-adoption-302962553.html",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "沉積設備的電源與薄膜量測業者會確認設備的加熱與量測架構，以及工研院採用的薄膜驗收方式。初步運轉尚未交代晶圓廠規格或驗收結果。",
+        "en": "Deposition-tool power and film metrology suppliers would ask about heater and measurement designs and ITRI’s film acceptance criteria. Initial operation leaves foundry specifications and acceptance results open."
+      },
+      "location": {
+        "zh": "台灣新竹，工研院設備裝設地點，公告未細分院區。",
+        "en": "Installation site: ITRI, Hsinchu, Taiwan. The release did not specify a campus."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "taiwan-factory-operations-2025-survey",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "經濟部公布 2025 年台灣工廠營收 24.3 兆元，年增 11%",
+        "en": "Taiwan’s 2025 factory revenue rose 11% to NT$24.3 trillion, ministry reports"
+      },
+      "summary": {
+        "zh": "經濟部 12 月 11 日公布台灣工廠調查初步結果，2025 年營收新台幣 24.3 兆元，較 2024 年增加 11%。電子零組件業營收 7.5263 兆元，占 30.9%，是營收最高的產業別。",
+        "en": "Taiwan’s Ministry of Economic Affairs reported preliminary factory survey results on Dec. 11. Revenue rose 11% in 2025 to NT$24.3 trillion, with electronic components the largest industry at NT$7.5263 trillion, or 30.9% of the total."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "電腦電子產品及光學業營收為新台幣 3.758 兆元。經濟部指出，2025 年電子零組件業與電腦電子產品及光學業是工廠營收成長的主要來源。",
+            "en": "Computer, electronic and optical product makers recorded NT$3.758 trillion in revenue. The ministry identified that industry and electronic components as the main contributors to factory revenue growth in 2025."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "2025 年營運中工廠共 95,955 家、員工 295 萬人；固定資產增購新台幣 2.6448 兆元，年增 22%。",
+            "en": "There were 95,955 operating factories with 2.95 million employees in 2025. Fixed-asset additions rose 22% to NT$2.6448 trillion."
+          }
+        }
+      ],
+      "metric": "24.3 兆元",
+      "metricLabel": {
+        "zh": "2025 年工廠營收",
+        "en": "2025 factory revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟部 · 工廠校正及營運調查初步結果",
+            "en": "MOEA · Preliminary factory survey results"
+          },
+          "url": "https://www.moea.gov.tw/mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=124812",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟部 · 工廠調查附表",
+            "en": "MOEA · Factory survey tables"
+          },
+          "url": "https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=129113",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "工廠；電子零組件；電腦；電力設備；投資",
+          "en": "Factories, electronic components, computers, power equipment, investment"
+        },
+        "chain": {
+          "zh": "電子零組件與電腦製造至工廠設備投資",
+          "en": "Electronic components and computers to factory equipment investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "全體工廠固定資產增購年增 22%。",
+            "en": "Fixed-asset additions across factories rose 22% year on year."
+          },
+          "demand": {
+            "zh": "經濟部指出伺服器與先進製程需求是電子業營收成長背景。",
+            "en": "The ministry identified server and advanced-process demand as context for electronics revenue growth."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "年度工廠調查涵蓋電子零組件、電腦電子、光學與設備等產業。",
+            "en": "The annual survey includes electronic components, computers, electronics, optics and equipment."
+          },
+          "timing": {
+            "zh": "12 月 11 日公布初步統計，資料年度為 2025 年。",
+            "en": "Preliminary results were published Dec. 11 and cover 2025."
+          },
+          "unknowns": {
+            "zh": "這批資料按工廠及行業彙總，未拆出個別設備訂單或單一廠商投資。",
+            "en": "The figures are grouped by factory and industry and do not identify equipment orders or individual company investments."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "工廠全年營收",
+            "en": "Annual factory revenue"
+          },
+          "current": 24321,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=129113",
+          "kind": "官方統計, 初步結果",
+          "comparison": "YoY",
+          "base": 21915.7,
+          "basePeriod": {
+            "zh": "2024 年",
+            "en": "2024"
+          },
+          "reportedRate": 0.11,
+          "baseStatus": "來源列出同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "固定資產增購",
+            "en": "Fixed-asset additions"
+          },
+          "current": 2644.8,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=129113",
+          "kind": "官方統計, 初步結果",
+          "comparison": "YoY",
+          "base": 2167.3,
+          "basePeriod": {
+            "zh": "2024 年",
+            "en": "2024"
+          },
+          "reportedRate": 0.22,
+          "baseStatus": "來源列出同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "電子零組件業營收",
+            "en": "Electronic component industry revenue"
+          },
+          "current": 7526.3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025 年，按產業別",
+            "en": "2025, by industry"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=129113",
+          "kind": "官方統計, 初步結果",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.198,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "電腦電子產品及光學業營收",
+            "en": "Computer, electronic and optical product industry revenue"
+          },
+          "current": 3758,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025 年，按產業別",
+            "en": "2025, by industry"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=129113",
+          "kind": "官方統計, 初步結果",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.515,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "電子零組件業占工廠營收比率",
+            "en": "Electronic components share of factory revenue"
+          },
+          "current": 0.309,
+          "unit": "%",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=124812",
+          "kind": "官方統計, 初步結果",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "營運中工廠",
+            "en": "Operating factories"
+          },
+          "current": 95955,
+          "unit": "家",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=129113",
+          "kind": "官方統計, 初步結果",
+          "comparison": "YoY",
+          "base": 93564,
+          "basePeriod": {
+            "zh": "2024 年",
+            "en": "2024"
+          },
+          "reportedRate": 0.026,
+          "baseStatus": "來源列出同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "工廠年底員工",
+            "en": "Factory employees at year end"
+          },
+          "current": 2950000,
+          "unit": "人",
+          "period": {
+            "zh": "2025 年底",
+            "en": "End of 2025"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/mns/populace/news/wHandNews_File.ashx?file_id=129113",
+          "kind": "官方統計, 初步結果",
+          "comparison": "YoY",
+          "base": 2919000,
+          "basePeriod": {
+            "zh": "2024 年底",
+            "en": "End of 2024"
+          },
+          "reportedRate": 0.01,
+          "baseStatus": "來源列出同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "服務台灣電子工廠的電源與量測設備業者會追問固定資產增購中，半導體製程設備及伺服器測試設備各占多少。工廠統計只到產業分類，無法辨識個別設備的採購量。",
+        "en": "Power and measurement suppliers to Taiwanese electronics factories would ask how much fixed-asset spending went to chip process tools and server test systems. Industry aggregates leave individual equipment volumes unknown."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "mida-national-investment-summit-vendor-matching",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "MIDA 將供應商培育擴至電子與機械，峰會末日完成 428 場媒合",
+        "en": "MIDA extends supplier development to electronics and machinery, records 428 summit meetings"
+      },
+      "summary": {
+        "zh": "馬來西亞投資發展局 12 月 11 日公布，吉隆坡國家投資峰會 12 月 10 日閉幕當天，15 家主要採購企業與 186 家本地業者參與 428 場媒合。該局將由採購企業主導的供應商培育，從汽車延伸至電機電子、化工及機械設備。",
+        "en": "The Malaysian Investment Development Authority said on Dec. 11 that the final day of its Kuala Lumpur investment summit brought 15 anchor companies and 186 local businesses together for 428 meetings on Dec. 10. MIDA is extending buyer-led supplier development from automotive to electrical and electronics, chemicals and machinery and equipment."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "採購企業在會前提交需求，主辦方依供應商能力安排面談，供雙方討論供應與資格審查。馬來西亞投資發展局公布的 428 場包含四個產業。",
+            "en": "Anchor companies submitted sourcing requirements before the event, and organizers matched them with local firms to discuss supply and qualification. MIDA’s 428 meetings span four industries."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "MIDA 也列出 2026 年前 9 月核准投資，電機電子為 408 億令吉、年增 85.3%，機械設備為 94 億令吉，化工為 61 億令吉。這些是峰會前的產業統計。",
+            "en": "MIDA also cited pre-summit approved investment for the first nine months of 2026: RM40.8 billion in electrical and electronics, up 85.3% year on year, RM9.4 billion in machinery and equipment, and RM6.1 billion in chemicals."
+          }
+        }
+      ],
+      "metric": "428 場",
+      "metricLabel": {
+        "zh": "峰會末日媒合場次",
+        "en": "Final-day business meetings"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "馬來西亞投資發展局 · 投資峰會第二日成果",
+            "en": "MIDA · National Investment Summit closing release"
+          },
+          "url": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞投資發展局 · 峰會日期與會場",
+            "en": "MIDA · Summit dates and venue"
+          },
+          "url": "https://www.mida.gov.my/events/national-investment-summit-nis-2026/",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "電子零組件；機械設備；材料；外資政策",
+          "en": "Electronic components, machinery, materials, investment policy"
+        },
+        "chain": {
+          "zh": "材料與設備供應商至在地製造工廠",
+          "en": "Materials and equipment suppliers to local factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公告說明供應商培育計畫擴大適用範圍。",
+            "en": "The release describes a broader supplier development program."
+          },
+          "demand": {
+            "zh": "媒合由買方事先提交採購需求，公告未列採購額。",
+            "en": "Buyers submitted sourcing needs in advance, with purchase amounts undisclosed."
+          },
+          "fdi": {
+            "zh": "前三季金額為產業核准總投資，公告未拆分外資。",
+            "en": "The nine-month totals cover all approved investment, with no separate foreign component disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "涵蓋電機電子、化工及機械設備的在地供應商資格洽談。",
+            "en": "The program covers local qualification discussions for electrical and electronics, chemicals and machinery."
+          },
+          "timing": {
+            "zh": "12 月 9 日至 10 日舉辦，12 月 11 日公布閉幕成果。",
+            "en": "The summit ran Dec. 9 and 10 and MIDA released its closing figures Dec. 11."
+          },
+          "unknowns": {
+            "zh": "主辦方未公布電機電子的個別媒合場次、驗證結果或採購訂單。",
+            "en": "MIDA did not disclose meeting counts for electrical and electronics separately, qualification results or purchase orders."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "四產業媒合場次",
+            "en": "Meetings across four industries"
+          },
+          "current": 428,
+          "unit": "meetings",
+          "period": {
+            "zh": "峰會第二日，12 月 10 日",
+            "en": "Second summit day, Dec. 10"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "Malaysian Investment Development Authority"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "主要採購企業",
+            "en": "Anchor companies"
+          },
+          "current": 15,
+          "unit": "家",
+          "period": {
+            "zh": "峰會第二日，12 月 10 日",
+            "en": "Second summit day, Dec. 10"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "Malaysian Investment Development Authority"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "本地業者",
+            "en": "Local businesses"
+          },
+          "current": 186,
+          "unit": "家",
+          "period": {
+            "zh": "峰會第二日，12 月 10 日",
+            "en": "Second summit day, Dec. 10"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "Malaysian Investment Development Authority"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "電機電子核准投資",
+            "en": "Approved electrical and electronics investment"
+          },
+          "current": 40800,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 1 月至 9 月",
+            "en": "Jan to Sep 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "Malaysian Investment Development Authority"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.853,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "機械設備核准投資",
+            "en": "Approved machinery and equipment investment"
+          },
+          "current": 9400,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 1 月至 9 月",
+            "en": "Jan to Sep 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "Malaysian Investment Development Authority"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "化工核准投資",
+            "en": "Approved chemical industry investment"
+          },
+          "current": 6100,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 1 月至 9 月",
+            "en": "Jan to Sep 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資發展局",
+            "en": "Malaysian Investment Development Authority"
+          },
+          "sourceUrl": "https://www.mida.gov.my/media-release/midas-nis-2026-concludes-with-428-business-matching-engagements-and-two-automotive-mous/",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "服務馬來西亞工廠的工業電源與量測設備業者會追問，電機電子與機械買方如何驗證本地供應商。主辦方公布的是洽談場次，個別資格通過與採購量仍待確認。",
+        "en": "Industrial power and measurement suppliers serving Malaysian factories would ask how buyers in electronics and machinery qualify local vendors. The meeting counts leave individual qualification and purchasing outcomes open."
+      },
+      "location": {
+        "zh": "馬來西亞吉隆坡，會場為吉隆坡會議中心。",
+        "en": "Event venue: Kuala Lumpur Convention Centre, Kuala Lumpur, Malaysia."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "giga-computing-gaifa-tucheng-opening",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "技鋼啟用土城 GAIFA 算力中心，部署液冷伺服器與機櫃",
+        "en": "Giga Computing opens Tucheng GAIFA site with liquid-cooled servers and racks"
+      },
+      "summary": {
+        "zh": "技鋼科技 12 月 10 日啟用新北市土城的 GAIFA 算力中心，由子公司技算力提供裸機租用及維運。公司公布已部署 NVIDIA GB300 NVL72 等設備，並採用直接液冷。",
+        "en": "Giga Computing opened its GAIFA data center in Tucheng, New Taipei, on Dec. 10. Its subsidiary provides bare-metal rental and operations, and the site uses direct liquid cooling and equipment including NVIDIA GB300 NVL72 racks."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "技鋼設計、建置並整合 GPU 伺服器、機櫃、儲存與網路，由技算力負責營運。技鋼也公布部署 NVIDIA HGX B300 和 AMD EPYC 液冷伺服器。",
+            "en": "Giga Computing designed and integrated GPU servers, racks, storage and networking, while its subsidiary operates the site. The deployment also includes NVIDIA HGX B300 systems and liquid-cooled AMD EPYC servers."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "技鋼主管向中央社表示，算力中心和後方實驗室所在樓層總電力容量為 4MW，貨櫃式算力中心部分接近 0.9MW。公司另透露第二期洽談將提前展開。",
+            "en": "A Giga Computing executive told CNA that total floor capacity, including the lab, is 4 MW, with the containerized computing center accounting for nearly 0.9 MW. The company also said it would bring forward second-phase discussions."
+          }
+        }
+      ],
+      "metric": "近 0.9MW",
+      "metricLabel": {
+        "zh": "貨櫃式算力中心電力容量",
+        "en": "Containerized center power capacity"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "技鋼科技 · GAIFA 啟用與設備配置",
+            "en": "Giga Computing · GAIFA opening and equipment configuration"
+          },
+          "url": "https://www.gigacomputing.com/news-detail/094/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 設施容量與擴建說明",
+            "en": "CNA · Facility capacity and expansion interview"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612100118.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "伺服器；機櫃；液冷；資料中心",
+          "en": "Servers, racks, liquid cooling, data centers"
+        },
+        "chain": {
+          "zh": "伺服器與機櫃整合至液冷資料中心",
+          "en": "Server and rack integration to liquid-cooled data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "已啟用首座自有算力中心；第二期處於案址洽談階段。",
+            "en": "The first owned site opened and second-phase site discussions are planned."
+          },
+          "demand": {
+            "zh": "子公司提供裸機與 GPU 租用，未公布訂單金額。",
+            "en": "The subsidiary offers bare-metal and GPU rentals, with order values undisclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "自有中心整合伺服器、網路、儲存與液冷，並提供算力租賃。",
+            "en": "The owned facility integrates servers, networking, storage and cooling for compute rental."
+          },
+          "timing": {
+            "zh": "12 月 10 日啟用，辦理第二期案址洽談。",
+            "en": "The Tucheng site opened Dec. 10, with talks for a second-phase site."
+          },
+          "unknowns": {
+            "zh": "後續案址、機櫃規格與投運日期尚未公布。",
+            "en": "The next site, rack specifications and commissioning date remain undisclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "貨櫃式算力中心電力容量約值",
+            "en": "Approximate containerized center power capacity"
+          },
+          "current": 0.9,
+          "unit": "MW",
+          "period": {
+            "zh": "土城貨櫃式算力中心",
+            "en": "Tucheng containerized computing center"
+          },
+          "owner": {
+            "zh": "技鋼科技，由中央社報導",
+            "en": "Giga Computing, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612100118.aspx",
+          "kind": "媒體引述, 接近此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "含研發實驗室的樓層電力容量",
+            "en": "Floor power capacity including R&D lab"
+          },
+          "current": 4,
+          "unit": "MW",
+          "period": {
+            "zh": "土城中心與實驗室所在樓層",
+            "en": "Tucheng floor including R&D lab"
+          },
+          "owner": {
+            "zh": "技鋼科技，由中央社報導",
+            "en": "Giga Computing, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612100118.aspx",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "機櫃電源與液冷設備業者會想確認直接液冷的機櫃配電密度、備援邊界及用電驗收方法。第二期尚未定址，無從確認設備與施工安排。",
+        "en": "Rack power and liquid-cooling suppliers would ask about rack density, redundancy boundaries and electrical acceptance. The second phase has yet to identify a site or equipment schedule."
+      },
+      "location": {
+        "zh": "台灣新北市土城區，GAIFA 算力中心營運地點。",
+        "en": "Operating site: GAIFA computing center, Tucheng District, New Taipei, Taiwan."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "trendforce-q3-2026-foundry-revenue",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "集邦估第三季全球十大晶圓代工業者營收 609.4 億美元，季增 13.9%",
+        "en": "TrendForce estimates Q3 revenue at the ten largest foundries rose 13.9%"
+      },
+      "summary": {
+        "zh": "集邦科技 12 月 10 日公布 2026 年第 3 季調查，估全球前十大晶圓代工業者營收合計 609.4 億美元，季增 13.9%。集邦估台積電占全球代工市場 74%，並指出台積電晶圓出貨量及平均售價都較前季增加。",
+        "en": "TrendForce estimated on Dec. 10 that Q3 2026 revenue for the ten largest foundries reached US$60.94 billion, up 13.9% from Q2. It put TSMC’s share of the global foundry market at 74% and reported that both its wafer shipments and average selling prices increased from the previous quarter."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "集邦指出，先進製程出貨包含新款手機及高效能運算需求；成熟製程方面，部分代工廠調整晶圓價格，第三季開始反映。",
+            "en": "TrendForce attributed part of advanced-node shipments to new phones and high-performance computing. It also reported that some mature-node wafer price increases took effect in Q3."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "依集邦口徑，台積電營收超過 467 億美元，季增 16.2%；聯電為 23.2 億美元，季增 6.7%。集邦表示，聯電的 8 吋與 12 吋產線利用率均較前季改善。",
+            "en": "TrendForce measured TSMC revenue at above US$46.7 billion, up 16.2% from Q2, and UMC at US$2.32 billion, up 6.7%. It reported higher utilization at both UMC’s 8-inch and 12-inch lines."
+          }
+        }
+      ],
+      "metric": "609.4 億美元",
+      "metricLabel": {
+        "zh": "前十大業者單季合計營收",
+        "en": "Quarterly revenue of the ten largest foundries"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "集邦科技 · 第三季全球晶圓代工調查",
+            "en": "TrendForce · Q3 foundry survey"
+          },
+          "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 台灣晶圓代工與市場報導",
+            "en": "CNA · Foundry market coverage"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612100236.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "台灣；全球市場",
+          "en": "Taiwan and global markets"
+        },
+        "industries": {
+          "zh": "晶圓代工；半導體設備；高效能運算",
+          "en": "Foundries, semiconductor equipment, high-performance computing"
+        },
+        "chain": {
+          "zh": "設備與晶圓代工至運算及手機晶片",
+          "en": "Equipment and wafer foundries to computing and mobile chips"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "集邦觀察到高效能運算及新手機推升先進製程出貨。",
+            "en": "TrendForce linked advanced-node shipment increases to high-performance computing and new phones."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "調查包含台積電、聯電及其他晶圓代工業者。",
+            "en": "The survey includes TSMC, UMC and other foundries."
+          },
+          "timing": {
+            "zh": "12 月 10 日發布，統計期為 2026 年第 3 季。",
+            "en": "Published Dec. 10 for Q3 2026."
+          },
+          "unknowns": {
+            "zh": "市場占比採集邦全球市場口徑，前十大合計營收另列；調查未提供個別設備採購量。",
+            "en": "Market share follows TrendForce’s global-market definition. The ten-company revenue total is reported separately, and tool order volumes are undisclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "全球前十大代工營收",
+            "en": "Top ten foundry revenue"
+          },
+          "current": 60.94,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第 3 季，前十大合計",
+            "en": "Q3 2026, top ten total"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+          "kind": "媒體引述, 市調估計",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.139,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "台積電代工營收下限",
+            "en": "TSMC foundry revenue threshold"
+          },
+          "current": 46.7,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+          "kind": "媒體引述, 市調估計超過此值",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.162,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "聯電代工營收",
+            "en": "UMC foundry revenue"
+          },
+          "current": 2.32,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+          "kind": "媒體引述, 市調估計",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.067,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "台積電全球代工市占",
+            "en": "TSMC global foundry market share"
+          },
+          "current": 0.74,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+          "kind": "媒體引述, 市調估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "聯電產線尺寸",
+            "en": "UMC wafer line diameters"
+          },
+          "current": 8,
+          "unit": "in",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "聯電產線尺寸",
+            "en": "UMC wafer line diameters"
+          },
+          "current": 12,
+          "unit": "in",
+          "period": {
+            "zh": "2026 年第 3 季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "服務台積電與聯電製程設備的射頻電源和量測業者會確認哪些製程的利用率變動，以及新設備和既有機台改造如何區分。季度收入同時反映出貨與價格，無法據此得知機台需求。",
+        "en": "RF power and measurement suppliers serving TSMC and UMC process tools would ask which nodes saw utilization change and how new tools compare with retrofits. Quarterly revenue reflects prices and shipments and leaves tool demand unspecified."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "mediatek-november-2026-revenue",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "聯發科 11 月合併營收 715.05 億元，年增 52.48%",
+        "en": "MediaTek reports NT$71.505 billion in November sales, up 52.48%"
+      },
+      "summary": {
+        "zh": "聯發科 12 月 10 日在新竹公布 11 月合併營收新台幣 715.05 億元，年增 52.48%、月增 29.95%。前 11 月合併營收為新台幣 5,959.22 億元，年增 9.40%。",
+        "en": "MediaTek reported November consolidated sales of NT$71.505 billion in Hsinchu on Dec. 10, up 52.48% year on year and 29.95% from October. Sales for the first 11 months reached NT$595.922 billion, up 9.40% year on year."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "聯發科為無晶圓廠晶片設計公司，產品涵蓋手機、連網設備和運算應用。公司月報列有去年同月、今年 10 月及兩個年度的前 11 月累計營收。",
+            "en": "MediaTek is a fabless chip designer with products for phones, connected devices and computing. Its sales report presents the same month a year earlier, the previous month and year-to-date results for both years."
+          }
+        }
+      ],
+      "metric": "715.05 億元",
+      "metricLabel": {
+        "zh": "11 月合併營收",
+        "en": "November consolidated sales"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "聯發科 · 11 月合併營收報告",
+            "en": "MediaTek · November consolidated sales report"
+          },
+          "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20November%2C%202026.pdf#page=1",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-10",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶片設計；手機；電腦",
+          "en": "Chip design, smartphones, computers"
+        },
+        "chain": {
+          "zh": "晶片設計至手機與運算產品",
+          "en": "Chip design to mobile and computing products"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "月報公告合併營收，未揭露各產品線出貨量。",
+            "en": "The monthly report gives sales, with shipment volumes by product undisclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "無晶圓廠 IC 設計公司公布月度合併銷售。",
+            "en": "A fabless chip designer disclosed monthly consolidated sales."
+          },
+          "timing": {
+            "zh": "12 月 10 日公布 2026 年 11 月及前 11 月累計數字。",
+            "en": "Published Dec. 10 for November and the first 11 months of 2026."
+          },
+          "unknowns": {
+            "zh": "月報未拆分手機、網通及其他產品的營收，也未列毛利率或獲利。",
+            "en": "The filing gives no mobile, networking or other product sales split, gross margin or profit."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "11 月合併營收",
+            "en": "November consolidated sales"
+          },
+          "current": 71.505,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "聯發科",
+            "en": "MediaTek"
+          },
+          "sourceUrl": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20November%2C%202026.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 46.896,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.5248,
+          "baseStatus": "來源列出同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "10 月合併營收",
+            "en": "October consolidated sales"
+          },
+          "current": 55.026,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "聯發科",
+            "en": "MediaTek"
+          },
+          "sourceUrl": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20November%2C%202026.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        },
+        {
+          "name": {
+            "zh": "前 11 月合併營收",
+            "en": "First 11 months consolidated sales"
+          },
+          "current": 595.922,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 月至 11 月",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "聯發科",
+            "en": "MediaTek"
+          },
+          "sourceUrl": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20November%2C%202026.pdf#page=1",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 544.7,
+          "basePeriod": {
+            "zh": "2025 年 1 月至 11 月",
+            "en": "Jan to Nov 2025"
+          },
+          "reportedRate": 0.094,
+          "baseStatus": "來源列出同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "晶片測試量測業者會向聯發科及相關封測夥伴確認哪些產品線的出貨與測試量增加。月報只披露合併金額，無法辨識測試平台或委外需求的變動。",
+        "en": "Chip test and measurement suppliers would ask MediaTek and its back-end partners which product lines saw higher shipments or test volumes. Consolidated sales leave changes in test platforms and outsourcing demand open."
+      }
+    },
+    {
+      "id": 10,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：馬來西亞貿易部長稱 MSFusion 未獲資料中心營運核准",
+        "en": "Follow-up: Malaysia’s trade minister says MSFusion has no data center operating approval"
+      },
+      "summary": {
+        "zh": "路透 12 月 11 日報導，馬來西亞貿易部長 Johari Abdul Ghani 表示，MSFusion 未獲該部資料中心營運核准。柔佛資料中心開發協調委員會副主席則向路透表示，地方主管機關未下令該公司在新山的案址停工。",
+        "en": "Malaysia’s trade minister Johari Abdul Ghani told Reuters in a report published Dec. 11 that MSFusion has no data center operating approval from his ministry. The deputy chair of Johor’s data center development committee separately said local authorities had issued no stop-work order for the Johor Bahru site."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply chain context"
+          },
+          "text": {
+            "zh": "該案為柔佛 MAX AI Park 資料中心園區。路透報導園區原規劃用電 300MW，並於 12 月 8 日看到部分結構已建成。",
+            "en": "The Johor project is the MAX AI Park data center campus. Reuters reported a planned 300 MW power allocation and observed partially completed structures on Dec. 8."
+          }
+        },
+        {
+          "label": {
+            "zh": "已公布資料",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "美國商務部工業安全局在 11 月 25 日刊登的規則中將 MSFusion 列入實體清單，規則自 11 月 23 日生效。",
+            "en": "The U.S. Bureau of Industry and Security named MSFusion in an Entity List amendment published Nov. 25 and effective Nov. 23."
+          }
+        }
+      ],
+      "metric": "營運核准",
+      "metricLabel": {
+        "zh": "馬來西亞貿易部長公開說明",
+        "en": "Malaysian trade minister’s statement"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透 · 馬來西亞貿易部長與柔佛官員回覆",
+            "en": "Reuters · Malaysian minister and Johor official responses"
+          },
+          "url": "https://www.reuters.com/world/asia-pacific/malaysia-says-us-blacklisted-msfusion-has-no-approval-operate-data-centres-2026-12-11/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "美國商務部工業安全局 · 實體清單修正",
+            "en": "U.S. BIS · Entity List amendment"
+          },
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "馬來西亞；美國",
+          "en": "Malaysia and United States"
+        },
+        "industries": {
+          "zh": "資料中心；電力；伺服器；出口管制",
+          "en": "Data centers, power, servers, export controls"
+        },
+        "chain": {
+          "zh": "資料中心營運審查與伺服器設備交付",
+          "en": "Data center operating approval and server deliveries"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新增投資金額。",
+            "en": "No new investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未公布客戶承諾或訂單規模。",
+            "en": "No customer commitments or order volumes were disclosed."
+          },
+          "fdi": {
+            "zh": "未公布外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "貿易部與柔佛官員分別對設施營運和工地狀態作出說明。",
+            "en": "The Malaysian operating approval and local construction oversight concern separate decisions."
+          },
+          "timing": {
+            "zh": "12 月 11 日首次報導部長答覆；美方規則自 11 月 23 日生效。",
+            "en": "Reuters carried the minister’s response Dec. 11. The U.S. amendment took effect Nov. 23."
+          },
+          "unknowns": {
+            "zh": "貿易部未說明是曾核准後撤回，還是未完成申請；MSFusion 未回覆路透。",
+            "en": "The minister did not say whether approval had been revoked or MSFusion had not applied. The company did not respond to Reuters."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "柔佛園區先前規劃用電",
+            "en": "Previously planned Johor campus power"
+          },
+          "current": 300,
+          "unit": "MW",
+          "period": {
+            "zh": "柔佛園區原規劃",
+            "en": "Original Johor campus plan"
+          },
+          "owner": {
+            "zh": "路透",
+            "en": "Reuters"
+          },
+          "sourceUrl": "https://www.reuters.com/world/asia-pacific/malaysia-says-us-blacklisted-msfusion-has-no-approval-operate-data-centres-2026-12-11/",
+          "kind": "媒體引述, 先前規劃",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列同口徑基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "為馬來西亞資料中心供應機櫃電源及配電設備的業者會確認營運核准、實際接電條件和設備驗收對象。部長的答覆尚未提供工程後續時程或交付安排。",
+        "en": "Rack power and distribution suppliers would check the operating approval, actual grid connection requirements and the equipment acceptance party. The minister’s response did not establish the construction schedule or delivery arrangements."
+      },
+      "location": {
+        "zh": "馬來西亞柔佛州新山，MAX AI Park 園區案址。",
+        "en": "Project site: MAX AI Park campus, Johor Bahru, Johor, Malaysia."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 2,
+      "question": {
+        "zh": "龍德案的供水、供電和股權認購各由誰負責？",
+        "en": "Who is responsible for Longde’s utilities and equity subscriptions?"
+      },
+      "text": {
+        "zh": "台化負責規劃和建置水電，並公告董事會通過認購富邦智能運算；南亞的認購在 12 月 11 日仍是提案。",
+        "en": "Formosa Chemicals is responsible for utility planning and construction and disclosed its board’s subscription approval. Nan Ya’s subscription remained a proposal on Dec. 11."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "為什麼 KUL12 規劃容量與賽城園區總量不同？",
+        "en": "How does KUL12 capacity relate to the Cyberjaya campus total?"
+      },
+      "text": {
+        "zh": "Digital Realty 公布的 14MW 指 KUL12，32MW 則是 KUL10、KUL11 和 KUL12 的合計規劃值。",
+        "en": "Digital Realty’s 14 MW figure applies to KUL12. The 32 MW plan covers KUL10, KUL11 and KUL12 together."
+      }
+    },
+    {
+      "id": 5,
+      "question": {
+        "zh": "工廠營收初步統計涵蓋哪一年？",
+        "en": "Which year does the preliminary factory revenue estimate cover?"
+      },
+      "text": {
+        "zh": "經濟部在 2026 年 12 月 11 日發布初步統計，營運收入、固定資產增購等數字統計期為 2025 年。",
+        "en": "The ministry published preliminary results on Dec. 11, 2026, with revenue and fixed-asset additions covering calendar year 2025."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考資料",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "沙崙、龍德與 KUL12 的容量為各案規劃數字，來源未提供一致的電力計算口徑。龍德的供水供電時程為公司目標，南亞的股權認購在公告當日仍待董事會討論。",
+    "en": "Shalun, Longde and KUL12 figures describe project plans, and their disclosures do not establish a common electrical capacity definition. Longde’s utility timing is a company target, and Nan Ya’s subscription was pending board consideration on the announcement date."
+  }
+}
