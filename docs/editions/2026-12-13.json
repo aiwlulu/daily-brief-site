@@ -1,0 +1,1588 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-12T05:34:33+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞半導體、記憶體、伺服器製造、資料中心與電力政策",
+      "en": "Taiwan and Southeast Asian semiconductors, memory, server manufacturing, data centers and power policy"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台灣的算力設施規劃把容量列為十年目標，越南業界則就資料中心已涉及的商業與生產用電分類要求釐清計量方法。",
+    "en": "Taiwan set a ten-year computing infrastructure target as a Vietnamese industry group sought metering rules for data centers straddling business and industrial tariffs."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台灣提出十年建置至少 2GW 算力設施的規劃；行政院長說明，大型科技業與傳統中小企業都在預定使用範圍。",
+        "en": "Taiwan set a ten-year target of at least 2 GW of computing infrastructure. The premier said access would extend to large technology companies and traditional smaller businesses."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "櫃買中心公布 11 月上櫃半導體營收 1,052 億元，年增 86%，並點出高階記憶體銷售與價格。",
+        "en": "TPEx semiconductor revenue reached NT$105.2 billion in November, up 86%. The exchange cited high-end memory sales and pricing."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "中央社引述竹科管理局估計，2027 年園區營業額可望達 2.95 兆元，比 2026 年全年估計值高約 8%。",
+        "en": "CNA reported that Hsinchu Science Park expects turnover of NT$2.95 trillion in 2027, about 8% above the 2026 full-year estimate."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "越南企業論壇工作小組提出，混合自用與對外服務的資料中心需要明確的電價與計量規則。",
+        "en": "A Vietnam Business Forum working group asked for clear tariffs and metering rules for data centers serving both owners and third parties."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "IEEE 公布的 IEDM 議程排定台積電 12 月 14 日發表 A14，摘要比較 A14 與 N2 的速度、功耗及密度。",
+        "en": "IEEE’s IEDM program schedules TSMC’s A14 presentation for December 14. The abstract compares speed, power and density with N2."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "taiwan-smart-nation-computing-plan",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣公布智慧國家行動方案，規劃 10 年建置至少 2GW 算力設施",
+        "en": "Taiwan announces ten-year plan for at least 2 GW of computing infrastructure"
+      },
+      "summary": {
+        "zh": "總統府 12 月 11 日在台南沙崙宣布，政府規劃在未來 10 年透過公私協力帶動 1,000 億美元投資，建置至少 2GW 的先進算力基礎設施。行政院長 12 月 12 日在台北表示，政府規劃讓大型科技業與傳統中小企業都能使用相關算力。",
+        "en": "Taiwan announced a ten-year plan in Shalun, Tainan, on December 11 to mobilize US$100 billion in public and private investment and build at least 2 GW of advanced computing infrastructure. The premier said in Taipei on December 12 that access would extend to large technology companies and traditional small and midsize businesses."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "方案把算力設施列在主權 AI 基礎建設之下，也涵蓋模型與應用平台。總統府將半導體列為核心技術發展的基礎，並納入機器人及先進製造。",
+            "en": "The plan places computing facilities within sovereign AI infrastructure, alongside models and application platforms. The president’s office identified semiconductors as a foundation for technology development and included robotics and advanced manufacturing."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "總統府把投資額與算力設施規模列為未來 10 年的規劃。行政院長隔日在南港展覽館說明使用對象，並將智慧製造列為智慧城市相關應用之一。",
+            "en": "The president’s office gave both figures as ten-year planning targets. The premier described potential users the next day at Taipei Nangang Exhibition Center and identified smart manufacturing as one of the planned smart-city applications."
+          }
+        }
+      ],
+      "metric": "2GW",
+      "metricLabel": {
+        "zh": "十年規劃的最低算力設施規模",
+        "en": "Minimum planned computing infrastructure"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "總統府 · 台灣智慧國家行動方案宣布內容",
+            "en": "Office of the President · Smart Nation action plan announcement"
+          },
+          "url": "https://www.president.gov.tw/News/40523",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 行政院長說明算力用途",
+            "en": "CNA · Premier on access to computing capacity"
+          },
+          "url": "https://www.cna.com.tw/news/aipl/202612120069.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "資料中心；電力；半導體；投資",
+          "en": "Data centers; power; semiconductors; investment"
+        },
+        "chain": {
+          "zh": "半導體與伺服器至資料中心供電",
+          "en": "Semiconductors and servers through data center power"
+        },
+        "changes": {
+          "investment": {
+            "zh": "政府以 10 年帶動 1,000 億美元公私投資為規劃。",
+            "en": "The government plans to mobilize US$100 billion over ten years."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "涵蓋算力設施、模型與製造應用。",
+            "en": "The plan covers computing infrastructure, models and manufacturing applications."
+          },
+          "timing": {
+            "zh": "12 月 11 日宣布，12 月 12 日補充說明使用對象。",
+            "en": "Announced December 11, with access details discussed December 12."
+          },
+          "unknowns": {
+            "zh": "兩份說明均未列出逐案場址、資金分攤，或 2GW 採用的電力容量定義。",
+            "en": "The statements did not specify sites, funding splits or how the 2 GW capacity figure is defined."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "規劃的最低算力設施規模",
+            "en": "Minimum computing infrastructure target"
+          },
+          "current": 2,
+          "unit": "GW",
+          "period": {
+            "zh": "方案公布後 10 年",
+            "en": "Ten years from announcement"
+          },
+          "owner": {
+            "zh": "總統府",
+            "en": "Office of the President"
+          },
+          "sourceUrl": "https://www.president.gov.tw/News/40523",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "規劃帶動公私投資",
+            "en": "Planned public and private investment"
+          },
+          "current": 100,
+          "unit": "USD billion",
+          "period": {
+            "zh": "方案公布後 10 年",
+            "en": "Ten years from announcement"
+          },
+          "owner": {
+            "zh": "總統府",
+            "en": "Office of the President"
+          },
+          "sourceUrl": "https://www.president.gov.tw/News/40523",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對資料中心電源轉換與量測設備業者而言，值得追問的是 2GW 所採的容量口徑，以及機房、機櫃和電網各自的供電界面。場址與工程分期尚未公布，無法從全國目標判斷單案規格。",
+        "en": "Data center power conversion and measurement suppliers would ask how the 2 GW is defined and where responsibility for power delivery sits across facilities, racks and the grid. The national target leaves individual site specifications and build phases unresolved."
+      },
+      "location": {
+        "zh": "宣布場合在台灣台南市沙崙智慧創新算力中心動土典禮；隔日說明場合在台灣台北市南港展覽館 1 館。",
+        "en": "The announcement took place at the Shalun intelligent computing center groundbreaking in Tainan, Taiwan. The next day’s remarks were at Taipei Nangang Exhibition Center, Hall 1, Taiwan."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "tpex-november-2026-revenue",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "櫃買中心公布 11 月上櫃半導體營收 1,052 億元，年增 86%",
+        "en": "TPEx reports NT$105.2 billion in November semiconductor revenue, up 86%"
+      },
+      "summary": {
+        "zh": "櫃買中心 12 月 11 日在台灣公布，11 月上櫃半導體業營收為新台幣 1,052 億元，年增 86%。中央社引述櫃買中心指出，高階記憶體銷售與價格上漲帶動成長；全體 900 家上櫃公司當月營收合計 3,669 億元，年增 42%。",
+        "en": "Taipei Exchange said on December 11 that November revenue at its listed semiconductor companies reached NT$105.2 billion in Taiwan, up 86% year over year. CNA reported that TPEx attributed the increase to high-end memory sales and higher prices. Revenue across all 900 TPEx companies rose 42% to NT$366.9 billion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "櫃買中心指出，電腦及周邊設備業受記憶體與伺服器出貨帶動；其他電子業則有半導體與先進封裝擴廠需求，以及貴金屬漲價等因素。",
+            "en": "TPEx linked computer and peripheral equipment revenue to shipments of memory and servers. For other electronics companies, it cited semiconductor and advanced packaging expansion as well as higher precious metal prices."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "11 月，電腦及周邊設備業營收為 363 億元，年增 40%；其他電子業為 331 億元，年增 72%。前 11 月，上櫃公司累計營收為 3 兆 6,621 億元，年增 35%；半導體業累計營收為 9,958 億元，年增 72%。",
+            "en": "November revenue was NT$36.3 billion for computer and peripheral equipment, up 40%, and NT$33.1 billion for other electronics, up 72%. Through November, total TPEx revenue reached NT$3,662.1 billion, up 35%, and semiconductor revenue reached NT$995.8 billion, up 72%."
+          }
+        }
+      ],
+      "metric": "86%",
+      "metricLabel": {
+        "zh": "上櫃半導體營收年增率",
+        "en": "TPEx semiconductor revenue growth"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 櫃買中心 11 月營收統計",
+            "en": "CNA · TPEx November revenue statistics"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "記憶體；半導體；先進封裝；伺服器",
+          "en": "Memory; semiconductors; advanced packaging; servers"
+        },
+        "chain": {
+          "zh": "記憶體與封裝至伺服器整機",
+          "en": "Memory and packaging through server systems"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "櫃買中心指出高階記憶體銷售增加，並提及記憶體與伺服器出貨。",
+            "en": "TPEx cited higher high-end memory sales and shipments of memory and servers."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "分類統計涵蓋半導體、電腦及周邊設備與其他電子業。",
+            "en": "The figures cover semiconductor, computer and peripheral, and other electronics companies."
+          },
+          "timing": {
+            "zh": "12 月 11 日發布 11 月及前 11 月數字。",
+            "en": "November and year-to-date figures were released December 11."
+          },
+          "unknowns": {
+            "zh": "櫃買中心透過媒體說明成長因素，未在報導中分列記憶體價格、出貨量與產品組合各自的貢獻。",
+            "en": "TPEx described growth drivers through the media. The report did not quantify the separate contributions of memory pricing, shipment volumes and product mix."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "上櫃半導體營收",
+            "en": "TPEx semiconductor revenue"
+          },
+          "current": 105.2,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.86,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "上櫃公司總營收",
+            "en": "Total TPEx company revenue"
+          },
+          "current": 366.9,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.42,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "電腦及周邊設備業營收",
+            "en": "Computer and peripheral equipment revenue"
+          },
+          "current": 36.3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.4,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "其他電子業營收",
+            "en": "Other electronics revenue"
+          },
+          "current": 33.1,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.72,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "上櫃公司累計總營收",
+            "en": "Year-to-date total TPEx company revenue"
+          },
+          "current": 3662.1,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.35,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "半導體業累計營收",
+            "en": "Year-to-date semiconductor revenue"
+          },
+          "current": 995.8,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.72,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "電腦及周邊設備業累計營收",
+            "en": "Year-to-date computer and peripheral equipment revenue"
+          },
+          "current": 385,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.47,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "其他電子業累計營收",
+            "en": "Year-to-date other electronics revenue"
+          },
+          "current": 271.8,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.43,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "完成申報",
+            "en": "Companies filing revenue"
+          },
+          "current": 900,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "營收成長",
+            "en": "Companies with revenue growth"
+          },
+          "current": 626,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "營收衰退",
+            "en": "Companies with revenue declines"
+          },
+          "current": 270,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "營收持平",
+            "en": "Companies with unchanged revenue"
+          },
+          "current": 4,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "累計營收成長",
+            "en": "Companies with year-to-date revenue growth"
+          },
+          "current": 658,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "累計營收衰退",
+            "en": "Companies with year-to-date revenue declines"
+          },
+          "current": 241,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "累計營收持平",
+            "en": "Companies with unchanged year-to-date revenue"
+          },
+          "current": 1,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "累計營收較去年同期增加額",
+            "en": "Year-to-date revenue increase"
+          },
+          "current": 939.6,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 11 月",
+            "en": "January to November 2026"
+          },
+          "owner": {
+            "zh": "櫃買中心，由中央社報導",
+            "en": "Taipei Exchange, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對記憶體測試與製程電源業者而言，值得比對高階記憶體出貨、價格與產品組合的變化。產業營收彙總未揭露測試機台驗收或先進封裝產線擴充進度。",
+        "en": "Memory test and process power suppliers would ask how shipment volume, pricing and product mix changed. The industry totals leave test equipment acceptance and advanced packaging line expansion unquantified."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "hsp-2027-turnover-outlook",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "竹科管理局估 2027 年園區營業額挑戰 2.95 兆元",
+        "en": "Hsinchu Science Park Bureau sees turnover reaching NT$2.95 trillion in 2027"
+      },
+      "summary": {
+        "zh": "中央社 12 月 12 日在新竹報導，竹科管理局預期 2027 年園區營業額可望達新台幣 2.95 兆元，較 2026 年全年估計值成長約 8%。管理局把先進半導體需求、園區廠商擴產與新投資列入展望。",
+        "en": "CNA reported from Hsinchu on December 12 that the park bureau sees 2027 turnover reaching NT$2.95 trillion, about 8% above its 2026 full-year estimate. The bureau cited demand for advanced semiconductors along with tenant expansion and new investment."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "竹科管理局提供的前 8 月統計顯示，園區營業額為 1.61 兆元，年增 47.23%。同一期間，電腦及周邊產業營業額年增 121.71%，半導體產業年增 43.95%。",
+            "en": "The bureau reported turnover of NT$1.61 trillion for the first eight months, up 47.23%. Computer and peripheral equipment turnover rose 121.71%, while semiconductor turnover grew 43.95% over the same period."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "管理局估 2026 年全年營業額約 2.73 兆元、年增約 60.6%，並將全球 AI 投資與國際經濟情勢列為次年展望的不確定因素。管理局另在 12 月 11 日公告，12 月 15 日園慶將展出半導體與光電等領域的新創成果。",
+            "en": "The bureau estimates 2026 turnover at NT$2.73 trillion, up about 60.6%, and cited global AI investment and economic conditions as uncertainties for 2027. In a separate December 11 notice, it said the December 15 anniversary would feature startup exhibits in areas including semiconductors and optoelectronics."
+          }
+        }
+      ],
+      "metric": "2.95 兆元",
+      "metricLabel": {
+        "zh": "2027 年園區營業額展望",
+        "en": "2027 park turnover outlook"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社，經濟日報刊載 · 竹科營業額展望",
+            "en": "CNA via Economic Daily News · Hsinchu park turnover outlook"
+          },
+          "url": "https://money.udn.com/money/story/5612/9936116",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "竹科管理局 · 園慶展覽與場地",
+            "en": "Hsinchu Science Park Bureau · Anniversary exhibition and venue"
+          },
+          "url": "https://web.sipa.gov.tw/home.jsp?contlink=ap%2Finformation_1_view.jsp&dataserno=202612110001&menudata=ChineseMenu&mserno=201001210001&serno=201001210002",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-12",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體；高效能運算；電腦及周邊；園區",
+          "en": "Semiconductors; high-performance computing; computers and peripherals; industrial parks"
+        },
+        "chain": {
+          "zh": "晶圓製造至電腦與運算系統",
+          "en": "Wafer fabrication through computers and computing systems"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "展望涵蓋園區產業營業額。",
+            "en": "The outlook covers turnover across park industries."
+          },
+          "timing": {
+            "zh": "12 月 12 日報導 2027 年展望與 2026 年估計。",
+            "en": "The 2027 outlook and 2026 estimate were reported December 12."
+          },
+          "unknowns": {
+            "zh": "營業額估計由中央社引述管理局；管理局的園慶公告未列數字。展望未列個別廠區的產能或量產進度。",
+            "en": "CNA attributed the turnover figures to the bureau. The bureau’s anniversary notice does not include the figures, and the outlook does not detail site capacity or production schedules."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年園區營業額展望",
+            "en": "2027 park turnover outlook"
+          },
+          "current": 2950,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9936116",
+          "kind": "預測",
+          "comparison": "YoY",
+          "base": 2730,
+          "basePeriod": {
+            "zh": "2026 年全年估計",
+            "en": "2026 full-year estimate"
+          },
+          "reportedRate": 0.08,
+          "baseStatus": "已公布"
+        },
+        {
+          "name": {
+            "zh": "2026 年園區營業額估計",
+            "en": "2026 park turnover estimate"
+          },
+          "current": 2730,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9936116",
+          "kind": "官方估計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.606,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "園區前 8 月營業額",
+            "en": "Park turnover through August"
+          },
+          "current": 1610,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 8 月",
+            "en": "January to August 2026"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9936116",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.4723,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "電腦及周邊產業營業額年增率",
+            "en": "Computer and peripherals turnover growth"
+          },
+          "current": 1.2171,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 8 月",
+            "en": "January to August 2026"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9936116",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "半導體產業營業額年增率",
+            "en": "Semiconductor turnover growth"
+          },
+          "current": 0.4395,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 8 月",
+            "en": "January to August 2026"
+          },
+          "owner": {
+            "zh": "竹科管理局，由中央社報導",
+            "en": "Hsinchu Science Park Bureau, reported by CNA"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9936116",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對晶圓製程電源與量測業者而言，園區展望會引出廠區層級的問題，例如哪些擴產計畫涉及設備進場及驗收。彙總營業額包含多種產業，也未交代個別製程的設備需求。",
+        "en": "For wafer process power and measurement suppliers, the outlook raises site-level questions about tool installation and qualification. The park totals span multiple industries and leave equipment needs by process unspecified."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "iedm-2026-tsmc-a14-nanoflex-pro",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "IEDM 會議列出台積電 A14 技術發表，議程比對 A14 與 N2",
+        "en": "IEDM schedules TSMC A14 presentation with comparisons to N2"
+      },
+      "summary": {
+        "zh": "IEEE 的國際電子元件會議排定 12 月 12 日至 16 日在美國舊金山舉辦，台積電的 A14 NanoFlex Pro 技術發表排在 12 月 14 日。會議摘要列出相對前一代 N2 的速度、功耗及晶片密度比較。",
+        "en": "IEEE scheduled the International Electron Devices Meeting for December 12 to 16 in San Francisco, with TSMC’s A14 NanoFlex Pro presentation on December 14. The program abstract compares speed, power and chip density against the preceding N2 generation."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "台積電的摘要把第二代奈米片及標準元件設計用於高效能運算與行動系統單晶片，並列出新重布線層支援 SoIC 4.5 微米接合間距。",
+            "en": "TSMC’s abstract describes second-generation nanosheets and standard-cell design for high-performance computing and mobile systems-on-chip. It also describes a redistribution layer that supports a 4.5-micrometer SoIC bond pitch."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "摘要列出速度提高 10% 至 15%、功耗降低 25% 至 30%、晶片密度提高約 20%。台積電在摘要中將 2028 年列為 A14 量產時程。",
+            "en": "The abstract lists a 10% to 15% speed gain, a 25% to 30% power reduction and about 20% higher chip density. It places A14 volume production in 2028."
+          }
+        }
+      ],
+      "metric": "4.5 μm",
+      "metricLabel": {
+        "zh": "SoIC 接合間距",
+        "en": "SoIC bond pitch"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "IEEE IEDM · 會議日期與會場",
+            "en": "IEEE IEDM · Conference dates and venue"
+          },
+          "url": "https://ieee-iedm.org/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "IEEE IEDM · 技術議程與論文摘要",
+            "en": "IEEE IEDM · Technical program and paper abstracts"
+          },
+          "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=23",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "台積電 · 研究活動行事曆",
+            "en": "TSMC · Research events calendar"
+          },
+          "url": "https://research.tsmc.com/english/collaborations/events/event-future-1.html",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-12",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "晶圓；半導體設備；先進封裝",
+          "en": "Wafer fabrication; semiconductor equipment; advanced packaging"
+        },
+        "chain": {
+          "zh": "先進晶圓製造至 SoIC 封裝",
+          "en": "Advanced wafer fabrication through SoIC packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "議程涵蓋奈米片電晶體與先進封裝互連。",
+            "en": "The program covers nanosheet transistors and advanced packaging interconnects."
+          },
+          "timing": {
+            "zh": "依 IEEE 公布的當地日期，會議 12 月 12 日起，A14 場次排在 12 月 14 日。",
+            "en": "IEEE lists a December 12 conference start and a December 14 A14 session, local time."
+          },
+          "unknowns": {
+            "zh": "台積電研究行事曆列 12 月 11 日起，主辦方列 12 月 12 日起。摘要中的製程數據為台積電提出的技術比較，未列可驗證的量產批次資料。",
+            "en": "TSMC’s research calendar lists a December 11 start, while IEEE lists December 12. The performance figures come from TSMC’s abstract, which does not provide production-lot data."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "SoIC 接合間距",
+            "en": "SoIC bond pitch"
+          },
+          "current": 4.5,
+          "unit": "μm",
+          "period": {
+            "zh": "IEDM 2026 論文摘要",
+            "en": "IEDM 2026 abstract"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=23",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "相對 N2 的速度增幅下限",
+            "en": "Lower bound of speed gain vs N2"
+          },
+          "current": 0.1,
+          "unit": "%",
+          "period": {
+            "zh": "IEDM 2026 論文摘要",
+            "en": "IEDM 2026 abstract"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=23",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "相對 N2 的速度增幅上限",
+            "en": "Upper bound of speed gain vs N2"
+          },
+          "current": 0.15,
+          "unit": "%",
+          "period": {
+            "zh": "IEDM 2026 論文摘要",
+            "en": "IEDM 2026 abstract"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=23",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "相對 N2 的功耗降幅下限",
+            "en": "Lower bound of power reduction vs N2"
+          },
+          "current": 0.25,
+          "unit": "%",
+          "period": {
+            "zh": "IEDM 2026 論文摘要",
+            "en": "IEDM 2026 abstract"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=23",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "相對 N2 的功耗降幅上限",
+            "en": "Upper bound of power reduction vs N2"
+          },
+          "current": 0.3,
+          "unit": "%",
+          "period": {
+            "zh": "IEDM 2026 論文摘要",
+            "en": "IEDM 2026 abstract"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=23",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "相對 N2 的晶片密度增幅估計",
+            "en": "Approximate chip density gain vs N2"
+          },
+          "current": 0.2,
+          "unit": "%",
+          "period": {
+            "zh": "IEDM 2026 論文摘要",
+            "en": "IEDM 2026 abstract"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=23",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對電漿製程電源與量測業者而言，可從第二代奈米片與 SoIC 重布線層分別追問製程與驗證條件。摘要尚未列出設備規格或量產條件。",
+        "en": "For plasma process power and measurement suppliers, second-generation nanosheets and the SoIC redistribution layer raise separate process and qualification questions. The abstract leaves equipment specifications and production conditions open."
+      },
+      "location": {
+        "zh": "會場為美國加州舊金山聯合廣場希爾頓飯店。",
+        "en": "Venue: Hilton San Francisco Union Square, San Francisco, California, United States."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "vietnam-data-center-mixed-use-electricity-tariffs",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "越南企業論壇工作小組要求釐清混合用途資料中心電價",
+        "en": "Vietnam Business Forum working group seeks clarity on mixed-use data center tariffs"
+      },
+      "summary": {
+        "zh": "TNGlobal 12 月 11 日報導，越南企業論壇數位經濟工作小組 12 月 9 日在河內年會要求主管機關釐清資料中心的電價分類。討論聚焦同時供自用與對外提供服務的機房，應如何量測與分攤各類用電。",
+        "en": "TNGlobal reported on December 11 that the Vietnam Business Forum’s Digital Economy Working Group asked authorities at the December 9 annual forum in Hanoi to clarify data center tariff classifications. Its proposal addresses metering and allocation at facilities that serve both their owners and third-party customers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "工作小組表示，現行規定把資料中心列入商業用電分類，該分類電價高於生產用電。工作小組建議訂出客觀的計量或分攤方法，讓不同用途的用電有一致的認定標準。",
+            "en": "The working group said current rules classify data centers as business users, whose tariffs are higher than industrial production tariffs. It asked for objective metering or allocation methods for facilities that use electricity for more than one purpose."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "越南工貿部已在 12 月 8 日公開第 60/2025/TT-BCT 號售電價格規則修正草案的意見彙整與回應。越南企業論壇紀錄確認河內年會討論了電力、能源及數位經濟。",
+            "en": "On December 8, Vietnam’s Ministry of Industry and Trade published its response to comments on draft amendments to electricity pricing Circular 60/2025/TT-BCT. The forum recap confirms that the Hanoi meeting covered electricity, energy and the digital economy."
+          }
+        }
+      ],
+      "metric": "電價分類",
+      "metricLabel": {
+        "zh": "混合用途資料中心",
+        "en": "Mixed-use data centers"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "TNGlobal · 工作小組的電價與計量建議",
+            "en": "TNGlobal · Working group proposals on tariffs and metering"
+          },
+          "url": "https://technode.global/2026/12/11/vietnam-business-group-seeks-clarification-over-data-center-power-price/",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "越南工貿部 · 電價修正草案意見彙整",
+            "en": "Vietnam Ministry of Industry and Trade · Consultation response on draft tariffs"
+          },
+          "url": "https://moit.gov.vn/tin-tuc/phat-trien-nang-luong/bo-cong-thuong-cong-bo-ban-tong-hop-giai-trinh-tiep-thu-y-kien-gop-y-ve-du-thao-thong-tu-sua-doi-bo-sung-thong-tu-so-60-.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "越南企業論壇 · 年會紀錄",
+            "en": "Vietnam Business Forum · Annual forum recap"
+          },
+          "url": "https://vbf.org.vn/2026/12/10/annual-vietnam-business-forum-2026-enabling-government-empowering-businesses-effective-partnerships-sustainable/",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-09",
+        "countries": {
+          "zh": "越南",
+          "en": "Vietnam"
+        },
+        "industries": {
+          "zh": "資料中心；電價；供電",
+          "en": "Data centers; electricity tariffs; power supply"
+        },
+        "chain": {
+          "zh": "電力計量至資料中心用電",
+          "en": "Electricity metering through data center operations"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "議題涉及用途分類與電量分攤。",
+            "en": "The proposal addresses tariff classifications and allocation of electricity use."
+          },
+          "timing": {
+            "zh": "12 月 9 日論壇提出，12 月 11 日媒體報導具體建議。",
+            "en": "Raised December 9, with the specific proposals reported December 11."
+          },
+          "unknowns": {
+            "zh": "工作小組的計量建議由 TNGlobal 引述。工貿部公開的是草案意見彙整，混合用途最終計價仍待定。主辦方紀錄只載明河內，未列會場名稱。",
+            "en": "TNGlobal reported the working group’s metering proposal. The ministry published a consultation response, and final mixed-use tariffs remain open. The organizer identified Hanoi but did not name the venue."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對資料中心的電力監測設備業者而言，值得釐清自用與對外服務負載是否須分表，以及計量點放在哪一層配電。正式分類及分攤方法尚未公布。",
+        "en": "For data center power monitoring suppliers, the open questions are whether owner and third-party loads need separate meters and where metering points would sit. Final classification and allocation rules are still pending."
+      },
+      "location": {
+        "zh": "論壇舉辦城市為越南河內。",
+        "en": "Forum host city: Hanoi, Vietnam."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "wistron-texas-server-factory-digital-twins",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "緯創說明美國德州伺服器工廠導入數位孿生與影像分析",
+        "en": "Wistron describes digital twins and video analysis for Texas server manufacturing"
+      },
+      "summary": {
+        "zh": "緯創 12 月 11 日在台北說明，與 NVIDIA 合作把數位孿生及影像分析導入美國 AI 伺服器製造，涵蓋作業流程、製程品質與設計驗證。緯創另說明，這套做法用於德州新廠的工程與量產準備。",
+        "en": "Wistron said in Taipei on December 11 that it is working with NVIDIA to bring digital twins and video analysis into US AI server manufacturing, covering work procedures, process quality and design validation. It said the approach is being used for engineering and production readiness at its new Texas site."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "緯創列出的工具包含 NVIDIA Omniverse、Cosmos 與 Metropolis 影像搜尋與摘要架構，也把熱流分析納入設計驗證。其應用範圍包括產線調整與測試資源管理。",
+            "en": "Wistron listed NVIDIA Omniverse, Cosmos and Metropolis video search and summarization tools, alongside thermal and airflow analysis for design validation. Applications include production line adjustments and management of test resources."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "緯創把軟體模型與現場設備、工序及產線資料相連。公司在同日公告中列出用途與技術組合。",
+            "en": "Wistron described linking software models with factory equipment, work steps and line data. The disclosure outlines the applications and tools in use."
+          }
+        }
+      ],
+      "metric": "數位孿生",
+      "metricLabel": {
+        "zh": "伺服器工廠自動化",
+        "en": "Server factory automation"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "緯創 · 美國伺服器工廠導入數位孿生",
+            "en": "Wistron · Digital twins for US server manufacturing"
+          },
+          "url": "https://www.wistron.com/ch/Newsroom/2026-12-11",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "伺服器；工廠；自動化；測試",
+          "en": "Servers; factories; automation; testing"
+        },
+        "chain": {
+          "zh": "伺服器整機製造至產線測試",
+          "en": "Server assembly through production line testing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣伺服器代工業者將製造驗證技術應用於德州新廠。",
+            "en": "A Taiwanese server manufacturer is using the tools in preparation for production in Texas."
+          },
+          "timing": {
+            "zh": "公司在 12 月 11 日說明實作內容。",
+            "en": "Wistron described the implementation on December 11."
+          },
+          "unknowns": {
+            "zh": "公司未公開德州廠實際改善幅度、基準數值或量產驗收日期，也未在這份公告中列出廠區城市。",
+            "en": "Wistron did not publish measured improvements, baselines or a volume production acceptance date. The release did not identify the site’s city."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對伺服器測試與電源量測業者而言，可追問緯創如何把實測功率、溫度與風量資料回饋至模型。公司公開的是技術與準備進度，測試站規格及驗證結果仍待公布。",
+        "en": "Server test and power measurement suppliers would ask how Wistron feeds measured power, temperature and airflow data back into the models. The release leaves test-station specifications and validation results open."
+      },
+      "location": {
+        "zh": "公司公告發稿地為台灣台北市；所述工廠位於美國德州。",
+        "en": "The release was issued from Taipei, Taiwan. The factory discussed is in Texas, United States."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "sk-hynix-malaysia-memory-back-end-evaluation",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：SK 海力士人員向韓媒表示擬在馬來西亞設記憶體後段廠",
+        "en": "Follow-up: SK hynix official tells Korean outlet it plans a Malaysia memory back-end plant"
+      },
+      "summary": {
+        "zh": "韓媒 Asia Today 12 月 11 日引述 SK 海力士人員表示，公司將在馬來西亞設置後段廠，具體地點還未定。韓國先驅報另引述公司人員表示，計畫著重一般記憶體的後段作業。",
+        "en": "Asia Today reported on December 11 that an SK hynix official said the company plans a back-end facility in Malaysia and has yet to select a site. The Korea Herald separately quoted a company official describing the project as focused on conventional memory back-end operations."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "韓媒報導指出，這項計畫涉及一般記憶體的封裝、測試，部分報導也提及模組組裝。該範圍與路透社 12 月 10 日另列的美國印第安納州次世代 HBM 先進封裝計畫不同。",
+            "en": "Korean coverage points to conventional memory packaging and testing, with some reports also mentioning module assembly. Reuters separately described the company’s next-generation HBM advanced packaging project in Indiana on December 10."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "路透社 12 月 10 日引述公司說法時使用「評估中」。12 月 11 日 Asia Today 引述的人員用語較明確，但仍表示場址尚未確定。",
+            "en": "Reuters reported on December 10 that the company was considering a facility. The official quoted by Asia Today the next day used firmer language while saying the site was still undecided."
+          }
+        }
+      ],
+      "metric": "一般記憶體",
+      "metricLabel": {
+        "zh": "規劃的後段業務",
+        "en": "Planned back-end operations"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Asia Today · 公司人員說明建廠方向",
+            "en": "Asia Today · Company official on the facility plan"
+          },
+          "url": "https://en.asiatoday.co.kr/view.php?key=20261211001324043",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "韓國先驅報 · 一般記憶體後段廠報導",
+            "en": "The Korea Herald · Conventional-memory back-end plant report"
+          },
+          "url": "https://m.koreaherald.com/article/10966733",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "路透社 · 12 月 10 日公司說法",
+            "en": "Reuters · December 10 company statement"
+          },
+          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-considers-chip-back-end-processing-facility-malaysia-2026-12-10/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "南韓；馬來西亞",
+          "en": "South Korea; Malaysia"
+        },
+        "industries": {
+          "zh": "記憶體；封裝；測試",
+          "en": "Memory; packaging; testing"
+        },
+        "chain": {
+          "zh": "記憶體晶片至封裝測試和模組",
+          "en": "Memory chips through packaging, testing and modules"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "南韓業者向韓媒說明在馬來西亞設廠方向，未披露投資金額。",
+            "en": "A South Korean company described a potential Malaysia facility without disclosing investment."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "計畫聚焦一般記憶體後段製程。",
+            "en": "The project concerns conventional memory back-end processing."
+          },
+          "timing": {
+            "zh": "12 月 10 日公司向路透社表示評估中，12 月 11 日韓媒刊出後續說法。",
+            "en": "Reuters reported an evaluation on December 10. Korean outlets published further company comments on December 11."
+          },
+          "unknowns": {
+            "zh": "韓媒所述董事會決議未見公開文件。投資額、確切場址、產能及開工日期尚未公布。",
+            "en": "A public board document has not been released for the decision described by Korean outlets. Spending, the site, capacity and construction timing remain undisclosed."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對記憶體測試與量測業者而言，待釐清的是一般記憶體的封裝、測試和模組組裝是否會同址，以及各站需要的產品與驗證規格。場址與產能仍未公布。",
+        "en": "For memory test and measurement suppliers, the open questions are whether packaging, testing and module assembly will share a site and what each stage will require for qualification. Site and capacity details remain undisclosed."
+      },
+      "location": {
+        "zh": "計畫設在馬來西亞，城市及廠址尚未確定。",
+        "en": "Planned project location: Malaysia. The city and facility site remain undecided."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "2GW 採用哪種容量口徑？",
+        "en": "What does the 2 GW target measure?"
+      },
+      "text": {
+        "zh": "總統府以先進算力基礎設施規模稱呼這個數字，尚未交代計算口徑，也未列場址分配。",
+        "en": "The president’s office describes the figure as the scale of advanced computing infrastructure. It has not published a capacity definition or a site allocation."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "記憶體銷售對營收成長的貢獻有多大？",
+        "en": "How much did memory sales contribute to revenue growth?"
+      },
+      "text": {
+        "zh": "櫃買中心指出高階記憶體銷售與價格同步成長。分類數字沒有拆解量、價與產品組合。",
+        "en": "TPEx cited gains in high-end memory sales and prices. The sector figures do not separate volume, pricing and product mix."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "竹科展望用哪個年度數字比較？",
+        "en": "What baseline is used for the Hsinchu outlook?"
+      },
+      "text": {
+        "zh": "2027 年的約 8% 以管理局估計的 2026 年全年營業額為基礎；前 8 月數字則是已統計結果。",
+        "en": "The approximately 8% gain uses the bureau’s estimated full-year 2026 turnover. The January to August value is an observed statistic."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "台灣的 2GW 是政府規劃，竹科全年營業額為估計，越南混合用途電價仍待定。SK 海力士的馬來西亞案有公司人員向媒體說明，但未見公開的董事會文件。",
+    "en": "Taiwan’s 2 GW figure is a planning target, Hsinchu’s full-year turnover figures are estimates, and Vietnam’s mixed-use tariffs remain unsettled. An SK hynix official discussed the Malaysia project with media, while board documentation remains unavailable."
+  }
+}

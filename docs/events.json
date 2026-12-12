@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": [
     {
       "id": "ocp-global-2026",
@@ -406,8 +406,8 @@
         "en": "Hilton San Francisco Union Square, San Francisco, United States"
       },
       "focus": {
-        "zh": "電晶體、記憶體與先進元件研究",
-        "en": "Transistor, memory and advanced device research"
+        "zh": "電晶體、記憶體與先進元件。IEEE 排定 12 月 12 至 16 日，台積電研究行事曆列 12 月 11 至 16 日。",
+        "en": "Transistors, memory and advanced devices. IEEE lists December 12 to 16, while TSMC’s research calendar lists December 11 to 16."
       },
       "source": {
         "name": {
@@ -1039,6 +1039,58 @@
           "en": "MIDA · Summit dates and venue"
         },
         "url": "https://www.mida.gov.my/events/national-investment-summit-nis-2026/"
+      }
+    },
+    {
+      "id": "hsip-46th-anniversary-2026",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "type": "semiconductor",
+      "region": "tw",
+      "name": {
+        "zh": "新竹科學園區 46 週年園慶與新創展覽",
+        "en": "Hsinchu Science Park 46th anniversary and startup exhibition"
+      },
+      "place": {
+        "zh": "台灣新竹市，台灣科學園區科學工業同業公會 101 會議室",
+        "en": "Room 101, Allied Association for Science Park Industries, Hsinchu, Taiwan"
+      },
+      "focus": {
+        "zh": "8 家曾參加新加坡 SWITCH 的園區新創展出半導體、光電、AI 與生技成果。",
+        "en": "Eight park startups that took part in Singapore SWITCH exhibit semiconductor, optoelectronic, AI and biotechnology work."
+      },
+      "source": {
+        "name": {
+          "zh": "竹科管理局 · 園慶展覽與場地",
+          "en": "Hsinchu Science Park Bureau · Anniversary exhibition and venue"
+        },
+        "url": "https://web.sipa.gov.tw/home.jsp?contlink=ap%2Finformation_1_view.jsp&dataserno=202612110001&menudata=ChineseMenu&mserno=201001210001&serno=201001210002"
+      }
+    },
+    {
+      "id": "asp-dac-2027",
+      "start": "2027-01-25",
+      "end": "2027-01-28",
+      "type": "research",
+      "region": "nea",
+      "name": {
+        "zh": "亞太設計自動化會議 ASP-DAC 2027",
+        "en": "Asia and South Pacific Design Automation Conference 2027"
+      },
+      "place": {
+        "zh": "日本東京，學術總合中心一橋講堂",
+        "en": "Hitotsubashi Hall, National Center of Sciences Building, Tokyo, Japan"
+      },
+      "focus": {
+        "zh": "電子設計自動化與大型積體電路；陽明交大與台積電日本設計技術團隊參與籌備。",
+        "en": "Electronic design automation and large-scale integrated circuits, with organizing roles for NYCU and TSMC Design Technology Japan."
+      },
+      "source": {
+        "name": {
+          "zh": "ASP-DAC · 籌備委員會與會議資訊",
+          "en": "ASP-DAC · Organizing committee and conference details"
+        },
+        "url": "https://www.aspdac.com/aspdac2027/committee/a_oc/"
       }
     }
   ]
