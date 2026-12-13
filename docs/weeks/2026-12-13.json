@@ -1,45 +1,27 @@
 {
   "weekStart": "2026-12-13",
-  "generatedAt": "2026-12-12T05:34:33+00:00",
+  "generatedAt": "2026-12-13T10:37:27+00:00",
   "throughline": {
-    "zh": "台灣的算力設施規劃把容量列為十年目標，越南業界則就資料中心已涉及的商業與生產用電分類要求釐清計量方法。",
-    "en": "Taiwan set a ten-year computing infrastructure target as a Vietnamese industry group sought metering rules for data centers straddling business and industrial tariffs."
+    "zh": "台灣提出十年 2GW 算力設施規劃並啟動碳排放交易試行平台，電價審議與越南資料中心電價分類同時待定；供應鏈端有斗山泰國 CCL 廠動工，美國則把晶背供電設計技術納入出口許可。",
+    "en": "Taiwan set a ten-year 2 GW computing target and launched an emissions trading trial while electricity rates in Taiwan and data center tariffs in Vietnam remain pending. In the supply chain, Doosan broke ground on a Thai laminate plant and the U.S. added backside power design technology to export licensing."
   },
   "highlights": [
     {
-      "id": "computing-capacity-and-tariffs",
-      "category": "global",
+      "id": "taiwan-computing-and-chip-turnover",
+      "category": "taiwan",
       "title": {
-        "zh": "台灣算力規劃與越南資料中心電價",
-        "en": "Taiwan computing targets and Vietnam data center tariffs"
+        "zh": "台灣算力規劃與半導體營收",
+        "en": "Taiwan computing targets and chip sector turnover"
       },
       "summary": {
-        "zh": "台灣政府提出十年建置至少 2GW 的算力設施目標。越南企業論壇工作小組要求主管機關明訂混合用途資料中心的電價與用電分攤。",
-        "en": "Taiwan set a ten-year computing infrastructure target of at least 2 GW. A Vietnam Business Forum working group asked for tariff and power allocation rules for mixed-use data centers."
+        "zh": "台灣政府提出十年建置至少 2GW 算力設施、帶動 1,000 億美元投資的規劃。上櫃半導體 11 月營收年增 86%，竹科管理局估 2027 年園區營業額可望達 2.95 兆元。",
+        "en": "Taiwan set a ten-year plan for at least 2 GW of computing infrastructure and US$100 billion in investment. TPEx semiconductor revenue rose 86% in November, and the Hsinchu park bureau sees 2027 turnover reaching NT$2.95 trillion."
       },
       "references": [
         {
           "date": "2026-12-13",
           "storyId": 1
         },
-        {
-          "date": "2026-12-13",
-          "storyId": 5
-        }
-      ]
-    },
-    {
-      "id": "taiwan-chip-sector-turnover",
-      "category": "taiwan",
-      "title": {
-        "zh": "上櫃半導體營收與竹科展望",
-        "en": "TPEx semiconductor revenue and Hsinchu outlook"
-      },
-      "summary": {
-        "zh": "上櫃半導體業 11 月營收年增 86%，櫃買中心指出高階記憶體銷售與價格的影響。中央社引述竹科管理局估計，2027 年園區營業額可望達 2.95 兆元。",
-        "en": "TPEx semiconductor revenue rose 86% in November, with the exchange citing high-end memory sales and pricing. CNA reported that the Hsinchu park bureau sees 2027 turnover reaching NT$2.95 trillion."
-      },
-      "references": [
         {
           "date": "2026-12-13",
           "storyId": 2
@@ -51,15 +33,41 @@
       ]
     },
     {
-      "id": "wafer-process-and-memory-back-end",
-      "category": "tech",
+      "id": "carbon-and-power-pricing",
+      "category": "global",
       "title": {
-        "zh": "台積電 A14 發表與馬來西亞記憶體後段計畫",
-        "en": "TSMC A14 presentation and Malaysia memory back-end plan"
+        "zh": "碳排放交易與電價審議",
+        "en": "Emissions trading and power pricing"
       },
       "summary": {
-        "zh": "IEDM 議程排定台積電發表 A14，摘要比較 A14 與 N2 的製程數據。韓媒引述 SK 海力士人員說明馬來西亞一般記憶體後段廠方向，場址未定。",
-        "en": "IEDM scheduled TSMC’s A14 presentation, and the abstract compares the process with N2. Korean media quoted SK hynix officials on a conventional memory back-end facility in Malaysia, with the site still undecided."
+        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣；經濟部電價審議會 12 月 16 日召開。越南企業論壇工作小組則要求釐清混合用途資料中心的電價與計量規則。",
+        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027, and its electricity rate panel meets December 16. A Vietnam Business Forum working group sought tariff and metering rules for mixed-use data centers."
+      },
+      "references": [
+        {
+          "date": "2026-12-14",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-13",
+          "storyId": 5
+        }
+      ]
+    },
+    {
+      "id": "process-memory-and-export-controls",
+      "category": "tech",
+      "title": {
+        "zh": "先進製程、記憶體與技術管制",
+        "en": "Advanced process, memory and technology controls"
+      },
+      "summary": {
+        "zh": "IEDM 議程排定台積電發表 A14，美國 BIS 將晶背供電設計軟體與技術納入全球出口許可。記憶體方面，SK 海力士人員說明馬來西亞後段廠方向，集邦預估 2027 年 NAND 位元供給成長高於需求。",
+        "en": "IEDM scheduled TSMC's A14 presentation, and the U.S. BIS added backside power design software and technology to global export licensing. In memory, SK hynix officials discussed a Malaysian back-end plant and TrendForce projected 2027 NAND supply growth above demand."
       },
       "references": [
         {
@@ -67,26 +75,64 @@
           "storyId": 4
         },
         {
+          "date": "2026-12-14",
+          "storyId": 3
+        },
+        {
           "date": "2026-12-13",
           "storyId": 7
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 4
         }
       ]
     },
     {
-      "id": "server-factory-automation",
+      "id": "ai-server-materials-and-modules",
       "category": "tech",
       "title": {
-        "zh": "緯創伺服器工廠自動化",
-        "en": "Wistron server factory automation"
+        "zh": "AI 伺服器材料、模組與工廠",
+        "en": "AI server materials, modules and factories"
       },
       "summary": {
-        "zh": "緯創公布與 NVIDIA 合作導入數位孿生、影像分析及熱流分析。應用包含製程品質與設計驗證，緯創未公布德州新廠量產驗收日期。",
-        "en": "Wistron described its work with NVIDIA on digital twins, video analysis and thermal modeling for process quality and design validation. It did not disclose a volume production acceptance date for the Texas plant."
+        "zh": "斗山在泰國動工興建 AI 伺服器用 CCL 廠，訊芯-KY 規劃 2027 年資本支出 20 億至 25 億元並擴充越南廠，晶呈的玻璃通孔製程獲客戶認證。緯創則說明德州伺服器工廠導入數位孿生與影像分析。",
+        "en": "Doosan broke ground on a Thai CCL plant for AI servers, ShunSin planned NT$2.0 billion to NT$2.5 billion in 2027 capex with Vietnam expansion, and Jingcheng's through-glass via process gained customer certification. Wistron described digital twins and video analysis at its Texas server plant."
       },
       "references": [
         {
+          "date": "2026-12-14",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 6
+        },
+        {
           "date": "2026-12-13",
           "storyId": 6
+        }
+      ]
+    },
+    {
+      "id": "ai-server-oversight",
+      "category": "global",
+      "title": {
+        "zh": "AI 伺服器流向查核",
+        "en": "AI server diversion oversight"
+      },
+      "summary": {
+        "zh": "路透報導新加坡 Megaspeed 前負責人卸任後仍透過上海關聯公司主導出貨。NVIDIA 表示將以自有系統供應區域雲端業者，並要求揭露最終使用者。",
+        "en": "Reuters reported that Megaspeed's former leader kept directing shipments through a Shanghai affiliate after stepping down. NVIDIA said it will supply regional cloud providers with systems it owns and require end-user disclosure."
+      },
+      "references": [
+        {
+          "date": "2026-12-14",
+          "storyId": 5
         }
       ]
     }

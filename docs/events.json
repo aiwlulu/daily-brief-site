@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
     {
       "id": "ocp-global-2026",
@@ -444,6 +444,58 @@
       }
     },
     {
+      "id": "nepcon-japan-2027",
+      "start": "2027-02-17",
+      "end": "2027-02-19",
+      "type": "packaging",
+      "region": "nea",
+      "name": {
+        "zh": "NEPCON JAPAN 2027 電子製造展",
+        "en": "NEPCON JAPAN 2027"
+      },
+      "place": {
+        "zh": "日本東京 · 東京國際展示場",
+        "en": "Tokyo Big Sight, Tokyo, Japan"
+      },
+      "focus": {
+        "zh": "電子組裝、IC 與感測器封裝、PCB、功率元件與模組及 EMS 與 ODM 等子展。",
+        "en": "Sub-shows on electronics assembly, IC and sensor packaging, PCBs, power devices and modules, and EMS and ODM."
+      },
+      "source": {
+        "name": {
+          "zh": "RX Japan · NEPCON JAPAN 展會資訊",
+          "en": "RX Japan · NEPCON JAPAN show information"
+        },
+        "url": "https://www.nepconjapan.jp/tokyo/en-gb/about.html"
+      }
+    },
+    {
+      "id": "semicon-korea-2027",
+      "start": "2027-02-17",
+      "end": "2027-02-19",
+      "type": "semiconductor",
+      "region": "nea",
+      "name": {
+        "zh": "SEMICON Korea 2027",
+        "en": "SEMICON Korea 2027"
+      },
+      "place": {
+        "zh": "南韓首爾 · COEX，另含 Westin Seoul Parnas 及 Grand InterContinental Seoul Parnas",
+        "en": "COEX, with Westin Seoul Parnas and Grand InterContinental Seoul Parnas, Seoul, South Korea"
+      },
+      "focus": {
+        "zh": "半導體設備、材料與記憶體製造供應鏈。",
+        "en": "Semiconductor equipment, materials and memory manufacturing supply chain."
+      },
+      "source": {
+        "name": {
+          "zh": "SEMI · SEMICON Korea 展會概覽",
+          "en": "SEMI · SEMICON Korea overview"
+        },
+        "url": "https://semiconkorea.org/en/about/overview"
+      }
+    },
+    {
       "id": "semicon-west-2027",
       "start": "2027-03-30",
       "end": "2027-04-01",
@@ -493,6 +545,32 @@
           "en": "OCP Foundation · events list"
         },
         "url": "https://www.opencompute.org/events/upcoming-events"
+      }
+    },
+    {
+      "id": "touch-taiwan-2027",
+      "start": "2027-04-21",
+      "end": "2027-04-23",
+      "type": "systems",
+      "region": "tw",
+      "name": {
+        "zh": "Touch Taiwan 2027 智慧顯示展",
+        "en": "Touch Taiwan 2027"
+      },
+      "place": {
+        "zh": "台灣台北 · 南港展覽館 1 館 4 樓",
+        "en": "Taipei Nangang Exhibition Center, Hall 1, 4F, Taipei, Taiwan"
+      },
+      "focus": {
+        "zh": "顯示器、面板級封裝與相關設備材料。官網標題寫作 Tech Taiwan 2027，內文仍稱 Touch Taiwan。",
+        "en": "Displays, panel-level packaging and related equipment and materials. The official site title reads Tech Taiwan 2027 while its description uses Touch Taiwan."
+      },
+      "source": {
+        "name": {
+          "zh": "Touch Taiwan · 官方網站展期與地點",
+          "en": "Touch Taiwan · Official dates and venue"
+        },
+        "url": "https://www.touchtaiwan.com/en/index.asp"
       }
     },
     {
@@ -548,9 +626,35 @@
       }
     },
     {
+      "id": "vlsi-symposium-2027",
+      "start": "2027-06-20",
+      "end": "2027-06-24",
+      "type": "research",
+      "region": "nea",
+      "name": {
+        "zh": "2027 VLSI 技術與電路研討會",
+        "en": "2027 Symposium on VLSI Technology and Circuits"
+      },
+      "place": {
+        "zh": "日本京都 · Rihga Royal Hotel Kyoto",
+        "en": "Rihga Royal Hotel Kyoto, Kyoto, Japan"
+      },
+      "focus": {
+        "zh": "先進製程技術與電路設計論文發表。",
+        "en": "Advanced process technology and circuit design papers."
+      },
+      "source": {
+        "name": {
+          "zh": "VLSI Symposium · 官方網站",
+          "en": "VLSI Symposium · Official site"
+        },
+        "url": "https://vlsisymposium.org/"
+      }
+    },
+    {
       "id": "ocp-apac-2027",
       "start": "2027-08-10",
-      "end": "2027-08-11",
+      "end": "2027-08-12",
       "type": "datacenter",
       "region": "tw",
       "name": {
@@ -562,15 +666,15 @@
         "en": "Taipei, Taiwan"
       },
       "focus": {
-        "zh": "亞太開放運算供應鏈；OCP 另一頁列 8/9 至 8/11",
-        "en": "Asia-Pacific open compute supply chain; another OCP page lists August 9-11"
+        "zh": "亞太開放運算供應鏈。主辦方峰會頁列 8 月 10 日至 12 日三天議程，尚未公布會場；OCP 活動列表曾列不同日期。",
+        "en": "Asia-Pacific open compute supply chain. The organizer's summit page lists a three-day program from August 10 to 12 with no venue yet; OCP's events list has shown different dates."
       },
       "source": {
         "name": {
-          "zh": "OCP Foundation · 活動列表",
-          "en": "OCP Foundation · events list"
+          "zh": "OCP Foundation · 2027 OCP APAC Summit",
+          "en": "OCP Foundation · 2027 OCP APAC Summit"
         },
-        "url": "https://www.opencompute.org/events/upcoming-events"
+        "url": "https://www.opencompute.org/events/ocp-summit/2027-ocp-apac-summit/"
       }
     },
     {
@@ -1091,6 +1195,32 @@
           "en": "ASP-DAC · Organizing committee and conference details"
         },
         "url": "https://www.aspdac.com/aspdac2027/committee/a_oc/"
+      }
+    },
+    {
+      "id": "semicon-japan-2027",
+      "start": "2027-12-15",
+      "end": "2027-12-17",
+      "type": "semiconductor",
+      "region": "nea",
+      "name": {
+        "zh": "SEMICON Japan 2027",
+        "en": "SEMICON Japan 2027"
+      },
+      "place": {
+        "zh": "日本東京 · 東京國際展示場",
+        "en": "Tokyo Big Sight, Tokyo, Japan"
+      },
+      "focus": {
+        "zh": "半導體設備、材料與後段製程。",
+        "en": "Semiconductor equipment, materials and back-end processes."
+      },
+      "source": {
+        "name": {
+          "zh": "SEMI · SEMICON Japan 官方網站",
+          "en": "SEMI · SEMICON Japan official site"
+        },
+        "url": "https://semiconjapan.org/"
       }
     }
   ]

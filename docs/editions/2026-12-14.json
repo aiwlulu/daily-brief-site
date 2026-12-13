@@ -1,0 +1,1466 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-13T10:36:56+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞半導體、封裝材料、記憶體、資料中心與電力政策",
+      "en": "Taiwan and Southeast Asian semiconductors, packaging materials, memory, data centers and power policy"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台積電、日月光與台灣美光等業者 2027 年起參與碳排放交易試行拍賣，同一週斗山在泰國動工興建 AI 伺服器用基板材料廠，集邦則預估伺服器占 NAND 需求比重升至 57.7%。",
+    "en": "TSMC, ASE and Micron Taiwan will join emissions trading trial auctions from 2027, while Doosan broke ground on an AI server laminate plant in Thailand and TrendForce projected servers will take 57.7% of NAND demand."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台灣碳排放交易試行平台 12 月 11 日啟動，台積電、聯電、日月光、台灣美光與台電等 19 家企業集團 2027 年 3 月起優先參與拍賣。",
+        "en": "Taiwan's emissions trading trial platform launched December 11, with 19 business groups including TSMC, UMC, ASE, Micron Taiwan and Taipower joining auctions from March 2027."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "斗山在泰國北欖府動工興建 1,800 億韓元的 AI 伺服器用 CCL 廠，2028 年第 2 季商轉，產能未公布。",
+        "en": "Doosan broke ground on a 180 billion won CCL plant for AI servers in Samut Prakan, Thailand, targeting commercial operation in Q2 2028, with capacity undisclosed."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "美國 BIS 將晶背供電設計軟體與技術及量子冷卻設備納入全球許可，排定 12 月 15 日刊登，已製成晶片不受新增管制。",
+        "en": "The U.S. BIS added global licence requirements for backside power design tools and quantum cooling gear, due for publication December 15, leaving finished chips outside the new controls."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "路透報導 Megaspeed 前負責人卸任後仍透過上海關聯公司主導出貨；NVIDIA 稱 Vera Rubin 將以自有系統供應區域雲端業者。",
+        "en": "Reuters reported Megaspeed's former leader kept directing shipments via a Shanghai affiliate, and NVIDIA said it will supply Vera Rubin to regional clouds only as systems it owns."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "集邦預估 2027 年 NAND 位元供給成長 25% 至 30%，高於需求的 15% 至 20%，2027 年第 1 季合約價持平至下滑 5%。",
+        "en": "TrendForce projects 2027 NAND bit supply growth of 25% to 30% against demand of 15% to 20%, with Q1 2027 contract prices flat to down 5%."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "taiwan-ets-trial-platform",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣碳排放交易試行平台啟動，台積電等 19 家企業集團 2027 年起優先參與",
+        "en": "Taiwan launches an emissions trading trial platform, with 19 business groups including TSMC joining from 2027"
+      },
+      "summary": {
+        "zh": "台灣碳權交易所與臺灣證券交易所 12 月 11 日在台北啟動碳排放交易（TW ETS）試行平台，由台積電、聯電、日月光集團、台灣美光及台電等 19 家企業集團組成的綠色成長聯盟優先參與試行拍賣。經濟日報報導，2027 年 1 月起建立帳戶及核配，3 月開始拍賣，2028 年導入交易；試行期間未設排放總量上限。",
+        "en": "Taiwan Carbon Exchange and the Taiwan Stock Exchange launched a trial platform for Taiwan's emissions trading system (TW ETS) in Taipei on December 11, with a Green Growth Alliance of 19 business groups, including TSMC, UMC, ASE, Micron Taiwan and Taipower, taking part first. Economic Daily News reported that account setup and allocation start in January 2027, auctions in March and trading in 2028, with no overall emissions cap set for the trial."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "經濟日報列出的聯盟成員包括台積電、聯電、日月光集團、台灣美光、華碩、台電、中油、台泥、中鋼及長春石化，涵蓋晶圓代工、封裝測試、記憶體、電力與基礎材料。工商時報報導，碳交所與歐洲能源交易所（EEX）合作，引進歐盟市場經驗與技術協助試行拍賣，平台將每月定期辦理拍賣。",
+            "en": "Members named by Economic Daily News include TSMC, UMC, ASE, Micron Taiwan, ASUS, Taipower, CPC, Taiwan Cement, China Steel and Chang Chun Petrochemical, spanning foundry, packaging and test, memory, power and basic materials. Commercial Times reported that the exchange is working with the European Energy Exchange (EEX) on the trial auctions, which are to be held monthly."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "環境部氣候變遷署署長蔡玲儀表示，要達成 2035 年較 2005 年減碳 40% 的目標，須靠排放交易平台加把勁；工商時報引述的規劃為 2027 年試行拍賣、2028 年導入交易、2029 年完成結算與評估。她說明 2030 年起碳費與排放交易雙軌並行，同一事業不會同時被徵收碳費又被要求購買排放額度。碳交所董事長林修銘稱試行平台啟動是碳定價的新里程碑，經濟部官員則以壓力測試沙盒形容平台。",
+            "en": "Tsai Ling-yi, head of the Ministry of Environment's Climate Change Administration, said meeting the goal of a 40% cut from 2005 levels by 2035 requires the trading platform to contribute more. Commercial Times quoted a plan for trial auctions in 2027, trading in 2028 and settlement and review in 2029. Tsai said the carbon fee and trading system would run in parallel from 2030, and no entity would pay the fee and also be required to buy allowances. Exchange chairman Lin Hsiu-ming called the launch a new milestone for carbon pricing, and an economics ministry official described the platform as a stress-test sandbox."
+          }
+        }
+      ],
+      "metric": "19 家集團",
+      "metricLabel": {
+        "zh": "優先參與試行拍賣的企業集團",
+        "en": "Business groups joining the trial auctions first"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 試行平台啟動與參與企業",
+            "en": "Economic Daily News · Platform launch and participants"
+          },
+          "url": "https://udn.com/news/story/7238/9935175",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 氣候變遷署說明時程與雙軌制",
+            "en": "CNA · Climate agency on timeline and dual track"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612110254.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報 · 綠色成長聯盟與 EEX 合作",
+            "en": "Commercial Times · Green Growth Alliance and EEX partnership"
+          },
+          "url": "https://www.ctee.com.tw/news/20261211701762-430201",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓代工；封裝測試；記憶體；電力；碳定價政策",
+          "en": "Foundry; packaging and test; memory; power; carbon pricing policy"
+        },
+        "chain": {
+          "zh": "晶圓製造、封測與記憶體至電力業者的碳定價",
+          "en": "Carbon pricing across wafer fabs, packaging and test, memory and power utilities"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "首批參與者包含晶圓代工、封測、記憶體與電力業者。",
+            "en": "The first participants include foundry, packaging and test, memory and power companies."
+          },
+          "timing": {
+            "zh": "12 月 11 日啟動；2027 年 1 月起帳戶與核配，3 月起拍賣，2028 年導入交易。",
+            "en": "Launched December 11; accounts and allocation from January 2027, auctions from March and trading from 2028."
+          },
+          "unknowns": {
+            "zh": "報導未公布配額數量、拍賣底價或個別企業核配，試行期間亦未設總量上限；啟動典禮會場未見公開。主管機關的原始公告未能查閱，參與名單以媒體報導為準。",
+            "en": "Reports did not disclose allowance volumes, reserve prices or company allocations, and the trial has no overall cap. The launch venue was not published, and the participant list relies on media reports rather than the regulator's own release."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2035 年減碳目標",
+            "en": "2035 emissions reduction target"
+          },
+          "current": 0.4,
+          "unit": "%",
+          "period": {
+            "zh": "2035 年相較 2005 年",
+            "en": "2035 versus 2005"
+          },
+          "owner": {
+            "zh": "環境部氣候變遷署，由中央社報導",
+            "en": "Climate Change Administration, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110254.aspx",
+          "kind": "官方陳述，政策目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對服務晶圓廠、封測廠與電力業者的精密電源及量測設備業者而言，值得追問的是核配是否會帶動製程設備能耗量測與排放盤查需求，以及各廠的核配基準如何訂定。試行期不涉及實際金流也未設總量上限，對設備採購規格的影響尚無法判斷。",
+        "en": "For precision power and measurement suppliers serving fabs, packaging plants and utilities, the questions are whether allocation will require finer energy metering on process tools and how plant-level baselines are set. With no cash settlement and no cap during the trial, any effect on equipment specifications remains unclear."
+      },
+      "location": {
+        "zh": "啟動典禮舉辦城市為台灣台北，報導未載明會場。",
+        "en": "Launch ceremony held in Taipei, Taiwan; reports did not name the venue."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "doosan-thailand-ccl-plant",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "斗山在泰國北欖府動工興建 AI 伺服器用銅箔基板廠，投資 1,800 億韓元",
+        "en": "Doosan breaks ground on a Thai copper clad laminate plant for AI servers, investing 180 billion won"
+      },
+      "summary": {
+        "zh": "韓國時報引述韓聯社報導，斗山集團 12 月 11 日在泰國北欖府 Bang Bo 區的 Araya 工業區動工興建銅箔基板（CCL）廠，投資 1,800 億韓元（約 1.36 億美元），規劃 2028 年第 1 季試產、第 2 季商轉。斗山說明，CCL 用於資料中心 AI 加速器、網路交換器與光模組的印刷電路板；新廠產能未公布，將依需求分階段擴充。",
+        "en": "Doosan began building a copper clad laminate (CCL) plant at Araya Industrial Park in Bang Bo, Samut Prakan, Thailand, on December 11, investing 180 billion won (about US$136 million), Yonhap reported via The Korea Times. Trial production is planned for the first quarter of 2028 and commercial operation for the second quarter. Doosan said the material goes into circuit boards for AI accelerators, network switches and optical modules in data centers, and the plant will add capacity in phases with demand."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "CCL 是印刷電路板的基礎材料，位於 AI 伺服器板卡與高速網路設備的上游；The Elec 報導，高階 CCL 用於降低 AI 加速器的高速訊號損耗。斗山目前在韓國有 4 座、中國 1 座 CCL 廠，泰國廠是其首座東南亞生產據點。斗山 9 月公布在韓國與中國合計 9,700 億韓元的 CCL 設備投資計畫，11 月另表示將投入 5,500 億韓元擴建中國廠，預定 2028 年下半年營運。",
+            "en": "CCL is the base material for printed circuit boards, upstream of AI server boards and high-speed networking gear. The Elec reported that high-end CCL is used to reduce high-speed signal loss in AI accelerators. Doosan runs four CCL plants in South Korea and one in China, and the Thai site is its first production base in Southeast Asia. In September it announced a combined 970 billion won CCL investment plan for Korea and China, and in November said it would spend 550 billion won expanding its China plant, with operations from the second half of 2028."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "The Elec 報導，泰國投資案於 4 月首度公布，廠區面積約 7.3 萬平方公尺。出席動工典禮的包括斗山公司社長 Yoo Seung-woo、電子事業群負責人 Kim In-wook、韓國駐泰大使 Park Yong-min 及韓國進出口銀行副行長 Shin Yoo-geun。Yoo 表示，泰國廠是斗山在東南亞的首座生產基地，用以回應客戶分散供應鏈的需求。",
+            "en": "The Elec reported that the Thai investment was first announced in April and the site covers about 73,000 square meters. Attendees included Doosan Corp. president Yoo Seung-woo, Electronics Business Group head Kim In-wook, South Korean ambassador to Thailand Park Yong-min and Export-Import Bank of Korea vice president Shin Yoo-geun. Yoo said the plant is Doosan's first production base in Southeast Asia and responds to customer demand for supply chain diversification."
+          }
+        }
+      ],
+      "metric": "1.36 億美元",
+      "metricLabel": {
+        "zh": "泰國 CCL 廠投資額（1,800 億韓元）",
+        "en": "Thai CCL plant investment (180 billion won)"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "韓國時報 · 韓聯社報導泰國 CCL 廠動工",
+            "en": "The Korea Times · Yonhap on Thai CCL plant groundbreaking"
+          },
+          "url": "https://www.koreatimes.co.kr/business/companies/20261211/doosan-begins-construction-of-136-mil-ccl-plant-in-thailand",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Elec · 泰國廠面積、時程與出席者",
+            "en": "The Elec · Thai plant size, schedule and attendees"
+          },
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16390",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "泰國；韓國",
+          "en": "Thailand; South Korea"
+        },
+        "industries": {
+          "zh": "材料；PCB 基板；AI 伺服器；網路設備",
+          "en": "Materials; PCB substrates; AI servers; networking equipment"
+        },
+        "chain": {
+          "zh": "基板材料至伺服器整機",
+          "en": "Laminate materials through servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "斗山在泰國投資 1,800 億韓元興建 CCL 廠。",
+            "en": "Doosan is investing 180 billion won in a Thai CCL plant."
+          },
+          "demand": {
+            "zh": "斗山稱新廠回應客戶分散供應鏈的需求，未公布客戶或訂單量。",
+            "en": "Doosan cited customer demand for supply chain diversification but named no customers or volumes."
+          },
+          "fdi": {
+            "zh": "韓國企業在泰國新設生產據點，投資額 1,800 億韓元。",
+            "en": "A Korean company is setting up a new production base in Thailand with a 180 billion won investment."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "CCL 是 AI 伺服器與網路設備電路板的上游材料。",
+            "en": "CCL is an upstream material for circuit boards in AI servers and networking equipment."
+          },
+          "timing": {
+            "zh": "12 月 11 日動工，2028 年第 1 季試產、第 2 季商轉。",
+            "en": "Groundbreaking December 11; trial production in Q1 2028 and commercial operation in Q2 2028."
+          },
+          "unknowns": {
+            "zh": "斗山未公布月產能、客戶、泰國投資獎勵狀態及僱用人數；斗山原始新聞稿無法開啟，數字來自韓國媒體報導。",
+            "en": "Doosan did not disclose monthly capacity, customers, Thai investment incentive status or headcount. Its own press release could not be opened, so the figures come from Korean media."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "泰國 CCL 廠投資額",
+            "en": "Thai CCL plant investment"
+          },
+          "current": 0.136,
+          "unit": "USD billion",
+          "period": {
+            "zh": "建廠計畫",
+            "en": "Plant construction plan"
+          },
+          "owner": {
+            "zh": "斗山，由韓國時報報導",
+            "en": "Doosan, reported by The Korea Times"
+          },
+          "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261211/doosan-begins-construction-of-136-mil-ccl-plant-in-thailand",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "廠區面積",
+            "en": "Site area"
+          },
+          "current": 73000,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "建廠計畫",
+            "en": "Plant construction plan"
+          },
+          "owner": {
+            "zh": "The Elec",
+            "en": "The Elec"
+          },
+          "sourceUrl": "https://www.thelec.net/news/articleView.html?idxno=16390",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應 PCB 與伺服器製造電源及量測設備的業者而言，值得追問的是新廠的壓合、烘烤等熱製程設備由誰供應，以及分階段擴產的第一期規模。產能、客戶與設備採購時程均未公布，現階段無法判斷需求規模。",
+        "en": "For power and measurement suppliers to PCB and server manufacturing, the open questions are who supplies the plant's lamination and curing equipment and how large the first phase will be. Capacity, customers and equipment purchase timing are undisclosed, so demand scale cannot be judged yet."
+      },
+      "location": {
+        "zh": "項目場址：泰國北欖府 Bang Bo 區 Araya 工業區。",
+        "en": "Project site: Araya Industrial Park, Bang Bo district, Samut Prakan province, Thailand."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "us-bis-quantum-bspd-controls",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "美國商務部將晶背供電設計軟體與技術、量子冷卻設備納入全球出口許可",
+        "en": "U.S. Commerce adds global licence requirements for backside power design tools and quantum cooling equipment"
+      },
+      "summary": {
+        "zh": "美國商務部工業暨安全局（BIS）12 月 11 日向聯邦公報提交「關鍵量子與半導體技術管制」規則，排定 12 月 15 日刊登。中央社引述路透與法新社，管制項目包括大型氦冷卻系統、低溫電子設計自動化軟體、超穩定諧振腔，以及晶背供電（BSPD）軟體與技術；產業媒體 Converge Digest 報導，規則 12 月 15 日生效，已製成的 BSPD 晶片不在新增範圍。",
+        "en": "The U.S. Bureau of Industry and Security filed a rule on critical quantum and semiconductor technologies with the Federal Register on December 11, scheduled for publication on December 15. CNA, citing Reuters and AFP, reported that the controls cover large helium cooling systems, cryogenic chip design software, ultra-stable resonator cavities and backside power delivery (BSPD) software and technology. Trade outlet Converge Digest reported that the rule takes effect December 15 and does not change controls on finished BSPD chips."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "晶背供電是將電源傳輸結構置於晶片背面的積體電路設計方式，新規範針對其設計軟體與技術，而非成品晶片。Converge Digest 列出的出口管制分類包括 3A004 氦冷卻系統（4.5K 時至少 1,500W）、3D008 低溫 CMOS 設計軟體、6A004、6A005 與 6C004 項下的諧振腔及基板，以及 3D007 與 3E005 的 BSPD 設計軟體與技術。",
+            "en": "Backside power delivery places power distribution structures on the back of a chip, and the rule targets the design software and technology rather than finished chips. Converge Digest listed the control entries as 3A004 helium refrigeration (at least 1,500 W at 4.5 K), 3D008 cryogenic CMOS design software, resonator cavities and blanks under 6A004, 6A005 and 6C004, and 3D007 and 3E005 for BSPD design software and technology."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "商務部聲明表示，妥善管制量子與先進半導體技術至關重要，以防止相關技術被用於破壞穩定的軍事現代化及其他涉及國安疑慮的用途。Converge Digest 報導，許可例外僅限 GOV 及適用 A:5 國家組的 STA，已在運往出口港途中的貨物可於 30 天內依原規定出貨，意見徵詢截止日為 2027 年 2 月 13 日。",
+            "en": "The Commerce Department said controlling quantum and advanced semiconductor technologies is critical to prevent their use in destabilizing military modernization and other national security concerns. Converge Digest reported that only the GOV exception and STA for Country Group A:5 remain available, shipments already en route to a port of export may proceed under prior rules within 30 days, and comments are due February 13, 2027."
+          }
+        }
+      ],
+      "metric": "12/15 生效",
+      "metricLabel": {
+        "zh": "全球許可要求生效日（產業媒體報導）",
+        "en": "Effective date of global licence requirement (trade press)"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "美國聯邦公報 · 公開檢閱文件 2026-25447",
+            "en": "Federal Register · Public inspection document 2026-25447"
+          },
+          "url": "https://www.federalregister.gov/d/2026-25447",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 美國擴大量子與半導體技術管制",
+            "en": "CNA · U.S. expands quantum and chip technology controls"
+          },
+          "url": "https://www.cna.com.tw/news/aopl/202612120115.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Converge Digest · 管制分類與生效條件",
+            "en": "Converge Digest · Control entries and effective terms"
+          },
+          "url": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/",
+          "type": "Source-limited"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "美國；全球",
+          "en": "United States; global"
+        },
+        "industries": {
+          "zh": "晶片設計；晶圓製造；設備；量子運算",
+          "en": "Chip design; wafer fabrication; equipment; quantum computing"
+        },
+        "chain": {
+          "zh": "晶片設計與設備至晶圓製造",
+          "en": "Chip design and equipment through wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "管制對象含晶背供電積體電路的設計軟體與技術，以及量子設備使用的冷卻系統。",
+            "en": "The controls cover design software and technology for backside power chips and cooling systems used in quantum equipment."
+          },
+          "timing": {
+            "zh": "12 月 11 日提交公開檢閱，排定 12 月 15 日刊登並生效。",
+            "en": "Filed for public inspection December 11, scheduled for publication and effect December 15."
+          },
+          "unknowns": {
+            "zh": "聯邦公報公開檢閱頁面僅列標題與日期，管制分類、許可例外與意見截止日出自產業媒體，須以 12 月 15 日正式版本核對。各篇報導未提及台灣或特定企業。",
+            "en": "The public inspection page lists only the title and dates; control entries, exceptions and the comment deadline come from trade press and should be checked against the December 15 official text. None of the reports mention Taiwan or specific companies."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對提供低溫系統電源與量測儀器的業者而言，值得追問的是氦冷卻系統門檻是否涵蓋自家供應的子系統，以及晶背供電設計技術管制是否影響與晶圓廠的製程共同開發。正式規則全文尚未刊登，適用範圍仍待確認。",
+        "en": "For suppliers of power and measurement instruments for cryogenic systems, the questions are whether the helium cooling threshold reaches subsystems they supply and whether the BSPD design technology controls affect joint process development with fabs. The official text is not yet published, so scope remains unconfirmed."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "trendforce-nand-2027-outlook",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "集邦預估 2027 年 NAND Flash 位元供給成長 25% 至 30%，高於需求",
+        "en": "TrendForce projects 2027 NAND bit supply growth of 25% to 30%, outpacing demand"
+      },
+      "summary": {
+        "zh": "中央社 12 月 12 日在新竹報導，集邦科技分析師敖國鋒預估 2027 年全球 NAND Flash 位元供給成長 25% 至 30%，需求成長約 15% 至 20%，價格可能開始修正。集邦預估第 4 季合約價上揚約 8% 至 13%，2027 年第 1 季持平至下滑 5%；伺服器占需求比重將由 2026 年的 44.9% 升至 57.7%。",
+        "en": "TrendForce analyst Ao Guo-feng projected that global NAND flash bit supply will grow 25% to 30% in 2027 against demand growth of about 15% to 20%, CNA reported from Hsinchu on December 12, and said prices may begin to correct. TrendForce expects contract prices to rise about 8% to 13% in the fourth quarter and range from flat to down 5% in the first quarter of 2027, with servers' share of demand rising from 44.9% in 2026 to 57.7%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "集邦預估伺服器將是 NAND Flash 最大應用，個人電腦占需求比重由 13.9% 降至 9.3%，智慧型手機由 24.5% 降至 19.2%。集邦認為記憶體供給吃緊與成本上升使個人電腦與手機銷量承受壓力，2027 年出貨量將較 2026 年下滑，中國雲端服務業者需求也已下調。",
+            "en": "TrendForce expects servers to be the largest NAND application, with PCs falling from 13.9% to 9.3% of demand and smartphones from 24.5% to 19.2%. It said tight memory supply and rising costs are weighing on PC and phone sales, which it expects to decline in 2027, and that demand from Chinese cloud service providers has been revised down."
+          }
+        },
+        {
+          "label": {
+            "zh": "解讀數字",
+            "en": "Reading the numbers"
+          },
+          "text": {
+            "zh": "供需成長率與合約價皆為集邦預測，並非廠商實績。需求占比以 NAND Flash 總需求為分母，2026 年與 2027 年數字皆出自同一份預測。",
+            "en": "The growth rates and contract prices are TrendForce forecasts, not company results. Demand shares use total NAND demand as the denominator, and both the 2026 and 2027 figures come from the same forecast."
+          }
+        }
+      ],
+      "metric": "57.7%",
+      "metricLabel": {
+        "zh": "2027 年伺服器占 NAND 需求比重（預估）",
+        "en": "Servers' projected share of 2027 NAND demand"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 集邦 2027 年 NAND Flash 展望",
+            "en": "CNA · TrendForce 2027 NAND outlook"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-12",
+        "countries": {
+          "zh": "全球；台灣",
+          "en": "Global; Taiwan"
+        },
+        "industries": {
+          "zh": "NAND；記憶體；SSD；伺服器",
+          "en": "NAND; memory; SSD; servers"
+        },
+        "chain": {
+          "zh": "NAND 記憶體至伺服器",
+          "en": "NAND memory through servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "集邦預估 2027 年位元需求成長約 15% 至 20%，伺服器占比升至 57.7%。",
+            "en": "TrendForce projects 2027 bit demand growth of about 15% to 20%, with servers rising to 57.7% of demand."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "伺服器在 NAND Flash 需求中的占比預估上升。",
+            "en": "Servers' projected share of NAND demand is rising."
+          },
+          "timing": {
+            "zh": "12 月 12 日於新竹發表，涵蓋 2026 年第 4 季至 2027 年。",
+            "en": "Presented December 12 in Hsinchu, covering Q4 2026 through 2027."
+          },
+          "unknowns": {
+            "zh": "數字為第三方預測，集邦官網未見同日新聞稿；報導未拆解企業級 SSD 與其他伺服器儲存的需求。",
+            "en": "These are third-party forecasts, and no matching TrendForce release was found for the same day. The report does not separate enterprise SSD from other server storage demand."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "伺服器占 NAND Flash 需求比重",
+            "en": "Servers' share of NAND demand"
+          },
+          "current": 0.577,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年預估",
+            "en": "2027 forecast"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": 0.449,
+          "basePeriod": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "已公布"
+        },
+        {
+          "name": {
+            "zh": "位元供給成長率下限",
+            "en": "Bit supply growth, low end"
+          },
+          "current": 0.25,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年預估",
+            "en": "2027 forecast"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "位元供給成長率上限",
+            "en": "Bit supply growth, high end"
+          },
+          "current": 0.3,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年預估",
+            "en": "2027 forecast"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "位元需求成長率下限",
+            "en": "Bit demand growth, low end"
+          },
+          "current": 0.15,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年預估",
+            "en": "2027 forecast"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "位元需求成長率上限",
+            "en": "Bit demand growth, high end"
+          },
+          "current": 0.2,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年預估",
+            "en": "2027 forecast"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應記憶體晶圓廠蝕刻與沉積電源的業者而言，值得追問的是供給成長是否來自既有廠的製程轉換，或需要新增產能與設備。這些數字為第三方預測，未揭露各廠擴產計畫，無法直接推估設備需求。",
+        "en": "For suppliers of etch and deposition power to memory fabs, the key question is whether supply growth comes from node transitions at existing fabs or from new capacity and tools. The figures are third-party forecasts without fab-level expansion plans, so equipment demand cannot be inferred directly."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "nvidia-asean-server-shipment-pause-ft-november-2026",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：路透稱 Megaspeed 前負責人卸任後仍透過上海關聯公司主導業務",
+        "en": "Follow-up: Reuters says Megaspeed's former leader kept directing business through a Shanghai affiliate"
+      },
+      "summary": {
+        "zh": "路透 12 月 12 日報導，新加坡雲端業者 Megaspeed 表示 Alice Huang 已於 2025 年 8 月 30 日卸任，但她其後仍透過 Shanghai Longteng Zhisuan Data Group 主導客戶訂單、伺服器出貨與雲端服務，直到 2026 年 5 月由高層 Wang Chu 接手。路透並指出，美方 2025 年 5 月向 NVIDIA 索取 Megaspeed 採購紀錄，Huang 本人及家屬未遭起訴。",
+        "en": "Reuters reported on December 12 that Singapore cloud provider Megaspeed says Alice Huang left on August 30, 2025, yet she continued directing customer orders, server shipments and cloud services through Shanghai Longteng Zhisuan Data Group until executive Wang Chu took control in May 2026. Reuters said U.S. authorities requested Megaspeed purchase records from NVIDIA in May 2025, and that Huang and her family members have not been charged."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "DCD 報導，NVIDIA 執行長黃仁勳 12 月 10 日向美國眾議院情報委員會提交聲明，表示將以 NVIDIA 保有所有權的完整整合系統供應區域雲端業者，並計畫僅在此框架下向區域雲端業者提供 Vera Rubin。雲端業者須向 NVIDIA 揭露最終使用者並取得美國政府許可，NVIDIA 將進行實地查核，並以 Fleet Intelligence 驗證 GPU 身分與位置；聲明表示措施即刻實施。",
+            "en": "DCD reported that NVIDIA chief executive Jensen Huang told the U.S. House intelligence committee on December 10 that NVIDIA will supply regional cloud providers with complete integrated systems it owns for their useful life, and plans to offer Vera Rubin to them only under that framework. Providers must disclose end users and obtain U.S. government licences, and NVIDIA will conduct physical inspections and use Fleet Intelligence to verify GPU identity and location, starting immediately."
+          }
+        },
+        {
+          "label": {
+            "zh": "新揭露內容",
+            "en": "Newly reported details"
+          },
+          "text": {
+            "zh": "路透引述公司紀錄指出，Longteng 的控股權於 2026 年 1 月由 Alice Huang 的姊妹轉給 Wang Chu，且至少 45 家中國投資公司與資料中心業者與其家族有關。路透稱 Longteng 員工曾推銷在中國銷售及租用受美國出口管制的 B300 晶片；NVIDIA 於 2025 年 6 月把 Megaspeed 列入內部限制銷售名單。",
+            "en": "Reuters cited corporate records showing a controlling stake in Longteng moved from Alice Huang's sister to Wang Chu in January 2026, and linking at least 45 Chinese investment firms and data center operators to her family. It said Longteng staff promoted sales and rentals of export-restricted B300 chips in China, and NVIDIA placed Megaspeed on an internal restricted list in June 2025."
+          }
+        }
+      ],
+      "metric": "45 家",
+      "metricLabel": {
+        "zh": "公司紀錄中與其家族相關的中國企業",
+        "en": "Chinese firms linked to her family in corporate records"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透（Yahoo Finance 轉載） · Megaspeed 前負責人與上海關聯公司",
+            "en": "Reuters via Yahoo Finance · Megaspeed's former leader and Shanghai affiliate"
+          },
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "DCD · NVIDIA 區域雲端供應框架",
+            "en": "DCD · NVIDIA regional cloud supply framework"
+          },
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-12",
+        "countries": {
+          "zh": "新加坡；美國；中國",
+          "en": "Singapore; United States; China"
+        },
+        "industries": {
+          "zh": "AI 伺服器；資料中心；出口管制",
+          "en": "AI servers; data centers; export controls"
+        },
+        "chain": {
+          "zh": "AI 伺服器至資料中心",
+          "en": "AI servers through data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "NVIDIA 表示 Vera Rubin 將僅以其保有所有權的系統供應區域雲端業者。",
+            "en": "NVIDIA said it will supply Vera Rubin to regional cloud providers only as systems it owns."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "涉及 AI 伺服器流向與區域雲端業者的供貨模式。",
+            "en": "The story concerns AI server flows and the supply model for regional cloud providers."
+          },
+          "timing": {
+            "zh": "黃仁勳聲明 12 月 10 日提交，路透 12 月 12 日報導新內容。",
+            "en": "Huang's statement was submitted December 10; Reuters reported the new details December 12."
+          },
+          "unknowns": {
+            "zh": "路透表示 Alice Huang 對 Megaspeed 及關聯企業的實際控制程度仍不明，報導未附 Megaspeed 或 NVIDIA 新回應。黃仁勳聲明未點名國家或代工夥伴，也未說明出貨量。",
+            "en": "Reuters said the extent of Alice Huang's remaining control is unclear, and no new comment from Megaspeed or NVIDIA was included. Huang's statement named no countries or manufacturing partners and gave no volumes."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "與其家族相關的中國投資公司及資料中心業者",
+            "en": "Chinese investment firms and data center operators linked to her family"
+          },
+          "current": 45,
+          "unit": "家",
+          "period": {
+            "zh": "截至 2026 年 12 月報導",
+            "en": "As reported December 2026"
+          },
+          "owner": {
+            "zh": "路透，依公司紀錄",
+            "en": "Reuters, based on corporate records"
+          },
+          "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應資料中心電源與監測設備的業者而言，值得追問的是 NVIDIA 保有所有權的系統是否改由其指定的整合商交付，以及實地查核是否需要額外的用電與位置監測設備。框架細節與實施國家未公布，供應鏈分工仍不明。",
+        "en": "For data center power and monitoring suppliers, the questions are whether NVIDIA-owned systems will be delivered through integrators it designates and whether inspections will need added power and location monitoring. Framework details and covered countries are unpublished, so the division of supply chain roles is unclear."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "jingcheng-specialty-gas-tgv-capacity-nov2026",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：晶呈以雷射搭配自有蝕刻氣體完成玻璃通孔，已獲客戶認證",
+        "en": "Follow-up: Jingcheng completes through-glass vias with lasers and its own etching gas, gaining customer certification"
+      },
+      "summary": {
+        "zh": "中央社 12 月 13 日報導，特用氣體廠晶呈科技以自訂規格的雷射機台搭配自有化學蝕刻氣體完成玻璃通孔（TGV），已獲客戶認證，但公司表示須整體產業鏈就緒才能大量生產。應用涵蓋 AI 先進封裝、光纖陣列單元、共同封裝光學（CPO）及探針卡，蝕刻氣體配方不對外販售給半導體業者。",
+        "en": "Specialty gas maker Jingcheng has completed through-glass vias (TGV) using lasers built to its specifications and its own chemical etching gas, and has customer certification, CNA reported on December 13. The company said volume production depends on the wider supply chain being ready. Target uses include AI advanced packaging, fiber array units, co-packaged optics (CPO) and probe cards, and the etching gas formula will not be sold to chipmakers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "晶呈表示，其已鑽孔的玻璃基板可用於大型 IC 載板與光纖陣列單元，PCB 業者可用以替代 BT 載板；公司銷售的是玻璃基板，不是封裝晶片。報導提到群創、友達與宸鴻已投入 TGV 領域，大立光 6 月下旬以來 8 度公告在台中取得土地與廠房，累計約 94 億元，用於布局 CPO。",
+            "en": "Jingcheng said its drilled glass panels can be used in large IC substrates and fiber array units, and PCB makers could use them in place of BT substrates. It sells glass panels, not packaged chips. The report noted that Innolux, AUO and TPK have entered TGV, and that Largan has announced eight land and plant purchases in Taichung since late June, about NT$9.4 billion in total, for its CPO business."
+          }
+        }
+      ],
+      "metric": "客戶認證",
+      "metricLabel": {
+        "zh": "TGV 製程進度",
+        "en": "TGV process status"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 晶呈 TGV 製程與應用",
+            "en": "CNA · Jingcheng TGV process and applications"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612130028.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-13",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "材料；先進封裝；載板；CPO",
+          "en": "Materials; advanced packaging; substrates; CPO"
+        },
+        "chain": {
+          "zh": "特用氣體材料至先進封裝與載板",
+          "en": "Specialty gas materials through advanced packaging and substrates"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "玻璃通孔基板可用於先進封裝、IC 載板與光學模組。",
+            "en": "Through-glass via panels can be used in advanced packaging, IC substrates and optical modules."
+          },
+          "timing": {
+            "zh": "12 月 13 日報導，未公布量產時程。",
+            "en": "Reported December 13, with no volume production schedule."
+          },
+          "unknowns": {
+            "zh": "報導未具名發言人，也未公布認證客戶、產能、量產時程或營收貢獻。",
+            "en": "The report named no spokesperson and gave no certified customer, capacity, volume production date or revenue contribution."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對雷射與蝕刻製程電源業者而言，值得追問的是晶呈的雷射改質與氣體蝕刻步驟使用哪類電源與量測方案，以及量產時是否擴增機台。量產時程與產能未公布，現階段無法判斷設備需求。",
+        "en": "For laser and etch process power suppliers, the questions are which power and measurement setups Jingcheng's laser and gas etch steps use and whether volume production would add tools. With no production schedule or capacity disclosed, equipment demand cannot be judged."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "shunsin-vietnam-subsidiary-equity-2026-11",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：訊芯-KY 估 2027 年資本支出 20 億至 25 億元，持續擴充越南廠",
+        "en": "Follow-up: ShunSin plans NT$2.0 billion to NT$2.5 billion in 2027 capex and further Vietnam capacity"
+      },
+      "summary": {
+        "zh": "鴻海集團旗下系統模組封裝廠訊芯-KY 12 月 11 日線上法說表示，2027 年資本支出約 20 億至 25 億元，並將持續擴充越南廠產能。總經理徐文一表示，800G 與 1.6T 高速光收發模組 2027 年成長可期；共同封裝光學（CPO）與近封裝光學（NPO）產品目前小量生產，最快 2027 年下半年放量。",
+        "en": "ShunSin Technology, a Hon Hai group system module packaging company, said at an online investor briefing on December 11 that it expects 2027 capital spending of about NT$2.0 billion to NT$2.5 billion and will keep expanding capacity at its Vietnam plant. General manager Hsu Wen-yi said 800G and 1.6T optical transceivers should grow in 2027, while co-packaged and near-packaged optics are in small volumes, with a ramp as early as the second half of 2027."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "訊芯 2026 年前三季營收中，高速光收發模組約占 59%，系統級封裝與感測器約 35%，電源管理模組約 6%。公司預期 2027 年營收高於 2026 年，但未提出具體數字；以 MEMS 技術進行系統組裝與測試的光學電路交換器（OCS）預計 2027 年送樣。",
+            "en": "In the first three quarters of 2026, optical transceivers made up about 59% of ShunSin's revenue, system-in-package and sensors about 35% and power management modules about 6%. The company expects 2027 revenue to exceed 2026 without giving a figure, and plans samples in 2027 of an optical circuit switch assembled and tested with MEMS technology."
+          }
+        }
+      ],
+      "metric": "20 億至 25 億元",
+      "metricLabel": {
+        "zh": "2027 年資本支出規劃",
+        "en": "Planned 2027 capital spending"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 訊芯法說",
+            "en": "CNA · ShunSin investor briefing"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612110228.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣；越南",
+          "en": "Taiwan; Vietnam"
+        },
+        "industries": {
+          "zh": "封裝；光通訊模組；資料中心網路",
+          "en": "Packaging; optical modules; data center networking"
+        },
+        "chain": {
+          "zh": "系統級封裝與測試至資料中心",
+          "en": "System-in-package and test through data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公司規劃 2027 年資本支出約 20 億至 25 億元。",
+            "en": "The company plans 2027 capital spending of about NT$2.0 billion to NT$2.5 billion."
+          },
+          "demand": {
+            "zh": "公司預期 800G 與 1.6T 光收發模組 2027 年成長，未公布數量。",
+            "en": "The company expects 800G and 1.6T transceivers to grow in 2027, without volumes."
+          },
+          "fdi": {
+            "zh": "持續擴充越南廠產能，未公布金額。",
+            "en": "It will keep expanding Vietnam capacity, with no amount disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "越南廠生產資料中心用高速光收發模組。",
+            "en": "The Vietnam plant makes high-speed optical transceivers for data centers."
+          },
+          "timing": {
+            "zh": "12 月 11 日法說；CPO 與 NPO 最快 2027 年下半年放量。",
+            "en": "Briefing on December 11; CPO and NPO could ramp from the second half of 2027."
+          },
+          "unknowns": {
+            "zh": "資本支出未拆分台灣與越南，越南擴產規模與時程未公布；內容為公司展望，並非實績。",
+            "en": "Capex was not split between Taiwan and Vietnam, and Vietnam expansion scale and timing were not disclosed. These are company expectations, not results."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年資本支出規劃下限",
+            "en": "2027 capex plan, low end"
+          },
+          "current": 2.0,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "訊芯-KY，由中央社報導",
+            "en": "ShunSin, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110228.aspx",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "2027 年資本支出規劃上限",
+            "en": "2027 capex plan, high end"
+          },
+          "current": 2.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "訊芯-KY，由中央社報導",
+            "en": "ShunSin, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110228.aspx",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "高速光收發模組營收占比",
+            "en": "Optical transceiver share of revenue"
+          },
+          "current": 0.59,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 9 月",
+            "en": "Jan to Sep 2026"
+          },
+          "owner": {
+            "zh": "訊芯-KY，由中央社報導",
+            "en": "ShunSin, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110228.aspx",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "系統級封裝與感測器營收占比",
+            "en": "SiP and sensor share of revenue"
+          },
+          "current": 0.35,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 9 月",
+            "en": "Jan to Sep 2026"
+          },
+          "owner": {
+            "zh": "訊芯-KY，由中央社報導",
+            "en": "ShunSin, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110228.aspx",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "電源管理模組營收占比",
+            "en": "Power management module share of revenue"
+          },
+          "current": 0.06,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 9 月",
+            "en": "Jan to Sep 2026"
+          },
+          "owner": {
+            "zh": "訊芯-KY，由中央社報導",
+            "en": "ShunSin, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612110228.aspx",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對光模組組裝與測試設備的電源及量測業者而言，值得追問的是 2027 年資本支出中測試設備的比重，以及越南廠擴產是否包含 1.6T 與 CPO 的測試線。資本支出未拆分地區與項目，無法判斷設備採購內容。",
+        "en": "For power and measurement suppliers to optical module assembly and test, the questions are how much of 2027 capex goes to test equipment and whether Vietnam expansion includes 1.6T and CPO test lines. Capex was not broken down by site or category, so purchase content is unknown."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "taiwan-taipower-supplementary-budget-tariff-review-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：經濟部 12 月 16 日召開電價審議會，台電累積虧損 3,774 億元",
+        "en": "Follow-up: Taiwan's electricity rate panel meets December 16 as Taipower reports NT$377.4 billion in accumulated losses"
+      },
+      "summary": {
+        "zh": "自由時報 12 月 11 日報導，經濟部今年第三次電價費率審議會將於 12 月 16 日召開，審議台電 2027 年輸配電費率及電價。報導指出台電 10 月單月稅前虧損 107 億元，1 至 10 月累計虧損 267 億元，累積虧損 3,774 億元；經濟部表示將主張民生電價不調漲，產業電價由審議會決定。",
+        "en": "Liberty Times reported on December 11 that the economics ministry's third electricity rate review of the year will meet on December 16 to consider Taipower's 2027 transmission and distribution rates and electricity prices. The report said Taipower lost NT$10.7 billion before tax in October, NT$26.7 billion from January to October and has accumulated losses of NT$377.4 billion. The ministry said it would argue against a residential increase, with industrial rates left to the panel."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "台電原提報的電價應漲幅為 12.83%。立法院 11 月 20 日通過撥補台電 711 億元，在野黨團附帶 2028 年 1 月前凍漲油電價格的條件；報導指出，電價費率由審議會負責，會議仍依程序召開。報導以未具名說法指出，民生與工業電價可望凍漲。",
+            "en": "Taipower had proposed a 12.83% increase. The legislature approved a NT$71.1 billion appropriation on November 20, with opposition caucuses attaching a condition to freeze fuel and power prices until January 2028. The report said rate setting rests with the panel and the meeting will proceed. It cited unnamed observers as expecting residential and industrial rates to stay unchanged."
+          }
+        }
+      ],
+      "metric": "3,774 億元",
+      "metricLabel": {
+        "zh": "台電累積虧損",
+        "en": "Taipower accumulated losses"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "自由時報 · 12 月 16 日電價審議會",
+            "en": "Liberty Times · December 16 rate review"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5670315",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電價；電力；工業用電",
+          "en": "Electricity tariffs; power; industrial power use"
+        },
+        "chain": {
+          "zh": "電價至工業與民生用電",
+          "en": "Electricity prices for industrial and residential users"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "審議結果將決定 2027 年輸配電費率與電價。",
+            "en": "The review will set 2027 transmission and distribution rates and prices."
+          },
+          "timing": {
+            "zh": "12 月 11 日報導，審議會 12 月 16 日召開。",
+            "en": "Reported December 11; the panel meets December 16."
+          },
+          "unknowns": {
+            "zh": "凍漲預期出自未具名人士，經濟部未公布會議通知或費率草案；大型用電戶的費率安排尚無官方說法。",
+            "en": "The expected freeze comes from unnamed sources, and the ministry has not published a meeting notice or draft rates. There is no official position yet on rates for very large users."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "台電累積虧損",
+            "en": "Taipower accumulated losses"
+          },
+          "current": 377.4,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "截至 2026 年 10 月底",
+            "en": "As of end-October 2026"
+          },
+          "owner": {
+            "zh": "台電，由自由時報報導",
+            "en": "Taipower, reported by Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5670315",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "台電稅前虧損",
+            "en": "Taipower pre-tax loss"
+          },
+          "current": 26.7,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 1 至 10 月",
+            "en": "Jan to Oct 2026"
+          },
+          "owner": {
+            "zh": "台電，由自由時報報導",
+            "en": "Taipower, reported by Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5670315",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "台電原提報電價應漲幅",
+            "en": "Taipower's proposed rate increase"
+          },
+          "current": 0.1283,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 9 月提報",
+            "en": "Proposed September 2026"
+          },
+          "owner": {
+            "zh": "台電，由自由時報報導",
+            "en": "Taipower, reported by Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5670315",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對服務台灣晶圓廠與資料中心的電源轉換業者而言，值得追問的是審議會是否區分大型用電戶費率，以及 2027 年輸配電費率的變動方向。結果要到 12 月 16 日才公布，目前只有媒體轉述的預期。",
+        "en": "For power conversion suppliers serving Taiwan's fabs and data centers, the questions are whether the panel will set separate rates for very large users and which way 2027 grid charges move. Results come December 16; for now there are only reported expectations."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "tsmc-2027-recruitment-sessions",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台積電 2027 年 1 月在竹中南舉辦 3 場招募面談，開放跨區職缺",
+        "en": "TSMC schedules three January 2027 hiring sessions in Hsinchu, Taichung and Tainan, with cross-site interviews"
+      },
+      "summary": {
+        "zh": "中央社 12 月 11 日報導，台積電將於 2027 年 1 月 5 日、7 日及 9 日在新竹、台中和台南舉辦 3 場招募面談會，職缺包含儲備模組副工程師、技術員及工程技術員，並招募語文專才與身心障礙人才。求職者可在竹科場次面談南科職缺，或在南科場次面談中科職缺；2027 年在台招募目標將於 3 月另行公布。",
+        "en": "TSMC will hold three hiring sessions in Hsinchu, Taichung and Tainan on January 5, 7 and 9, 2027, for associate module engineers, technicians and engineering technicians, as well as language specialists and people with disabilities, CNA reported on December 11. Candidates can interview for jobs at other sites, for example Tainan roles at the Hsinchu session. TSMC will announce its 2027 Taiwan hiring target in March."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "招募對象以晶圓廠產線的模組工程與技術職為主。台積電表示，報名並通過審核者將安排一對一面談時段，並持續推動身心障礙人才及設備職類女性工程師的招募。",
+            "en": "The roles center on module engineering and technician jobs on fab lines. TSMC said approved applicants will get one-on-one interview slots, and that it continues to recruit people with disabilities and women engineers for equipment roles."
+          }
+        }
+      ],
+      "metric": "3 場",
+      "metricLabel": {
+        "zh": "2027 年 1 月招募面談會",
+        "en": "January 2027 hiring sessions"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 台積電 2027 年初招募",
+            "en": "CNA · TSMC early 2027 hiring"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612110267.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 台積電竹中南跨區面談",
+            "en": "Liberty Times · TSMC cross-site interviews"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5670392",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓製造；人才招募",
+          "en": "Wafer fabrication; recruitment"
+        },
+        "chain": {
+          "zh": "晶圓代工人才招募",
+          "en": "Foundry recruitment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "demand": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          },
+          "fdi": {
+            "zh": "未公布相關變動。",
+            "en": "No related change was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "職缺集中於晶圓廠模組工程與技術職。",
+            "en": "Openings focus on fab module engineering and technician roles."
+          },
+          "timing": {
+            "zh": "12 月 11 日公布，面談會 2027 年 1 月 5、7、9 日舉行。",
+            "en": "Announced December 11; sessions on January 5, 7 and 9, 2027."
+          },
+          "unknowns": {
+            "zh": "報導未公布各場次對應的日期與會場，也未公布本次招募人數。",
+            "en": "Reports did not match dates to cities, name venues or give a headcount for these sessions."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對在台灣晶圓廠提供設備服務的業者而言，值得留意的是模組工程與技術職的招募規模，可作為產線人力擴充的參考。本次未公布人數，2027 年目標要到 3 月才公布。",
+        "en": "For equipment service suppliers at Taiwan fabs, the scale of module engineering and technician hiring is a reference point for line staffing. No headcount was given, and the 2027 target comes in March."
+      },
+      "location": {
+        "zh": "面談會舉辦城市為台灣新竹、台中、台南，對應竹科、中科、南科場次；報導未公布會場及各城市日期。",
+        "en": "Sessions in Hsinchu, Taichung and Tainan, Taiwan, matching the three science parks; reports did not name venues or match dates to cities."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "試行期間企業要付錢買配額嗎？",
+        "en": "Do companies pay for allowances during the trial?"
+      },
+      "text": {
+        "zh": "報導指出 2027 至 2028 年的試行拍賣不涉及實際金流，也未設排放總量上限；2030 年起碳費與排放交易雙軌並行，同一事業不會重複負擔。",
+        "en": "Reports say the 2027 to 2028 trial auctions involve no actual payments and no overall cap. From 2030 the carbon fee and trading system run in parallel, without double charging the same entity."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "晶背供電管制涵蓋已製成的晶片嗎？",
+        "en": "Do the backside power controls cover finished chips?"
+      },
+      "text": {
+        "zh": "產業媒體報導，新規只針對 BSPD 積體電路的設計軟體與技術，不改變已製成 BSPD 晶片的管制；正式規則 12 月 15 日刊登後可核對全文。",
+        "en": "Trade press reports say the rule targets design software and technology for BSPD chips and does not change controls on finished ones. The official text can be checked after publication on December 15."
+      }
+    },
+    {
+      "id": 4,
+      "question": {
+        "zh": "伺服器占比上升的預測依據是什麼？",
+        "en": "What underpins the projected rise in servers' share?"
+      },
+      "text": {
+        "zh": "集邦指出 AI 推動伺服器成為最大應用，同時記憶體成本上升使個人電腦與手機出貨預估下滑，中國雲端業者需求也已下調。",
+        "en": "TrendForce cites AI making servers the largest application, while higher memory costs are expected to cut PC and phone shipments and Chinese cloud provider demand has been revised down."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "碳排放交易試行平台的參與名單與時程出自媒體報導；斗山泰國廠數字來自韓國媒體；美國 BIS 規則的管制分類以產業媒體為準，正式版本 12 月 15 日刊登；NAND 數字為集邦預測；電價凍漲預期出自未具名人士。",
+    "en": "The emissions trading participant list and schedule come from media reports. Doosan's Thai plant figures come from Korean media. Control entries for the U.S. BIS rule rely on trade press pending the December 15 official text. NAND figures are TrendForce forecasts, and the expected rate freeze comes from unnamed sources."
+  }
+}
