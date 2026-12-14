@@ -1,0 +1,1663 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T13:30:00+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台灣與東南亞科學園區供電、資料中心容量、封裝擴產與工業區電力",
+      "en": "Taiwan and Southeast Asian science park power, data center capacity, packaging expansion and industrial estate power"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台灣國科會稱龍科三期終期用電約 645MW 並分期供應，同一天新加坡將 100MW 新增資料中心容量擬配置給 AWS，勝科也入股泰國工業區 2.2GW 燃氣電廠，用電容量成為三地擴產消息的共同數字。",
+    "en": "Taiwan's science council put final power demand for Longtan Phase 3 at about 645 MW, Singapore proposed allocating 100 MW of new data center capacity to AWS, and Sembcorp bought into 2.2 GW of Thai industrial estate gas plants on the same day, making power capacity the shared figure across the three expansions."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "國科會主委吳誠文 12 月 14 日稱台積電已明確表達進駐龍科三期意願，三期終期用電約 645MW、預估年產值 5,500 億元，仍待二階環評。",
+        "en": "Science minister Wu Cheng-wen said December 14 that TSMC has clearly expressed interest in Longtan Phase 3, which needs about 645 MW and is projected at NT$550 billion in annual output, pending environmental review."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "AWS 與新加坡經發局簽署合作備忘錄，擬再配置 100MW 資料中心容量給 AWS，條款與場址仍未定。",
+        "en": "AWS and Singapore's EDB signed an MOU on a proposed 100 MW of additional data center capacity for AWS, with terms and site still open."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "日月光半導體向南科管理局承租高雄園區 56,007 平方公尺土地 20 年擴充產能，使用權資產約 3.13 億元。",
+        "en": "ASE Semiconductor is leasing 56,007 square meters in STSP's Kaohsiung Park for 20 years to expand capacity, with a right-of-use asset of about NT$313 million."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "勝科以最多 4.41 億新元取得 B.Grimm 兩家子公司各 33% 股權，標的含泰國六個工業區約 2.2GW 燃氣電廠。",
+        "en": "Sembcorp will pay up to S$441 million for 33% of two B.Grimm units, including about 2.2 GW of gas-fired plants in six Thai industrial estates."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "副院長鄭麗君說明對美配額：台積電建廠期間免稅配額為規劃產能 2.5 倍、完工後 1.5 倍，第 232 條半導體關稅仍未定案。",
+        "en": "Vice Premier Cheng said TSMC's U.S. tariff-free quota is 2.5 times planned capacity during construction and 1.5 times after, while Section 232 chip tariffs remain undecided."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "longtan-science-park-phase-three",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：國科會稱台積電已明確表達進駐龍科三期意願，終期用電約 645MW",
+        "en": "Follow-up: Taiwan's science minister says TSMC has clearly expressed interest in Longtan Phase 3, with final power demand of about 645 MW"
+      },
+      "summary": {
+        "zh": "國科會主委吳誠文 12 月 14 日在立法院教育及文化委員會報告時表示，台積電已明確表達進駐桃園龍潭科學園區三期的意願，但仍須視二階環評進度而定。國科會書面報告指出，三期開發約 104.65 公頃，預估年產值 5,500 億元、帶動 4,500 個就業機會，終期用電約 645MW 將分期供應；吳誠文稱三大科學園區廠商未反映缺電。",
+        "en": "Taiwan's science minister Wu Cheng-wen told a Legislative Yuan committee on December 14 that TSMC has clearly expressed interest in Phase 3 of the Longtan Science Park in Taoyuan, subject to a second-stage environmental review. The council's written report puts the expansion at about 104.65 hectares, with estimated annual output of NT$550 billion, 4,500 jobs and final power demand of about 645 MW supplied in stages; Wu said no companies in the three science parks have reported power shortages."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "行政院 12 月 2 日核定龍潭園區擴建計畫，竹科管理局以 2028 年底前陸續取得用地為目標。龍潭園區現有廠商包括營運 12 吋晶圓整合型扇出層疊封裝的台積電、從事先進封測的艾克爾，以及專注 AI ASIC 高階測試的欣銓科技龍潭分公司。這次報告的題目是龍科三期開發及高科技產業供電問題對企業投資布局的影響。",
+            "en": "The Executive Yuan approved the Longtan expansion on December 2, and the Hsinchu Science Park Bureau aims to acquire the land in stages by the end of 2028. Existing Longtan tenants include TSMC, which runs integrated fan-out packaging for 12-inch wafers there, Amkor in advanced packaging and test, and Ardentec's Longtan branch in high-end AI ASIC testing. The committee session covered Longtan Phase 3 and how power supply affects high-tech investment."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "中央社報導，吳誠文預估二階環評約需 2 年，未來導入何種製程須由台積電董事會決定，並說龍潭各區供電「沒有問題」。國民黨立委葛如鈞追問科學園區是否有廠商反映缺電時，他答覆「沒有」，並稱未收到台積電在南部科學園區設置小型模組化反應爐的詢問。對民進黨立委陳培瑜提問，他表示台積電研發中心與先進製程母廠在台灣，「所有的根都是留在台灣」。報導也引述台電說明，供應高雄楠梓台積電新廠的輸電線路提前逾 2 年完工。",
+            "en": "CNA reported that Wu expects the second-stage environmental review to take about two years, said the process node will be decided by TSMC's board, and said power in all Longtan zones is not a problem. Asked by KMT legislator Ko Ju-chun whether any science park company had reported power shortages, he said no, adding that the council has received no TSMC inquiry about a small modular reactor at the Southern Taiwan Science Park. Answering DPP legislator Chen Pei-yu, he said TSMC's R&D center and lead advanced-process fabs remain in Taiwan. CNA also cited Taipower saying transmission lines serving TSMC's new fabs in Nanzih, Kaohsiung, were finished more than two years early."
+          }
+        }
+      ],
+      "metric": "645MW",
+      "metricLabel": {
+        "zh": "龍科三期終期用電需求",
+        "en": "Final power demand for Longtan Phase 3"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 龍科三期立法院報告",
+            "en": "CNA · Longtan Phase 3 legislative report"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612140063.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 國科會主委答詢供電",
+            "en": "CNA · Science minister on power supply"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612140097.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：台灣桃園市龍潭科學園區三期擴建區。",
+        "en": "Project site: Longtan Science Park Phase 3 expansion area, Taoyuan, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓製造；先進封裝；測試；電力；科學園區",
+          "en": "Wafer fabrication; advanced packaging; testing; power; science parks"
+        },
+        "chain": {
+          "zh": "晶圓製造至封裝測試，電力與園區規劃",
+          "en": "Wafer fabrication through packaging and test, with power and park planning"
+        },
+        "changes": {
+          "investment": {
+            "zh": "國科會估計三期開發可帶動年產值 5,500 億元，未公布台積電投資額。",
+            "en": "The council estimates NT$550 billion in annual output; no TSMC investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "終期用電需求約 645MW，分期供應。",
+            "en": "Final power demand is about 645 MW, supplied in stages."
+          },
+          "fdi": {
+            "zh": "未揭露外資相關內容。",
+            "en": "No foreign investment details were disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "龍科三期涉及晶圓製造用地與 645MW 等級的園區供電規劃。",
+            "en": "Longtan Phase 3 involves wafer fab land and park power planning on the order of 645 MW."
+          },
+          "timing": {
+            "zh": "12 月 14 日立法院報告；二階環評預估約 2 年，2028 年底前陸續取得用地。",
+            "en": "Reported to the legislature December 14; the second-stage review is expected to take about two years, with land acquired by end-2028."
+          },
+          "unknowns": {
+            "zh": "台積電未公布進駐製程、投資額與時程；645MW 數字僅見中央社報導，國科會未發布新聞稿，各期供電時程未公布。",
+            "en": "TSMC has not disclosed a node, investment or timetable. The 645 MW figure appears only in CNA's report, the council issued no press release, and the staged power schedule was not given."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "終期用電需求",
+            "en": "Final power demand"
+          },
+          "current": 645,
+          "unit": "MW",
+          "period": {
+            "zh": "龍科三期終期",
+            "en": "Longtan Phase 3, final stage"
+          },
+          "owner": {
+            "zh": "國科會書面報告，由中央社報導",
+            "en": "Science council report, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612140063.aspx",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "預估年產值",
+            "en": "Estimated annual output"
+          },
+          "current": 550,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "龍科三期完成後每年",
+            "en": "Annual, after Phase 3 completion"
+          },
+          "owner": {
+            "zh": "國科會書面報告，由中央社報導",
+            "en": "Science council report, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612140063.aspx",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "帶動就業",
+            "en": "Jobs created"
+          },
+          "current": 4500,
+          "unit": "人",
+          "period": {
+            "zh": "龍科三期完成後",
+            "en": "After Phase 3 completion"
+          },
+          "owner": {
+            "zh": "國科會書面報告，由中央社報導",
+            "en": "Science council report, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612140063.aspx",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應晶圓廠製程電源與廠務電力設備的業者而言，值得追問的是台積電是否在二階環評後確認進駐，以及 645MW 分期供電的第一期規模與時間。製程節點、投資額與建廠時程都未公布，現階段無法估計設備需求。",
+        "en": "For suppliers of process power and facility power equipment to fabs, the open questions are whether TSMC confirms its entry after the environmental review and how large and how early the first stage of the 645 MW supply will be. Node, investment and construction timing are undisclosed, so equipment demand cannot be estimated yet."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "aws-singapore-100mw-edb-mou",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "AWS 與新加坡經發局簽署合作備忘錄，擬再配置 100MW 資料中心容量",
+        "en": "AWS and Singapore's EDB sign an MOU on a proposed 100 MW of additional data center capacity"
+      },
+      "summary": {
+        "zh": "新加坡經濟發展局 12 月 14 日刊出 AWS 聲明，雙方簽署合作備忘錄，擬將新加坡 100MW 的新增資料中心容量配置給 AWS，條款仍在議定中。AWS 表示 2024 至 2028 年計畫在新加坡雲端基礎設施再投資 120 億新元，累計超過 230 億新元；場址與完工時程未公布。",
+        "en": "Singapore's Economic Development Board published an AWS statement on December 14 saying the two signed an MOU on the proposed allocation of 100 MW of additional data center capacity to AWS in Singapore, with terms still being finalised. AWS said it plans to invest S$12 billion more in Singapore cloud infrastructure from 2024 to 2028, bringing its total to more than S$23 billion; the site and delivery timeline were not disclosed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "新加坡對新資料中心容量採配置制，新增容量需經政府分配。AWS 表示新容量將支援新加坡企業、公部門及服務區域市場業者的雲端與 AI 需求，合作備忘錄也涵蓋國家 AI 任務下的 AI 應用、生態系與人才培育。資料中心容量會帶動伺服器機櫃、供電與冷卻設備的採購，但備忘錄未說明建置規格。",
+            "en": "Singapore allocates new data center capacity through government processes. AWS said the capacity will support cloud and AI demand from Singapore businesses, public agencies and companies serving the region, and the MOU also covers AI adoption, the AI ecosystem and talent under the National AI Missions. Data center capacity drives purchases of server racks, power and cooling equipment, but the MOU does not describe the build specification."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "AWS 說明，Amazon 至 2023 年在新加坡雲端基礎設施投資 115 億新元，估計 2024 至 2028 年投資可為新加坡國內生產毛額貢獻 237 億新元，每年支持當地企業逾 12,300 個全職等效工作。AWS 稱其新加坡資料中心 2025 年平均電力使用效率 PUE 為 1.3，2024 年為 1.32；平均用水效率為每千瓦時 1.57 公升，2024 年為 1.68 公升。聲明引述 AWS 亞太區資料中心交付與規劃總監 Cameron Evans 及經發局執行副總裁 Pee Beng Kong 的發言。",
+            "en": "AWS said Amazon invested S$11.5 billion in Singapore cloud infrastructure through 2023 and estimated its 2024 to 2028 investment would contribute S$23.7 billion to Singapore's GDP and support more than 12,300 full-time equivalent jobs at local businesses each year. It said its Singapore data centers averaged a power usage effectiveness of 1.3 in 2025, against 1.32 in 2024, and water usage effectiveness of 1.57 litres per kWh, against 1.68. The statement quotes Cameron Evans, AWS APAC director for data center delivery and planning, and EDB executive vice president Pee Beng Kong."
+          }
+        }
+      ],
+      "metric": "100MW",
+      "metricLabel": {
+        "zh": "擬配置給 AWS 的新增資料中心容量",
+        "en": "Proposed additional data center capacity for AWS"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "新加坡經濟發展局 · AWS 與經發局合作備忘錄",
+            "en": "Singapore EDB · AWS and EDB MOU"
+          },
+          "url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目所在國：新加坡；場址未公布。",
+        "en": "Project country: Singapore; site not disclosed."
+      },
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "新加坡；美國",
+          "en": "Singapore; United States"
+        },
+        "industries": {
+          "zh": "資料中心；雲端；電力",
+          "en": "Data centers; cloud; power"
+        },
+        "chain": {
+          "zh": "資料中心與電力",
+          "en": "Data centers and power"
+        },
+        "changes": {
+          "investment": {
+            "zh": "AWS 重申 2024 至 2028 年在新加坡投資 120 億新元，未說明 100MW 對應的新增投資額。",
+            "en": "AWS restated S$12 billion of 2024 to 2028 investment in Singapore but gave no figure tied to the 100 MW."
+          },
+          "demand": {
+            "zh": "新增容量用於支援雲端與 AI 需求，未公布客戶或負載規模。",
+            "en": "The added capacity is for cloud and AI demand; no customer or load breakdown was given."
+          },
+          "fdi": {
+            "zh": "美國企業在新加坡擴充資料中心容量。",
+            "en": "A U.S. company is expanding data center capacity in Singapore."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "100MW 資料中心容量涉及伺服器機櫃、供電與冷卻建置。",
+            "en": "100 MW of data center capacity involves server racks, power and cooling."
+          },
+          "timing": {
+            "zh": "12 月 14 日簽署合作備忘錄，配置條款仍在議定。",
+            "en": "MOU signed December 14; allocation terms are still being finalised."
+          },
+          "unknowns": {
+            "zh": "場址、完工時程、是否屬於資料中心容量徵件配置，以及 100MW 對應的投資額均未公布。",
+            "en": "Site, delivery timeline, any link to a data center call for application round, and investment tied to the 100 MW were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "擬配置資料中心容量",
+            "en": "Proposed data center capacity"
+          },
+          "current": 100,
+          "unit": "MW",
+          "period": {
+            "zh": "合作備忘錄",
+            "en": "MOU"
+          },
+          "owner": {
+            "zh": "AWS，經新加坡經發局發布",
+            "en": "AWS, published by Singapore EDB"
+          },
+          "sourceUrl": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+          "kind": "官方陳述，擬議配置",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "新加坡資料中心平均 PUE",
+            "en": "Average PUE of Singapore data centers"
+          },
+          "current": 1.3,
+          "unit": "PUE",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "AWS",
+            "en": "AWS"
+          },
+          "sourceUrl": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 1.32,
+          "basePeriod": {
+            "zh": "2024 年",
+            "en": "2024"
+          },
+          "reportedRate": null,
+          "baseStatus": "AWS 公布 2024 年數值"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應資料中心電源轉換與量測設備的業者而言，值得追問的是 100MW 的場址、建置時程與是否採新建園區，以及 AWS 在新加坡的 PUE 目標會如何影響供電與冷卻規格。條款尚未定案，容量何時轉為設備採購仍不確定。",
+        "en": "For suppliers of data center power conversion and measurement equipment, the open questions are the site and schedule for the 100 MW, whether it means a new campus, and how AWS's PUE targets in Singapore shape power and cooling specifications. Terms are not final, so when the capacity turns into equipment orders remains uncertain."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "ase-kaohsiung-stsp-lot87-lease",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "日月光半導體承租南科高雄園區 5.6 萬平方公尺土地，租期 20 年用於擴充產能",
+        "en": "ASE Semiconductor leases 56,000 square meters in STSP's Kaohsiung Park for 20 years to expand capacity"
+      },
+      "summary": {
+        "zh": "日月光投控 12 月 14 日代子公司日月光半導體公告，向南部科學園區管理局承租高雄園區路科段 87 地號土地 56,007.24 平方公尺，租期 20 年、每月租金約 125 萬元，使用權資產約 3.13 億元，目的為擴充產能。公告未說明該地將興建何種產線、投資額與時程。",
+        "en": "ASE Technology Holding disclosed on December 14 that subsidiary ASE Semiconductor is leasing 56,007.24 square meters at lot 87 in the Southern Taiwan Science Park's Kaohsiung Park for 20 years, at about NT$1.25 million a month and a right-of-use asset of about NT$313 million, to expand capacity. The filing did not say what will be built, the investment or the schedule."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "上下游背景",
+            "en": "Upstream and downstream background"
+          },
+          "text": {
+            "zh": "日月光是全球主要的封裝測試業者，高雄是其最大生產基地。經濟日報報導，公司 2026 年資本支出由 105 億美元上調至 115 億美元，在台同步推進 22 項建廠工程；路竹廠一期已於 11 月 13 日啟用並同步二期動土，福雷電子仁武 J 坵塊新廠規劃投入 2,489 億元。財務長董宏思先前在法說會表示，明年全製程先進封裝的客戶需求可能遠超過公司產能。",
+            "en": "ASE is one of the world's largest packaging and test companies, and Kaohsiung is its biggest production base. Economic Daily News reported that the company raised its 2026 capex from US$10.5 billion to US$11.5 billion and is running 22 construction projects in Taiwan; the first phase of its Luzhu plant opened on November 13 alongside a second-phase groundbreaking, and ASE Test's new Renwu J site is planned at NT$248.9 billion. CFO Tung Hung-ssu said at an earlier earnings call that customer demand for full-process advanced packaging next year may far exceed capacity."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "公告載明出租人為國家科學及技術委員會南部科學園區管理局，土地面積約 16,942.19 坪，每月租金 1,251,762 元、使用權資產總金額 312,511,358 元，均為未稅，由總經理於 12 月 14 日核決。日月光投控 11 月合併營收 950.3 億元，年增 61.6%，其中封裝、測試及材料營收 599.14 億元。",
+            "en": "The filing names the Southern Taiwan Science Park Bureau of the National Science and Technology Council as lessor, with an area of about 16,942.19 ping, monthly rent of NT$1,251,762 and a total right-of-use asset of NT$312,511,358, both before tax, approved by the president on December 14. ASE Technology Holding's November consolidated revenue was NT$95.03 billion, up 61.6% year on year, including NT$59.914 billion from packaging, testing and materials."
+          }
+        }
+      ],
+      "metric": "56,007 平方公尺",
+      "metricLabel": {
+        "zh": "承租土地面積",
+        "en": "Leased land area"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "日月光投控 · 公開資訊觀測站承租土地公告（MoneyDJ 轉載）",
+            "en": "ASE Technology Holding · MOPS land lease filing (via MoneyDJ)"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a33e9d97-70ae-46ea-b76b-2a0cb97d13e7",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 日月光高雄擴產",
+            "en": "Economic Daily News · ASE Kaohsiung expansion"
+          },
+          "url": "https://udn.com/news/story/7240/9939426",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：台灣高雄市南部科學園區高雄園區路科段 87 地號。",
+        "en": "Project site: lot 87, Luke section, Kaohsiung Park, Southern Taiwan Science Park, Kaohsiung, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "封裝；測試；先進封裝",
+          "en": "Packaging; testing; advanced packaging"
+        },
+        "chain": {
+          "zh": "封裝測試",
+          "en": "Packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "承租土地使用權資產約 3.13 億元，建廠投資額未公布。",
+            "en": "The lease carries a right-of-use asset of about NT$313 million; construction investment was not disclosed."
+          },
+          "demand": {
+            "zh": "公告目的為擴充產能，未說明對應客戶或產品。",
+            "en": "The stated purpose is capacity expansion, with no customer or product named."
+          },
+          "fdi": {
+            "zh": "未揭露外資相關內容。",
+            "en": "No foreign investment details were disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "土地將用於封裝測試產能擴充。",
+            "en": "The land is for packaging and test capacity expansion."
+          },
+          "timing": {
+            "zh": "12 月 14 日核決，租期 20 年。",
+            "en": "Approved December 14 for a 20-year term."
+          },
+          "unknowns": {
+            "zh": "產線類型、投資額、動工與量產時程均未公布；資本支出與需求說法出自先前法說會與媒體報導。",
+            "en": "Line type, investment and construction and production timing were not disclosed; the capex and demand comments come from an earlier earnings call and media reports."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "承租土地面積",
+            "en": "Leased land area"
+          },
+          "current": 56007.24,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "租期 20 年",
+            "en": "20-year lease"
+          },
+          "owner": {
+            "zh": "日月光投控公告",
+            "en": "ASE Technology Holding filing"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a33e9d97-70ae-46ea-b76b-2a0cb97d13e7",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "使用權資產總金額",
+            "en": "Total right-of-use asset"
+          },
+          "current": 0.312511358,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "租期 20 年，未稅",
+            "en": "20-year lease, before tax"
+          },
+          "owner": {
+            "zh": "日月光投控公告",
+            "en": "ASE Technology Holding filing"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a33e9d97-70ae-46ea-b76b-2a0cb97d13e7",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應封裝與測試設備電源及量測儀器的業者而言，值得追問的是這塊地規劃的是先進封裝還是測試產線，以及廠房與設備進駐時間。目前只有租約資訊，產能規模與設備採購量都無法判斷。",
+        "en": "For suppliers of power and measurement instruments to packaging and test equipment, the open questions are whether the lot is for advanced packaging or test lines and when buildings and tools move in. Only lease terms are known, so capacity and equipment volume cannot be judged."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "sembcorp-bgrimm-thailand-gas-power-stake",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "勝科工業以最多 4.41 億新元收購泰國 B.Grimm 兩家子公司各 33% 股權，標的含 2.2GW 燃氣電廠",
+        "en": "Sembcorp to buy 33% of two B.Grimm units in Thailand for up to S$441 million, including 2.2 GW of gas-fired plants"
+      },
+      "summary": {
+        "zh": "新加坡勝科工業 12 月 14 日與泰國 B.Grimm Power 簽署股份買賣協議，以最多 4.41 億新元取得 B.Grimm Power Holding (Laem Chabang) 與 B.Grimm LNG 各 33% 股權。前者在六個工業區擁有 18 座、合計約 2.2GW 的燃氣電廠，與泰國電力局及工業用戶簽有長期購電合約；交易預計 2027 年上半年完成。",
+        "en": "Singapore's Sembcorp Industries signed an agreement with Thailand's B.Grimm Power on December 14 to buy 33% of both B.Grimm Power Holding (Laem Chabang) and B.Grimm LNG for up to S$441 million. The first owns about 2.2 GW of gas-fired capacity across 18 plants in six industrial estates, with long-term power purchase agreements with EGAT and industrial customers; completion is expected in the first half of 2027."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "BPHL 的電廠位於泰國工業區內，與泰國電力局及工業用戶簽有長期購電合約。B.Grimm LNG 持有每年最多 120 萬噸液化天然氣的進口與運輸許可，為 BPHL 電廠供氣。B.Grimm Power 董事長 Harald Link 表示，歡迎勝科成為服務工業、基礎建設及 AI 與資料中心客戶的夥伴。",
+            "en": "BPHL's plants sit in Thai industrial estates and hold long-term power purchase agreements with EGAT and industrial customers. B.Grimm LNG holds licences to import and ship up to 1.2 million tonnes of LNG a year and supplies BPHL's plants. B.Grimm Power chairman Harald Link said the company welcomes Sembcorp as a partner in serving industrial, infrastructure, AI and data center customers."
+          }
+        },
+        {
+          "label": {
+            "zh": "交易內容",
+            "en": "Deal terms"
+          },
+          "text": {
+            "zh": "TNGlobal 報導，勝科透過全資間接子公司收購，交易須取得監管及其他核准，完成後兩家公司成為勝科的關聯企業；雙方將探討合組合資公司，共同採購與供應液化天然氣。勝科集團總裁 Wong Kim Yin 表示 B.Grimm 的電力資產品質良好並有長期合約支撐。勝科目前擁有 35.2GW 能源容量，其中燃氣 12.1GW。新華社與 TNGlobal 對交易美元換算分別為 3.4 億與 3.45 億美元。",
+            "en": "TNGlobal reported that Sembcorp is buying through wholly owned indirect subsidiaries, subject to regulatory and other approvals, after which both companies become Sembcorp associates; the two will explore a joint venture for LNG sourcing and supply. Sembcorp group CEO Wong Kim Yin said B.Grimm's power portfolio is of high quality and backed by long-term contracts. Sembcorp has 35.2 GW of energy capacity, including 12.1 GW gas-fired. Xinhua and TNGlobal convert the price to US$340 million and US$345 million respectively."
+          }
+        }
+      ],
+      "metric": "2.2GW",
+      "metricLabel": {
+        "zh": "BPHL 燃氣電廠總裝置容量",
+        "en": "BPHL gross gas-fired capacity"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "新華社 · 勝科收購 B.Grimm 子公司股權",
+            "en": "Xinhua · Sembcorp to buy B.Grimm unit stakes"
+          },
+          "url": "https://english.news.cn/20261214/3f19f93b43314b63aafcb5b83bf86d1d/c.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "TNGlobal · 交易條款與引述",
+            "en": "TNGlobal · Deal terms and quotes"
+          },
+          "url": "https://technode.global/2026/12/14/singapores-sembcorp-to-buy-stakes-in-b-grimms-thailand-gas-power-lng-units-for-345m/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "泰國；新加坡",
+          "en": "Thailand; Singapore"
+        },
+        "industries": {
+          "zh": "電力；液化天然氣；工業區；資料中心",
+          "en": "Power; LNG; industrial estates; data centers"
+        },
+        "chain": {
+          "zh": "工業區電力與資料中心供電",
+          "en": "Industrial estate power and data center power supply"
+        },
+        "changes": {
+          "investment": {
+            "zh": "勝科最多投入 4.41 億新元取得股權。",
+            "en": "Sembcorp will pay up to S$441 million for the stakes."
+          },
+          "demand": {
+            "zh": "B.Grimm 董事長提及 AI 與資料中心客戶，未公布用電需求數字。",
+            "en": "B.Grimm's chairman cited AI and data center customers but gave no demand figures."
+          },
+          "fdi": {
+            "zh": "新加坡企業投資泰國電力資產。",
+            "en": "A Singapore company is investing in Thai power assets."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "這些電廠為泰國工業區製造業者供電。",
+            "en": "The plants supply power to manufacturers in Thai industrial estates."
+          },
+          "timing": {
+            "zh": "12 月 14 日簽約，預計 2027 年上半年完成。",
+            "en": "Signed December 14; completion expected in the first half of 2027."
+          },
+          "unknowns": {
+            "zh": "六個工業區名稱、購電合約年限與容量分配未公布；未能取得勝科或 B.Grimm 原始公告，美元換算各媒體不一。",
+            "en": "The six estates, PPA tenors and capacity split were not disclosed. Sembcorp's and B.Grimm's own filings could not be opened, and outlets differ on the U.S. dollar conversion."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "BPHL 燃氣電廠總裝置容量",
+            "en": "BPHL gross gas-fired capacity"
+          },
+          "current": 2.2,
+          "unit": "GW",
+          "period": {
+            "zh": "交易簽約時",
+            "en": "At signing"
+          },
+          "owner": {
+            "zh": "勝科，由 TNGlobal 報導",
+            "en": "Sembcorp, reported by TNGlobal"
+          },
+          "sourceUrl": "https://technode.global/2026/12/14/singapores-sembcorp-to-buy-stakes-in-b-grimms-thailand-gas-power-lng-units-for-345m/",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "收購股權比例",
+            "en": "Stake acquired"
+          },
+          "current": 0.33,
+          "unit": "%",
+          "period": {
+            "zh": "交易簽約時",
+            "en": "At signing"
+          },
+          "owner": {
+            "zh": "勝科，由 TNGlobal 報導",
+            "en": "Sembcorp, reported by TNGlobal"
+          },
+          "sourceUrl": "https://technode.global/2026/12/14/singapores-sembcorp-to-buy-stakes-in-b-grimms-thailand-gas-power-lng-units-for-345m/",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應工廠與資料中心電力設備的業者而言，值得追問的是這些工業區電廠服務哪些電子與半導體客戶，以及新股東是否擴建供電容量。目前只有股權交易資訊，沒有新增發電容量或客戶名單，對設備需求的影響無法評估。",
+        "en": "For suppliers of power equipment to factories and data centers, the open questions are which electronics and chip customers these estate plants serve and whether the new shareholder will add capacity. Only the stake sale is known, with no new generation or customer list, so the effect on equipment demand cannot be assessed."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "taiwan-us-semiconductor-232-quota-mou",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "副院長鄭麗君說明對美半導體免稅配額：建廠期間為規劃產能 2.5 倍，完工後降為 1.5 倍",
+        "en": "Vice Premier Cheng says U.S. chip tariff-free quotas equal 2.5 times planned capacity during construction and 1.5 times after completion"
+      },
+      "summary": {
+        "zh": "台北時報 12 月 14 日刊出行政院副院長鄭麗君接受《自由時報》專訪內容，她表示依台美投資合作備忘錄，台積電建廠期間可取得規劃產能 2.5 倍的免稅配額，完工後降為 1.5 倍，超出配額適用 15% 關稅。她說美國第 232 條半導體關稅尚未定案，並稱至 2030 年台積電逾八成先進製程產能仍在台灣。",
+        "en": "The Taipei Times on December 14 published Vice Premier Cheng Li-chiun's interview with the Liberty Times, in which she said that under the Taiwan-U.S. investment MOU, TSMC can get tariff-free quotas equal to 2.5 times planned capacity while building and 1.5 times after completion, with a 15% tariff above quota. She said U.S. Section 232 chip tariffs are not finalised and that more than 80% of TSMC's advanced-process capacity will remain in Taiwan through 2030."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "美國 11 月下旬公布 301 調查結果，台灣稅率最高 15% 且不疊加。鄭麗君表示，備忘錄包含企業規劃投資 2,500 億美元及另 2,500 億美元的融資信用保證額度；配額與投資金額連動，隨產能擴充增加。台積電亞利桑那第一座廠因不在川普任期內完成，不適用配額免稅；赴美投資企業營運所需的原料、設備與零組件依備忘錄免關稅，政府正協助企業提出豁免清單。",
+            "en": "The U.S. announced its Section 301 results in late November, setting Taiwan's rate at a maximum of 15% without stacking. Cheng said the MOU combines US$250 billion of company-planned investment with a further US$250 billion credit guarantee ceiling, and quotas are tied to investment and rise with capacity. TSMC's first Arizona fab does not qualify because it was not completed during Trump's term, while raw materials, equipment and components for companies investing in the U.S. are exempt from tariffs under the MOU, and the government is helping firms submit exemption lists."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "報導指出，鄭麗君 12 月 11 日在台北受訪，表示台積電談判團隊正與美方討論配額計算方式與豁免清單，企業不希望個別配額公開。她說政府準備的台積電建廠用地多於公司法說會提到的數量，行政院正協調土地、水與電力；她也引述台灣半導體產值 2025 年約 6.5 兆元，2026 年預估超過 9 兆元。",
+            "en": "The report says Cheng was interviewed in Taipei on December 11 and said TSMC's negotiating team is discussing quota calculation and exemption lists with the U.S., and companies do not want individual quotas made public. She said the government is preparing more sites for TSMC than the company cited at its earnings call, with the Executive Yuan coordinating land, water and power, and put Taiwan's semiconductor output at about NT$6.5 trillion in 2025 and above NT$9 trillion expected in 2026."
+          }
+        }
+      ],
+      "metric": "2.5 倍",
+      "metricLabel": {
+        "zh": "建廠期間免稅配額（相對規劃產能）",
+        "en": "Tariff-free quota during construction (vs planned capacity)"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "台北時報 · 副院長談美國關稅與晶片",
+            "en": "Taipei Times · Vice premier on U.S. tariffs and chips"
+          },
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-11",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "晶圓製造；半導體；貿易政策",
+          "en": "Wafer fabrication; semiconductors; trade policy"
+        },
+        "chain": {
+          "zh": "晶圓製造，投資與關稅政策",
+          "en": "Wafer fabrication, with investment and tariff policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "備忘錄含企業規劃投資 2,500 億美元與 2,500 億美元信用保證額度。",
+            "en": "The MOU includes US$250 billion of planned company investment and a US$250 billion credit guarantee ceiling."
+          },
+          "demand": {
+            "zh": "未揭露新增需求數字。",
+            "en": "No new demand figures were disclosed."
+          },
+          "fdi": {
+            "zh": "台灣企業對美投資與配額連動。",
+            "en": "Taiwanese investment in the U.S. is tied to tariff quotas."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "配額規則影響台灣晶圓出口美國的關稅負擔。",
+            "en": "The quota rules affect tariffs on Taiwanese chips shipped to the U.S."
+          },
+          "timing": {
+            "zh": "12 月 11 日受訪，台北時報 12 月 14 日刊出；第 232 條半導體關稅尚未定案。",
+            "en": "Interviewed December 11 and published by the Taipei Times December 14; Section 232 chip tariffs are not final."
+          },
+          "unknowns": {
+            "zh": "配額內容出自副院長口述，美方未公布對應文件；個別企業配額與豁免清單不公開，第 232 條最終稅率未定。",
+            "en": "Quota terms come from the vice premier's account, without a published U.S. document; company quotas and exemption lists are not public and the final Section 232 rate is undecided."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "建廠期間免稅配額倍數",
+            "en": "Tariff-free quota multiple during construction"
+          },
+          "current": 2.5,
+          "unit": "倍",
+          "period": {
+            "zh": "台美投資合作備忘錄配額規則",
+            "en": "Taiwan-U.S. investment MOU quota rule"
+          },
+          "owner": {
+            "zh": "行政院副院長鄭麗君，由台北時報報導",
+            "en": "Vice Premier Cheng Li-chiun, reported by the Taipei Times"
+          },
+          "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "完工後免稅配額倍數",
+            "en": "Tariff-free quota multiple after completion"
+          },
+          "current": 1.5,
+          "unit": "倍",
+          "period": {
+            "zh": "台美投資合作備忘錄配額規則",
+            "en": "Taiwan-U.S. investment MOU quota rule"
+          },
+          "owner": {
+            "zh": "行政院副院長鄭麗君，由台北時報報導",
+            "en": "Vice Premier Cheng Li-chiun, reported by the Taipei Times"
+          },
+          "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "至 2030 年留在台灣的台積電先進製程產能比重",
+            "en": "Share of TSMC advanced-process capacity in Taiwan through 2030"
+          },
+          "current": 0.8,
+          "unit": "%",
+          "period": {
+            "zh": "至 2030 年",
+            "en": "Through 2030"
+          },
+          "owner": {
+            "zh": "行政院副院長鄭麗君，由台北時報報導",
+            "en": "Vice Premier Cheng Li-chiun, reported by the Taipei Times"
+          },
+          "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
+          "kind": "官方陳述，逾八成",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對在美國與台灣都有晶圓廠客戶的電源與量測設備業者而言，值得追問的是設備與零組件免稅清單的範圍，以及配額規則是否改變客戶在兩地的擴產節奏。第 232 條稅率未定、配額細節不公開，現階段無法判斷對設備需求的影響。",
+        "en": "For power and measurement equipment suppliers with fab customers in both the U.S. and Taiwan, the open questions are how broad the equipment and component exemption list is and whether quota rules change customers' expansion pace in each place. With the Section 232 rate undecided and quotas undisclosed, the effect on equipment demand cannot be judged."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "liteon-hitron-vietnam-haiphong-plant",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "光寶科以不高於 4,800 萬美元收購仲琦越南子公司，另通過高雄廠 6.8 億元供電工程",
+        "en": "Lite-On to buy Hitron's Vietnam subsidiary for up to US$48 million and approves NT$680 million power works at its Kaohsiung plant"
+      },
+      "summary": {
+        "zh": "光寶科與仲琦 12 月 14 日董事會分別通過，由光寶科以不高於 4,800 萬美元取得仲琦越南子公司 Hitron Technologies Viet Nam 全部股權；仲琦表示該海防廠 2024 年第 4 季已停產。光寶科同日通過約 6.8 億元高雄分公司供電基礎設施工程，以因應擴產與用電成長。",
+        "en": "The boards of Lite-On Technology and Hitron Technologies approved on December 14 Lite-On's purchase of all of Hitron Technologies Viet Nam for no more than US$48 million; Hitron said the Haiphong plant stopped production in the fourth quarter of 2024. Lite-On also approved about NT$680 million of power infrastructure works at its Kaohsiung branch to support expansion and rising electricity demand."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "光寶科生產伺服器電源、備援電池等資料中心電源產品。中央社報導，公司今年資本支出由 130 億元上修至 180 億元，約三成用於土地廠房、七成用於研發及生產設備，以發展 AI 資料中心大電力電源產品；10 月已公告高雄分公司 88.5 億元產能擴增計畫。仲琦隸屬明泰與佳世達集團，海防廠停產後生產移轉至明泰。",
+            "en": "Lite-On makes server power supplies, backup battery units and other data center power products. CNA reported that it raised this year's capex from NT$13 billion to NT$18 billion, about 30% for land and buildings and 70% for R&D and production equipment, to develop high-power products for AI data centers, and announced an NT$8.85 billion Kaohsiung capacity expansion in October. Hitron belongs to the Alpha Networks and Qisda group, and production moved to Alpha Networks after the Haiphong plant stopped."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "光寶科公告交易金額不高於 4,800 萬美元，細節待確定後另行公告；經濟日報報導，仲琦公告的出售金額不低於 4,352 萬美元，約新台幣 14 億元，仲琦表示出售可活化資產並強化財務結構。高雄供電工程的交易對象與金額尚未確定，將另行公告。",
+            "en": "Lite-On's filing caps the price at US$48 million, with details to be announced when final; Economic Daily News reported that Hitron's filing sets the sale price at no less than US$43.52 million, about NT$1.4 billion, and Hitron said the sale frees up assets and strengthens its finances. The contractor and final amount for the Kaohsiung power works are still to be set and will be announced."
+          }
+        }
+      ],
+      "metric": "4,800 萬美元",
+      "metricLabel": {
+        "zh": "越南子公司收購金額上限",
+        "en": "Maximum price for the Vietnam subsidiary"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "光寶科 · 公開資訊觀測站取得股權公告（MoneyDJ 轉載）",
+            "en": "Lite-On · MOPS share acquisition filing (via MoneyDJ)"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3b328089-e0ee-4a36-b9ae-06f08cb75c62",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 仲琦出售越南子公司",
+            "en": "Economic Daily News · Hitron sells Vietnam subsidiary"
+          },
+          "url": "https://money.udn.com/money/story/5612/9939670",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 光寶科高雄廠供電工程",
+            "en": "CNA · Lite-On Kaohsiung power works"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612140162.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：越南海防市（越南子公司工廠）；台灣高雄市（光寶科高雄分公司）。",
+        "en": "Project sites: Haiphong, Vietnam (subsidiary plant); Kaohsiung, Taiwan (Lite-On Kaohsiung branch)."
+      },
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "越南；台灣",
+          "en": "Vietnam; Taiwan"
+        },
+        "industries": {
+          "zh": "電源；電力；資料中心電源；網通設備",
+          "en": "Power supplies; electricity; data center power; networking equipment"
+        },
+        "chain": {
+          "zh": "電源與供電設施，工廠",
+          "en": "Power supplies and power infrastructure, factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "收購金額不高於 4,800 萬美元；高雄供電工程約 6.8 億元。",
+            "en": "Acquisition up to US$48 million; Kaohsiung power works about NT$680 million."
+          },
+          "demand": {
+            "zh": "高雄工程因應擴產及未來用電需求成長。",
+            "en": "The Kaohsiung works respond to expansion and future electricity demand."
+          },
+          "fdi": {
+            "zh": "台灣企業在越南取得既有工廠。",
+            "en": "A Taiwanese company is acquiring an existing plant in Vietnam."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "光寶科生產資料中心電源產品，取得越南工廠並擴充高雄廠供電。",
+            "en": "Lite-On makes data center power products and is acquiring a Vietnam plant while expanding power at its Kaohsiung plant."
+          },
+          "timing": {
+            "zh": "12 月 14 日董事會通過，交易細節待確定。",
+            "en": "Boards approved on December 14; details to be finalised."
+          },
+          "unknowns": {
+            "zh": "光寶科未說明越南廠用途、產品與投產時程；最終價格、高雄工程承包商與金額尚未確定。",
+            "en": "Lite-On did not say what the Vietnam plant will make or when; the final price and the Kaohsiung contractor and amount are not yet set."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "越南子公司收購金額上限",
+            "en": "Maximum price for Vietnam subsidiary"
+          },
+          "current": 0.048,
+          "unit": "USD billion",
+          "period": {
+            "zh": "交易金額上限",
+            "en": "Price ceiling"
+          },
+          "owner": {
+            "zh": "光寶科公告",
+            "en": "Lite-On filing"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3b328089-e0ee-4a36-b9ae-06f08cb75c62",
+          "kind": "規劃估算，交易上限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "高雄分公司供電工程",
+            "en": "Kaohsiung branch power works"
+          },
+          "current": 0.68,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "董事會核准預算",
+            "en": "Board-approved budget"
+          },
+          "owner": {
+            "zh": "光寶科，由中央社報導",
+            "en": "Lite-On, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612140162.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應電源產品測試與量測設備的業者而言，值得追問的是光寶科取得的海防廠是否用於伺服器電源或備援電池產線，以及高雄供電擴充對應的產能規模。越南廠用途與時程未公布，目前無法判斷是否帶動新的測試設備需求。",
+        "en": "For suppliers of test and measurement equipment for power products, the open questions are whether Lite-On will use the Haiphong plant for server power or backup battery lines and what capacity the Kaohsiung power upgrade supports. The plant's use and timing are undisclosed, so new test equipment demand cannot be judged."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "zhen-ding-thailand-prachinburi-land",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：臻鼎泰國子公司發包 23.3 億泰銖廠房與水處理土建工程",
+        "en": "Follow-up: Zhen Ding's Thai subsidiary awards THB 2.33 billion in plant and water treatment civil works"
+      },
+      "summary": {
+        "zh": "臻鼎-KY 12 月 14 日代泰國子公司鵬晟（Peng Shen Technology）公告，董事會通過 PA07 廠房與 PA18 水處理三期土建工程發包，金額 23 億 3,128 萬泰銖（未稅），承包商為江蘇江都建設工程（泰國），非關係人。公告目的為供生產及營運所需，未說明新增產能。",
+        "en": "Zhen Ding Technology Holding disclosed on December 14 that its Thai subsidiary Peng Shen Technology approved civil works for its PA07 plant and phase 3 of its PA18 water treatment facility worth THB 2,331,280,000 before tax, awarded to Jiangsu Jiangdu Construction Engineering (Thailand), an unrelated party. The filing says the works are for production and operations but gives no added capacity."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "臻鼎是印刷電路板與載板製造商，產品用於伺服器、通訊與消費電子。鵬晟 12 月 8 日已公告向合資方取得巴真府 SAHA 工業園區土地 61,761 平方公尺，金額 1 億 3,510 萬泰銖。電路板製程用水量大，水處理設施是擴廠的配套工程。",
+            "en": "Zhen Ding makes printed circuit boards and substrates used in servers, communications and consumer electronics. Peng Shen announced on December 8 that it would acquire 61,761 square meters of land at the SAHA industrial park in Prachinburi from its joint venture partner for THB 135.1 million. Circuit board production uses a lot of water, so water treatment is part of plant expansion."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "公告載明交易標的為泰國鵬晟 PA07 廠房與 PA18 水處理三期土建工程，金額以泰銖計價、未稅，董事會通過日期為 12 月 14 日。公告未說明工程地點是否為 12 月 8 日取得的土地，也未說明完工時程。",
+            "en": "The filing describes civil works for Peng Shen's PA07 plant and phase 3 of PA18 water treatment, priced in baht before tax and approved by the board on December 14. It does not say whether the works are on the land acquired on December 8 or when they will be finished."
+          }
+        }
+      ],
+      "metric": "23.3 億泰銖",
+      "metricLabel": {
+        "zh": "土建工程發包金額（未稅）",
+        "en": "Civil works contract value (before tax)"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "臻鼎-KY · 公開資訊觀測站工程發包公告（Yahoo 股市轉載）",
+            "en": "Zhen Ding · MOPS civil works filing (via Yahoo Finance Taiwan)"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8peng-shen-technology-thailand-102925714.html",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：泰國鵬晟廠區（公告未載明府別）。",
+        "en": "Project site: Peng Shen plant, Thailand (province not stated in the filing)."
+      },
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "泰國；台灣",
+          "en": "Thailand; Taiwan"
+        },
+        "industries": {
+          "zh": "PCB；載板；材料",
+          "en": "PCB; substrates; materials"
+        },
+        "chain": {
+          "zh": "載板至伺服器整機",
+          "en": "Substrates through servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "土建工程發包 23 億 3,128 萬泰銖。",
+            "en": "Civil works awarded for THB 2,331.28 million."
+          },
+          "demand": {
+            "zh": "未揭露需求或客戶資訊。",
+            "en": "No demand or customer information was disclosed."
+          },
+          "fdi": {
+            "zh": "台灣上市集團在泰國擴建電路板廠房。",
+            "en": "A Taiwan-listed group is expanding a circuit board plant in Thailand."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "電路板與載板是伺服器與網通設備的上游元件。",
+            "en": "Circuit boards and substrates are upstream components for servers and networking equipment."
+          },
+          "timing": {
+            "zh": "12 月 14 日董事會通過，完工時程未公布。",
+            "en": "Board approved December 14; completion date not disclosed."
+          },
+          "unknowns": {
+            "zh": "新增產能、產品別、投產時程與工程地點均未公布。",
+            "en": "Added capacity, products, start of production and the works' location were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "土建工程發包金額",
+            "en": "Civil works contract value"
+          },
+          "current": 2331280000,
+          "unit": "泰銖",
+          "period": {
+            "zh": "發包合約，未稅",
+            "en": "Contract, before tax"
+          },
+          "owner": {
+            "zh": "臻鼎-KY 公告",
+            "en": "Zhen Ding filing"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8peng-shen-technology-thailand-102925714.html",
+          "kind": "公司實績，發包金額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應電路板製程設備電源的業者而言，值得追問的是 PA07 廠房完工後導入的產線類型與設備採購時程。公告只涉及土建工程，產能與設備規模都未揭露。",
+        "en": "For suppliers of power to circuit board process equipment, the open questions are what lines the PA07 plant will house and when tools will be purchased. The filing covers only civil works, with no capacity or equipment scale disclosed."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "engtek-laguna-adb-ai-cooling-components",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "菲律賓財政部稱亞洲開發銀行以 2,700 萬美元股權投資 Engtek 拉古納 AI 液冷零件廠",
+        "en": "Philippine finance department says ADB is making a US$27 million equity investment in Engtek's Laguna AI cooling parts plant"
+      },
+      "summary": {
+        "zh": "菲律賓財政部 12 月 14 日發布，亞洲開發銀行對 Engtek（Eng Teknologi International）進行 2,700 萬美元股權投資，用於擴建其在拉古納的製造廠，生產 AI 資料中心液冷零組件。財政部稱擴廠將創造至少 500 個工作機會，半導體與 AI 基礎設施客戶占 Engtek 營收逾半。",
+        "en": "The Philippine Department of Finance said on December 14 that the Asian Development Bank is making a US$27 million equity investment in Eng Teknologi International (Engtek) to expand its Laguna plant, which makes liquid-cooling components for AI data centers. The department said the expansion will create at least 500 jobs and that semiconductor and AI infrastructure customers account for more than half of Engtek's revenue."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "上下游背景",
+            "en": "Upstream and downstream background"
+          },
+          "text": {
+            "zh": "Engtek 除液冷零組件外，也生產半導體設備用高精密金屬零件，以及資料中心熱管理、空調與汽車零件。這筆投資屬於亞洲開發銀行 2026 年 11 月在菲律賓擔任東協主席國期間推出的東協 AI 與數位經濟區域平台，財政部稱該案支持呂宋經濟走廊的先進製造。",
+            "en": "Besides liquid-cooling parts, Engtek makes high-precision metal parts for semiconductor equipment, data center thermal management, HVAC and automotive customers. The investment falls under ADB's ASEAN Regional Platform for AI and Digital Economy, launched in November 2026 during the Philippines' ASEAN chairship, and the department said it supports advanced manufacturing along the Luzon Economic Corridor."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "財政部長 Frederick Go 表示，AI 資料中心的晶片若沒有先進冷卻系統就無法可靠運作。PrimeMovers Equity 董事總經理 Jovi Zalamea 稱亞洲開發銀行的投資是對 Engtek 下一階段成長的肯定。財政部新聞稿將資金定位為股權投資，並說明 Engtek 區域營運將轉移製程工程與品質系統經驗。",
+            "en": "Finance Secretary Frederick Go said chips in AI data centers cannot run reliably without advanced cooling. PrimeMovers Equity managing director Jovi Zalamea called ADB's investment an endorsement of Engtek's next phase of growth. The release describes the funding as equity and says Engtek's regional operations will transfer process engineering and quality systems know-how."
+          }
+        }
+      ],
+      "metric": "2,700 萬美元",
+      "metricLabel": {
+        "zh": "亞洲開發銀行股權投資",
+        "en": "ADB equity investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "菲律賓財政部 · 亞銀投資 Engtek 拉古納廠",
+            "en": "Philippine Department of Finance · ADB invests in Engtek Laguna plant"
+          },
+          "url": "https://www.dof.gov.ph/adb-invests-in-engteks-ai-cooling-components-manufacturing-in-laguna/",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：菲律賓拉古納省 Engtek 製造廠。",
+        "en": "Project site: Engtek manufacturing plant, Laguna, Philippines."
+      },
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "菲律賓；新加坡",
+          "en": "Philippines; Singapore"
+        },
+        "industries": {
+          "zh": "液冷；散熱；設備零組件；資料中心",
+          "en": "Liquid cooling; thermal management; equipment components; data centers"
+        },
+        "chain": {
+          "zh": "零組件至液冷散熱",
+          "en": "Components through liquid cooling"
+        },
+        "changes": {
+          "investment": {
+            "zh": "亞洲開發銀行股權投資 2,700 萬美元。",
+            "en": "ADB is investing US$27 million in equity."
+          },
+          "demand": {
+            "zh": "半導體與 AI 基礎設施客戶占 Engtek 營收逾半。",
+            "en": "Semiconductor and AI infrastructure customers make up more than half of Engtek's revenue."
+          },
+          "fdi": {
+            "zh": "多邊開發銀行資金投入菲律賓製造擴廠。",
+            "en": "Multilateral development bank funding goes into a Philippine manufacturing expansion."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "拉古納廠生產 AI 資料中心液冷零組件與半導體設備零件。",
+            "en": "The Laguna plant makes liquid-cooling parts for AI data centers and parts for chip equipment."
+          },
+          "timing": {
+            "zh": "財政部 12 月 14 日發布；簽約日期未公布。",
+            "en": "Released by the finance department December 14; signing date not disclosed."
+          },
+          "unknowns": {
+            "zh": "簽約日期、擴產規模與完工時程未公布；12 月初有媒體曾將此案描述為貸款，財政部新聞稿稱為股權投資。",
+            "en": "The signing date, capacity added and completion timeline were not disclosed. Some early December media described the funding as a loan, while the department's release calls it equity."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "亞洲開發銀行股權投資",
+            "en": "ADB equity investment"
+          },
+          "current": 0.027,
+          "unit": "USD billion",
+          "period": {
+            "zh": "投資案",
+            "en": "Investment"
+          },
+          "owner": {
+            "zh": "菲律賓財政部",
+            "en": "Philippine Department of Finance"
+          },
+          "sourceUrl": "https://www.dof.gov.ph/adb-invests-in-engteks-ai-cooling-components-manufacturing-in-laguna/",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "新增工作機會",
+            "en": "New jobs"
+          },
+          "current": 500,
+          "unit": "人",
+          "period": {
+            "zh": "擴廠後，至少",
+            "en": "After expansion, at least"
+          },
+          "owner": {
+            "zh": "菲律賓財政部",
+            "en": "Philippine Department of Finance"
+          },
+          "sourceUrl": "https://www.dof.gov.ph/adb-invests-in-engteks-ai-cooling-components-manufacturing-in-laguna/",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應資料中心冷卻與電源系統量測設備的業者而言，值得追問的是 Engtek 液冷零件供應哪些伺服器或機櫃整合商，以及擴產後的出貨規模。擴產數量與時程未公布，現階段無法判斷對相關供應鏈的影響。",
+        "en": "For suppliers of measurement equipment for data center cooling and power systems, the open questions are which server or rack integrators buy Engtek's liquid-cooling parts and how large shipments will be after expansion. Capacity and timing are undisclosed, so the effect on the supply chain cannot be judged."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "ieat-thailand-fy2027-datacenter-chip-land",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "泰國工業區管理局規劃 2027 財年在三座工業區保留 647 公頃供資料中心、AI 與半導體",
+        "en": "Thailand's industrial estate authority earmarks 647 hectares in three estates for data centers, AI and chips in fiscal 2027"
+      },
+      "summary": {
+        "zh": "The Nation 12 月 13 日報導，泰國工業區管理局局長 Sumet Tangprasert 表示，2027 財年將在 CP Digital Valley、巴真武里與 304 三座工業區保留合計 646.72 公頃土地，鎖定資料中心、AI、半導體與先進電子。管理局 2026 財年售租土地 1,172.8 公頃、年增 8.14%，投資額 5,871.59 億泰銖，為七年新高。",
+        "en": "The Nation reported on December 13 that Thailand's Industrial Estate Authority governor Sumet Tangprasert said the authority will reserve 646.72 hectares in the CP Digital Valley, Prachinburi and 304 industrial estates in fiscal 2027 for data centers, AI, semiconductors and advanced electronics. The authority sold or leased 1,172.8 hectares in fiscal 2026, up 8.14%, with investment of THB 587.159 billion, a seven-year high."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "報導指出，2026 財年依土地面積計前五大投資來源為新加坡、中國、泰國、香港與瑞士，主要產業包括資料中心、汽車與零件、電池、電子零組件及食品。三座工業區的保留面積分別為 CP Digital Valley 226.88 公頃、巴真武里 216.16 公頃、304 工業區 203.68 公頃。",
+            "en": "The report says the top five investor groups by land area in fiscal 2026 were Singapore, China, Thailand, Hong Kong and Switzerland, and leading sectors were data centers, vehicles and parts, batteries, electronic components and food. The reserved land is 226.88 hectares at CP Digital Valley, 216.16 hectares at Prachinburi and 203.68 hectares at 304 Industrial Estate."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "管理局 2027 財年目標為售租 800 公頃，比 2026 財年目標高 19.05%，並爭取至少兩件 10 億泰銖以上的新興產業投資案；Thailand FastPass 已收到 31 件申請，建照審核由 34 個工作天縮短至 25 天。電子許可系統將於 2027 年 1 月上線。",
+            "en": "The authority's fiscal 2027 target is to sell or lease 800 hectares, 19.05% above the fiscal 2026 target, and to attract at least two projects of THB 1 billion or more in new growth industries. Thailand FastPass has received 31 applications and cut construction permit reviews from 34 to 25 working days, and an e-permission system goes live in January 2027."
+          }
+        }
+      ],
+      "metric": "646.72 公頃",
+      "metricLabel": {
+        "zh": "2027 財年保留供目標產業的土地",
+        "en": "Land reserved for target industries in fiscal 2027"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "The Nation · 泰國工業區管理局 2027 財年計畫",
+            "en": "The Nation · IEAT fiscal 2027 plan"
+          },
+          "url": "https://www.nationthailand.com/business/economy/40074571",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：泰國 CP Digital Valley 工業區、巴真武里工業區與 304 工業區。",
+        "en": "Project sites: CP Digital Valley, Prachinburi and 304 industrial estates, Thailand."
+      },
+      "market": {
+        "eventDate": "2026-12-12",
+        "countries": {
+          "zh": "泰國",
+          "en": "Thailand"
+        },
+        "industries": {
+          "zh": "工業區；資料中心；AI；半導體；先進電子",
+          "en": "Industrial estates; data centers; AI; semiconductors; advanced electronics"
+        },
+        "chain": {
+          "zh": "園區規劃至資料中心",
+          "en": "Industrial park planning through data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "2026 財年工業區投資額 5,871.59 億泰銖。",
+            "en": "Industrial estate investment reached THB 587.159 billion in fiscal 2026."
+          },
+          "demand": {
+            "zh": "2027 財年售租目標 800 公頃。",
+            "en": "The fiscal 2027 sales and lease target is 800 hectares."
+          },
+          "fdi": {
+            "zh": "新加坡為 2026 財年依面積計最大投資來源。",
+            "en": "Singapore was the largest investor group by land area in fiscal 2026."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "保留土地鎖定資料中心、AI 與半導體投資。",
+            "en": "The reserved land targets data center, AI and chip investment."
+          },
+          "timing": {
+            "zh": "局長說明 2027 財年計畫，土地分配細節 12 月 12 日起見報。",
+            "en": "The governor outlined the fiscal 2027 plan; the land breakdown appeared in reports from December 12."
+          },
+          "unknowns": {
+            "zh": "報導未說明局長發言日期；保留土地是否已有承租意向及廠商名單未公布，未能取得管理局原始新聞稿。",
+            "en": "The report does not give the date of the governor's remarks, and no tenants or interested companies were named. The authority's own release could not be found."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "工業區投資額",
+            "en": "Industrial estate investment"
+          },
+          "current": 587159000000,
+          "unit": "泰銖",
+          "period": {
+            "zh": "2026 財年",
+            "en": "Fiscal 2026"
+          },
+          "owner": {
+            "zh": "泰國工業區管理局，由 The Nation 報導",
+            "en": "IEAT, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/economy/40074571",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "售租土地年增率",
+            "en": "Growth in land sold or leased"
+          },
+          "current": 0.0814,
+          "unit": "%",
+          "period": {
+            "zh": "2026 財年",
+            "en": "Fiscal 2026"
+          },
+          "owner": {
+            "zh": "泰國工業區管理局，由 The Nation 報導",
+            "en": "IEAT, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/economy/40074571",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "基期為土地面積，與比率單位不同，未列"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應資料中心與半導體廠電力設備的業者而言，值得追問的是三座工業區保留地的實際承租者，以及園區供電與變電設施的擴充計畫。目前只有土地規劃，沒有具名投資案，需求時程無法判斷。",
+        "en": "For suppliers of power equipment to data centers and chip plants, the open questions are who will actually lease the reserved land and how the estates will expand power and substation capacity. Only land planning is known, with no named projects, so demand timing cannot be judged."
+      }
+    },
+    {
+      "id": 10,
+      "topic": "matek-keysight-silicon-photonics-test",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "閎康導入是德科技光波元件分析儀，建置矽光子光收發元件測試系統",
+        "en": "MA-tek adopts Keysight's lightwave component analyzer to build a silicon photonics transmitter and receiver test system"
+      },
+      "summary": {
+        "zh": "中央社 12 月 14 日報導，半導體檢測分析廠閎康與是德科技深化矽光子合作，閎康導入是德 N4372E 光波元件分析儀，建置統包式光發射器與光接收器測試系統。雙方將光電特性量測、材料分析與失效分析串成同一流程；合約金額與設備數量未公布。",
+        "en": "CNA reported on December 14 that semiconductor analysis firm MA-tek and Keysight are deepening their silicon photonics partnership, with MA-tek adopting Keysight's N4372E lightwave component analyzer to build a turnkey optical transmitter and receiver test system. The two link electro-optical characterization, materials analysis and failure analysis in one workflow; contract value and equipment count were not disclosed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "矽光子與共同封裝光學（CPO）用於 AI 資料中心的高速光互連，元件驗證需要光電量測與失效分析。閎康表示其服務涵蓋晶片設計、晶圓代工、雷射光源及光模組，能分析矽光子積體電路、光調變器、光偵測器及 CPO 模組。",
+            "en": "Silicon photonics and co-packaged optics are used for high-speed optical interconnects in AI data centers, and validating the components requires electro-optical measurement and failure analysis. MA-tek said its services span chip design, foundry, laser sources and optical modules, covering photonic integrated circuits, modulators, photodetectors and CPO modules."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "閎康董事長謝詠芬表示，矽光子與 CPO 已成為半導體產業的重要方向，新設備可強化高頻光電元件的分析驗證能力。台灣是德科技董事長暨總經理羅大鈞表示，是德的次世代高速互連測試方案涵蓋 800G、1.6T 至 3.2T。雙方也規劃共同舉辦研討會並互相轉介客戶。",
+            "en": "MA-tek chairwoman Hsieh Yung-fen said silicon photonics and CPO have become an important direction for the industry and the new tool strengthens high-frequency electro-optical analysis. Keysight Taiwan chairman and president Lo Ta-chun said Keysight's next-generation high-speed interconnect test offerings cover 800G, 1.6T and 3.2T. The two also plan joint seminars and customer referrals."
+          }
+        }
+      ],
+      "metric": "矽光子測試",
+      "metricLabel": {
+        "zh": "合作內容",
+        "en": "Partnership focus"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 閎康與是德科技矽光子合作",
+            "en": "CNA · MA-tek and Keysight silicon photonics partnership"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612140027.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "公司所在地：台灣新竹（報導發稿地）；測試系統建置地點未公布。",
+        "en": "Company location: Hsinchu, Taiwan (dateline); the test system's site was not disclosed."
+      },
+      "market": {
+        "eventDate": "2026-12-14",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "測試；矽光子；CPO；量測設備",
+          "en": "Testing; silicon photonics; CPO; measurement equipment"
+        },
+        "chain": {
+          "zh": "測試與光互連，資料中心",
+          "en": "Test and optical interconnect, data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露投資金額。",
+            "en": "No investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露需求數字。",
+            "en": "No demand figures were disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露外資相關內容。",
+            "en": "No foreign investment details were disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "矽光子元件驗證屬於封裝測試與資料中心光互連的環節。",
+            "en": "Silicon photonics validation sits in packaging, test and data center optical interconnects."
+          },
+          "timing": {
+            "zh": "12 月 14 日報導。",
+            "en": "Reported December 14."
+          },
+          "unknowns": {
+            "zh": "合約金額、設備數量與上線時間未公布，未取得公司原始新聞稿。",
+            "en": "Contract value, equipment count and start date were not disclosed, and no company release was found."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對量測儀器業者而言，值得追問的是矽光子與 CPO 驗證需求從檢測分析實驗室擴展到量產測試的時間，以及 1.6T 與 3.2T 世代需要的測試設備規格。合作未揭露規模，量產時程仍不確定。",
+        "en": "For measurement instrument makers, the open questions are when silicon photonics and CPO validation moves from analysis labs into production test, and what test specifications the 1.6T and 3.2T generations require. The partnership's scale is undisclosed and volume timing is uncertain."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "龍科三期與 12 月初核定的擴建案是同一案嗎？",
+        "en": "Is Longtan Phase 3 the same expansion approved in early December?"
+      },
+      "text": {
+        "zh": "是。行政院 12 月 2 日核定約 104.65 公頃的龍潭園區擴建，竹科管理局當時表示台積電尚未確認進駐；12 月 14 日國科會在立法院補充用電、產值與就業估計，並稱台積電已明確表達意願。",
+        "en": "Yes. The Executive Yuan approved the roughly 104.65-hectare Longtan expansion on December 2, when the park bureau said TSMC had not confirmed. On December 14 the science council added power, output and jobs estimates and said TSMC has clearly expressed interest."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "100MW 是否已確定交給 AWS？",
+        "en": "Has the 100 MW been finalised for AWS?"
+      },
+      "text": {
+        "zh": "尚未。聲明寫的是擬議配置，雙方仍在議定配置條款，場址與完工時程也未公布。",
+        "en": "No. The statement describes a proposed allocation, the two sides are still finalising its terms, and the site and delivery timeline were not disclosed."
+      }
+    },
+    {
+      "id": 5,
+      "question": {
+        "zh": "配額倍數適用哪些廠？",
+        "en": "Which plants do the quota multiples apply to?"
+      },
+      "text": {
+        "zh": "依副院長說法，配額只適用川普任期內完成的設施，台積電亞利桑那第一座廠不適用；建廠期間為規劃產能 2.5 倍，完工後降為 1.5 倍，超出配額課 15%。",
+        "en": "According to the vice premier, quotas cover only facilities completed during Trump's term, so TSMC's first Arizona fab does not qualify; the quota is 2.5 times planned capacity during construction and 1.5 times after completion, with 15% above quota."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "龍科三期 645MW 用電數字僅見中央社報導，國科會未發布新聞稿；對美配額倍數出自副院長受訪說法，美方未公布對應文件；勝科交易的美元換算各媒體不同，原始公告未能開啟；泰國工業區土地規劃與 Engtek 擴廠規模以媒體及官方新聞稿為準，均未公布廠商或時程。",
+    "en": "The 645 MW figure for Longtan Phase 3 appears only in CNA's report, with no science council release. The U.S. quota multiples come from the vice premier's interview, without a published U.S. document. Outlets differ on the dollar conversion of Sembcorp's deal, and its own filing could not be opened. The Thai estate land plan and Engtek expansion rely on media and government releases that name no tenants or timelines."
+  }
+}

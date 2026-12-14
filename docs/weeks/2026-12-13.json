@@ -1,23 +1,27 @@
 {
   "weekStart": "2026-12-13",
-  "generatedAt": "2026-12-13T10:37:27+00:00",
+  "generatedAt": "2026-12-14T13:30:00+00:00",
   "throughline": {
-    "zh": "台灣提出十年 2GW 算力設施規劃並啟動碳排放交易試行平台，電價審議與越南資料中心電價分類同時待定；供應鏈端有斗山泰國 CCL 廠動工，美國則把晶背供電設計技術納入出口許可。",
-    "en": "Taiwan set a ten-year 2 GW computing target and launched an emissions trading trial while electricity rates in Taiwan and data center tariffs in Vietnam remain pending. In the supply chain, Doosan broke ground on a Thai laminate plant and the U.S. added backside power design technology to export licensing."
+    "zh": "台灣提出十年 2GW 算力規劃，國科會並稱龍科三期終期用電約 645MW；新加坡擬配置 100MW 資料中心容量給 AWS，泰國工業區電力與土地也有新安排。供應鏈端，日月光在南科高雄園區承租土地擴產，美國則把晶背供電設計技術納入出口許可。",
+    "en": "Taiwan set a ten-year 2 GW computing target and its science council put Longtan Phase 3 power demand at about 645 MW, while Singapore proposed 100 MW of data center capacity for AWS and Thai industrial estates saw new power and land plans. In the supply chain, ASE leased land in STSP's Kaohsiung Park to expand, and the U.S. added backside power design technology to export licensing."
   },
   "highlights": [
     {
       "id": "taiwan-computing-and-chip-turnover",
       "category": "taiwan",
       "title": {
-        "zh": "台灣算力規劃與半導體營收",
-        "en": "Taiwan computing targets and chip sector turnover"
+        "zh": "台灣算力、園區與半導體營收",
+        "en": "Taiwan computing, science parks and chip sector turnover"
       },
       "summary": {
-        "zh": "台灣政府提出十年建置至少 2GW 算力設施、帶動 1,000 億美元投資的規劃。上櫃半導體 11 月營收年增 86%，竹科管理局估 2027 年園區營業額可望達 2.95 兆元。",
-        "en": "Taiwan set a ten-year plan for at least 2 GW of computing infrastructure and US$100 billion in investment. TPEx semiconductor revenue rose 86% in November, and the Hsinchu park bureau sees 2027 turnover reaching NT$2.95 trillion."
+        "zh": "台灣政府提出十年建置至少 2GW 算力設施的規劃，國科會稱台積電已明確表達進駐龍科三期意願、終期用電約 645MW。上櫃半導體 11 月營收年增 86%，竹科管理局估 2027 年園區營業額可望達 2.95 兆元。",
+        "en": "Taiwan set a ten-year plan for at least 2 GW of computing infrastructure, and the science council said TSMC has clearly expressed interest in Longtan Phase 3, which needs about 645 MW. TPEx semiconductor revenue rose 86% in November, and the Hsinchu park bureau sees 2027 turnover reaching NT$2.95 trillion."
       },
       "references": [
+        {
+          "date": "2026-12-15",
+          "storyId": 1
+        },
         {
           "date": "2026-12-13",
           "storyId": 1
@@ -33,15 +37,133 @@
       ]
     },
     {
-      "id": "carbon-and-power-pricing",
+      "id": "sea-data-center-capacity-and-power",
       "category": "global",
+      "title": {
+        "zh": "東南亞資料中心容量與工業電力",
+        "en": "Southeast Asian data center capacity and industrial power"
+      },
+      "summary": {
+        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；勝科入股泰國 B.Grimm 約 2.2GW 工業區燃氣電廠，泰國工業區管理局則保留 647 公頃土地給資料中心與半導體。越南企業論壇要求釐清混合用途資料中心電價，亞洲開發銀行投資菲律賓 Engtek 液冷零件廠。",
+        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, Sembcorp bought into about 2.2 GW of B.Grimm gas plants in Thai industrial estates, and Thailand's industrial estate authority reserved 647 hectares for data centers and chips. A Vietnam business forum sought clarity on mixed-use data center tariffs, and ADB invested in Engtek's Philippine liquid-cooling parts plant."
+      },
+      "references": [
+        {
+          "date": "2026-12-15",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 9
+        },
+        {
+          "date": "2026-12-13",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 8
+        }
+      ]
+    },
+    {
+      "id": "ai-server-materials-and-modules",
+      "category": "tech",
+      "title": {
+        "zh": "封裝、材料與工廠擴產",
+        "en": "Packaging, materials and factory expansion"
+      },
+      "summary": {
+        "zh": "日月光半導體承租南科高雄園區 5.6 萬平方公尺土地擴產，斗山在泰國動工興建 AI 伺服器用 CCL 廠，臻鼎泰國子公司發包 23.3 億泰銖土建工程。光寶科收購仲琦越南子公司並擴充高雄廠供電，訊芯-KY 規劃擴充越南廠，晶呈與閎康分別推進玻璃通孔與矽光子測試。",
+        "en": "ASE Semiconductor leased 56,000 square meters in STSP's Kaohsiung Park, Doosan broke ground on a Thai CCL plant for AI servers, and Zhen Ding's Thai unit awarded THB 2.33 billion in civil works. Lite-On agreed to buy Hitron's Vietnam subsidiary and upgrade Kaohsiung plant power, ShunSin planned Vietnam expansion, and Jingcheng and MA-tek advanced glass via and silicon photonics test work."
+      },
+      "references": [
+        {
+          "date": "2026-12-15",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 10
+        },
+        {
+          "date": "2026-12-13",
+          "storyId": 6
+        }
+      ]
+    },
+    {
+      "id": "process-memory-and-export-controls",
+      "category": "tech",
+      "title": {
+        "zh": "先進製程、記憶體、出口管制與關稅",
+        "en": "Advanced process, memory, export controls and tariffs"
+      },
+      "summary": {
+        "zh": "IEDM 議程排定台積電發表 A14，美國 BIS 將晶背供電設計軟體與技術納入全球出口許可，路透則報導 Megaspeed 前負責人仍主導出貨。副院長鄭麗君說明台積電對美免稅配額為建廠期間規劃產能 2.5 倍；記憶體方面，SK 海力士說明馬來西亞後段廠方向，集邦預估 2027 年 NAND 供給成長高於需求。",
+        "en": "IEDM scheduled TSMC's A14 presentation, the U.S. BIS added backside power design software and technology to global export licensing, and Reuters reported Megaspeed's former leader still directed shipments. Vice Premier Cheng said TSMC's U.S. tariff-free quota is 2.5 times planned capacity during construction, while SK hynix discussed a Malaysian back-end plant and TrendForce projected 2027 NAND supply growth above demand."
+      },
+      "references": [
+        {
+          "date": "2026-12-13",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-13",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 4
+        }
+      ]
+    },
+    {
+      "id": "carbon-and-power-pricing",
+      "category": "taiwan",
       "title": {
         "zh": "碳排放交易與電價審議",
         "en": "Emissions trading and power pricing"
       },
       "summary": {
-        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣；經濟部電價審議會 12 月 16 日召開。越南企業論壇工作小組則要求釐清混合用途資料中心的電價與計量規則。",
-        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027, and its electricity rate panel meets December 16. A Vietnam Business Forum working group sought tariff and metering rules for mixed-use data centers."
+        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣。經濟部電價審議會 12 月 16 日召開，台電累積虧損 3,774 億元。",
+        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027. Its electricity rate panel meets December 16, with Taipower reporting NT$377.4 billion in accumulated losses."
       },
       "references": [
         {
@@ -51,88 +173,6 @@
         {
           "date": "2026-12-14",
           "storyId": 8
-        },
-        {
-          "date": "2026-12-13",
-          "storyId": 5
-        }
-      ]
-    },
-    {
-      "id": "process-memory-and-export-controls",
-      "category": "tech",
-      "title": {
-        "zh": "先進製程、記憶體與技術管制",
-        "en": "Advanced process, memory and technology controls"
-      },
-      "summary": {
-        "zh": "IEDM 議程排定台積電發表 A14，美國 BIS 將晶背供電設計軟體與技術納入全球出口許可。記憶體方面，SK 海力士人員說明馬來西亞後段廠方向，集邦預估 2027 年 NAND 位元供給成長高於需求。",
-        "en": "IEDM scheduled TSMC's A14 presentation, and the U.S. BIS added backside power design software and technology to global export licensing. In memory, SK hynix officials discussed a Malaysian back-end plant and TrendForce projected 2027 NAND supply growth above demand."
-      },
-      "references": [
-        {
-          "date": "2026-12-13",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-14",
-          "storyId": 3
-        },
-        {
-          "date": "2026-12-13",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-14",
-          "storyId": 4
-        }
-      ]
-    },
-    {
-      "id": "ai-server-materials-and-modules",
-      "category": "tech",
-      "title": {
-        "zh": "AI 伺服器材料、模組與工廠",
-        "en": "AI server materials, modules and factories"
-      },
-      "summary": {
-        "zh": "斗山在泰國動工興建 AI 伺服器用 CCL 廠，訊芯-KY 規劃 2027 年資本支出 20 億至 25 億元並擴充越南廠，晶呈的玻璃通孔製程獲客戶認證。緯創則說明德州伺服器工廠導入數位孿生與影像分析。",
-        "en": "Doosan broke ground on a Thai CCL plant for AI servers, ShunSin planned NT$2.0 billion to NT$2.5 billion in 2027 capex with Vietnam expansion, and Jingcheng's through-glass via process gained customer certification. Wistron described digital twins and video analysis at its Texas server plant."
-      },
-      "references": [
-        {
-          "date": "2026-12-14",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-14",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-14",
-          "storyId": 6
-        },
-        {
-          "date": "2026-12-13",
-          "storyId": 6
-        }
-      ]
-    },
-    {
-      "id": "ai-server-oversight",
-      "category": "global",
-      "title": {
-        "zh": "AI 伺服器流向查核",
-        "en": "AI server diversion oversight"
-      },
-      "summary": {
-        "zh": "路透報導新加坡 Megaspeed 前負責人卸任後仍透過上海關聯公司主導出貨。NVIDIA 表示將以自有系統供應區域雲端業者，並要求揭露最終使用者。",
-        "en": "Reuters reported that Megaspeed's former leader kept directing shipments through a Shanghai affiliate after stepping down. NVIDIA said it will supply regional cloud providers with systems it owns and require end-user disclosure."
-      },
-      "references": [
-        {
-          "date": "2026-12-14",
-          "storyId": 5
         }
       ]
     }
