@@ -169,9 +169,10 @@ function link(source) {
   return a;
 }
 // Publisher name alone in compact rows; the full label stays in the accessible name.
+const sourceKind=type=>(lang==='zh'?{'First-hand':'一手','Second-hand':'報導','Source-limited':'來源有限'}:{'First-hand':'Primary','Second-hand':'Reporting','Source-limited':'Limited'})[type]||type;
 function sourceLink(source,full){
   const a=link(source),name=label(source.name);
-  const kind=(lang==='zh'?{'First-hand':'一手','Second-hand':'報導','Source-limited':'來源有限'}:{'First-hand':'Primary','Second-hand':'Reporting','Source-limited':'Limited'})[source.type]||source.type;
+  const kind=sourceKind(source.type);
   if(full)a.append(node('small',kind,'source-kind'));
   else{a.firstChild.textContent=name.split(' · ')[0];a.setAttribute('aria-label',name+' ('+kind+')');}
   return a;
@@ -204,7 +205,7 @@ function renderStories() {
     const article = node('article', undefined, 'story');
     article.id = 'story-'+s.id;
     article.append(node('div', String(data.stories.indexOf(s)+1).padStart(2,'0'), 'story-number'));
-    const content = node('div');
+    const content = node('div', undefined, 'story-main');
     const meta = node('div', undefined, 'story-meta');
     // Show when the event happened; older stories without one show the edition date.
     const zh=lang==='zh',eventDate=s.market?.eventDate||s.editionDate,md=(+eventDate.slice(5,7))+'/'+(+eventDate.slice(8));
@@ -411,7 +412,10 @@ function render() {
   el('source-list').replaceChildren();
   data.stories.forEach((story,index)=>{
     const n=node('div',undefined,'source-row');n.append(node('strong',story.editionDate+' / '+String(index+1).padStart(2,'0')+' · '+t(story.title)));
-    story.sources.forEach(source=>{n.append(link(source),node('small',source.type+' '));});
+    // One source per line, its kind in the reader's language right after the link.
+    const items=node('ul',undefined,'source-items');
+    story.sources.forEach(source=>{const li=node('li');li.append(link(source),node('small',sourceKind(source.type),'source-kind'));items.append(li);});
+    n.append(items);
     el('source-list').append(n);
   });
   renderPeriod();

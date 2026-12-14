@@ -15,8 +15,17 @@ const writePast=v=>{try{localStorage.setItem(PAST_KEY,v?'show':'hide');}catch{}}
 function dateRange(e,lang){
  const s=day(e.start),t=day(e.end),zh=lang==='zh';
  const m=d=>new Intl.DateTimeFormat(zh?'zh-TW':'en',{month:'short',timeZone:'UTC'}).format(d);
- if(zh)return (s.getUTCMonth()+1)+'/'+s.getUTCDate()+' – '+(t.getUTCMonth()+1)+'/'+t.getUTCDate();
+ const md=d=>(d.getUTCMonth()+1)+'/'+d.getUTCDate();
+ // A one-day event shows a single date, never "Jan 14–14".
+ if(e.start===e.end)return zh?md(s):m(s)+' '+s.getUTCDate();
+ if(zh)return md(s)+' – '+md(t);
  return s.getUTCMonth()===t.getUTCMonth()?m(s)+' '+s.getUTCDate()+'–'+t.getUTCDate():m(s)+' '+s.getUTCDate()+' – '+m(t)+' '+t.getUTCDate();
+}
+// Month chips drop the year (the cell already shows it) in the reader's language.
+function chipName(e,lang){
+ const full=e.name[lang]||e.name.en;
+ const short=full.replace(/\s*\b(19|20)\d{2}\b\s*/g,' ').replace(/\s+/g,' ').trim();
+ return short||full;
 }
 function status(e,today,lang){
  const zh=lang==='zh';
@@ -60,7 +69,7 @@ export function renderEvents(root,data,lang,today,state){
   li.append(n('span',zh?y+' 年 '+mo+' 月':new Intl.DateTimeFormat('en',{month:'short',year:'numeric',timeZone:'UTC'}).format(day(key+'-01')),'event-month-label'));
   for(const e of inMonth){
    const a=n('a',undefined,'event-chip'+(focus(e)?' is-focus':'')+(e.end<today?' is-past':''));a.href='#event-'+e.id;
-   a.append(n('span',String(day(e.start).getUTCDate()),'event-chip-day'),n('span',e.name.en.replace(/\s*\d{4}.*$/,''),'event-chip-name'));
+   a.append(n('span',String(day(e.start).getUTCDate()),'event-chip-day'),n('span',chipName(e,lang),'event-chip-name'));
    a.setAttribute('aria-label',e.name[lang]+', '+dateRange(e,lang)+', '+t(regions[e.region]));
    li.append(a);
   }
