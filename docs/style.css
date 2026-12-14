@@ -629,3 +629,53 @@ body[data-view="week"] .hero { padding-top: 12px; }
 button.text-link { padding: 0; border: 0; background: none; }
 button.text-link:hover { background: none; }
 @media print { #early { display: none; } }
+
+/* UI polish (Dec 2026): calmer cards, readable source lists, phone story order.
+   Card surface, radius and "one point first" ordering follow design-library's soft-analytics notes. */
+
+/* Tooltips at the right edge open leftward instead of running off the screen. */
+.masthead #theme[data-tooltip]:after,.masthead #export-excel[data-tooltip]:after,.date-nav #today[data-tooltip]:after{left:auto;right:0;transform:translateY(-3px)}
+.masthead #theme[data-tooltip]:focus-visible:after,.masthead #export-excel[data-tooltip]:focus-visible:after,.date-nav #today[data-tooltip]:focus-visible:after{transform:none}
+@media(hover:hover){.masthead #theme[data-tooltip]:hover:after,.masthead #export-excel[data-tooltip]:hover:after,.date-nav #today[data-tooltip]:hover:after{transform:none}}
+
+/* Read deeper: three equal cards on the same surface as the charts. */
+.deep-grid{gap:16px;align-items:stretch}
+.deep-card{padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);transition:border-color .15s,background .15s}
+.deep-card:after{content:none}
+.deep-card:hover{background:var(--surface);border-color:var(--line-strong)}
+.deep-card small{font-size:12px;letter-spacing:.4px;color:var(--muted)}
+.deep-card h3{max-width:none;margin:6px 0 8px;font-size:18px;line-height:1.5}
+.deep-card p{font-size:15px;line-height:1.75;color:var(--text)}
+
+/* Sources and verification: one source per line, its kind never split across lines. */
+.source-row{padding:14px 0}
+.source-row strong{margin-bottom:6px;line-height:1.6}
+.source-items{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.source-items li{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;line-height:1.6}
+.source-items a,.source-row .source-items a{margin:0}
+.source-items .source-kind{white-space:nowrap;font-size:12px;color:var(--muted)}
+
+/* Weekly digest: share the page's left edge and the day view's reading size. */
+body[data-view="week"] .news{max-width:none;margin:0}
+.week-highlight h3{font-size:20px;line-height:1.5}
+.week-highlight p{font-size:16px;line-height:1.8;max-width:68ch}
+@media screen and (min-width:801px){.week-highlight h3{font-size:22px}.week-highlight p{font-size:17px}}
+
+/* Phones: headline first, then the summary, the key figure, sources and Read more. */
+@media(max-width:800px){
+  body[data-view="day"] .story-main{display:contents}
+  body[data-view="day"] .story-meta{order:1}
+  body[data-view="day"] .story-heading{order:2}
+  body[data-view="day"] .story-copy{order:3}
+  body[data-view="day"] .story>.key-figure{grid-row:auto;order:4;width:fit-content;max-width:100%;margin:6px 0 2px;padding:8px 12px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+  body[data-view="day"] .story-foot{order:5}
+  body[data-view="day"] .story-detail{order:6}
+  .story-foot{flex-direction:column;align-items:flex-start;gap:0}
+  .story-foot .story-sources{min-height:0;gap:0 14px;align-items:center}
+  .story-sources .source-label{flex-basis:auto}
+  .story-sources a{min-height:36px}
+  .story-toggle{min-height:44px}
+}
+
+/* Calendar on phones: skip months with no events so the list starts sooner. */
+@media(max-width:540px){.event-month.is-empty{display:none}}
