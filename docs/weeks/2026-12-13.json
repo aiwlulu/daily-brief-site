@@ -2,8 +2,8 @@
   "weekStart": "2026-12-13",
   "generatedAt": "2026-12-14T13:30:00+00:00",
   "throughline": {
-    "zh": "台灣提出十年 2GW 算力規劃，國科會並稱龍科三期終期用電約 645MW；新加坡擬配置 100MW 資料中心容量給 AWS，泰國工業區電力與土地也有新安排。供應鏈端，日月光在南科高雄園區承租土地擴產，美國則把晶背供電設計技術納入出口許可。",
-    "en": "Taiwan set a ten-year 2 GW computing target and its science council put Longtan Phase 3 power demand at about 645 MW, while Singapore proposed 100 MW of data center capacity for AWS and Thai industrial estates saw new power and land plans. In the supply chain, ASE leased land in STSP's Kaohsiung Park to expand, and the U.S. added backside power design technology to export licensing."
+    "zh": "台灣提出十年 2GW 算力規劃，龍科三期終期用電約 645MW 並需新增饋線；新加坡擬配置 100MW 資料中心容量給 AWS，泰國工業區電力與土地也有新安排。供應鏈端，台灣電子設備協會估 2030 年設備產值上看 1.105 兆元，日月光在高雄與檳城擴充封測設施，美國則把晶背供電設計技術納入出口許可。",
+    "en": "Taiwan set a ten-year 2 GW computing target and Longtan Phase 3 needs about 645 MW plus a new feeder, while Singapore proposed 100 MW of data center capacity for AWS and Thai industrial estates saw new power and land plans. In the supply chain, Taiwan's equipment association sees 2030 equipment output reaching NT$1.105 trillion, ASE expanded packaging facilities in Kaohsiung and Penang, and the U.S. added backside power design technology to export licensing."
   },
   "highlights": [
     {
@@ -14,13 +14,17 @@
         "en": "Taiwan computing, science parks and chip sector turnover"
       },
       "summary": {
-        "zh": "台灣政府提出十年建置至少 2GW 算力設施的規劃，國科會稱台積電已明確表達進駐龍科三期意願、終期用電約 645MW。上櫃半導體 11 月營收年增 86%，竹科管理局估 2027 年園區營業額可望達 2.95 兆元。",
-        "en": "Taiwan set a ten-year plan for at least 2 GW of computing infrastructure, and the science council said TSMC has clearly expressed interest in Longtan Phase 3, which needs about 645 MW. TPEx semiconductor revenue rose 86% in November, and the Hsinchu park bureau sees 2027 turnover reaching NT$2.95 trillion."
+        "zh": "台灣政府提出十年建置至少 2GW 算力設施的規劃，國科會稱台積電已明確表達進駐龍科三期意願、終期用電約 645MW，桃園市府另稱需增設 161kV 饋線。上櫃半導體 11 月營收年增 86%，竹科管理局估 2027 年園區營業額可望達 2.95 兆元。",
+        "en": "Taiwan set a ten-year plan for at least 2 GW of computing infrastructure, and the science council said TSMC has clearly expressed interest in Longtan Phase 3, which needs about 645 MW, while Taoyuan said a new 161 kV feeder is required. TPEx semiconductor revenue rose 86% in November, and the Hsinchu park bureau sees 2027 turnover reaching NT$2.95 trillion."
       },
       "references": [
         {
           "date": "2026-12-15",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-16",
+          "storyId": 2
         },
         {
           "date": "2026-12-13",
@@ -40,12 +44,12 @@
       "id": "sea-data-center-capacity-and-power",
       "category": "global",
       "title": {
-        "zh": "東南亞資料中心容量與工業電力",
-        "en": "Southeast Asian data center capacity and industrial power"
+        "zh": "東南亞資料中心容量、工業電力與經濟展望",
+        "en": "Southeast Asian data center capacity, industrial power and outlook"
       },
       "summary": {
-        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；勝科入股泰國 B.Grimm 約 2.2GW 工業區燃氣電廠，泰國工業區管理局則保留 647 公頃土地給資料中心與半導體。越南企業論壇要求釐清混合用途資料中心電價，亞洲開發銀行投資菲律賓 Engtek 液冷零件廠。",
-        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, Sembcorp bought into about 2.2 GW of B.Grimm gas plants in Thai industrial estates, and Thailand's industrial estate authority reserved 647 hectares for data centers and chips. A Vietnam business forum sought clarity on mixed-use data center tariffs, and ADB invested in Engtek's Philippine liquid-cooling parts plant."
+        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；勝科入股泰國 B.Grimm 約 2.2GW 工業區燃氣電廠，泰國工業區管理局保留 647 公頃土地給資料中心與半導體。新加坡金管局調查將 2026 年 GDP 成長預測上調至 6%，越南企業論壇要求釐清混合用途資料中心電價。",
+        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, Sembcorp bought into about 2.2 GW of B.Grimm gas plants in Thai industrial estates, and Thailand's industrial estate authority reserved 647 hectares for data centers and chips. A MAS survey raised Singapore's 2026 GDP growth forecast to 6%, and a Vietnam business forum sought clarity on mixed-use data center tariffs."
       },
       "references": [
         {
@@ -67,6 +71,10 @@
         {
           "date": "2026-12-15",
           "storyId": 8
+        },
+        {
+          "date": "2026-12-16",
+          "storyId": 5
         }
       ]
     },
@@ -74,16 +82,24 @@
       "id": "ai-server-materials-and-modules",
       "category": "tech",
       "title": {
-        "zh": "封裝、材料與工廠擴產",
-        "en": "Packaging, materials and factory expansion"
+        "zh": "設備、封裝、材料與工廠擴產",
+        "en": "Equipment, packaging, materials and factory expansion"
       },
       "summary": {
-        "zh": "日月光半導體承租南科高雄園區 5.6 萬平方公尺土地擴產，斗山在泰國動工興建 AI 伺服器用 CCL 廠，臻鼎泰國子公司發包 23.3 億泰銖土建工程。光寶科收購仲琦越南子公司並擴充高雄廠供電，訊芯-KY 規劃擴充越南廠，晶呈與閎康分別推進玻璃通孔與矽光子測試。",
-        "en": "ASE Semiconductor leased 56,000 square meters in STSP's Kaohsiung Park, Doosan broke ground on a Thai CCL plant for AI servers, and Zhen Ding's Thai unit awarded THB 2.33 billion in civil works. Lite-On agreed to buy Hitron's Vietnam subsidiary and upgrade Kaohsiung plant power, ShunSin planned Vietnam expansion, and Jingcheng and MA-tek advanced glass via and silicon photonics test work."
+        "zh": "台灣電子設備協會估 2026 年高科技設備產值約 6,100 億元、2030 年上看 1.105 兆元。日月光在南科高雄園區承租土地擴產，矽品檳城子公司另發包 5.42 億元廠務工程；斗山、臻鼎、光寶與馬來西亞 CPE 也在泰國、越南與柔佛擴充材料、零組件與加工產能。",
+        "en": "Taiwan's equipment association estimates 2026 high-tech equipment output at about NT$610 billion and sees NT$1.105 trillion by 2030. ASE leased land in STSP's Kaohsiung Park and its SPIL Penang unit contracted NT$542 million in facility works, while Doosan, Zhen Ding, Lite-On and Malaysia's CPE expanded materials, component and machining capacity in Thailand, Vietnam and Johor."
       },
       "references": [
         {
+          "date": "2026-12-16",
+          "storyId": 1
+        },
+        {
           "date": "2026-12-15",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-16",
           "storyId": 3
         },
         {
@@ -113,6 +129,10 @@
         {
           "date": "2026-12-13",
           "storyId": 6
+        },
+        {
+          "date": "2026-12-16",
+          "storyId": 4
         }
       ]
     },
@@ -151,6 +171,10 @@
         {
           "date": "2026-12-14",
           "storyId": 4
+        },
+        {
+          "date": "2026-12-16",
+          "storyId": 6
         }
       ]
     },
