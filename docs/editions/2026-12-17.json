@@ -1,0 +1,1512 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T13:00:00+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台灣電價審議、台積電德州園區、面板級封裝合作與封測設備採購，以及東南亞 AI 伺服器流向",
+      "en": "Taiwan's power rate review, TSMC's Texas campus, a panel-level packaging tie-up, test equipment purchases and AI server flows to Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台灣電價審議會決議電價維持不變，同一天台積電德州園區的申請文件把電力、空調等公用系統列入 140 億美元的工具與設備支出，聯電與 Silicon Box 則把深溝槽電容與電壓調節器帶進面板級封裝，供電成本與封裝供電設計都出現在當天的消息中。",
+    "en": "Taiwan's rate panel kept power prices unchanged as TSMC's Texas filing put power, HVAC and other utility systems inside US$14 billion of tools and equipment spending, and UMC and Silicon Box brought deep trench capacitors and voltage regulators into panel-level packaging, putting both power costs and in-package power delivery in the same day's news."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "電價審議會決議電價不調整，平均每度 3.7823 元，報導指凍漲至 2027 年 3 月底。",
+        "en": "Taiwan's rate panel left prices unchanged at an average NT$3.7823 per kWh, reportedly through March 2027."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "德州州長宣布台積電在 Brazos 郡投資 226 億美元，申請文件寫 2031 年商業營運。",
+        "en": "Texas says TSMC will invest US$22.6 billion in Brazos County; its filing targets commercial operations in 2031."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "聯電與新加坡 Silicon Box 合作面板級封裝，整合矽橋與深溝槽電容。",
+        "en": "UMC and Singapore's Silicon Box will work on panel-level packaging using silicon bridges and deep trench capacitors."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "矽品一週內向愛德萬測試取得約 95.66 億元機器設備。",
+        "en": "SPIL acquired about NT$9.57 billion of equipment from Advantest within a week."
+      }
+    },
+    {
+      "id": 6,
+      "text": {
+        "zh": "彭博整理：美國今年前 10 月出口馬泰的數位處理單元占比升至 21.2%。",
+        "en": "Bloomberg tally: Malaysia and Thailand took 21.2% of U.S. digital processing unit exports in Jan to Oct."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "taiwan-taipower-supplementary-budget-tariff-review-2026",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：經濟部電價審議會決議電價不調整，平均電價維持每度 3.7823 元至 2027 年 3 月底",
+        "en": "Follow-up: Taiwan's rate panel leaves power prices unchanged, holding the average at NT$3.7823 per kWh through March 2027"
+      },
+      "summary": {
+        "zh": "經濟部 12 月 16 日召開今年第三次電價費率審議會，決議電價不調整，平均電價維持每度 3.7823 元（未稅），聯合報報導凍漲至 2027 年 3 月底；審議會同時審議台電 2027 年輸配電費率。經濟部稱審議價格應為每度 4.142 元，立法院已通過撥補台電 711 億元，次長賴建信表示台電今年有望不虧損。",
+        "en": "Taiwan's economics ministry held its third electricity rate review of the year on December 16 and left prices unchanged, keeping the average at NT$3.7823 per kWh before tax; United Daily News reported the freeze runs to the end of March 2027. The panel also reviewed Taipower's 2027 transmission and distribution rates. The ministry said the review price would have been NT$4.142 per kWh, the legislature has approved NT$71.1 billion for Taipower, and Vice Minister Lai Chien-hsin said Taipower may avoid a loss this year."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供電",
+            "en": "Industry and power-supply background"
+          },
+          "text": {
+            "zh": "台電 9 月曾提報電價應漲 12.83%，當時審議會決定先爭取政府撥補並延到 12 月再議。經濟部這次說明，中東戰事推高燃料價格與發電成本，預算撥補改善了台電財務，電價也會影響物價傳導。依經濟部公布的數字，含稅民生平均電價每度 2.89 元、工業平均電價每度 4.27 元，台電今年為穩定民生電價吸收逾 750 億元，平均每度吸收約 1.39 元。",
+            "en": "Taipower proposed a 12.83% increase in September, when the panel chose to seek a government appropriation first and revisit rates in December. This time the ministry said the Middle East war raised fuel prices and generation costs, the appropriation improved Taipower's finances, and power prices feed into consumer prices. By the ministry's figures, the average residential price is NT$2.89 per kWh and the average industrial price NT$4.27, both including tax, and Taipower absorbed more than NT$75 billion this year to keep residential prices stable, about NT$1.39 per kWh."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "經濟部另指出，經台電電網轉供的綠電由 2024 年約 30 億度增至 2025 年約 60 億度，2026 年預估超過 120 億度，並引用美國能源部 12 月預測，原油價格將由 2026 年每桶 96 美元降至 2027 年 85 美元。中時新聞網報導台電累積虧損 3,774 億元，並指立法院決議民生用電每月 500 度以下與小商家 1,500 度以下凍漲至 2028 年 1 月。",
+            "en": "The ministry added that green power wheeled over Taipower's grid rose from about 3 billion kWh in 2024 to about 6 billion kWh in 2025 and is expected to exceed 12 billion kWh in 2026, and it cited a U.S. Department of Energy December forecast of crude falling from US$96 a barrel in 2026 to US$85 in 2027. China Times reported Taipower's accumulated losses at NT$377.4 billion and said a legislative resolution keeps rates frozen until January 2028 for households using up to 500 kWh a month and small businesses using up to 1,500 kWh."
+          }
+        }
+      ],
+      "metric": "每度 3.7823 元",
+      "metricLabel": {
+        "zh": "平均電價（未稅）",
+        "en": "Average power price before tax"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "聯合報 · 電價審議會決議",
+            "en": "United Daily News · rate panel decision"
+          },
+          "url": "https://udn.com/news/story/7266/9944129",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Yahoo 股市 · 經濟部說明台電財務",
+            "en": "Yahoo Finance Taiwan · ministry on Taipower finances"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E9%9B%BB%E5%83%B9%E5%85%A8%E9%9D%A2%E5%87%8D%E6%BC%B2%E7%A2%BA%E5%AE%9A%E4%BA%86%EF%BC%81%E7%B6%93%E6%BF%9F%E9%83%A8%E6%9B%9D%EF%BC%9A%E5%8F%B0%E9%9B%BB%E4%BB%8A%E5%B9%B4%E6%9C%89%E6%9C%9B%E4%B8%8D%E8%99%A7%E6%90%8D-085443044.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中時新聞網 · 電價凍漲快訊",
+            "en": "China Times · rate freeze report"
+          },
+          "url": "https://www.chinatimes.com/realtimenews/20261216003710-260410",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "審議地點：台灣台北，經濟部電價費率審議會。",
+        "en": "Review venue: Ministry of Economic Affairs electricity rate review committee, Taipei, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-16",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電價；電力；工業用電",
+          "en": "Electricity tariffs; power; industrial power use"
+        },
+        "chain": {
+          "zh": "電價至工業與民生用電",
+          "en": "Electricity prices for industrial and residential users"
+        },
+        "changes": {
+          "investment": {
+            "zh": "政府撥補台電 711 億元，已由立法院通過。",
+            "en": "A NT$71.1 billion appropriation for Taipower passed the legislature."
+          },
+          "demand": {
+            "zh": "未公布用電需求變動。",
+            "en": "No change in power demand was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露外資相關內容。",
+            "en": "No foreign investment details were disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "電價決定台灣晶圓廠、封測廠與資料中心的用電成本。",
+            "en": "Power prices set electricity costs for Taiwan's fabs, packaging plants and data centers."
+          },
+          "timing": {
+            "zh": "12 月 16 日審議會決議；凍漲期間報導為至 2027 年 3 月底。",
+            "en": "Decided December 16; the freeze is reported to run to the end of March 2027."
+          },
+          "unknowns": {
+            "zh": "經濟部新聞稿原文未能開啟，本則依媒體報導；凍漲期間有媒體寫 2027 年 1 月、有媒體寫至 3 月底，2027 年輸配電費率的具體數字未見報導。",
+            "en": "The ministry's own release could not be opened, so this relies on media reports. Reports differ on whether the freeze covers January 2027 or runs to end-March, and no 2027 transmission and distribution rate figures were reported."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "平均電價（未稅）",
+            "en": "Average power price before tax"
+          },
+          "current": 3.7823,
+          "unit": "元",
+          "period": {
+            "zh": "第 3 次審議，每度",
+            "en": "Third review, per kWh"
+          },
+          "owner": {
+            "zh": "經濟部，由聯合報報導",
+            "en": "Economics ministry, reported by United Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7266/9944129",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "審議價格",
+            "en": "Review price"
+          },
+          "current": 4.142,
+          "unit": "元",
+          "period": {
+            "zh": "第 3 次審議，每度",
+            "en": "Third review, per kWh"
+          },
+          "owner": {
+            "zh": "經濟部，由聯合報報導",
+            "en": "Economics ministry, reported by United Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7266/9944129",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "民生平均電價（含稅）",
+            "en": "Average residential price incl. tax"
+          },
+          "current": 2.89,
+          "unit": "元",
+          "period": {
+            "zh": "含稅，每度",
+            "en": "Including tax, per kWh"
+          },
+          "owner": {
+            "zh": "經濟部，由聯合報報導",
+            "en": "Economics ministry, reported by United Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7266/9944129",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "工業平均電價（含稅）",
+            "en": "Average industrial price incl. tax"
+          },
+          "current": 4.27,
+          "unit": "元",
+          "period": {
+            "zh": "含稅，每度",
+            "en": "Including tax, per kWh"
+          },
+          "owner": {
+            "zh": "經濟部，由聯合報報導",
+            "en": "Economics ministry, reported by United Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7266/9944129",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "政府撥補台電",
+            "en": "Government appropriation for Taipower"
+          },
+          "current": 71.1,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年追加預算",
+            "en": "2026 supplementary budget"
+          },
+          "owner": {
+            "zh": "經濟部，由聯合報報導",
+            "en": "Economics ministry, reported by United Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7266/9944129",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對服務台灣晶圓廠與資料中心的電源轉換與量測業者而言，電價至少到 2027 年 3 月底不變，客戶用電成本在這段期間沒有新增變數。值得追問的是 2027 年輸配電費率的具體調整，以及 4 月後的審議方向；工業電價後續走向目前沒有官方時間表。",
+        "en": "For power conversion and measurement suppliers serving Taiwan's fabs and data centers, prices are unchanged until at least the end of March 2027, so customers' power costs face no new variable in that window. Worth asking are the actual 2027 transmission and distribution rates and the direction of the review after April; there is no official timetable for industrial rates beyond that."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "tsmc-texas-brazos-fab",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "德州州長宣布台積電在 Brazos 郡投資 226 億美元設半導體製造園區，經濟部稱最先進製程留在台灣",
+        "en": "Texas governor says TSMC will invest US$22.6 billion in a Brazos County chip campus; Taiwan's economics minister says the most advanced processes stay in Taiwan"
+      },
+      "summary": {
+        "zh": "德州州長 Abbott 12 月 15 日宣布，台積電選定 Brazos 郡設立新的半導體製造園區，投資 226 億美元，第一階段創造 2,099 個工作，州政府提供德州企業基金約 3,149 萬美元與德州半導體創新基金 2.3 億美元補助。州長新聞稿未寫製程與時程；台積電亞利桑那公司 11 月的稅務申請文件寫明生產 2 奈米或更先進邏輯晶片，2031 年開始商業營運。",
+        "en": "Texas Governor Greg Abbott announced on December 15 that TSMC selected Brazos County for a new semiconductor manufacturing campus worth US$22.6 billion, with 2,099 jobs in the first phase and state grants of about US$31.49 million from the Texas Enterprise Fund and US$230 million from the Texas Semiconductor Innovation Fund. The release names no process or schedule; TSMC Arizona's November tax filing describes logic chips at 2 nm or more advanced, with commercial operations starting in 2031."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "Tom's Hardware 報導，台積電亞利桑那公司向德州主計長申請 JETI 學區財產稅上限，場址位於 College Station 西南方約 3,232 英畝土地。申請文件的支出表至 2031 年合計 216.6 億美元，其中建物 86 億美元、工具與設備 140.2 億美元，後者包含電力、空調、水與氣體等公用系統；設備支出在 2030 年達 90.5 億美元高峰，建廠 2027 年開始、2029 年起進機。",
+            "en": "Tom's Hardware reported that TSMC Arizona applied to the Texas comptroller for a JETI school property-tax limit on about 3,232 acres southwest of College Station. The filing's spending schedule totals US$21.66 billion through 2031, including US$8.6 billion for buildings and US$14.02 billion for tools and equipment, a category that also covers utility systems such as power, HVAC, water and gas. Equipment spending peaks at US$9.05 billion in 2030, with construction from 2027 and tool installation from 2029."
+          }
+        },
+        {
+          "label": {
+            "zh": "台灣方面說法",
+            "en": "Taiwan's position"
+          },
+          "text": {
+            "zh": "中央社報導，經濟部長龔明鑫 12 月 16 日在立法院表示，台積電最先進技術與製程、最大產能與最完整供應鏈都留在台灣，2030 年前 1.6 奈米與 1.4 奈米製程只在台灣生產。台積電董事長魏哲家在州長新聞稿中表示，決定反映客戶信任與先進晶片的強勁需求。",
+            "en": "CNA reported that Economics Minister Kung Ming-hsin told the legislature on December 16 that TSMC's most advanced technology and processes, its largest capacity and its most complete supply chain remain in Taiwan, and that 1.6 nm and 1.4 nm production will be in Taiwan only until 2030. TSMC Chairman C.C. Wei said in the governor's release that the decision reflects customer trust and strong demand for advanced chips."
+          }
+        }
+      ],
+      "metric": "226 億美元",
+      "metricLabel": {
+        "zh": "園區投資金額",
+        "en": "Campus investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "德州州長辦公室 · 台積電 Brazos 郡投資",
+            "en": "Texas Governor's Office · TSMC Brazos County investment"
+          },
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Tom's Hardware · 台積電 JETI 申請文件",
+            "en": "Tom's Hardware · TSMC JETI filing"
+          },
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Tech Times · 補助與稅務減免",
+            "en": "Tech Times · grants and tax limit"
+          },
+          "url": "https://www.techtimes.com/articles/332641/20261216/tsmc-texas-fab-abbott-awards-261-million-grants-estimated-354-million-tax-break-awaits-sign-off.htm",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報（中央社）· 經濟部長說法",
+            "en": "Commercial Times (CNA) · economics minister's remarks"
+          },
+          "url": "https://www.ctee.com.tw/news/20261216700773-430104",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：美國德州 Brazos 郡，College Station 西南方約 3,232 英畝土地。",
+        "en": "Project site: about 3,232 acres southwest of College Station, Brazos County, Texas, United States."
+      },
+      "market": {
+        "eventDate": "2026-12-15",
+        "countries": {
+          "zh": "美國；台灣",
+          "en": "United States; Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓代工；先進製程；半導體設備；廠務電力",
+          "en": "Foundry; advanced process; semiconductor equipment; facility power"
+        },
+        "chain": {
+          "zh": "設備與廠務至晶圓製造",
+          "en": "Equipment and facilities to wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "州政府公布投資 226 億美元；申請文件支出表至 2031 年合計 216.6 億美元。",
+            "en": "The state cites US$22.6 billion; the filing's schedule totals US$21.66 billion through 2031."
+          },
+          "demand": {
+            "zh": "台積電稱決定反映先進晶片的強勁需求，未公布客戶或產能。",
+            "en": "TSMC cites strong demand for advanced chips but named no customers or capacity."
+          },
+          "fdi": {
+            "zh": "台灣企業對美直接投資 226 億美元，州政府補助約 2.62 億美元。",
+            "en": "A US$22.6 billion Taiwanese direct investment in the U.S., with about US$262 million in state grants."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "工具與設備占申請支出約六成，並包含電力與空調等廠務系統。",
+            "en": "Tools and equipment make up about 60% of filed spending and include power and HVAC systems."
+          },
+          "timing": {
+            "zh": "12 月 15 日州長宣布；申請文件預定 2027 年動工、2031 年商業營運。",
+            "en": "Announced December 15; the filing plans construction from 2027 and commercial operations in 2031."
+          },
+          "unknowns": {
+            "zh": "台積電未發布自己的新聞稿；量產時程各方報導從 2029 到 2032 年不一，州長新聞稿未寫製程，學區稅務協議截至報導時尚未確認簽署，廠區供電與供水單位也未確定。",
+            "en": "TSMC has not issued its own release. Reported production dates range from 2029 to 2032, the governor's release names no process, the school tax agreement was not confirmed signed at the time of reporting, and the site's power and water suppliers are not settled."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "園區投資金額",
+            "en": "Campus investment"
+          },
+          "current": 22.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月宣布",
+            "en": "Announced December 2026"
+          },
+          "owner": {
+            "zh": "德州州長辦公室",
+            "en": "Texas Governor's Office"
+          },
+          "sourceUrl": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "工具與設備支出",
+            "en": "Tools and equipment spending"
+          },
+          "current": 14.02,
+          "unit": "USD billion",
+          "period": {
+            "zh": "申請文件支出表，至 2031 年",
+            "en": "Filing schedule through 2031"
+          },
+          "owner": {
+            "zh": "台積電亞利桑那公司申請文件，由 Tom's Hardware 報導",
+            "en": "TSMC Arizona filing, reported by Tom's Hardware"
+          },
+          "sourceUrl": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "建物支出",
+            "en": "Building spending"
+          },
+          "current": 8.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "申請文件支出表，至 2031 年",
+            "en": "Filing schedule through 2031"
+          },
+          "owner": {
+            "zh": "台積電亞利桑那公司申請文件，由 Tom's Hardware 報導",
+            "en": "TSMC Arizona filing, reported by Tom's Hardware"
+          },
+          "sourceUrl": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "德州半導體創新基金補助",
+            "en": "Texas Semiconductor Innovation Fund grant"
+          },
+          "current": 0.23,
+          "unit": "USD billion",
+          "period": {
+            "zh": "州政府補助",
+            "en": "State grants"
+          },
+          "owner": {
+            "zh": "德州州長辦公室",
+            "en": "Texas Governor's Office"
+          },
+          "sourceUrl": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "德州企業基金補助",
+            "en": "Texas Enterprise Fund grant"
+          },
+          "current": 0.031485,
+          "unit": "USD billion",
+          "period": {
+            "zh": "州政府補助",
+            "en": "State grants"
+          },
+          "owner": {
+            "zh": "德州州長辦公室",
+            "en": "Texas Governor's Office"
+          },
+          "sourceUrl": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "第一階段工作數",
+            "en": "First-phase jobs"
+          },
+          "current": 2099,
+          "unit": "個職缺",
+          "period": {
+            "zh": "第一階段",
+            "en": "First phase"
+          },
+          "owner": {
+            "zh": "德州州長辦公室",
+            "en": "Texas Governor's Office"
+          },
+          "sourceUrl": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，申請文件把電力、空調、水與氣體系統列入 140 億美元的工具與設備支出，且 2029 年才開始進機。值得追問的是廠區由哪家電力公司供電、第一期模組規模，以及蝕刻與沉積機台的採購時點；量產時程各方說法不一，目前難以對應到具體出貨年份。",
+        "en": "For precision power and measurement equipment suppliers, the filing puts power, HVAC, water and gas systems inside US$14 billion of tools and equipment spending, with tool installation only from 2029. Worth asking are which utility will serve the site, the size of the first module and when etch and deposition tools will be ordered; with production dates reported anywhere from 2029 to 2032, no specific shipment year can be tied to it yet."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "umc-silicon-box-panel-level-packaging",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "聯電與新加坡 Silicon Box 合作面板級封裝，整合 RDL 中介層與矽橋、深溝槽電容",
+        "en": "UMC and Singapore's Silicon Box team up on panel-level packaging, combining RDL interposers with silicon bridges and deep trench capacitors"
+      },
+      "summary": {
+        "zh": "聯電與新加坡 Silicon Box 12 月 16 日宣布合作，推動面板級封裝在 AI 與高效能小晶片產品的商業化，雙方已展示 Silicon Box 面板級 RDL 中介層平台與聯電矽橋、深溝槽電容技術的整合。Silicon Box 稱其 RDL 面板中介層方案已可量產，生產據點在新加坡；新聞稿未公布金額、產能或客戶。",
+        "en": "UMC and Singapore's Silicon Box announced on December 16 a collaboration to commercialize panel-level packaging for AI and high-performance chiplet products, having demonstrated Silicon Box's panel-scale RDL interposer platform integrated with UMC's silicon bridge and deep trench capacitor technologies. Silicon Box says its RDL panel interposer is ready to ramp from its Singapore facility; the release gives no value, capacity or customers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "新聞稿指出，結合運算晶片、HBM 與電源管理元件的先進封裝需求超過現有製造產能，扇出型面板級封裝被定位為矽晶圓中介層以外的選項。Silicon Box 的 SiPlet-L 是帶中介層的版本，用於整合 SoC、HBM 與其他晶粒；不帶中介層的 SiPlet-F 自 2023 年以來已出貨 20 億顆。",
+            "en": "The release says demand for advanced packaging that combines compute, HBM and power management components is outrunning manufacturing capacity, and positions fan-out panel-level packaging as an alternative to silicon wafer interposers. Silicon Box's SiPlet-L is the interposer version for integrating SoCs, HBM and other dies, while the interposer-less SiPlet-F has shipped 2 billion units since 2023."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "聯電負責的部分包括垂直供電整合，即深溝槽電容製造搭配整合式電壓調節器，以及以晶圓對晶圓混合鍵合進行運算與記憶體多晶圓堆疊。聯電資深副總洪圭鈞表示，公司將晶圓級整合與供電經驗延伸到面板級封裝；雙方將持續技術合作、與客戶共同設計並在製造上協作，目標是 2.5D 與 3D 異質整合。",
+            "en": "UMC's contribution covers vertical power integration, combining deep trench capacitor manufacturing with integrated voltage regulators, and compute-memory multi-wafer stacking with wafer-to-wafer hybrid bonding. UMC Senior Vice President GC Hung said the company is extending its wafer-level integration and power delivery expertise to panel-level packaging, and the two plan continued technical work, customer co-design and manufacturing cooperation aimed at 2.5D and 3D heterogeneous integration."
+          }
+        }
+      ],
+      "metric": "20 億顆",
+      "metricLabel": {
+        "zh": "SiPlet-F 累計出貨",
+        "en": "SiPlet-F cumulative shipments"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "聯電 · 與 Silicon Box 合作新聞稿",
+            "en": "UMC · Silicon Box collaboration release"
+          },
+          "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "TNGlobal · 合作報導",
+            "en": "TNGlobal · collaboration report"
+          },
+          "url": "https://technode.global/2026/12/16/umc-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration/",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：Silicon Box 新加坡生產據點；聯電主要 12 吋與 8 吋廠在台灣。",
+        "en": "Project sites: Silicon Box's Singapore production facility; most of UMC's 12-inch and 8-inch fabs are in Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-16",
+        "countries": {
+          "zh": "台灣；新加坡",
+          "en": "Taiwan; Singapore"
+        },
+        "industries": {
+          "zh": "先進封裝；面板級封裝；晶圓代工；HBM",
+          "en": "Advanced packaging; panel-level packaging; foundry; HBM"
+        },
+        "chain": {
+          "zh": "晶圓製造至封裝",
+          "en": "Wafer fabrication to packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布投資金額。",
+            "en": "No investment amount was disclosed."
+          },
+          "demand": {
+            "zh": "新聞稿稱整合運算、HBM 與電源管理的封裝需求超過產能，未提供數字。",
+            "en": "The release says packaging demand combining compute, HBM and power management exceeds capacity, without figures."
+          },
+          "fdi": {
+            "zh": "台灣與新加坡企業技術合作，未揭露股權或投資安排。",
+            "en": "A Taiwan-Singapore technical collaboration; no equity or investment terms were disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "合作把晶圓廠的矽橋與供電元件帶進面板級封裝。",
+            "en": "The tie-up brings foundry silicon bridges and power-delivery parts into panel-level packaging."
+          },
+          "timing": {
+            "zh": "12 月 16 日宣布；未公布量產時程。",
+            "en": "Announced December 16; no production schedule was given."
+          },
+          "unknowns": {
+            "zh": "面板尺寸、產能、客戶名稱與商業條件均未公布，可量產的說法出自 Silicon Box。",
+            "en": "Panel size, capacity, customers and commercial terms were not disclosed, and the ready-to-ramp claim is Silicon Box's own."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "SiPlet-F 累計出貨",
+            "en": "SiPlet-F cumulative shipments"
+          },
+          "current": 2000000000,
+          "unit": "顆",
+          "period": {
+            "zh": "2023 年以來",
+            "en": "Since 2023"
+          },
+          "owner": {
+            "zh": "Silicon Box，聯電新聞稿",
+            "en": "Silicon Box, in UMC release"
+          },
+          "sourceUrl": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "聯電月產能",
+            "en": "UMC monthly capacity"
+          },
+          "current": 400000,
+          "unit": "wafers/month",
+          "period": {
+            "zh": "12 吋約當，現有 12 座廠",
+            "en": "12-inch equivalent, 12 fabs"
+          },
+          "owner": {
+            "zh": "聯電新聞稿",
+            "en": "UMC release"
+          },
+          "sourceUrl": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216",
+          "kind": "公司實績，逾此數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對射頻與直流電源及量測業者而言，合作重點在把深溝槽電容與整合式電壓調節器放進封裝，供電設計向封裝層移動。值得追問的是混合鍵合與面板級 RDL 製程需要哪些沉積、蝕刻與檢測設備，以及新加坡與台灣各自的產能配置；雙方未公布產能與客戶，需求規模仍無法估算。",
+        "en": "For RF and DC power and measurement suppliers, the core of the deal is putting deep trench capacitors and integrated voltage regulators inside the package, moving power delivery design into packaging. Worth asking is which deposition, etch and inspection tools hybrid bonding and panel RDL processes need, and how capacity splits between Singapore and Taiwan; with no capacity or customers disclosed, demand cannot yet be sized."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "spil-advantest-test-equipment",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "日月光投控旗下矽品 12 月 11 至 16 日向愛德萬測試取得機器設備，合計約 95.66 億元",
+        "en": "ASE's SPIL bought about NT$9.57 billion of equipment from Advantest between December 11 and 16"
+      },
+      "summary": {
+        "zh": "日月光投控 12 月 16 日代子公司矽品公告，12 月 11 日至 16 日分兩批取得營業用機器設備，總金額約 95.66 億元，交易對象為愛德萬測試台灣公司，非關係人。公告未列設備種類與用途細節，僅稱供營業使用，並由總經理依內部授權核決。",
+        "en": "ASE Technology Holding disclosed on December 16, on behalf of subsidiary SPIL, that SPIL acquired operating machinery and equipment in two batches between December 11 and 16 for about NT$9.57 billion from Advantest's Taiwan entity, an unrelated party. The filing does not list equipment types, saying only that they are for operating use and were approved by the general manager under internal rules."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "愛德萬測試是半導體測試設備供應商，矽品為日月光投控旗下封測廠。依公告，兩批平均每批約 47.83 億元，以電匯付款，價格以比價或議價並參考過往交易決定。矽品 12 月 10 日另有一筆達 10 億元以上的機器設備公告，但該公告未顯示交易對象。",
+            "en": "Advantest supplies semiconductor test equipment, and SPIL is ASE Technology Holding's packaging and test arm. Per the filing, the two batches averaged about NT$4.78 billion each, were paid by wire transfer and were priced by competitive bidding or negotiation with reference to past deals. SPIL also filed a separate equipment purchase of NT$1 billion or more on December 10, but that filing does not show a counterparty."
+          }
+        }
+      ],
+      "metric": "95.66 億元",
+      "metricLabel": {
+        "zh": "設備取得總額",
+        "en": "Equipment acquired"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Yahoo 股市（MoneyDJ）· 矽品取得設備公告",
+            "en": "Yahoo Finance Taiwan (MoneyDJ) · SPIL equipment filing"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7-%E7%9F%BD%E5%93%81%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD12-11-16%E5%8F%96%E5%BE%97%E7%87%9F%E6%A5%AD%E7%94%A8%E6%A9%9F%E5%99%A8%E8%A8%AD%E5%82%992%E6%89%B9-%E8%A8%88%E7%B4%8495-074700942.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "nStock · 矽品 12 月 10 日設備公告",
+            "en": "nStock · SPIL December 10 equipment filing"
+          },
+          "url": "https://www.nstock.tw/news/article_m?id=579207",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "公告未載明設備安裝廠區。",
+        "en": "The filing does not state where the equipment will be installed."
+      },
+      "market": {
+        "eventDate": "2026-12-16",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "封裝測試；測試設備",
+          "en": "Packaging and test; test equipment"
+        },
+        "chain": {
+          "zh": "設備至封裝測試",
+          "en": "Equipment to packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "設備取得約 95.66 億元。",
+            "en": "Equipment purchases of about NT$9.57 billion."
+          },
+          "demand": {
+            "zh": "公告未說明對應的產品或客戶。",
+            "en": "The filing does not name the products or customers involved."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "測試設備採購是封測產能擴充的直接指標之一。",
+            "en": "Test equipment purchases are a direct marker of packaging and test capacity additions."
+          },
+          "timing": {
+            "zh": "交易期間 12 月 11 日至 16 日，12 月 16 日公告。",
+            "en": "Transactions December 11 to 16, disclosed December 16."
+          },
+          "unknowns": {
+            "zh": "設備機型、安裝廠區與對應產品未公布；本則依 MoneyDJ 轉載的公告內容，公開資訊觀測站原始公告未能開啟。",
+            "en": "Tool models, site and target products were not disclosed. This relies on MoneyDJ's reproduction of the filing; the original exchange filing could not be opened."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "設備取得總額",
+            "en": "Equipment acquired"
+          },
+          "current": 9.566,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月 11 至 16 日",
+            "en": "Dec 11 to 16, 2026"
+          },
+          "owner": {
+            "zh": "日月光投控公告，由 MoneyDJ 轉載",
+            "en": "ASE Technology filing, via MoneyDJ"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7-%E7%9F%BD%E5%93%81%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD12-11-16%E5%8F%96%E5%BE%97%E7%87%9F%E6%A5%AD%E7%94%A8%E6%A9%9F%E5%99%A8%E8%A8%AD%E5%82%992%E6%89%B9-%E8%A8%88%E7%B4%8495-074700942.html",
+          "kind": "公司實績，交易金額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對測試設備電源與量測模組供應商而言，封測廠一週內向同一測試設備商下約 95 億元訂單，顯示測試機台採購規模可觀。值得追問的是機台屬於 SoC 測試、記憶體測試或預燒，以及交機時程；公告未列機型，無法判斷對應哪一類電源模組。",
+        "en": "For suppliers of power and measurement modules to test equipment makers, a packaging house placing about NT$9.5 billion with one tester vendor in a week points to sizable test-tool purchases. Worth asking is whether the tools are SoC test, memory test or burn-in, and when they ship; the filing lists no models, so the relevant power module category cannot be identified."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "teeia-equipment-output-outlook",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：工商時報報導 2027 年高科技設備產值估 7,527 億元，Touch Taiwan 2027 年起更名 Tech Taiwan",
+        "en": "Follow-up: Commercial Times reports 2027 high-tech equipment output estimated at NT$752.7 billion as Touch Taiwan becomes Tech Taiwan"
+      },
+      "summary": {
+        "zh": "工商時報 12 月 16 日報導，台灣高科技設備產值 2027 年估達 7,527 億元，較 2026 年約 6,110 億元成長 23.2%。台灣電子設備協會理事長林士青表示，Touch Taiwan 展 2027 年起更名 Tech Taiwan，轉向 AI 與半導體，近千個攤位中先進封裝占一半以上。",
+        "en": "Commercial Times reported on December 16 that Taiwan's high-tech equipment output is estimated at NT$752.7 billion in 2027, up 23.2% from about NT$611 billion in 2026. TEEIA Chairman Lin Shih-ching said the Touch Taiwan show will be renamed Tech Taiwan from 2027 and refocus on AI and semiconductors, with advanced packaging taking more than half of nearly 1,000 booths."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "協會秘書長王信陽說明展區結構為先進封裝 51%、顯示器 30%、矽光子 14%、智慧製造 5%。報導指出，Tech Taiwan 聚焦封裝測試，晶圓製造端由 9 月的 SEMICON Taiwan 涵蓋；協會也將協助傳統工具機業者切入化合物半導體切割、研磨與拋光，並協助電子設備業者進入面板級封裝與共同封裝光學。",
+            "en": "Secretary-General Wang Hsin-yang put the show mix at 51% advanced packaging, 30% displays, 14% silicon photonics and 5% smart manufacturing. The report says Tech Taiwan will focus on packaging and test while SEMICON Taiwan in September covers wafer fabrication, and the association will help machine-tool makers move into compound semiconductor dicing, grinding and polishing and help electronics equipment makers enter panel-level packaging and co-packaged optics."
+          }
+        }
+      ],
+      "metric": "7,527 億元",
+      "metricLabel": {
+        "zh": "2027 年高科技設備產值預估",
+        "en": "2027 high-tech equipment output estimate"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "工商時報 · 高科技設備產值與 Tech Taiwan",
+            "en": "Commercial Times · equipment output and Tech Taiwan"
+          },
+          "url": "https://www.ctee.com.tw/news/20261216700076-439901",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "展會場地：Touch Taiwan 2027 官網列台北南港展覽館 1 館，2027 年 4 月 21 至 23 日。",
+        "en": "Event venue: the Touch Taiwan 2027 site lists Taipei Nangang Exhibition Center Hall 1, April 21 to 23, 2027."
+      },
+      "market": {
+        "eventDate": "2026-12-15",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體設備；先進封裝；矽光子；顯示器",
+          "en": "Semiconductor equipment; advanced packaging; silicon photonics; displays"
+        },
+        "chain": {
+          "zh": "設備至封裝測試",
+          "en": "Equipment to packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "報導估 2027 年設備產值年增 23.2%。",
+            "en": "The report estimates 2027 equipment output up 23.2%."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "展會內容與設備產值預估都把重心放在先進封裝設備。",
+            "en": "Both the show and the output estimate center on advanced packaging equipment."
+          },
+          "timing": {
+            "zh": "12 月 16 日見報；更名自 2027 年展起。",
+            "en": "Published December 16; the rename takes effect with the 2027 show."
+          },
+          "unknowns": {
+            "zh": "報導未明確說明 7,527 億元預估出自協會或其他單位，協會書面資料未見；展期與場地以官網為準。",
+            "en": "The report does not say clearly whether the NT$752.7 billion estimate comes from the association or elsewhere, and no written association release was found; dates and venue follow the official site."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年高科技設備產值預估",
+            "en": "2027 high-tech equipment output estimate"
+          },
+          "current": 752.7,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "工商時報報導",
+            "en": "Commercial Times report"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261216700076-439901",
+          "kind": "預測",
+          "comparison": "YoY",
+          "base": 611,
+          "basePeriod": "2026 年估計",
+          "reportedRate": 0.232,
+          "baseStatus": "來源列出 2026 年估計值"
+        },
+        {
+          "name": {
+            "zh": "展區占比：先進封裝",
+            "en": "Show share: advanced packaging"
+          },
+          "current": 0.51,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年展區結構",
+            "en": "2027 show mix"
+          },
+          "owner": {
+            "zh": "台灣電子設備協會秘書長王信陽，由工商時報報導",
+            "en": "TEEIA Secretary-General Wang Hsin-yang, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261216700076-439901",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "展區占比：顯示器",
+            "en": "Show share: displays"
+          },
+          "current": 0.3,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年展區結構",
+            "en": "2027 show mix"
+          },
+          "owner": {
+            "zh": "台灣電子設備協會秘書長王信陽，由工商時報報導",
+            "en": "TEEIA Secretary-General Wang Hsin-yang, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261216700076-439901",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "展區占比：矽光子",
+            "en": "Show share: silicon photonics"
+          },
+          "current": 0.14,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年展區結構",
+            "en": "2027 show mix"
+          },
+          "owner": {
+            "zh": "台灣電子設備協會秘書長王信陽，由工商時報報導",
+            "en": "TEEIA Secretary-General Wang Hsin-yang, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261216700076-439901",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對設備電源與量測業者而言，台灣主要設備展把一半以上攤位給先進封裝，客戶接觸點也隨之移向封測設備商。值得追問的是面板級封裝與共同封裝光學設備的電源與量測規格；產值預估的來源未明，只能當作方向參考。",
+        "en": "For equipment power and measurement suppliers, Taiwan's main equipment show giving more than half its booths to advanced packaging shifts customer contact toward packaging tool makers. Worth asking are the power and measurement specifications for panel-level packaging and co-packaged optics tools; the output estimate's source is unclear, so it serves only as a directional reference."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "us-computer-exports-sea-ai-servers",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "彭博整理美國普查局資料：今年前 10 月美國數位處理單元出口馬來西亞 37 億美元，馬泰合計占比 21.2%",
+        "en": "Bloomberg's tally of U.S. Census data: U.S. digital processing unit exports to Malaysia reached US$3.7 billion in Jan to Oct, with Malaysia and Thailand at 21.2%"
+      },
+      "summary": {
+        "zh": "經濟日報 12 月 16 日引述彭博整理的美國普查局資料，2026 年 1 至 10 月美國出口至馬來西亞的「數位處理單元」達 37 億美元、占該類出口 16.2%，馬來西亞與泰國合計占 21.2%，2025 年全年僅 2.6%。這類產品涵蓋電競電腦到 AI 伺服器，資料未列品牌與型號。",
+        "en": "Economic Daily News, citing Bloomberg's tally of U.S. Census Bureau data, reported on December 16 that U.S. exports of digital processing units to Malaysia reached US$3.7 billion from January to October 2026, 16.2% of the category, and Malaysia and Thailand together took 21.2%, against 2.6% for all of 2025. The category spans gaming PCs to AI servers, and the data list no brands or models."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景",
+            "en": "Supply-chain background"
+          },
+          "text": {
+            "zh": "彭博分析指出，出口至馬來西亞的 37 億美元中近三分之一來自月平均單價至少 10 萬美元的海關關區，但平均單價無法確定實際產品。美國商務部新規要求新加坡、馬來西亞、泰國、印尼與巴西的資料中心業者取得許可才能購買先進 AI 晶片；馬來西亞投資部長 Johari 12 月 1 日在國會表示，馬國不清楚由誰進口這些晶片，已向美方索取進口業者名單。",
+            "en": "Bloomberg's analysis says nearly a third of the US$3.7 billion to Malaysia came from customs districts with average monthly unit prices of at least US$100,000, though averages cannot identify the products. A new U.S. Commerce rule requires data center operators in Singapore, Malaysia, Thailand, Indonesia and Brazil to obtain licenses to buy advanced AI chips, and Malaysian Investment Minister Johari Abdul Ghani told parliament on December 1 that Malaysia does not know who imports these chips and has asked Washington for a list of importers."
+          }
+        }
+      ],
+      "metric": "37 億美元",
+      "metricLabel": {
+        "zh": "美國對馬來西亞數位處理單元出口",
+        "en": "U.S. digital processing unit exports to Malaysia"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 電腦設備出口東南亞",
+            "en": "Economic Daily News · computer exports to Southeast Asia"
+          },
+          "url": "https://money.udn.com/money/story/5599/9942635",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-16",
+        "countries": {
+          "zh": "美國；馬來西亞；泰國",
+          "en": "United States; Malaysia; Thailand"
+        },
+        "industries": {
+          "zh": "AI 伺服器；資料中心；出口管制",
+          "en": "AI servers; data centers; export controls"
+        },
+        "chain": {
+          "zh": "伺服器至資料中心",
+          "en": "Servers to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "報導引述 Rhodium Group，2024 年以來中國企業在東南亞宣布的資料中心投資為過去八年總和的 10 倍以上。",
+            "en": "The report cites Rhodium Group: Chinese firms' announced Southeast Asian data center investment since 2024 is more than ten times the previous eight years combined."
+          },
+          "demand": {
+            "zh": "馬泰占美國該類出口比重由 2025 年 2.6% 升至 21.2%。",
+            "en": "Malaysia and Thailand's share of the category rose from 2.6% in 2025 to 21.2%."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "數據顯示美國出口的運算設備大量流向馬泰資料中心市場。",
+            "en": "The data show large U.S. computing equipment flows into Malaysian and Thai data center markets."
+          },
+          "timing": {
+            "zh": "資料期間 2026 年 1 至 10 月；12 月 16 日見報。",
+            "en": "Data cover Jan to Oct 2026; published December 16."
+          },
+          "unknowns": {
+            "zh": "本則依經濟日報轉述彭博分析，未能開啟彭博原文與普查局資料；產品組成與最終使用者未知。",
+            "en": "This relies on Economic Daily News' account of Bloomberg's analysis; the Bloomberg piece and Census data were not opened, and product mix and end users are unknown."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "美國對馬來西亞數位處理單元出口",
+            "en": "U.S. digital processing unit exports to Malaysia"
+          },
+          "current": 3.7,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 1 至 10 月",
+            "en": "Jan to Oct 2026"
+          },
+          "owner": {
+            "zh": "美國普查局資料，彭博整理，經濟日報報導",
+            "en": "U.S. Census data compiled by Bloomberg, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5599/9942635",
+          "kind": "官方統計，媒體整理",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞占該類出口比重",
+            "en": "Malaysia's share of the category"
+          },
+          "current": 0.162,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 10 月",
+            "en": "Jan to Oct 2026"
+          },
+          "owner": {
+            "zh": "美國普查局資料，彭博整理，經濟日報報導",
+            "en": "U.S. Census data compiled by Bloomberg, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5599/9942635",
+          "kind": "官方統計，媒體整理",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "馬泰合計占比",
+            "en": "Malaysia and Thailand combined share"
+          },
+          "current": 0.212,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 1 至 10 月",
+            "en": "Jan to Oct 2026"
+          },
+          "owner": {
+            "zh": "美國普查局資料，彭博整理，經濟日報報導",
+            "en": "U.S. Census data compiled by Bloomberg, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5599/9942635",
+          "kind": "官方統計，媒體整理",
+          "comparison": "無",
+          "base": 0.026,
+          "basePeriod": "2025 年全年",
+          "reportedRate": null,
+          "baseStatus": "來源列出 2025 年全年占比，期間長度不同"
+        }
+      ],
+      "ceoView": {
+        "zh": "對資料中心電源與量測業者而言，美國運算設備大量流向馬泰，代表當地機房的電力與散熱建置需求與此同步。值得追問的是新許可制度生效後出貨是否放緩，以及終端業者是否改到其他地區建置；產品組成與最終用戶不明，無法換算成機櫃或電力規模。",
+        "en": "For data center power and measurement suppliers, large U.S. computing equipment flows into Malaysia and Thailand go hand in hand with local power and cooling build-outs. Worth asking is whether shipments slow once the new licensing takes effect and whether operators shift builds elsewhere; product mix and end users are unknown, so the flows cannot be converted into rack or power figures."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "us-china-chip-export-policy",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "中國外交部稱川普向習近平表示美方願向中國出口更多晶片，美方未公布細節",
+        "en": "China's foreign ministry says Trump told Xi the U.S. is willing to export more chips to China; Washington has given no details"
+      },
+      "summary": {
+        "zh": "美國總統川普與中國國家主席習近平 12 月 15 日在邁阿密 G20 峰會後於 Trump National Doral 晚宴會面。中國外交部 12 月 16 日的新聞稿稱，川普表示美方願向中國出口更多晶片，雙方將在晶片領域合作互利；Forbes 報導，白宮與商務部未就此發表聲明，新聞稿也未說明涵蓋哪些晶片。",
+        "en": "U.S. President Donald Trump and Chinese President Xi Jinping met over dinner at Trump National Doral after the G20 summit in Miami on December 15. China's foreign ministry readout on December 16 said Trump stated the U.S. is willing to export more chips to China and that the two sides will cooperate on chips for mutual benefit; Forbes reported no White House or Commerce Department statement on it, and the readout does not say which chips are covered."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "Forbes 報導，川普 11 月曾表示只有舊世代晶片應出售給中國，會前也承認政府內部對是否對中國出售晶片有不同意見；兩黨參議員則致函商務部長 Lutnick，要求撤銷或暫停輝達向中國及東南亞中間商出口先進 AI 晶片的許可。共同社報導，川普也表示願延長 2027 年 1 月 10 日到期的貿易休戰。",
+            "en": "Forbes reported that Trump said in November that only older-generation chips should go to China and acknowledged before the dinner that his administration is divided on chip sales to China, while a bipartisan group of senators asked Commerce Secretary Howard Lutnick to revoke or suspend Nvidia's licenses for advanced AI chips to China and Southeast Asian intermediaries. Kyodo reported Trump also signalled willingness to extend the trade truce that expires on January 10, 2027."
+          }
+        }
+      ],
+      "metric": "細節未公布",
+      "metricLabel": {
+        "zh": "晶片出口範圍",
+        "en": "Scope of chip exports"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Forbes · 中方稱川普願出口更多晶片",
+            "en": "Forbes · Beijing says Trump offered more chip exports"
+          },
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Daily Star（共同社）· 中美晶片合作",
+            "en": "The Daily Star (Kyodo) · US-China chip cooperation"
+          },
+          "url": "https://www.thedailystar.net/news/technology/news/china-us-agree-cooperate-chip-sector-4362451",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "會面地點：美國佛州邁阿密 Trump National Doral。",
+        "en": "Meeting venue: Trump National Doral, Miami, Florida, United States."
+      },
+      "market": {
+        "eventDate": "2026-12-15",
+        "countries": {
+          "zh": "美國；中國",
+          "en": "United States; China"
+        },
+        "industries": {
+          "zh": "AI 晶片；出口管制；伺服器",
+          "en": "AI chips; export controls; servers"
+        },
+        "chain": {
+          "zh": "晶片設計至伺服器",
+          "en": "Chip design to servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "中方稱美方願出口更多晶片，未說明品項或數量。",
+            "en": "Beijing says the U.S. is willing to export more chips, without items or volumes."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "美國對中國晶片出口政策影響 AI 伺服器的出貨去向，包括經東南亞的流向。",
+            "en": "U.S. chip export policy to China shapes where AI servers ship, including via Southeast Asia."
+          },
+          "timing": {
+            "zh": "12 月 15 日會面，中方 12 月 16 日發布新聞稿。",
+            "en": "Met December 15; China's readout came December 16."
+          },
+          "unknowns": {
+            "zh": "說法只出自中方新聞稿，美方未確認；是否放寬先進 AI 晶片限制、何時生效均未知，中方新聞稿原文未能開啟。",
+            "en": "The account comes only from China's readout and is unconfirmed by the U.S. Whether advanced AI chip limits will ease, and when, is unknown, and the Chinese readout itself was not opened."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "對服務 AI 伺服器與晶圓廠客戶的電源業者而言，中美晶片出口方向可能改變伺服器出貨去向與東南亞資料中心的需求結構。值得追問的是商務部是否發布書面規則，以及先進 AI 晶片是否納入；目前只有中方單方說法，不足以作為判斷依據。",
+        "en": "For power suppliers serving AI server and fab customers, the direction of U.S. chip exports to China could shift where servers ship and the mix of Southeast Asian data center demand. Worth asking is whether Commerce issues written rules and whether advanced AI chips are included; with only China's account so far, it is not enough to act on."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "samsung-sdi-negeri-sembilan-nssv",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "馬來西亞森美蘭州務大臣稱三星 SDI 提出 150 億令吉擴建計畫，地點為森美蘭半導體谷",
+        "en": "Negeri Sembilan's chief minister says Samsung SDI proposed a RM15 billion expansion at the Negeri Sembilan Semiconductor Valley"
+      },
+      "summary": {
+        "zh": "馬來西亞森美蘭州務大臣 Ismail Lasim 12 月 16 日在臉書表示，三星 SDI 提出在森美蘭半導體谷（NSSV）投資 150 億令吉的擴建計畫，預計創造 2,000 個高技能工作；另有一家未具名的南韓家電公司將在 MVV Techvalley 投資 3.85 億令吉。三星 SDI 未發表聲明，產品與時程也未公布。",
+        "en": "Negeri Sembilan Chief Minister Ismail Lasim said on Facebook on December 16 that Samsung SDI proposed a RM15 billion expansion at the Negeri Sembilan Semiconductor Valley (NSSV), expected to create 2,000 high-skilled jobs, and that an unnamed South Korean home appliance company will invest RM385 million in MVV Techvalley. Samsung SDI made no statement, and products and timing were not disclosed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "Malay Mail 報導，這些提案是州政府 12 月 7 至 11 日赴南韓招商的成果，行程包括參觀三星 SDI 在天安的設施與首爾一家家電公司研發中心，並於 12 月 10 日舉辦約 30 家南韓企業與潛在投資人參加的森美蘭投資研討會。家電公司投資預計在 2028 年前創造 300 個工作。",
+            "en": "Malay Mail reported the proposals came out of a state investment mission to South Korea on December 7 to 11, which included a visit to a Samsung SDI facility in Cheonan and a home appliance company's R&D center in Seoul, plus a Negeri Sembilan investment seminar on December 10 attended by about 30 South Korean companies and potential investors. The appliance company's investment is expected to create 300 jobs by 2028."
+          }
+        }
+      ],
+      "metric": "150 億令吉",
+      "metricLabel": {
+        "zh": "三星 SDI 擴建提案金額",
+        "en": "Samsung SDI proposed expansion"
+      },
+      "confidence": {
+        "zh": "低",
+        "en": "Low"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Malay Mail · 森美蘭州務大臣談三星 SDI 提案",
+            "en": "Malay Mail · Negeri Sembilan chief minister on Samsung SDI proposal"
+          },
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/16/negeri-sembilan-mb-samsung-sdi-eyes-rm15b-semiconductor-valley-expansion-after-south-korea-mission/247431",
+          "type": "Source-limited"
+        }
+      ],
+      "location": {
+        "zh": "項目場址：馬來西亞森美蘭州森美蘭半導體谷（NSSV）。",
+        "en": "Project site: Negeri Sembilan Semiconductor Valley (NSSV), Negeri Sembilan, Malaysia."
+      },
+      "market": {
+        "eventDate": "2026-12-16",
+        "countries": {
+          "zh": "馬來西亞；南韓",
+          "en": "Malaysia; South Korea"
+        },
+        "industries": {
+          "zh": "園區招商；FDI",
+          "en": "Industrial park investment; FDI"
+        },
+        "chain": {
+          "zh": "園區投資與 FDI",
+          "en": "Park investment and FDI"
+        },
+        "changes": {
+          "investment": {
+            "zh": "州政府稱三星 SDI 提出 150 億令吉擴建提案。",
+            "en": "The state says Samsung SDI proposed a RM15 billion expansion."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "南韓企業對馬來西亞投資提案，三星 SDI 150 億令吉、家電公司 3.85 億令吉。",
+            "en": "South Korean investment proposals in Malaysia: RM15 billion from Samsung SDI and RM385 million from an appliance maker."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "提案地點為以半導體為名的州級園區。",
+            "en": "The proposal targets a state park branded for semiconductors."
+          },
+          "timing": {
+            "zh": "12 月 16 日州務大臣發文；招商行程 12 月 7 至 11 日。",
+            "en": "Chief minister's post December 16; mission December 7 to 11."
+          },
+          "unknowns": {
+            "zh": "說法只出自州務大臣，三星 SDI 未確認；生產品項、時程與是否已簽約都未公布。",
+            "en": "The claim comes only from the chief minister and is unconfirmed by Samsung SDI; products, timing and whether anything was signed are undisclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "三星 SDI 擴建提案金額",
+            "en": "Samsung SDI proposed expansion"
+          },
+          "current": 15000,
+          "unit": "MYR million",
+          "period": {
+            "zh": "本次提案",
+            "en": "This proposal"
+          },
+          "owner": {
+            "zh": "森美蘭州務大臣，由 Malay Mail 報導",
+            "en": "Negeri Sembilan chief minister, reported by Malay Mail"
+          },
+          "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/16/negeri-sembilan-mb-samsung-sdi-eyes-rm15b-semiconductor-valley-expansion-after-south-korea-mission/247431",
+          "kind": "官方陳述，提案",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "預計創造工作數",
+            "en": "Expected jobs"
+          },
+          "current": 2000,
+          "unit": "個職缺",
+          "period": {
+            "zh": "本次提案",
+            "en": "This proposal"
+          },
+          "owner": {
+            "zh": "森美蘭州務大臣，由 Malay Mail 報導",
+            "en": "Negeri Sembilan chief minister, reported by Malay Mail"
+          },
+          "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/16/negeri-sembilan-mb-samsung-sdi-eyes-rm15b-semiconductor-valley-expansion-after-south-korea-mission/247431",
+          "kind": "官方陳述，提案",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對工業電源與量測業者而言，150 億令吉的提案若落實，會帶來新廠的電力與測試設備採購。值得追問的是三星 SDI 在當地的生產品項與時程；目前只有州政府說法，尚不足以判斷需求。",
+        "en": "For industrial power and measurement suppliers, a RM15 billion project, if it goes ahead, would bring power and test equipment purchases for a new plant. Worth asking is what Samsung SDI would produce there and when; with only the state government's word so far, demand cannot be judged."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "這次電價凍漲到什麼時候？",
+        "en": "How long does this freeze last?"
+      },
+      "text": {
+        "zh": "聯合報報導凍漲至 2027 年 3 月底，中時新聞網則寫 2027 年 1 月電價不調整；另據中時報導，立法院決議民生每月 500 度以下與小商家 1,500 度以下凍漲至 2028 年 1 月。經濟部新聞稿原文未能開啟。",
+        "en": "United Daily News reported the freeze runs to the end of March 2027, while China Times wrote that January 2027 prices are unchanged. China Times also reported a legislative resolution freezing rates until January 2028 for households using up to 500 kWh a month and small businesses up to 1,500 kWh. The ministry's own release could not be opened."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "德州園區何時量產？",
+        "en": "When would the Texas campus start production?"
+      },
+      "text": {
+        "zh": "州長新聞稿沒有時程。台積電亞利桑那公司的申請文件寫 2027 年動工、2029 年進機、2031 年開始商業營運；其他報導提到 2029 年營運或 2032 年全面運轉，說法不一。",
+        "en": "The governor's release gives no schedule. TSMC Arizona's filing plans construction from 2027, tool installation from 2029 and commercial operations from 2031; other reports cite operation in 2029 or full operations in 2032."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "聯電在這項合作中負責什麼？",
+        "en": "What does UMC contribute to the partnership?"
+      },
+      "text": {
+        "zh": "聯電提供矽橋、深溝槽電容與整合式電壓調節器的垂直供電整合，以及晶圓對晶圓混合鍵合的運算與記憶體堆疊；Silicon Box 提供面板級 RDL 中介層 SiPlet-L，並由新加坡據點生產。",
+        "en": "UMC provides silicon bridges, vertical power integration with deep trench capacitors and integrated voltage regulators, and compute-memory stacking by wafer-to-wafer hybrid bonding; Silicon Box provides the SiPlet-L panel RDL interposer, produced in Singapore."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "電價審議結果依聯合報、中時與 Yahoo 報導，經濟部新聞稿原文未能開啟，凍漲期間各報寫法不同；台積電德州量產時程出自稅務申請文件與媒體報導，州長新聞稿未寫；矽品公告依 MoneyDJ 轉載；美國出口數據依經濟日報轉述彭博分析；中美晶片說法只出自中方新聞稿；三星 SDI 提案只出自森美蘭州務大臣。",
+    "en": "The rate decision relies on United Daily News, China Times and Yahoo reports, as the ministry's release could not be opened, and reports differ on how long the freeze lasts. TSMC's Texas schedule comes from its tax filing and media reports, not the governor's release. The SPIL filing relies on MoneyDJ's reproduction, the U.S. export data on Economic Daily News' account of Bloomberg's analysis, the US-China chip remarks only on China's readout, and the Samsung SDI proposal only on Negeri Sembilan's chief minister."
+  }
+}

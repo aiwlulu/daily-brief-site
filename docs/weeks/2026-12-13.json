@@ -1,9 +1,9 @@
 {
   "weekStart": "2026-12-13",
-  "generatedAt": "2026-12-14T13:30:00+00:00",
+  "generatedAt": "2026-12-16T13:00:00+00:00",
   "throughline": {
-    "zh": "台灣提出十年 2GW 算力規劃，龍科三期終期用電約 645MW 並需新增饋線；新加坡擬配置 100MW 資料中心容量給 AWS，泰國工業區電力與土地也有新安排。供應鏈端，台灣電子設備協會估 2030 年設備產值上看 1.105 兆元，日月光在高雄與檳城擴充封測設施，美國則把晶背供電設計技術納入出口許可。",
-    "en": "Taiwan set a ten-year 2 GW computing target and Longtan Phase 3 needs about 645 MW plus a new feeder, while Singapore proposed 100 MW of data center capacity for AWS and Thai industrial estates saw new power and land plans. In the supply chain, Taiwan's equipment association sees 2030 equipment output reaching NT$1.105 trillion, ASE expanded packaging facilities in Kaohsiung and Penang, and the U.S. added backside power design technology to export licensing."
+    "zh": "台灣提出十年 2GW 算力規劃，龍科三期終期用電約 645MW；電價審議會 12 月 16 日決議電價維持每度 3.7823 元。供應鏈端，台積電宣布在德州投資 226 億美元設園區，聯電與新加坡 Silicon Box 合作面板級封裝，矽品向愛德萬測試取得約 95.66 億元設備，美國對馬泰的運算設備出口占比則升至 21.2%。",
+    "en": "Taiwan set a ten-year 2 GW computing target and Longtan Phase 3 needs about 645 MW, while the December 16 rate panel kept the average power price at NT$3.7823 per kWh. In the supply chain, TSMC is to invest US$22.6 billion in a Texas campus, UMC and Singapore's Silicon Box teamed up on panel-level packaging, SPIL bought about NT$9.57 billion of Advantest equipment, and Malaysia and Thailand's share of U.S. computing equipment exports rose to 21.2%."
   },
   "highlights": [
     {
@@ -41,40 +41,52 @@
       ]
     },
     {
-      "id": "sea-data-center-capacity-and-power",
-      "category": "global",
+      "id": "process-memory-and-export-controls",
+      "category": "tech",
       "title": {
-        "zh": "東南亞資料中心容量、工業電力與經濟展望",
-        "en": "Southeast Asian data center capacity, industrial power and outlook"
+        "zh": "先進製程、海外建廠、記憶體與出口管制",
+        "en": "Advanced process, overseas fabs, memory and export controls"
       },
       "summary": {
-        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；勝科入股泰國 B.Grimm 約 2.2GW 工業區燃氣電廠，泰國工業區管理局保留 647 公頃土地給資料中心與半導體。新加坡金管局調查將 2026 年 GDP 成長預測上調至 6%，越南企業論壇要求釐清混合用途資料中心電價。",
-        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, Sembcorp bought into about 2.2 GW of B.Grimm gas plants in Thai industrial estates, and Thailand's industrial estate authority reserved 647 hectares for data centers and chips. A MAS survey raised Singapore's 2026 GDP growth forecast to 6%, and a Vietnam business forum sought clarity on mixed-use data center tariffs."
+        "zh": "德州州長宣布台積電在 Brazos 郡投資 226 億美元設園區，經濟部稱 1.6 與 1.4 奈米 2030 年前只在台灣生產；IEDM 排定台積電發表 A14。美國將晶背供電設計技術納入出口許可，中方則稱川普表示願向中國出口更多晶片，美方未證實；鄭麗君說明對美免稅配額，集邦預估 2027 年 NAND 供給成長高於需求。",
+        "en": "Texas announced TSMC's US$22.6 billion Brazos County campus, and Taiwan's economics ministry said 1.6 nm and 1.4 nm will be made only in Taiwan until 2030, while IEDM scheduled TSMC's A14. The U.S. added backside power design technology to export licensing, China said Trump offered more chip exports, unconfirmed by Washington, Vice Premier Cheng explained the U.S. tariff-free quota and TrendForce projected 2027 NAND supply growth above demand."
       },
       "references": [
         {
-          "date": "2026-12-15",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-15",
+          "date": "2026-12-13",
           "storyId": 4
         },
         {
+          "date": "2026-12-14",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 5
+        },
+        {
           "date": "2026-12-15",
-          "storyId": 9
+          "storyId": 5
         },
         {
           "date": "2026-12-13",
-          "storyId": 5
+          "storyId": 7
         },
         {
-          "date": "2026-12-15",
-          "storyId": 8
+          "date": "2026-12-14",
+          "storyId": 4
         },
         {
           "date": "2026-12-16",
-          "storyId": 5
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 7
         }
       ]
     },
@@ -86,8 +98,8 @@
         "en": "Equipment, packaging, materials and factory expansion"
       },
       "summary": {
-        "zh": "台灣電子設備協會估 2026 年高科技設備產值約 6,100 億元、2030 年上看 1.105 兆元。日月光在南科高雄園區承租土地擴產，矽品檳城子公司另發包 5.42 億元廠務工程；斗山、臻鼎、光寶與馬來西亞 CPE 也在泰國、越南與柔佛擴充材料、零組件與加工產能。",
-        "en": "Taiwan's equipment association estimates 2026 high-tech equipment output at about NT$610 billion and sees NT$1.105 trillion by 2030. ASE leased land in STSP's Kaohsiung Park and its SPIL Penang unit contracted NT$542 million in facility works, while Doosan, Zhen Ding, Lite-On and Malaysia's CPE expanded materials, component and machining capacity in Thailand, Vietnam and Johor."
+        "zh": "台灣高科技設備產值估 2026 年約 6,110 億元、2027 年 7,527 億元，Touch Taiwan 明年更名 Tech Taiwan 並以先進封裝為主。聯電與 Silicon Box 合作面板級封裝，矽品向愛德萬測試取得約 95.66 億元設備，日月光另在高雄與檳城擴充廠區，斗山、臻鼎、光寶與 CPE 也在泰越馬擴產。",
+        "en": "Taiwan's high-tech equipment output is estimated at about NT$611 billion in 2026 and NT$752.7 billion in 2027, with Touch Taiwan becoming Tech Taiwan and centering on advanced packaging. UMC and Silicon Box teamed up on panel-level packaging, SPIL bought about NT$9.57 billion of Advantest equipment, ASE expanded sites in Kaohsiung and Penang, and Doosan, Zhen Ding, Lite-On and CPE added capacity in Thailand, Vietnam and Malaysia."
       },
       "references": [
         {
@@ -133,48 +145,64 @@
         {
           "date": "2026-12-16",
           "storyId": 4
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 5
         }
       ]
     },
     {
-      "id": "process-memory-and-export-controls",
-      "category": "tech",
+      "id": "sea-data-center-capacity-and-power",
+      "category": "global",
       "title": {
-        "zh": "先進製程、記憶體、出口管制與關稅",
-        "en": "Advanced process, memory, export controls and tariffs"
+        "zh": "東南亞資料中心容量、工業電力與經濟展望",
+        "en": "Southeast Asian data center capacity, industrial power and outlook"
       },
       "summary": {
-        "zh": "IEDM 議程排定台積電發表 A14，美國 BIS 將晶背供電設計軟體與技術納入全球出口許可，路透則報導 Megaspeed 前負責人仍主導出貨。副院長鄭麗君說明台積電對美免稅配額為建廠期間規劃產能 2.5 倍；記憶體方面，SK 海力士說明馬來西亞後段廠方向，集邦預估 2027 年 NAND 供給成長高於需求。",
-        "en": "IEDM scheduled TSMC's A14 presentation, the U.S. BIS added backside power design software and technology to global export licensing, and Reuters reported Megaspeed's former leader still directed shipments. Vice Premier Cheng said TSMC's U.S. tariff-free quota is 2.5 times planned capacity during construction, while SK hynix discussed a Malaysian back-end plant and TrendForce projected 2027 NAND supply growth above demand."
+        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；勝科入股泰國 B.Grimm 工業區燃氣電廠，泰國工業區管理局保留 647 公頃土地給資料中心與半導體。彭博整理美國資料顯示，今年前 10 月馬泰占美國數位處理單元出口 21.2%；森美蘭州政府則稱三星 SDI 提出 150 億令吉擴建案。",
+        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, Sembcorp bought into B.Grimm gas plants in Thai industrial estates, and Thailand reserved 647 hectares for data centers and chips. Bloomberg's tally of U.S. data shows Malaysia and Thailand took 21.2% of U.S. digital processing unit exports in Jan to Oct, and Negeri Sembilan says Samsung SDI proposed a RM15 billion expansion."
       },
       "references": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-15",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-15",
           "storyId": 4
         },
         {
-          "date": "2026-12-14",
-          "storyId": 3
+          "date": "2026-12-15",
+          "storyId": 9
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-13",
           "storyId": 5
         },
         {
           "date": "2026-12-15",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-13",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-14",
-          "storyId": 4
+          "storyId": 8
         },
         {
           "date": "2026-12-16",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-17",
           "storyId": 6
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 8
         }
       ]
     },
@@ -186,8 +214,8 @@
         "en": "Emissions trading and power pricing"
       },
       "summary": {
-        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣。經濟部電價審議會 12 月 16 日召開，台電累積虧損 3,774 億元。",
-        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027. Its electricity rate panel meets December 16, with Taipower reporting NT$377.4 billion in accumulated losses."
+        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣。經濟部電價審議會 12 月 16 日決議電價不調整，平均每度 3.7823 元，報導指凍漲至 2027 年 3 月底，審議價格應為 4.142 元。",
+        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027. The December 16 rate panel left prices unchanged at an average NT$3.7823 per kWh, reportedly through March 2027, against a review price of NT$4.142."
       },
       "references": [
         {
@@ -197,6 +225,10 @@
         {
           "date": "2026-12-14",
           "storyId": 8
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 1
         }
       ]
     }
