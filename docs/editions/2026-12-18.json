@@ -1,0 +1,1041 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T18:30:00+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "台積電德州 2 奈米廠購地公告、新加坡電子出口、鴻佰 AI 伺服器廠晶片失竊案、台日經濟架構協議、台灣央行升息，以及美國晶片出口管制聽證",
+      "en": "TSMC's Texas 2nm land filing, Singapore electronics exports, a chip theft at Hon Po's AI server plant, the Taiwan-Japan framework agreement, Taiwan's rate hike and a U.S. hearing on chip export controls"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "台積電公告德州 2 奈米廠購地並已向供應鏈訂購客製化設備，新加坡 11 月電子出口在 AI 需求下年增 149.2%；同一天鴻佰湖口廠傳出輝達晶片遭竊，美國參議院也就晶片經第三地流入中國質詢商務部長，AI 晶片的產能擴張與流向管控同時出現在消息中。",
+    "en": "TSMC filed its Texas 2nm land purchase and said custom equipment orders are under way, and Singapore's November electronics exports rose 149.2% on AI demand; on the same day a chip theft surfaced at Hon Po's Hukou AI server plant and U.S. senators questioned the commerce secretary on chips reaching China through third locations, putting both AI chip capacity and controls on chip flows in the news."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台積電公告德州 Brazos 郡 2 奈米廠，董事會核准約 1.815 億美元購地最多 3,300 英畝。",
+        "en": "TSMC filed its Brazos County 2nm fab, with board approval to buy up to 3,300 acres for about US$181.5 million."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "鴻佰湖口廠傳近百片輝達晶片遭竊，鴻海稱已報案並解僱涉案人員。",
+        "en": "Nearly 100 Nvidia chips reportedly stolen at Hon Po's Hukou plant; Foxconn says it reported the case and fired those involved."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "新加坡 11 月電子產品出口年增 149.2%，整體非石油國內出口增 28.3%。",
+        "en": "Singapore's November electronics exports rose 149.2%, with overall NODX up 28.3%."
+      }
+    },
+    {
+      "id": 6,
+      "text": {
+        "zh": "Lutnick 在參議院稱出口管制已兩度加強，議員追問 Megaspeed 列管延遲。",
+        "en": "Lutnick told senators export controls were tightened twice as they questioned the Megaspeed delay."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "台灣央行升息半碼至 2.125%，並刪除工業區閒置土地抵押貸款規定。",
+        "en": "Taiwan's central bank raised the discount rate to 2.125% and dropped its idle industrial land loan rule."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "tsmc-texas-brazos-fab",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：台積電公告德州 Brazos 郡 2 奈米晶圓廠計畫，董事會核准以約 1.815 億美元購地最多 3,300 英畝",
+        "en": "Follow-up: TSMC files its Brazos County 2nm fab plan, with board approval to buy up to 3,300 acres of Texas land for about US$181.5 million"
+      },
+      "summary": {
+        "zh": "台積電 12 月 17 日開盤前發布重大訊息，宣布在美國德州 Brazos 郡設立採用 2 奈米製程的先進晶圓廠，規劃資本支出約 226 億美元，將直接創造逾 2,000 個高科技工作。另一則公告指董事會 12 月 16 日核准購買最多 3,300 英畝土地，每英畝約 5.5 萬美元、總額約 1.815 億美元，以正式合約為準；台積電表示已開始購地與場外整備，並向供應鏈夥伴訂購客製化設備與長交期廠務材料。",
+        "en": "TSMC filed material information before the market opened on December 17, announcing an advanced fab using its 2nm process in Brazos County, Texas, with planned capital spending of about US$22.6 billion and more than 2,000 direct high-tech jobs. A second filing said the board approved on December 16 the purchase of up to 3,300 acres at about US$55,000 an acre, roughly US$181.5 million subject to the final contract; TSMC said it has begun buying land and off-site preparation and has ordered custom equipment and long-lead facility materials from supply-chain partners."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "德州州長 12 月 15 日先行宣布這項投資，台積電的公告則首度由公司確認 2 奈米製程與購地條件。德州廠將是台積電在美國華盛頓州 Camas 與亞利桑那州鳳凰城之後的第三個生產基地，公司另在德州奧斯汀與加州聖荷西設有設計中心，並稱計畫獲美國聯邦、德州政府與地方支持。經濟日報報導，台積電計畫由當地電網供電，並購買 100% 再生能源憑證或部分綠電，聯合再生與中美晶則規劃在德州設置太陽能電廠。",
+            "en": "Texas's governor announced the investment on December 15; TSMC's filings are the company's first confirmation of the 2nm process and the land terms. The Texas fab would be TSMC's third U.S. production base after Camas, Washington and Phoenix, Arizona, alongside design centers in Austin, Texas and San Jose, California, and the company says the plan has federal, Texas and local support. Economic Daily News reported TSMC plans to draw power from the local grid and buy 100% renewable energy certificates or some green power, and that United Renewable Energy and Sino-American Silicon plan a solar plant in Texas."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容與時程",
+            "en": "Disclosed details and schedule"
+          },
+          "text": {
+            "zh": "董事長暨總裁魏哲家表示，擴產是回應強勁且結構性的市場需求與客戶需要；美國國務院發言人也表示歡迎。公告未揭露月產能，也未寫量產日期；經濟日報報導營運時間預計為 2031 年，與先前德州稅務優惠申請文件所列 2027 年動工、2031 年商業營運、2032 年全面運轉的規劃一致。",
+            "en": "Chairman and CEO C.C. Wei said the expansion responds to robust, structural market demand and customers' needs, and a U.S. State Department spokesperson welcomed it. The filings give no monthly capacity or production date; Economic Daily News reported operations are expected in 2031, consistent with the earlier Texas tax incentive application that planned construction from 2027, commercial operations in 2031 and full operation in 2032."
+          }
+        }
+      ],
+      "metric": "約 1.815 億美元",
+      "metricLabel": {
+        "zh": "德州購地預估總額",
+        "en": "Estimated Texas land cost"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Yahoo 股市轉載 · 台積電重大訊息",
+            "en": "Yahoo Finance Taiwan · TSMC material information filing"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E7%A9%8D%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E8%A8%88%E7%95%AB%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%BE%B7%E5%B7%9E%E8%A8%AD%E7%AB%8B%E5%85%88%E9%80%B2%E6%99%B6%E5%9C%93%E5%BB%A0-225900862.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "ETtoday 財經 · 台積電購地公告",
+            "en": "ETtoday Finance · TSMC land purchase filing"
+          },
+          "url": "https://finance.ettoday.net/news/3290117",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 Focus Taiwan · 台積電德州 2 奈米廠",
+            "en": "CNA Focus Taiwan · TSMC Texas 2nm fab"
+          },
+          "url": "https://focustaiwan.tw/business/202612170006",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 德州廠供電與時程",
+            "en": "Economic Daily News · Texas fab power and timing"
+          },
+          "url": "https://money.udn.com/money/story/5607/9945008",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Tom's Hardware · 台積電 JETI 申請文件",
+            "en": "Tom's Hardware · TSMC JETI filing"
+          },
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：美國德州 Brazos 郡，晶圓廠預定廠址與購地所在郡。",
+        "en": "Project site: Brazos County, Texas, United States, the county of the planned fab and the land purchase."
+      },
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "美國；台灣",
+          "en": "United States; Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓代工；2 奈米製程；半導體設備；廠務材料",
+          "en": "Foundry; 2nm process; semiconductor equipment; facility materials"
+        },
+        "chain": {
+          "zh": "設備與材料至晶圓製造",
+          "en": "Equipment and materials to wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "規劃資本支出約 226 億美元，購地預估約 1.815 億美元。",
+            "en": "Planned capital spending of about US$22.6 billion; land estimated at about US$181.5 million."
+          },
+          "demand": {
+            "zh": "台積電稱擴產回應結構性市場需求，未公布產能。",
+            "en": "TSMC cites structural market demand but gave no capacity figure."
+          },
+          "fdi": {
+            "zh": "台灣企業對美國的直接投資。",
+            "en": "Direct investment by a Taiwanese company in the United States."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "2 奈米廠的客製化設備與長交期廠務材料已開始向供應鏈訂購。",
+            "en": "Orders for custom equipment and long-lead facility materials for the 2nm fab have begun."
+          },
+          "timing": {
+            "zh": "董事會 12 月 16 日核准購地，12 月 17 日公告。",
+            "en": "The board approved the land purchase on December 16; filings came December 17."
+          },
+          "unknowns": {
+            "zh": "公告未揭露產能與量產日期，2031 年營運時程出自稅務申請文件與媒體報導；購地面積為上限，最終金額以正式合約為準。",
+            "en": "The filings give no capacity or production date, and the 2031 timing comes from the tax application and media reports; the acreage is a ceiling and the final price depends on the contract."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "德州購地預估總額",
+            "en": "Estimated Texas land cost"
+          },
+          "current": 0.1815,
+          "unit": "USD billion",
+          "period": {
+            "zh": "董事會 12 月 16 日核准",
+            "en": "Approved by the board on December 16"
+          },
+          "owner": {
+            "zh": "台積電公告，由 ETtoday 報導",
+            "en": "TSMC filing, reported by ETtoday"
+          },
+          "sourceUrl": "https://finance.ettoday.net/news/3290117",
+          "kind": "公司目標，以正式合約為準",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "德州廠規劃資本支出",
+            "en": "Planned Texas fab capital spending"
+          },
+          "current": 22.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月公告",
+            "en": "Announced December 2026"
+          },
+          "owner": {
+            "zh": "台積電重大訊息",
+            "en": "TSMC material information filing"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E7%A9%8D%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E8%A8%88%E7%95%AB%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%BE%B7%E5%B7%9E%E8%A8%AD%E7%AB%8B%E5%85%88%E9%80%B2%E6%99%B6%E5%9C%93%E5%BB%A0-225900862.html",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "直接高科技工作",
+            "en": "Direct high-tech jobs"
+          },
+          "current": 2000,
+          "unit": "個職缺",
+          "period": {
+            "zh": "公司預估，下限",
+            "en": "Company estimate, minimum"
+          },
+          "owner": {
+            "zh": "台積電重大訊息",
+            "en": "TSMC material information filing"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E7%A9%8D%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E8%A8%88%E7%95%AB%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%BE%B7%E5%B7%9E%E8%A8%AD%E7%AB%8B%E5%85%88%E9%80%B2%E6%99%B6%E5%9C%93%E5%BB%A0-225900862.html",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，2 奈米廠的蝕刻與沉積機台會用到大量射頻與電漿電源，台積電已開始向供應鏈訂購客製化設備與長交期廠務材料。值得追問的是設備交機與在地服務的時程；產能與量產年份尚未由公司公告，難以據此估算需求規模。",
+        "en": "For precision power and measurement suppliers, the etch and deposition tools in a 2nm fab use large amounts of RF and plasma power, and TSMC has begun ordering custom equipment and long-lead facility materials. Worth asking is when tools ship and when local service is needed; the company has not announced capacity or production year, so demand size cannot yet be estimated."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "singapore-nodx-electronics",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "新加坡 11 月非石油國內出口年增 28.3%，電子產品出口年增 149.2%",
+        "en": "Singapore's November non-oil domestic exports rise 28.3% as electronics jump 149.2%"
+      },
+      "summary": {
+        "zh": "新加坡企業發展局 12 月 17 日公布，11 月非石油國內出口（NODX）年增 28.3%，低於 10 月的 79.8%；其中電子產品年增 149.2%，企業發展局歸因於持續的 AI 相關需求，非電子產品則年減 10.2%，主要受藥品高基期拖累。磁碟媒體與個人電腦出口分別年增 356% 與 161.6%，南韓與台灣為前兩大出口市場。",
+        "en": "Enterprise Singapore said on December 17 that November non-oil domestic exports (NODX) rose 28.3% year on year, slowing from 79.8% in October. Electronics grew 149.2%, which the agency attributed to sustained AI-related demand, while non-electronics fell 10.2%, led by pharmaceuticals against a high base. Disk media rose 356% and personal computers 161.6%, and South Korea and Taiwan were the top two export markets."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "供應鏈背景與公布數據",
+            "en": "Supply-chain background and published data"
+          },
+          "text": {
+            "zh": "磁碟媒體與個人電腦屬於伺服器與資料儲存相關的電子品項，這次成長集中在電子類。前 11 個月 NODX 累計年增 33%；非石油轉口年增 56.8%，其中電子轉口增 76.7%。中央社引述彭博與企業發展局資料，11 月 NODX 金額為 214.26 億新元，低於 10 月的 306.36 億新元，對美出口年減 34.3%（10 月為年增 214.5%），對歐盟年減 16.3%，亞洲市場仍支撐整體成長。",
+            "en": "Disk media and personal computers are electronics items tied to servers and data storage, and the growth was concentrated in electronics. NODX rose 33% over the first eleven months; non-oil re-exports grew 56.8%, with electronics re-exports up 76.7%. CNA, citing Bloomberg and Enterprise Singapore data, put November NODX at S$21.426 billion against S$30.636 billion in October, with exports to the U.S. down 34.3% after a 214.5% rise in October and exports to the EU down 16.3%, while Asian markets still supported overall growth."
+          }
+        }
+      ],
+      "metric": "年增 149.2%",
+      "metricLabel": {
+        "zh": "電子產品出口年增率",
+        "en": "Electronics export growth"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "AsiaOne · 新加坡 11 月出口",
+            "en": "AsiaOne · Singapore November exports"
+          },
+          "url": "https://www.asiaone.com/money/singapore-non-oil-exports-2026-november",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 東協快訊 12 月 17 日",
+            "en": "CNA · ASEAN flash, December 17"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612173004.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "新加坡；南韓；台灣",
+          "en": "Singapore; South Korea; Taiwan"
+        },
+        "industries": {
+          "zh": "電子出口；SSD 與儲存；PC；伺服器",
+          "en": "Electronics exports; SSD and storage; PCs; servers"
+        },
+        "chain": {
+          "zh": "記憶體與儲存至伺服器與電腦",
+          "en": "Memory and storage to servers and computers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "電子產品出口年增 149.2%，官方歸因於 AI 相關需求。",
+            "en": "Electronics exports up 149.2%, attributed by the agency to AI-related demand."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新加坡電子出口反映區域伺服器與儲存零組件的出貨動向。",
+            "en": "Singapore electronics exports track regional shipments of server and storage components."
+          },
+          "timing": {
+            "zh": "11 月數據，12 月 17 日公布。",
+            "en": "November data, released December 17."
+          },
+          "unknowns": {
+            "zh": "企業發展局新聞稿原文未開啟，積體電路等細項成長未見報導，對美出口轉為年減的原因也未說明；單月數據受基期影響大。",
+            "en": "The Enterprise Singapore release itself was not opened, growth in items such as integrated circuits was not reported, and no reason was given for the swing in U.S. exports; single-month figures are sensitive to base effects."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "電子產品出口年增率",
+            "en": "Electronics export growth"
+          },
+          "current": 1.492,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "新加坡企業發展局，由 AsiaOne 報導",
+            "en": "Enterprise Singapore, reported by AsiaOne"
+          },
+          "sourceUrl": "https://www.asiaone.com/money/singapore-non-oil-exports-2026-november",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "本身即為年增率"
+        },
+        {
+          "name": {
+            "zh": "非石油國內出口年增率",
+            "en": "NODX growth"
+          },
+          "current": 0.283,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "新加坡企業發展局，由 AsiaOne 報導",
+            "en": "Enterprise Singapore, reported by AsiaOne"
+          },
+          "sourceUrl": "https://www.asiaone.com/money/singapore-non-oil-exports-2026-november",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "本身即為年增率"
+        },
+        {
+          "name": {
+            "zh": "非電子產品出口年增率",
+            "en": "Non-electronics export growth"
+          },
+          "current": -0.102,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "新加坡企業發展局，由 AsiaOne 報導",
+            "en": "Enterprise Singapore, reported by AsiaOne"
+          },
+          "sourceUrl": "https://www.asiaone.com/money/singapore-non-oil-exports-2026-november",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "本身即為年增率"
+        }
+      ],
+      "ceoView": {
+        "zh": "新加坡電子出口成長集中在磁碟媒體與個人電腦，與資料中心儲存及伺服器需求相關。對供應伺服器電源與測試設備的業者而言，值得追問的是積體電路與伺服器零組件細項的變化，以及對美出口轉為年減是否持續；官方細表尚未核對，單月數據不足以判斷趨勢。",
+        "en": "Singapore's electronics growth was concentrated in disk media and personal computers, items linked to data center storage and server demand. For suppliers of server power and test equipment, worth asking is how integrated circuits and server components moved, and whether the drop in U.S.-bound exports persists; the official tables have not been checked, and one month is not enough to call a trend."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "hon-po-nvidia-chip-theft",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "鴻海子公司鴻佰湖口廠傳近百片輝達晶片遭竊，涉案人員已解僱，新竹地檢署偵辦中",
+        "en": "Foxconn unit Hon Po's Hukou plant reports nearly 100 Nvidia chips stolen; staff involved fired as Hsinchu prosecutors investigate"
+      },
+      "summary": {
+        "zh": "中央社 12 月 17 日報導，鴻海旗下生產 AI 伺服器的鴻佰科技新竹湖口廠，傳出主管與員工涉嫌在約半年間將近百片輝達晶片偷運出廠，初估價值逾 2,000 萬元，據報銷往香港與中國大陸。鴻海表示發現異常即主動報案，涉案人員已全數解僱並強化內控，營運正常；新竹地檢署表示由檢察官指揮警方與調查單位偵辦，其餘細節偵查不公開。",
+        "en": "CNA reported on December 17 that managers and employees at Hon Po Technology's Hukou plant in Hsinchu County, a Foxconn subsidiary that makes AI servers, allegedly moved nearly 100 Nvidia chips out over about six months, initially valued at more than NT$20 million and reportedly sold to Hong Kong and mainland China. Foxconn said it reported the case to police as soon as it found the anomaly, has dismissed those involved, is tightening controls and operations are normal; Hsinchu prosecutors said police and investigators are handling the case under a prosecutor and declined further comment."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "鴻佰科技（Ingrasys）湖口廠生產 AI 伺服器，輝達 GPU 是這類伺服器的核心零組件。媒體報導至少 10 名主管與員工涉案；三立新聞網報導檢方 11 月中旬接獲檢舉，後續拘提逾 10 人，並向法院聲請羈押 11 人獲准，但地檢署未對外證實這些細節。Taiwan News 指出，美國規定部分先進晶片出口至中國或香港須取得許可，本案晶片是否屬於須許可品項並不清楚；經濟部本月稍早表示正與美方合作調查 AI 伺服器是否經第三國非法運往中國。",
+            "en": "Hon Po (Ingrasys) makes AI servers at its Hukou plant, where Nvidia GPUs are the core component. Media reported at least 10 managers and employees are suspected; SETN reported prosecutors received a tip in mid-November, detained more than 10 people and won court approval to hold 11, details the prosecutors' office has not confirmed publicly. Taiwan News noted that U.S. rules require licenses for certain advanced chips shipped to China or Hong Kong and that it is unclear whether these chips needed one; Taiwan's economics ministry said earlier this month it is working with U.S. authorities on whether AI servers were shipped illegally to China through third countries."
+          }
+        }
+      ],
+      "metric": "逾 2,000 萬元",
+      "metricLabel": {
+        "zh": "遭竊晶片初估價值",
+        "en": "Initial value of stolen chips"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 鴻佰晶片案",
+            "en": "CNA · Hon Po chip case"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612170280.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "公視新聞 · 鴻海與地檢署說明",
+            "en": "PTS News · Foxconn and prosecutors on the case"
+          },
+          "url": "https://news.pts.org.tw/article/840523",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "三立新聞網（Yahoo 轉載）· 檢方偵辦進度",
+            "en": "SETN via Yahoo · prosecution progress"
+          },
+          "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%88%86%E5%85%A7%E9%AC%BC-%E5%81%B7%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87-%E5%AE%98%E6%96%B9%E9%9C%87%E6%80%92%E5%85%A8%E6%95%B8%E8%A7%A3%E5%83%B1-%E7%AB%B9%E6%AA%A2%E8%81%B2%E6%8A%BC11%E4%BA%BA%E7%8D%B2%E5%87%86-105800381.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Taiwan News · 鴻海解僱涉案員工",
+            "en": "Taiwan News · Foxconn fires staff over chip theft"
+          },
+          "url": "https://www.taiwannews.com.tw/news/6490087",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "事發地點：台灣新竹縣湖口鄉，鴻佰科技湖口廠。",
+        "en": "Incident site: Hon Po Technology Hukou plant, Hukou Township, Hsinchu County, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "台灣；香港；中國",
+          "en": "Taiwan; Hong Kong; China"
+        },
+        "industries": {
+          "zh": "AI 伺服器；GPU；出口管制",
+          "en": "AI servers; GPUs; export controls"
+        },
+        "chain": {
+          "zh": "伺服器組裝與晶片管控",
+          "en": "Server assembly and chip controls"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "鴻海稱營運正常。",
+            "en": "Foxconn says operations are normal."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "AI 伺服器組裝廠的晶片管控與流向受到美台主管機關關注。",
+            "en": "Chip controls and flows at AI server plants are under scrutiny by U.S. and Taiwanese authorities."
+          },
+          "timing": {
+            "zh": "12 月 17 日鴻海證實並說明。",
+            "en": "Foxconn confirmed and commented on December 17."
+          },
+          "unknowns": {
+            "zh": "晶片數量各報寫近百片或逾百片，型號未公布；羈押消息只見三立報導，涉案人數與罪名未經檢方證實，是否涉及出口管制也不明。",
+            "en": "Reports put the count at nearly 100 or more than 100 chips and the model was not disclosed; the detention report comes only from SETN, the number of suspects and charges are unconfirmed by prosecutors, and whether export controls apply is unclear."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "遭竊晶片初估價值",
+            "en": "Initial value of stolen chips"
+          },
+          "current": 0.02,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "約半年間，初估",
+            "en": "About six months, initial estimate"
+          },
+          "owner": {
+            "zh": "媒體報導，由中央社引述",
+            "en": "Media reports, cited by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612170280.aspx",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "案件涉及 AI 伺服器組裝廠的晶片管控，伺服器代工廠可能加強廠內出入與料件追蹤。對供應伺服器電源與測試設備的業者而言，值得留意的是客戶是否調整稽核或出貨流程；目前晶片型號與案情尚未確認，不足以判斷對出貨的影響。",
+        "en": "The case concerns chip controls at an AI server assembly plant, and server makers may tighten access and parts tracking. For suppliers of server power and test equipment, worth watching is whether customers change audit or shipping procedures; the chip model and case details are unconfirmed, so any effect on shipments cannot be judged."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "taiwan-japan-economic-framework",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台日在東京簽署經濟架構協議，列五大優先合作領域並設雙邊諮商機制",
+        "en": "Taiwan and Japan sign an Economic Framework Agreement in Tokyo, naming five priority areas and a bilateral consultation mechanism"
+      },
+      "summary": {
+        "zh": "台灣日本關係協會會長謝長廷與日本台灣交流協會會長隅修三 12 月 16 日在東京簽署台日經濟架構協議（EFA），優先合作領域為經濟韌性與創新、防災產業合作、數位貿易、貿易便捷化，以及貿易與永續。行政院經貿談判辦公室表示協議設立雙邊諮商機制，有助深化台日半導體與 AI 合作，外交部則盼儘速展開半導體及 AI 實質合作。",
+        "en": "Taiwan-Japan Relations Association chairman Frank Hsieh and Japan-Taiwan Exchange Association chairman Shuzo Sumi signed the Taiwan-Japan Economic Framework Agreement (EFA) in Tokyo on December 16, with priority areas of economic resilience and innovation, disaster-prevention industry cooperation, digital trade, trade facilitation, and trade and sustainability. The Executive Yuan's Office of Trade Negotiations said the agreement sets up a bilateral consultation mechanism that will help deepen semiconductor and AI cooperation, and the foreign ministry said it hopes substantive semiconductor and AI cooperation starts soon."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "經貿辦指出，日本是台灣第四大貿易夥伴，台灣在技術創新、專業分工與產業聚落具優勢，日本則在關鍵材料、設備與先進製造見長；經濟韌性與創新領域將建立制度化的技術合作機制。經貿辦稱這是台灣繼美國與英國之後，與主要經濟體建立的第三個制度化經貿機制，經濟日報報導未來可再簽補充協定並納入架構。",
+            "en": "The trade office said Japan is Taiwan's fourth-largest trading partner, with Taiwan strong in technology innovation, specialised division of labour and industrial clusters, and Japan in key materials, equipment and advanced manufacturing; the economic resilience and innovation area will set up an institutionalised technology cooperation mechanism. The office called it Taiwan's third institutionalised trade mechanism with a major economy after the U.S. and U.K., and Economic Daily News reported supplementary agreements can be signed later and folded into the framework."
+          }
+        }
+      ],
+      "metric": "五大領域",
+      "metricLabel": {
+        "zh": "優先合作領域",
+        "en": "Priority cooperation areas"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "聯合報 · 經貿辦說明台日 EFA",
+            "en": "United Daily News · trade office on the EFA"
+          },
+          "url": "https://udn.com/news/story/6656/9944332",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "ETtoday · 台日簽署經濟架構協議",
+            "en": "ETtoday · Taiwan-Japan framework signing"
+          },
+          "url": "https://www.ettoday.net/news/20261216/3289917.htm",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 補充協定安排",
+            "en": "Economic Daily News · supplementary agreements"
+          },
+          "url": "https://money.udn.com/money/story/5607/9945008",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "簽署地點：日本東京。",
+        "en": "Signing venue: Tokyo, Japan."
+      },
+      "market": {
+        "eventDate": "2026-12-16",
+        "countries": {
+          "zh": "台灣；日本",
+          "en": "Taiwan; Japan"
+        },
+        "industries": {
+          "zh": "半導體材料與設備；AI；數位貿易",
+          "en": "Semiconductor materials and equipment; AI; digital trade"
+        },
+        "chain": {
+          "zh": "材料與設備至貿易政策",
+          "en": "Materials and equipment to trade policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "協議設雙邊諮商機制，未列投資承諾。",
+            "en": "Sets a consultation mechanism with no investment commitments."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台日在半導體材料、設備與製造上分工互補，協議提供後續合作的機制。",
+            "en": "Taiwan and Japan are complementary in chip materials, equipment and manufacturing, and the agreement provides a mechanism for further cooperation."
+          },
+          "timing": {
+            "zh": "12 月 16 日在東京簽署。",
+            "en": "Signed in Tokyo on December 16."
+          },
+          "unknowns": {
+            "zh": "協議全文未能開啟，五大領域未直接列出半導體，具體合作項目與補充協定時程未公布。",
+            "en": "The agreement text was not opened, the five areas do not name semiconductors directly, and no specific projects or timing for supplementary agreements were announced."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "協議強調日本在關鍵材料與設備的優勢，未來的補充協定可能涉及設備與材料的通關與技術合作。對半導體設備電源業者而言，值得追問的是補充協定是否涵蓋零組件關務與聯合研發；目前只有架構，沒有具體條款。",
+        "en": "The agreement highlights Japan's strength in key materials and equipment, and later supplementary agreements may cover customs and technology cooperation for equipment and materials. For power suppliers to chip equipment makers, worth asking is whether those agreements cover component customs and joint R&D; for now there is only a framework with no specific terms."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "taiwan-central-bank-rate-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣央行升息半碼，重貼現率升至 2.125%，並刪除工業區閒置土地抵押貸款規定",
+        "en": "Taiwan's central bank raises rates by 12.5 basis points to a 2.125% discount rate and drops its rule on loans against idle industrial land"
+      },
+      "summary": {
+        "zh": "中央銀行 12 月 17 日第四季理監事會決議升息半碼（0.125 個百分點），重貼現率由 2% 升至 2.125%，擔保放款融通利率升至 2.5%、短期融通利率升至 4.375%，12 月 18 日起實施，結束連續 10 次會議利率不變。央行同時鬆綁選擇性信用管制，包括刪除工業區閒置土地抵押貸款規定，並將 2026 年經濟成長率預測由 11.48% 上修至 13.5%。",
+        "en": "Taiwan's central bank raised rates by 0.125 percentage point at its fourth-quarter board meeting on December 17, lifting the discount rate from 2% to 2.125%, the secured loan rate to 2.5% and the short-term accommodation rate to 4.375% from December 18, ending a run of 10 meetings without a change. It also eased selective credit controls, including deleting the rule on mortgage loans for idle land in industrial zones, and raised its 2026 GDP growth forecast to 13.5% from 11.48%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布內容",
+            "en": "Disclosed details"
+          },
+          "text": {
+            "zh": "中央社報導，重貼現率為 18 年來最高水準，央行預測 2027 年經濟成長率 7.08%，消費者物價指數 2026 年上漲 2.07%、2027 年 2.02%，均高於 9 月預測。聯合報報導理監事一致通過，信用管制鬆綁另包括取消第二戶購屋貸款成數上限，並將高價住宅認定門檻提高 1,000 萬元，自 12 月 18 日起實施。",
+            "en": "CNA reported the discount rate is the highest in 18 years, and the bank forecast 2027 growth of 7.08% and consumer price inflation of 2.07% in 2026 and 2.02% in 2027, all above its September forecasts. United Daily News reported the board was unanimous and that the easing also removes the loan-to-value cap on second-home mortgages and raises the high-priced home threshold by NT$10 million, effective December 18."
+          }
+        }
+      ],
+      "metric": "2.125%",
+      "metricLabel": {
+        "zh": "重貼現率",
+        "en": "Discount rate"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 央行升息半碼",
+            "en": "CNA · central bank raises rates"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612170233.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 央行年終理監事會",
+            "en": "United Daily News · year-end board meeting"
+          },
+          "url": "https://udn.com/news/story/7239/9946684",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "會議地點：台灣台北，中央銀行。",
+        "en": "Meeting venue: Central Bank of the Republic of China (Taiwan), Taipei, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "貨幣政策；工業區土地；資金成本",
+          "en": "Monetary policy; industrial land; funding costs"
+        },
+        "chain": {
+          "zh": "資金成本與工業區土地至工廠投資",
+          "en": "Funding costs and industrial land to factory investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "刪除工業區閒置土地抵押貸款規定。",
+            "en": "The rule on loans against idle industrial-zone land was deleted."
+          },
+          "demand": {
+            "zh": "央行上修 2026 年經濟成長預測至 13.5%。",
+            "en": "The bank raised its 2026 growth forecast to 13.5%."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "利率與工業區土地貸款規定影響廠商擴廠的融資條件。",
+            "en": "Rates and industrial land loan rules affect financing for factory expansion."
+          },
+          "timing": {
+            "zh": "12 月 17 日決議，12 月 18 日起實施。",
+            "en": "Decided December 17, effective December 18."
+          },
+          "unknowns": {
+            "zh": "央行新聞稿原文未能開啟，本則依媒體報導；工業區閒置土地規定刪除的細節與適用範圍未見完整說明。",
+            "en": "The bank's own release was not opened, so this relies on media reports, and the details and scope of the deleted industrial land rule were not fully reported."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "重貼現率",
+            "en": "Discount rate"
+          },
+          "current": 0.02125,
+          "unit": "%",
+          "period": {
+            "zh": "第四季理監事會決議",
+            "en": "Fourth-quarter board decision"
+          },
+          "owner": {
+            "zh": "中央銀行，由中央社報導",
+            "en": "Central bank, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612170233.aspx",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": 0.02,
+          "basePeriod": {
+            "zh": "第四季會議前",
+            "en": "Before the fourth-quarter meeting"
+          },
+          "reportedRate": null,
+          "baseStatus": "會前利率"
+        },
+        {
+          "name": {
+            "zh": "2026 年經濟成長率預測",
+            "en": "2026 GDP growth forecast"
+          },
+          "current": 0.135,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年全年（12 月預測）",
+            "en": "Full year 2026 (December forecast)"
+          },
+          "owner": {
+            "zh": "中央銀行，由中央社報導",
+            "en": "Central bank, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612170233.aspx",
+          "kind": "官方估計",
+          "comparison": "預測修訂",
+          "base": 0.1148,
+          "basePeriod": {
+            "zh": "2026 年全年（9 月預測）",
+            "en": "Full year 2026 (September forecast)"
+          },
+          "reportedRate": null,
+          "baseStatus": "前次預測數值"
+        }
+      ],
+      "ceoView": {
+        "zh": "升息與信用管制調整改變台灣企業的資金成本，刪除工業區閒置土地貸款規定則與廠房用地取得有關。對服務台灣晶圓廠與封測廠的設備業者而言，值得觀察的是客戶擴廠融資條件是否改變；升幅僅半碼，對資本支出的影響尚難判斷。",
+        "en": "The rate hike and credit control changes alter funding costs for Taiwanese companies, and deleting the idle industrial land loan rule bears on access to factory land. For equipment suppliers serving Taiwan's fabs and packaging plants, worth watching is whether customers' expansion financing changes; at 12.5 basis points, the effect on capital spending is hard to judge."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "us-china-chip-export-policy",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：美國商務部長 Lutnick 就晶片流入中國案在參議院作證，稱出口管制已加強、執法人力增加 50%",
+        "en": "Follow-up: Commerce Secretary Lutnick tells the Senate export controls have been strengthened and enforcement staff raised 50%, as senators question the Megaspeed delay"
+      },
+      "summary": {
+        "zh": "美國商務部長 Lutnick 12 月 17 日出席參議院銀行委員會聽證，議員追問商務部為何延遲將與輝達晶片轉運案有關的 Megaspeed 列入實體清單。Lutnick 表示商務部 2025 年 5 月與 2026 年 11 月兩度強化出口管制規則，產業安全局 2024 年底即開始調查 Megaspeed，執法人力兩年來增加 50%，並稱預期相關人士很快遭起訴。",
+        "en": "Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee on December 17, where senators asked why Commerce delayed adding Megaspeed, linked to the diversion of Nvidia chips, to the Entity List. Lutnick said Commerce strengthened export control rules in May 2025 and again in November 2026, that the Bureau of Industry and Security began investigating Megaspeed in late 2024, that enforcement staff rose 50% over two years, and that he expects people involved to be indicted soon."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "半島電視台報導，Megaspeed 為總部在新加坡的雲端運算業者、曾是輝達客戶，11 月 23 日才被列入實體清單；美國司法部 12 月起訴三名與 Megaspeed 有關的主管，指控協助將搭載輝達晶片的伺服器轉運至中國，Megaspeed 本身未被起訴。議員 2026 年 3 月的信函曾點名馬來西亞、泰國、越南與新加坡為中間地。TechCrunch 報導，輝達在產業安全局 2025 年 6 月索取財務紀錄後切斷對 Megaspeed 的供貨；委員會主席 Tim Scott 則詢問是否有四位機關首長曾促請商務部列管相關企業。",
+            "en": "Al Jazeera reported that Megaspeed is a Singapore-based cloud computing company and former Nvidia customer that was added to the Entity List only on November 23, and that the Justice Department in December indicted three executives linked to Megaspeed for allegedly diverting servers with Nvidia chips to China, while Megaspeed itself has not been charged. A March 2026 letter from lawmakers named Malaysia, Thailand, Vietnam and Singapore as intermediaries. TechCrunch reported Nvidia cut off Megaspeed's supply in June 2025 after the bureau requested financial records, and committee chairman Tim Scott asked whether four agency heads had urged Commerce to list the companies."
+          }
+        }
+      ],
+      "metric": "執法人力 +50%",
+      "metricLabel": {
+        "zh": "出口管制執法人力增幅",
+        "en": "Rise in export enforcement staff"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "TechCrunch · Lutnick 聽證證詞",
+            "en": "TechCrunch · Lutnick hearing testimony"
+          },
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "半島電視台 · 聽證背景",
+            "en": "Al Jazeera · hearing background"
+          },
+          "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Washington Examiner · 出口管制規則",
+            "en": "Washington Examiner · export control rules"
+          },
+          "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "聽證地點：美國華府，參議院銀行委員會。",
+        "en": "Hearing venue: Senate Banking Committee, Washington, D.C., United States."
+      },
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "美國；新加坡；中國",
+          "en": "United States; Singapore; China"
+        },
+        "industries": {
+          "zh": "AI 晶片；出口管制；伺服器；資料中心",
+          "en": "AI chips; export controls; servers; data centers"
+        },
+        "chain": {
+          "zh": "晶片設計至伺服器與資料中心",
+          "en": "Chip design to servers and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "美國對經東南亞轉運 AI 晶片的執法，牽動區域伺服器與資料中心的合規要求。",
+            "en": "U.S. enforcement against AI chip diversion via Southeast Asia shapes compliance for regional servers and data centers."
+          },
+          "timing": {
+            "zh": "12 月 17 日美東時間上午聽證。",
+            "en": "Hearing on the morning of December 17, U.S. Eastern time."
+          },
+          "unknowns": {
+            "zh": "本則依聽證當日即時報導，證詞全文未開啟；是否推出新規則或擴大實體清單未公布，起訴對象與時程僅為 Lutnick 個人預期。",
+            "en": "This relies on same-day reports and the full testimony was not opened; no new rules or Entity List additions were announced, and indictments are only Lutnick's expectation."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "出口管制執法人力增幅",
+            "en": "Rise in export enforcement staff"
+          },
+          "current": 0.5,
+          "unit": "%",
+          "period": {
+            "zh": "近兩年",
+            "en": "Past two years"
+          },
+          "owner": {
+            "zh": "美國商務部長 Lutnick，由 TechCrunch 報導",
+            "en": "Commerce Secretary Lutnick, reported by TechCrunch"
+          },
+          "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "本身即為增幅"
+        }
+      ],
+      "ceoView": {
+        "zh": "美國加強查緝 AI 晶片經第三地流入中國，東南亞資料中心與伺服器出貨的合規審查可能更嚴。對供應伺服器電源的業者而言，值得追問的是商務部是否針對東南亞轉運訂定新規或擴大實體清單；目前只有聽證證詞，尚無新規則。",
+        "en": "With the U.S. stepping up enforcement against AI chips reaching China through third locations, compliance checks on Southeast Asian data centers and server shipments may tighten. For server power suppliers, worth asking is whether Commerce sets new rules for Southeast Asian transshipment or widens the Entity List; so far there is only testimony and no new rule."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "台積電德州廠何時開始營運？",
+        "en": "When would TSMC's Texas fab start operating?"
+      },
+      "text": {
+        "zh": "台積電公告沒有寫量產日期。經濟日報報導預計 2031 年營運，先前的德州稅務優惠申請文件則列 2027 年動工、2031 年商業營運、2032 年全面運轉。",
+        "en": "TSMC's filings give no production date. Economic Daily News reported operations are expected in 2031, and the earlier Texas tax incentive application listed construction from 2027, commercial operations in 2031 and full operation in 2032."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "鴻佰案哪些細節仍不一致？",
+        "en": "Which details of the Hon Po case still differ?"
+      },
+      "text": {
+        "zh": "中央社標題寫近百片、內文寫逾百片，晶片型號未公布；三立報導檢方聲押 11 人獲准，地檢署僅表示偵查中、細節不公開。",
+        "en": "CNA's headline says nearly 100 chips and its body more than 100, with no model disclosed; SETN reported 11 people were detained with court approval, while prosecutors said only that the case is under investigation."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "新加坡對美出口發生什麼變化？",
+        "en": "What happened to Singapore's exports to the U.S.?"
+      },
+      "text": {
+        "zh": "中央社引述彭博與企業發展局資料，11 月對美出口年減 34.3%，10 月則年增 214.5%；報導未說明變化原因。",
+        "en": "CNA, citing Bloomberg and Enterprise Singapore data, said exports to the U.S. fell 34.3% in November after rising 214.5% in October; no reason was given."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "台積電公告依 Yahoo 股市轉載的重大訊息與媒體報導，量產時程未見於公告；新加坡出口數據依媒體引述企業發展局，官方細表未開啟；鴻佰案晶片數量各報說法不一，羈押消息只見三立報導；央行決議與台日協議依媒體報導，原文未開啟；Lutnick 聽證依當日即時報導。",
+    "en": "TSMC's filings rely on Yahoo Finance's reproduction and media reports, and the filings give no production date. Singapore's export data rely on media accounts of Enterprise Singapore, whose tables were not opened. Reports differ on the number of chips in the Hon Po case and the detention report comes only from SETN. The central bank decision and the Taiwan-Japan agreement rely on media reports, and the Lutnick hearing on same-day coverage."
+  }
+}

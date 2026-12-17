@@ -1,9 +1,9 @@
 {
   "weekStart": "2026-12-13",
-  "generatedAt": "2026-12-16T13:00:00+00:00",
+  "generatedAt": "2026-12-17T18:30:00+00:00",
   "throughline": {
-    "zh": "台灣提出十年 2GW 算力規劃，龍科三期終期用電約 645MW；電價審議會 12 月 16 日決議電價維持每度 3.7823 元。供應鏈端，台積電宣布在德州投資 226 億美元設園區，聯電與新加坡 Silicon Box 合作面板級封裝，矽品向愛德萬測試取得約 95.66 億元設備，美國對馬泰的運算設備出口占比則升至 21.2%。",
-    "en": "Taiwan set a ten-year 2 GW computing target and Longtan Phase 3 needs about 645 MW, while the December 16 rate panel kept the average power price at NT$3.7823 per kWh. In the supply chain, TSMC is to invest US$22.6 billion in a Texas campus, UMC and Singapore's Silicon Box teamed up on panel-level packaging, SPIL bought about NT$9.57 billion of Advantest equipment, and Malaysia and Thailand's share of U.S. computing equipment exports rose to 21.2%."
+    "zh": "台灣提出十年 2GW 算力規劃，電價維持每度 3.7823 元，央行則升息半碼至 2.125%。供應鏈端，台積電公告德州 2 奈米廠並核准購地，聯電與新加坡 Silicon Box 合作面板級封裝，新加坡 11 月電子出口年增 149.2%；鴻佰晶片失竊案與美國參議院聽證，則讓 AI 晶片流向管控成為焦點。",
+    "en": "Taiwan set a ten-year 2 GW computing target, kept the power price at NT$3.7823 per kWh and raised the discount rate to 2.125%. In the supply chain, TSMC filed its Texas 2nm fab and land purchase, UMC and Singapore's Silicon Box teamed up on panel-level packaging and Singapore's November electronics exports rose 149.2%, while a chip theft at Hon Po and a U.S. Senate hearing put controls on AI chip flows in focus."
   },
   "highlights": [
     {
@@ -44,12 +44,12 @@
       "id": "process-memory-and-export-controls",
       "category": "tech",
       "title": {
-        "zh": "先進製程、海外建廠、記憶體與出口管制",
-        "en": "Advanced process, overseas fabs, memory and export controls"
+        "zh": "先進製程、海外建廠、經貿協議與晶片管控",
+        "en": "Advanced nodes, overseas fabs, trade pacts and chip controls"
       },
       "summary": {
-        "zh": "德州州長宣布台積電在 Brazos 郡投資 226 億美元設園區，經濟部稱 1.6 與 1.4 奈米 2030 年前只在台灣生產；IEDM 排定台積電發表 A14。美國將晶背供電設計技術納入出口許可，中方則稱川普表示願向中國出口更多晶片，美方未證實；鄭麗君說明對美免稅配額，集邦預估 2027 年 NAND 供給成長高於需求。",
-        "en": "Texas announced TSMC's US$22.6 billion Brazos County campus, and Taiwan's economics ministry said 1.6 nm and 1.4 nm will be made only in Taiwan until 2030, while IEDM scheduled TSMC's A14. The U.S. added backside power design technology to export licensing, China said Trump offered more chip exports, unconfirmed by Washington, Vice Premier Cheng explained the U.S. tariff-free quota and TrendForce projected 2027 NAND supply growth above demand."
+        "zh": "台積電公告德州 Brazos 郡 2 奈米廠，規劃資本支出約 226 億美元，董事會核准約 1.815 億美元購地；經濟部稱 1.6 與 1.4 奈米 2030 年前只在台灣生產。鴻佰湖口廠傳近百片輝達晶片遭竊，美國商務部長在參議院稱出口管制已兩度加強；台日簽署經濟架構協議，美國另將晶背供電設計技術納入出口許可。",
+        "en": "TSMC filed its Brazos County, Texas 2nm fab with planned capex of about US$22.6 billion and board approval for about US$181.5 million of land, while Taiwan's economics ministry said 1.6 nm and 1.4 nm stay in Taiwan until 2030. Nearly 100 Nvidia chips were reportedly stolen at Hon Po's Hukou plant, the U.S. commerce secretary told senators export controls were tightened twice, Taiwan and Japan signed an economic framework agreement, and the U.S. added backside power design technology to export licensing."
       },
       "references": [
         {
@@ -87,6 +87,22 @@
         {
           "date": "2026-12-17",
           "storyId": 7
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 4
         }
       ]
     },
@@ -168,8 +184,8 @@
         "en": "Southeast Asian data center capacity, industrial power and outlook"
       },
       "summary": {
-        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；勝科入股泰國 B.Grimm 工業區燃氣電廠，泰國工業區管理局保留 647 公頃土地給資料中心與半導體。彭博整理美國資料顯示，今年前 10 月馬泰占美國數位處理單元出口 21.2%；森美蘭州政府則稱三星 SDI 提出 150 億令吉擴建案。",
-        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, Sembcorp bought into B.Grimm gas plants in Thai industrial estates, and Thailand reserved 647 hectares for data centers and chips. Bloomberg's tally of U.S. data shows Malaysia and Thailand took 21.2% of U.S. digital processing unit exports in Jan to Oct, and Negeri Sembilan says Samsung SDI proposed a RM15 billion expansion."
+        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；新加坡 11 月電子產品出口年增 149.2%，官方歸因於 AI 相關需求。勝科入股泰國 B.Grimm 工業區燃氣電廠，泰國工業區管理局保留 647 公頃土地給資料中心與半導體；彭博整理美國資料顯示，今年前 10 月馬泰占美國數位處理單元出口 21.2%。",
+        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, and Singapore's November electronics exports rose 149.2%, which officials tied to AI demand. Sembcorp bought into B.Grimm gas plants in Thai industrial estates, Thailand reserved 647 hectares for data centers and chips, and Bloomberg's tally of U.S. data shows Malaysia and Thailand took 21.2% of U.S. digital processing unit exports in Jan to Oct."
       },
       "references": [
         {
@@ -203,6 +219,10 @@
         {
           "date": "2026-12-17",
           "storyId": 8
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 2
         }
       ]
     },
@@ -210,12 +230,12 @@
       "id": "carbon-and-power-pricing",
       "category": "taiwan",
       "title": {
-        "zh": "碳排放交易與電價審議",
-        "en": "Emissions trading and power pricing"
+        "zh": "碳排放交易、電價與利率",
+        "en": "Emissions trading, power prices and interest rates"
       },
       "summary": {
-        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣。經濟部電價審議會 12 月 16 日決議電價不調整，平均每度 3.7823 元，報導指凍漲至 2027 年 3 月底，審議價格應為 4.142 元。",
-        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027. The December 16 rate panel left prices unchanged at an average NT$3.7823 per kWh, reportedly through March 2027, against a review price of NT$4.142."
+        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣。電價審議會 12 月 16 日決議電價維持平均每度 3.7823 元；央行 12 月 17 日升息半碼，重貼現率升至 2.125%，並刪除工業區閒置土地抵押貸款規定。",
+        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027. The December 16 rate panel kept the average power price at NT$3.7823 per kWh, and on December 17 the central bank raised the discount rate by 12.5 basis points to 2.125% and dropped its rule on loans against idle industrial land."
       },
       "references": [
         {
@@ -229,6 +249,10 @@
         {
           "date": "2026-12-17",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 5
         }
       ]
     }
