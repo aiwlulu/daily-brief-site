@@ -1,0 +1,1435 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T11:59:00+00:00",
+  "coverage": {
+    "focus": {
+      "zh": "美光財報與 HBM 售罄、南亞科 2027 年資本支出、馬來西亞 11 月出口、美光桃園勞資調解、敬鵬泰國增資、投資台灣新增案與第三季 IC 設計排名",
+      "en": "Micron's results and sold-out HBM, Nanya's 2027 capex, Malaysia's November exports, Micron's Taoyuan labor mediation, Chin Poon's Thai capital increase, new Invest Taiwan cases and the Q3 IC design ranking"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "美光公布季營收 636.13 億美元並稱 2027 年 HBM 已售罄，南亞科同日通過上限 3,028 億元的 2027 年資本支出、5A 新廠 2027 年第一季起裝機，馬來西亞 11 月電子電機出口也達去年同期的兩倍以上，記憶體擴產與東南亞電子出貨在同一天出現大幅數字。",
+    "en": "Micron reported quarterly revenue of US$63.61 billion and said its 2027 HBM is sold out, Nanya approved a 2027 capex ceiling of NT$302.8 billion with 5A tool move-in from Q1 2027, and Malaysia's November E&E exports were more than double a year earlier, putting large figures on memory expansion and Southeast Asian electronics shipments on the same day."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "美光第一季營收 636.13 億美元創新高，稱 2027 年 HBM 已售罄，並宣布紐約州 250 億美元封裝廠。",
+        "en": "Micron posted record fiscal Q1 revenue of US$63.61 billion, said 2027 HBM is sold out and announced a US$25 billion New York packaging plant."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "南亞科通過 2027 年資本支出上限 3,028 億元，5A 新廠 2027 年第一季起裝機。",
+        "en": "Nanya approved a 2027 capex ceiling of NT$302.8 billion, with 5A tool move-in from Q1 2027."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "馬來西亞 11 月出口年增 75.4%，電子電機出口 1,227.2 億令吉、去年同期為 587.9 億令吉。",
+        "en": "Malaysia's November exports rose 75.4%, with E&E exports at RM122.72 billion versus RM58.79 billion a year earlier."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "美光與桃園工會調解未達協議，美光稱工會未接受和平義務條款。",
+        "en": "Micron and its Taoyuan union failed to agree in mediation, with Micron citing the peace obligation clause."
+      }
+    },
+    {
+      "id": 7,
+      "text": {
+        "zh": "集邦：第三季前十大 IC 設計營收年增 81%，聯發科排名第五。",
+        "en": "TrendForce: top 10 IC design revenue rose 81% in Q3, with MediaTek fifth."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "micron-quarterly-results",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "美光 2027 會計年度第一季營收 636.13 億美元創新高，稱 2027 年 HBM 已全數售罄",
+        "en": "Micron posts record fiscal Q1 2027 revenue of US$63.61 billion and says its 2027 HBM supply is sold out"
+      },
+      "summary": {
+        "zh": "美光 12 月 17 日公布截至 12 月 3 日的 2027 會計年度第一季財報，營收 636.13 億美元，前一季為 542.29 億美元、去年同期為 136.43 億美元，非 GAAP 毛利率 87.0%，並預估第二季營收 680 億美元上下 15 億美元。執行長 Sanjay Mehrotra 在法說會表示，2027 年 HBM 已全數售罄、價格與數量均已議定，新加坡、日本、台灣與印度的製造專案依計畫進行。",
+        "en": "Micron reported fiscal first-quarter 2027 results on December 17 for the quarter ended December 3, with revenue of US$63.61 billion against US$54.23 billion in the prior quarter and US$13.64 billion a year earlier, a non-GAAP gross margin of 87.0% and second-quarter revenue guidance of US$68.0 billion plus or minus US$1.5 billion. CEO Sanjay Mehrotra told the earnings call that its 2027 HBM supply is sold out with pricing and volumes finalized, and that manufacturing projects in Singapore, Japan, Taiwan and India are on track."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "依法說會逐字稿，財務長 Mark Murphy 表示第一季 DRAM 營收 465 億美元、年增 330%，NAND 營收 166 億美元、年增 505%；DRAM 出貨量季增中個位數、價格上漲約一成。Mehrotra 預估 2027 年全產業 HBM 市場規模約為前一年的三倍、接近 2,000 億美元，HBM4 位元出貨量將在 2027 年初超越 HBM3E，採用 32Gb DRAM 晶粒的 HBM4E 已送樣多家客戶。他也表示 2027 與 2028 年供需仍吃緊，設備交期拉長、部分封裝材料供應受限，新廠產出需要時間爬坡。首爾經濟日報報導，美光過去以新加坡與台灣作為 HBM 封裝據點。",
+            "en": "According to the call transcript, CFO Mark Murphy said fiscal Q1 DRAM revenue was US$46.5 billion, up 330% year over year, and NAND revenue US$16.6 billion, up 505%, with DRAM shipments up by a mid-single-digit percentage from the prior quarter and prices up about 10%. Mehrotra expects the industry HBM market to roughly triple in calendar 2027 to nearly US$200 billion, HBM4 bit shipments to pass HBM3E in early 2027, and said HBM4E, built on 32Gb DRAM dies, is sampling with multiple customers. He said supply and demand stay tight in 2027 and 2028, equipment lead times are rising, several assembly materials are constrained and new fabs take time to ramp. Seoul Economic Daily reported that Micron has used Singapore and Taiwan as its HBM packaging bases."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布內容與時程",
+            "en": "Disclosed details and schedule"
+          },
+          "text": {
+            "zh": "新聞稿列出第一季淨資本支出 117.33 億美元、營業現金流 482.48 億美元，Murphy 表示第二季資本支出與第一季相近，上半年合計約 240 億美元。美光同日宣布投資 250 億美元在紐約州 Marcy 興建首座美國 HBM 先進封裝廠，中央社報導預計 2031 年投產，紐約州提供 12 億美元租稅抵減；美光另以 6 億美元承租 Wolfspeed 在 Marcy 的無塵室，2028 年前建置試產線，並入股 Wolfspeed 2 億美元，雙方將合作開發用於先進封裝散熱的碳化矽材料。新聞稿未提 HBM 營收，HBM 售罄與 2027 年 1 月 1 日起價格重設的說法出自法說會。",
+            "en": "The release shows net capital expenditures of US$11.73 billion and operating cash flow of US$48.25 billion for the quarter, and Murphy said fiscal Q2 capex will be similar, bringing the first half to about US$24 billion. The same day Micron announced a US$25 billion HBM advanced packaging plant in Marcy, New York, its first in the United States, which CNA reported is expected to start production in 2031 with US$1.2 billion in New York tax credits; Micron will also lease Wolfspeed's Marcy cleanroom for US$600 million to set up a pilot line by 2028, take a US$200 million equity stake in Wolfspeed and co-develop silicon carbide materials for heat management in advanced packaging. The release gives no HBM revenue; the sold-out statement and the January 1, 2027 price reset come from the call."
+          }
+        }
+      ],
+      "metric": "636.13 億美元",
+      "metricLabel": {
+        "zh": "第一季營收",
+        "en": "Fiscal Q1 revenue"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "美光 · 2027 會計年度第一季財報新聞稿（SEC 8-K）",
+            "en": "Micron · fiscal Q1 2027 results release (SEC 8-K)"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "TradingKey · 美光法說會逐字稿",
+            "en": "TradingKey · Micron earnings call transcript"
+          },
+          "url": "https://www.tradingkey.com/news/transcripts/262353513-",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 美光紐約州 HBM 封裝廠",
+            "en": "CNA · Micron New York HBM packaging plant"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180095.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "首爾經濟日報 · 美光 HBM 售罄與封裝據點",
+            "en": "Seoul Economic Daily · Micron HBM sell-out and packaging sites"
+          },
+          "url": "https://en.sedaily.com/world/2026/12/18/micron-says-2027-hbm-output-sold-out-plans-first-us",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：美國紐約州 Marcy，美光 HBM 先進封裝廠預定廠址；財報為公司層級數據。",
+        "en": "Project site: Marcy, New York, United States, the planned site of Micron's HBM advanced packaging plant; the results are company-wide."
+      },
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "美國；台灣；新加坡；日本",
+          "en": "United States; Taiwan; Singapore; Japan"
+        },
+        "industries": {
+          "zh": "HBM；DRAM；NAND；先進封裝",
+          "en": "HBM; DRAM; NAND; advanced packaging"
+        },
+        "chain": {
+          "zh": "記憶體至封裝測試",
+          "en": "Memory to packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "第一季淨資本支出 117.33 億美元，另宣布紐約州 250 億美元 HBM 封裝廠。",
+            "en": "Fiscal Q1 net capex of US$11.73 billion, plus a US$25 billion HBM packaging plant in New York."
+          },
+          "demand": {
+            "zh": "美光稱 2027 年 HBM 已售罄，預估 2027 年 HBM 市場接近 2,000 億美元。",
+            "en": "Micron says its 2027 HBM is sold out and sees a 2027 HBM market near US$200 billion."
+          },
+          "fdi": {
+            "zh": "未揭露對台灣或東南亞的新增投資金額。",
+            "en": "No new investment amount in Taiwan or Southeast Asia was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "美光稱新加坡、日本、台灣與印度製造專案依計畫進行，並指設備交期拉長、部分封裝材料吃緊。",
+            "en": "Micron says its Singapore, Japan, Taiwan and India projects are on track and that equipment lead times are rising and some assembly materials are tight."
+          },
+          "timing": {
+            "zh": "財報於美國時間 12 月 17 日發布，第一季截至 12 月 3 日；HBM 價格 2027 年 1 月 1 日起重設。",
+            "en": "Results came out on December 17 U.S. time for the quarter ended December 3; HBM pricing resets on January 1, 2027."
+          },
+          "unknowns": {
+            "zh": "新聞稿未揭露 HBM 營收與各廠產能，台灣與新加坡廠區進度只有一句概述；DRAM 與 NAND 拆分及 HBM 說法出自法說會逐字稿，並非公司書面資料。",
+            "en": "The release gives no HBM revenue or plant capacity, and Taiwan and Singapore progress gets a single sentence; the DRAM and NAND split and the HBM statements come from a call transcript, not company documents."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "營收",
+            "en": "Revenue"
+          },
+          "current": 63.613,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 會計年度第一季（至 2026-12-03）",
+            "en": "Fiscal Q1 2027 (to Dec 3, 2026)"
+          },
+          "owner": {
+            "zh": "美光財報新聞稿",
+            "en": "Micron earnings release"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": 13.643,
+          "basePeriod": {
+            "zh": "2026 會計年度第一季",
+            "en": "Fiscal Q1 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "新聞稿列出去年同期營收，未列年增率"
+        },
+        {
+          "name": {
+            "zh": "DRAM 營收",
+            "en": "DRAM revenue"
+          },
+          "current": 46.5,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 會計年度第一季（至 2026-12-03）",
+            "en": "Fiscal Q1 2027 (to Dec 3, 2026)"
+          },
+          "owner": {
+            "zh": "美光財務長 Mark Murphy 法說會，由 TradingKey 逐字稿",
+            "en": "Micron CFO Mark Murphy on the earnings call, TradingKey transcript"
+          },
+          "sourceUrl": "https://www.tradingkey.com/news/transcripts/262353513-",
+          "kind": "公司實績，法說會口頭說明",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 3.3,
+          "baseStatus": "逐字稿未列去年同期金額"
+        },
+        {
+          "name": {
+            "zh": "NAND 營收",
+            "en": "NAND revenue"
+          },
+          "current": 16.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 會計年度第一季（至 2026-12-03）",
+            "en": "Fiscal Q1 2027 (to Dec 3, 2026)"
+          },
+          "owner": {
+            "zh": "美光財務長 Mark Murphy 法說會，由 TradingKey 逐字稿",
+            "en": "Micron CFO Mark Murphy on the earnings call, TradingKey transcript"
+          },
+          "sourceUrl": "https://www.tradingkey.com/news/transcripts/262353513-",
+          "kind": "公司實績，法說會口頭說明",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 5.05,
+          "baseStatus": "逐字稿未列去年同期金額"
+        },
+        {
+          "name": {
+            "zh": "淨資本支出",
+            "en": "Net capital expenditures"
+          },
+          "current": 11.733,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 會計年度第一季（至 2026-12-03）",
+            "en": "Fiscal Q1 2027 (to Dec 3, 2026)"
+          },
+          "owner": {
+            "zh": "美光財報新聞稿",
+            "en": "Micron earnings release"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新聞稿未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "非 GAAP 毛利率",
+            "en": "Non-GAAP gross margin"
+          },
+          "current": 0.87,
+          "unit": "%",
+          "period": {
+            "zh": "2027 會計年度第一季（至 2026-12-03）",
+            "en": "Fiscal Q1 2027 (to Dec 3, 2026)"
+          },
+          "owner": {
+            "zh": "美光財報新聞稿",
+            "en": "Micron earnings release"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "kind": "公司實績",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "本身即為比率"
+        },
+        {
+          "name": {
+            "zh": "第二季營收財測中值",
+            "en": "Fiscal Q2 revenue guidance midpoint"
+          },
+          "current": 68.0,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 會計年度第二季",
+            "en": "Fiscal Q2 2027"
+          },
+          "owner": {
+            "zh": "美光財報新聞稿",
+            "en": "Micron earnings release"
+          },
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "kind": "預測，公司財測，上下 15 億美元",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "財測無可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "記憶體大廠稱 2027 年 HBM 已售罄、設備交期拉長，並同時推進新加坡、台灣、日本與美國的產能，前段蝕刻與沉積設備及後段封裝測試的需求都會受影響。對精密電源與量測設備業者而言，值得追問的是各廠區裝機時程、HBM4E 與 32Gb 晶粒對製程設備的要求，以及碳化矽散熱材料合作是否延伸到功率元件；台灣與新加坡廠區的具體產能仍未公布，尚不足以判斷區域訂單規模。",
+        "en": "A memory maker saying 2027 HBM is sold out and equipment lead times are rising, while building capacity in Singapore, Taiwan, Japan and the U.S., touches demand for front-end etch and deposition tools as well as back-end packaging and test. For precision power and measurement suppliers, worth asking is the tool move-in schedule at each site, what HBM4E and 32Gb dies require of process equipment, and whether the silicon carbide thermal work extends to power devices; capacity for the Taiwan and Singapore sites is undisclosed, so regional order size cannot be judged."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "nanya-capex-new-fab",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "南亞科董事會通過 2027 年資本支出上限 3,028 億元，5A 新廠 2027 年第一季起裝機",
+        "en": "Nanya's board approves a 2027 capex budget of up to NT$302.8 billion, with tool move-in at its 5A fab from Q1 2027"
+      },
+      "summary": {
+        "zh": "南亞科 12 月 18 日董事會通過 2027 年資本支出預算，上限為新台幣 3,028 億元，主要用於 5A 新廠機器設備與屏東廠建廠工程，資金來自自有資金、中長期銀行借款或其他方式。南亞科表示 5A 新廠 2027 年第一季開始裝機，月產能目標 2028 年底 3 萬片、2030 年底 5 萬片；屏東廠為 3D 晶圓封測廠，預計 2028 年底導入矽穿孔（TSV）與晶圓堆疊等 3D IC 技術。",
+        "en": "Nanya Technology's board approved a 2027 capital spending budget of up to NT$302.8 billion on December 18, mainly for tools at its new 5A fab and construction of its Pingtung fab, funded from its own cash, medium- to long-term bank loans or other means. Nanya said tool move-in at the 5A fab starts in Q1 2027, with monthly capacity targets of 30,000 wafers by end-2028 and 50,000 by end-2030, and that the Pingtung 3D wafer packaging and test plant should adopt through-silicon via (TSV) and wafer stacking by end-2028."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "南亞科是台灣的 DRAM 製造商，這筆預算也涵蓋 10 奈米級製程的建置與升級、研發與一般性資本支出。中央社稱新廠為 5A 泰山廠。依 2026 年 8 月的報導，南亞科董事會當時把 2026 年資本支出預算由 520 億元上修至 697 億元，並通過 2026 至 2029 年累計上限 3,466 億元、包括採購 EUV 曝光機，5A 新廠總投資估約 160 億美元，規劃採用 1B 至 1E 的 10 奈米級製程與 EUV 技術。總經理李培瑛 7 月法說會曾表示 2027 年資本支出初步規劃逾 2,000 億元，10 月則說明屏東廠選址是因能最快建廠以回應客戶需求。",
+            "en": "Nanya is a Taiwanese DRAM maker, and the budget also covers building or upgrading its 10nm-class process, R&D and general capex. CNA refers to the new fab as the 5A Taishan fab. According to August 2026 reports, Nanya's board then raised its 2026 capex budget from NT$52 billion to NT$69.7 billion and approved a 2026 to 2029 cumulative cap of NT$346.6 billion including EUV scanner purchases, with total 5A investment estimated at about US$16 billion using 1B to 1E 10nm-class processes and EUV. President Lee Pei-ying said at the July earnings call that preliminary 2027 capex plans exceeded NT$200 billion, and in October said Pingtung was chosen because it could be built fastest to meet customer demand."
+          }
+        },
+        {
+          "label": {
+            "zh": "解讀數字",
+            "en": "Reading the numbers"
+          },
+          "text": {
+            "zh": "3,028 億元是董事會核准的預算上限，並非已支出金額。8 月報導列出的 5A 新廠產能規劃為 2028 年月產 3 萬片、2029 年 3.59 萬片，最大約 4.5 萬片；此次公布的目標則延伸到 2030 年底月產 5 萬片，南亞科未說明是否含其他廠區。屏東廠的投資額先前未定，此次也未單獨揭露。",
+            "en": "The NT$302.8 billion is a board-approved ceiling, not money spent. August reports put 5A capacity plans at 30,000 wafers a month in 2028 and 35,900 in 2029, with a maximum of about 45,000; the target now runs to 50,000 a month by end-2030, and Nanya did not say whether other sites are included. Pingtung spending was previously undetermined and is not broken out here."
+          }
+        }
+      ],
+      "metric": "3,028 億元",
+      "metricLabel": {
+        "zh": "2027 年資本支出預算上限",
+        "en": "2027 capex budget ceiling"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 南亞科 2027 年資本支出",
+            "en": "CNA · Nanya 2027 capex budget"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180166.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "三立新聞網 · 南亞科 8 月董事會",
+            "en": "SETN · Nanya August board meeting"
+          },
+          "url": "https://www.mirrormedia.mg/external/setn_1884479",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 南亞科 7 月法說會",
+            "en": "Economic Daily News · Nanya July earnings call"
+          },
+          "url": "https://udn.com/news/story/7240/9620590",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 南亞科屏東 3D 封測廠",
+            "en": "CNA · Nanya Pingtung 3D packaging plant"
+          },
+          "url": "https://cna.com.tw/news/afe/202610120158.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：台灣新北 5A 新廠（中央社稱泰山廠）與屏東科學園區 3D 晶圓封測廠。",
+        "en": "Project sites: the new 5A fab in New Taipei, Taiwan (called the Taishan fab by CNA), and the 3D wafer packaging and test plant at Pingtung Science Park, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "DRAM；10 奈米級製程；半導體設備；3D 封裝",
+          "en": "DRAM; 10nm-class process; semiconductor equipment; 3D packaging"
+        },
+        "chain": {
+          "zh": "設備至記憶體與封裝測試",
+          "en": "Equipment to memory and packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "2027 年資本支出預算上限 3,028 億元，主要用於 5A 新廠設備與屏東廠建廠。",
+            "en": "A 2027 capex ceiling of NT$302.8 billion, mainly for 5A tools and Pingtung construction."
+          },
+          "demand": {
+            "zh": "南亞科未在此次公告說明需求數字。",
+            "en": "Nanya gave no demand figures with this decision."
+          },
+          "fdi": {
+            "zh": "台灣企業在台投資，未涉及外資。",
+            "en": "Domestic investment by a Taiwanese company; no foreign investment involved."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "5A 新廠 2027 年第一季開始裝機，屏東廠將導入 TSV 與晶圓堆疊。",
+            "en": "Tool move-in at the 5A fab starts in Q1 2027, and Pingtung will adopt TSV and wafer stacking."
+          },
+          "timing": {
+            "zh": "董事會 12 月 18 日通過；裝機 2027 年第一季起，3D 技術導入 2028 年底。",
+            "en": "Board approval on December 18; tool move-in from Q1 2027 and 3D technologies by end-2028."
+          },
+          "unknowns": {
+            "zh": "預算為上限，設備與建廠金額未拆分，5 萬片目標是否含其他廠區未說明；此次依中央社報導，未開啟公開資訊觀測站原始公告。",
+            "en": "The budget is a ceiling with no split between tools and construction, and Nanya did not say whether the 50,000-wafer target includes other sites; this relies on CNA's report, not the original exchange filing."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年資本支出預算上限",
+            "en": "2027 capex budget ceiling"
+          },
+          "current": 302.8,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年度",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "南亞科董事會決議，由中央社報導",
+            "en": "Nanya board resolution, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180166.aspx",
+          "kind": "公司目標，董事會核准預算上限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "2026 年資本支出預算（8 月上修後）",
+            "en": "2026 capex budget (raised in August)"
+          },
+          "current": 69.7,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年度",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "南亞科董事會決議，由三立新聞網報導",
+            "en": "Nanya board resolution, reported by SETN"
+          },
+          "sourceUrl": "https://www.mirrormedia.mg/external/setn_1884479",
+          "kind": "公司目標，董事會核准預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "新廠月產能目標",
+            "en": "New fab monthly capacity target"
+          },
+          "current": 50000,
+          "unit": "wafers/month",
+          "period": {
+            "zh": "2030 年底",
+            "en": "End-2030"
+          },
+          "owner": {
+            "zh": "南亞科董事會決議，由中央社報導",
+            "en": "Nanya board resolution, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180166.aspx",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "目標值，無可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "DRAM 新廠 2027 年第一季開始裝機，並在屏東導入 TSV 與晶圓堆疊，涉及蝕刻、沉積與 EUV 製程的電漿及射頻電源，以及 3D 封裝的測試設備。對精密電源與量測設備業者而言，值得追問的是 5A 新廠的設備採購分批時程、10 奈米級製程的機台組合，以及屏東廠設備是否在 2027 年預算內；3,028 億元只是上限，實際採購節奏尚不清楚。",
+        "en": "A DRAM fab starting tool move-in in Q1 2027, plus TSV and wafer stacking in Pingtung, touches plasma and RF power for etch, deposition and EUV processes as well as test equipment for 3D packaging. For precision power and measurement suppliers, worth asking is how 5A tool purchases are phased, the tool mix for its 10nm-class process, and whether Pingtung equipment falls in the 2027 budget; the NT$302.8 billion is only a ceiling, so the actual purchasing pace is unclear."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "malaysia-monthly-exports",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "馬來西亞 11 月出口年增 75.4% 至 2,368.9 億令吉，電子電機出口 1,227.2 億令吉",
+        "en": "Malaysia's November exports rise 75.4% to RM236.89 billion, with electrical and electronics exports at RM122.72 billion"
+      },
+      "summary": {
+        "zh": "馬來西亞 12 月 18 日公布 11 月貿易數據，出口年增 75.4% 至創紀錄的 2,368.9 億令吉，進口增 51.3% 至 1,949.2 億令吉，貿易順差 419.7 億令吉。電子電機產品出口 1,227.2 億令吉，去年同期為 587.9 億令吉；投資貿易及工業部表示對東協、中國與美國出口創單月新高，對台灣出口也成長。",
+        "en": "Malaysia reported November trade data on December 18: exports rose 75.4% year over year to a record RM236.89 billion, imports rose 51.3% to RM194.92 billion and the trade surplus was RM41.97 billion. Electrical and electronics (E&E) exports were RM122.72 billion, against RM58.79 billion a year earlier, and the trade ministry said exports to ASEAN, China and the U.S. hit monthly records while exports to Taiwan also rose."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "The Star 引述統計局資料指出，出口成長主要來自對美國、新加坡、台灣與中國的出貨增加；投資貿易及工業部則稱電子電機出口較去年同期增加一倍以上。1 至 11 月出口年增 40.7% 至 2.05 兆令吉，貿易總額 3.78 兆令吉，貿易順差 3,175.3 億令吉，順差已連續 79 個月。新加坡前一天公布 11 月電子產品出口年增 149.2%，兩地數據同為官方月度統計。",
+            "en": "The Star, citing the statistics department, said growth was led by higher shipments to the U.S., Singapore, Taiwan and China, and the trade ministry said E&E exports more than doubled from a year earlier. Exports for January to November rose 40.7% to RM2.05 trillion, total trade reached RM3.78 trillion and the surplus RM317.53 billion, the 79th straight monthly surplus. Singapore reported a day earlier that its November electronics exports rose 149.2%; both are official monthly statistics."
+          }
+        },
+        {
+          "label": {
+            "zh": "解讀數字",
+            "en": "Reading the numbers"
+          },
+          "text": {
+            "zh": "報導未列出電子電機出口的官方年增率，依兩個金額計算約為一倍多；各出口目的地的金額與晶片、伺服器等細項也未見報導。單月數據受去年同期基數影響較大。",
+            "en": "The reports give no official growth rate for E&E exports, though the two amounts imply slightly more than a doubling; amounts by destination and items such as chips or servers were not reported. Single-month figures are sensitive to the year-earlier base."
+          }
+        }
+      ],
+      "metric": "75.4%",
+      "metricLabel": {
+        "zh": "11 月出口年增率",
+        "en": "November export growth"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "The Star · 馬來西亞 11 月出口",
+            "en": "The Star · Malaysia November exports"
+          },
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-records-75-surge-in-exports-in-november",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "TNGlobal · 馬來西亞投資貿易及工業部 11 月貿易",
+            "en": "TNGlobal · MITI November trade"
+          },
+          "url": "https://technode.global/2026/12/18/malaysias-november-exports-surge-75-4-pct-on-ai-driven-ee-demand/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "馬來西亞；美國；新加坡；台灣；中國",
+          "en": "Malaysia; United States; Singapore; Taiwan; China"
+        },
+        "industries": {
+          "zh": "電子電機出口；半導體；貿易統計",
+          "en": "E&E exports; semiconductors; trade statistics"
+        },
+        "chain": {
+          "zh": "電子電機產品出口",
+          "en": "Electrical and electronics exports"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "出口年增 75.4%，電子電機出口較去年同期增加一倍以上。",
+            "en": "Exports up 75.4%, with E&E exports more than doubling."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "電子電機產品占 11 月出口一半以上，對台灣與新加坡出口均增加。",
+            "en": "E&E made up more than half of November exports, and shipments to Taiwan and Singapore rose."
+          },
+          "timing": {
+            "zh": "11 月數據，12 月 18 日公布。",
+            "en": "November data, released December 18."
+          },
+          "unknowns": {
+            "zh": "統計局與投資貿易及工業部原始新聞稿未開啟，電子電機官方年增率、各目的地金額與產品細項均未見報導；單月數據受基期影響。",
+            "en": "The official releases were not opened, and the official E&E growth rate, amounts by destination and product detail were not reported; single-month data are sensitive to the base."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "出口",
+            "en": "Exports"
+          },
+          "current": 236890,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資貿易及工業部，由 TNGlobal 報導",
+            "en": "Malaysia's trade ministry (MITI), reported by TNGlobal"
+          },
+          "sourceUrl": "https://technode.global/2026/12/18/malaysias-november-exports-surge-75-4-pct-on-ai-driven-ee-demand/",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.754,
+          "baseStatus": "報導未列去年同期出口金額"
+        },
+        {
+          "name": {
+            "zh": "電子電機產品出口",
+            "en": "E&E exports"
+          },
+          "current": 122720,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞統計局，由 The Star 報導",
+            "en": "Department of Statistics Malaysia, reported by The Star"
+          },
+          "sourceUrl": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-records-75-surge-in-exports-in-november",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": 58790,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": null,
+          "baseStatus": "報導列出去年同期金額，未列年增率"
+        },
+        {
+          "name": {
+            "zh": "進口",
+            "en": "Imports"
+          },
+          "current": 194920,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資貿易及工業部，由 TNGlobal 報導",
+            "en": "Malaysia's trade ministry (MITI), reported by TNGlobal"
+          },
+          "sourceUrl": "https://technode.global/2026/12/18/malaysias-november-exports-surge-75-4-pct-on-ai-driven-ee-demand/",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.513,
+          "baseStatus": "報導未列去年同期進口金額"
+        },
+        {
+          "name": {
+            "zh": "貿易順差",
+            "en": "Trade surplus"
+          },
+          "current": 41970,
+          "unit": "MYR million",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞投資貿易及工業部，由 TNGlobal 報導",
+            "en": "Malaysia's trade ministry (MITI), reported by TNGlobal"
+          },
+          "sourceUrl": "https://technode.global/2026/12/18/malaysias-november-exports-surge-75-4-pct-on-ai-driven-ee-demand/",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導僅稱擴大逾五倍，未列基期金額"
+        }
+      ],
+      "ceoView": {
+        "zh": "馬來西亞電子電機出口單月較去年同期增加一倍以上，對台灣與新加坡出貨增加，反映區域半導體封測與電子組裝的出貨量。對供應半導體設備電源及測試量測儀器的業者而言，值得追問的是成長來自晶片、伺服器或其他品項，以及是否帶動當地封測廠擴充設備；官方細表尚未核對，單月數字不足以判斷持續性。",
+        "en": "Malaysia's E&E exports more than doubled from a year earlier, with more going to Taiwan and Singapore, a read on regional chip packaging, test and electronics assembly shipments. For suppliers of power for chip tools and test and measurement instruments, worth asking is whether the growth came from chips, servers or other items and whether local packaging and test plants are adding equipment; the official tables are unchecked and one month says little about persistence."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "micron-taoyuan-labor-mediation-november-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：美光與桃園工會調解未達協議，美光稱工會未接受和平義務條款",
+        "en": "Follow-up: Micron and its Taoyuan union fail to reach a deal in mediation, with Micron saying the union rejected a peace obligation clause"
+      },
+      "summary": {
+        "zh": "美光 12 月 18 日表示，與桃園工會的調解未達成協議；美光稱工會全數接受其薪酬方案，但不接受協議有效期間不再直接或間接就相同事項採取爭議行為的和平義務條款。美光表示已大幅讓步、刪除多數原始條款，桃園廠區營運一切正常，願持續與工會對話。",
+        "en": "Micron said on December 18 that mediation with its Taoyuan union ended without agreement; it said the union fully accepted its compensation plan but rejected a peace obligation clause barring direct or indirect dispute actions on the same matters while the agreement is in force. Micron said it made major concessions and deleted most of its original clauses, that its Taoyuan site is operating normally, and that it remains open to talks."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "雙方 12 月 4 日的調解也未達成協議。依當時報導，美光提出的方案包括新增季度利潤獎金、擴大 Max-out 生產獎金適用範圍、大幅提高輪班津貼、雇主退休金提撥提高至 10% 與額外三天假，協議期限 8 年、可再延 2 年；美光估計八成以上員工總薪酬有機會增至近 2.7 倍，這是公司估算而非保證。兩次報導都未刊出工會的說法，工會全名與會員人數也未見揭露。",
+            "en": "Mediation on December 4 also ended without agreement. According to reports at the time, Micron's offer included a new quarterly profit bonus, wider eligibility for the Max-out production bonus, much higher shift allowances, a 10% employer pension contribution and three extra days of leave, under an eight-year agreement extendable by two years; Micron estimated that more than 80% of employees could see total pay rise to nearly 2.7 times current levels, a company estimate rather than a guarantee. Neither report carried the union's own account, and the union's full name and membership were not disclosed."
+          }
+        }
+      ],
+      "metric": "未達協議",
+      "metricLabel": {
+        "zh": "12 月 18 日調解結果",
+        "en": "December 18 mediation outcome"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 美光與桃園工會調解",
+            "en": "CNA · Micron and Taoyuan union mediation"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180167.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 美光 12 月 4 日調解與薪酬方案",
+            "en": "Economic Daily News · December 4 mediation and pay offer"
+          },
+          "url": "https://udn.com/news/story/7240/9920870",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "相關廠區：台灣桃園，美光桃園廠區。",
+        "en": "Site concerned: Micron's Taoyuan site, Taoyuan, Taiwan."
+      },
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "DRAM；記憶體製造；勞資關係",
+          "en": "DRAM; memory manufacturing; labor relations"
+        },
+        "chain": {
+          "zh": "記憶體製造",
+          "en": "Memory manufacturing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "美光稱桃園廠區營運正常，爭議集中在和平義務條款。",
+            "en": "Micron says the Taoyuan site is running normally and the dispute centers on the peace obligation clause."
+          },
+          "timing": {
+            "zh": "調解於 12 月 18 日進行，先前一次為 12 月 4 日。",
+            "en": "Mediation took place on December 18, after a previous round on December 4."
+          },
+          "unknowns": {
+            "zh": "報導僅有美光說法，工會立場、下一步行動與後續時程均未公布。",
+            "en": "Reports carry only Micron's account; the union's position, next steps and any schedule are undisclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "美光估計員工總薪酬可達倍數",
+            "en": "Micron's estimated total pay multiple"
+          },
+          "current": 2.7,
+          "unit": "倍",
+          "period": {
+            "zh": "協議期間",
+            "en": "Agreement term"
+          },
+          "owner": {
+            "zh": "美光，由經濟日報報導",
+            "en": "Micron, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9920870",
+          "kind": "規劃估算，公司估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司估算，未列現行薪酬基準"
+        }
+      ],
+      "ceoView": {
+        "zh": "桃園是美光在台灣的記憶體製造據點之一，勞資協議若長期未定，可能影響當地人力與產線排程的穩定度。對供應晶圓廠製程電源與量測設備的業者而言，值得追問的是後續協商時程，以及美光所稱新加坡、台灣等製造專案依計畫進行是否因此調整；目前美光稱營運正常，工會說法未見報導。",
+        "en": "Taoyuan is one of Micron's memory manufacturing sites in Taiwan, and a prolonged lack of agreement could affect staffing and line scheduling there. For suppliers of fab process power and measurement equipment, worth asking is the timetable for further talks and whether Micron's statement that its Taiwan projects are on track changes; for now Micron says operations are normal, and the union's account has not been reported."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "chin-poon-thailand-capacity",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "敬鵬董事會通過參與泰國子公司現金增資，上限 28.7 億元用於產能擴充",
+        "en": "Chin Poon's board approves joining a capital increase at its Thai unit, up to NT$2.87 billion for capacity expansion"
+      },
+      "summary": {
+        "zh": "印刷電路板廠敬鵬 12 月 18 日董事會通過參與泰國子公司敬鵬（泰國）現金增資，交易總額上限新台幣 28.7 億元；子公司將以每股 2.28 泰銖發行 11 億 6,228 萬 3,000 股，約 26.5 億泰銖，用於未來產能擴充及成長計畫。資金來自兩次國內無擔保轉換公司債，各上限 14 億元，增資後持股將達 99.91%。",
+        "en": "Printed circuit board maker Chin Poon's board approved on December 18 joining a cash capital increase at its Thai subsidiary, Chin Poon Electronics (Thailand), for up to NT$2.87 billion; the unit will issue 1,162,283,000 new shares at 2.28 baht each, about 2.65 billion baht, for future capacity expansion and growth plans. Funding comes from two domestic unsecured convertible bond issues of up to NT$1.4 billion each, and Chin Poon's stake would reach 99.91%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景",
+            "en": "Industry background"
+          },
+          "text": {
+            "zh": "中央社報導，敬鵬主要生產基地在台灣、中國與泰國，泰國廠主要產品為多層板、金屬板、單面板、銅膏與銀膏貫孔板及假雙面板。完成後敬鵬對泰國子公司的累計投資上限為 70 億 9,463 萬元。公告未說明擴充的產能規模、產品組合與完工時程，也未提到伺服器或車用板的比重。",
+            "en": "CNA reported that Chin Poon's main production bases are in Taiwan, China and Thailand, and that the Thai plant mainly makes multilayer boards, metal boards, single-sided boards, copper- and silver-paste through-hole boards and pseudo double-sided boards. Afterwards Chin Poon's cumulative investment ceiling in the unit would be NT$7.09 billion. The announcement gives no capacity, product mix or completion date for the expansion, and does not mention server or automotive boards."
+          }
+        }
+      ],
+      "metric": "28.7 億元",
+      "metricLabel": {
+        "zh": "增資交易總額上限",
+        "en": "Capital increase ceiling"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 敬鵬泰國子公司增資",
+            "en": "CNA · Chin Poon Thai unit capital increase"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612183007.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "台灣；泰國",
+          "en": "Taiwan; Thailand"
+        },
+        "industries": {
+          "zh": "印刷電路板；電子零組件",
+          "en": "Printed circuit boards; electronic components"
+        },
+        "chain": {
+          "zh": "零組件（印刷電路板）",
+          "en": "Components (printed circuit boards)"
+        },
+        "changes": {
+          "investment": {
+            "zh": "參與泰國子公司增資，上限 28.7 億元，用於產能擴充。",
+            "en": "Up to NT$2.87 billion into the Thai unit for capacity expansion."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "台灣企業對泰國子公司的增資。",
+            "en": "A Taiwanese company adding capital to its Thai subsidiary."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣電路板業者擴充泰國產能。",
+            "en": "A Taiwanese circuit board maker is adding capacity in Thailand."
+          },
+          "timing": {
+            "zh": "董事會 12 月 18 日通過。",
+            "en": "Board approval on December 18."
+          },
+          "unknowns": {
+            "zh": "擴產規模、產品別、廠址與時程未揭露，資料來自單一媒體報導，原始公告未開啟。",
+            "en": "Capacity, products, site and timing were not disclosed, and this relies on a single media report rather than the filing."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "增資交易總額上限",
+            "en": "Capital increase ceiling"
+          },
+          "current": 2.87,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "董事會 12 月 18 日核准",
+            "en": "Approved by the board on December 18"
+          },
+          "owner": {
+            "zh": "敬鵬公告，由中央社報導",
+            "en": "Chin Poon filing, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612183007.aspx",
+          "kind": "規劃估算，董事會核准上限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "台灣電路板業者在泰國增資擴產，屬於東南亞電子零組件產能移轉的一環，但公告未說明是否服務伺服器或資料中心客戶。對精密電源與量測設備業者而言，值得追問的是新產能的產品別、是否涉及高層數伺服器板，以及當地供電與自動化設備需求；目前資訊僅有增資金額，無法評估設備規模。",
+        "en": "A Taiwanese circuit board maker adding capital for Thai capacity is part of the shift of electronic component output into Southeast Asia, though the filing does not say whether it serves server or data center customers. For precision power and measurement suppliers, worth asking is the product mix, whether high-layer-count server boards are involved, and local power and automation needs; only the capital amount is known, so equipment scale cannot be gauged."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "invest-taiwan-program-additions",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "投資台灣事務所新增達邁與尖點兩家，達邁約 9.5 億元升級 PI 膜產線",
+        "en": "Invest Taiwan adds Taimide Tech and Topoint Technology, with Taimide Tech spending about NT$950 million to upgrade polyimide film lines"
+      },
+      "summary": {
+        "zh": "經濟部投資台灣事務所 12 月 18 日公布兩家企業擴大在台投資：生產聚醯亞胺（PI）膜的達邁科技依根留台灣方案投資約新台幣 9.5 億元，擴充新竹新埔廠並在苗栗銅鑼廠建置溶劑回收系統；生產 PCB 鑽針並提供 IC 載板精密鑽孔的尖點科技依台商回台方案在桃園中壢與新北樹林增設智慧產線，預計創造 353 個本國就業機會。三大投資方案累計 1,851 家企業、投資約 3 兆 1,901 億元。",
+        "en": "Taiwan's Invest Taiwan Office said on December 18 that two more companies are expanding at home: polyimide (PI) film maker Taimide Tech will invest about NT$950 million under the root-retention program to expand its Xinpu, Hsinchu plant and build a solvent recovery system at Tongluo, Miaoli, while Topoint Technology, which makes PCB drill bits and drills IC substrates, will add smart production lines in Zhongli, Taoyuan and Shulin, New Taipei under the returning-business program, creating 353 domestic jobs. The three programs total 1,851 companies and about NT$3.19 trillion of investment."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "尖點科技的客戶包括欣興、金像電與臻鼎，業務涵蓋多層硬板與 IC 載板的精密鑽孔；兩家公司都將導入 AI 平台或資料系統管理製程，尖點另建置太陽能設施。經濟部投資促進司資料顯示，台商回台方案累計 374 家、約 1 兆 7,601 億元，根留台灣方案 243 家、約 7,971 億元，另有 12 家待審。尖點的投資金額與兩家的完工時程未公布。",
+            "en": "Topoint Technology's customers include Unimicron, Gold Circuit and Zhen Ding, and it drills multilayer rigid boards and IC substrates; both companies will use AI platforms or data systems to manage processes, and Topoint Technology will add solar power. Economics ministry data show 374 companies and about NT$1.76 trillion under the returning-business program and 243 companies and about NT$797.1 billion under root retention, with 12 more under review. Topoint Technology's investment amount and both companies' completion dates were not disclosed."
+          }
+        }
+      ],
+      "metric": "約 9.5 億元",
+      "metricLabel": {
+        "zh": "達邁投資金額",
+        "en": "Taimide Tech investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 投資台灣新增 2 家",
+            "en": "CNA · two more Invest Taiwan additions"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180201.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：台灣新竹新埔與苗栗銅鑼（達邁）；台灣桃園中壢與新北樹林（尖點）。",
+        "en": "Project sites: Xinpu, Hsinchu and Tongluo, Miaoli, Taiwan (Taimide Tech); Zhongli, Taoyuan and Shulin, New Taipei, Taiwan (Topoint Technology)."
+      },
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "PI 膜材料；PCB 鑽針；IC 載板",
+          "en": "Polyimide film materials; PCB drill bits; IC substrates"
+        },
+        "chain": {
+          "zh": "材料與零組件至載板",
+          "en": "Materials and components to substrates"
+        },
+        "changes": {
+          "investment": {
+            "zh": "達邁約 9.5 億元，尖點金額未公布。",
+            "en": "About NT$950 million from Taimide Tech; Topoint Technology's amount undisclosed."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "台灣企業在台投資，未涉及外資。",
+            "en": "Domestic investment by Taiwanese companies; no foreign investment involved."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "兩家分別供應電子用 PI 膜，以及 PCB 與 IC 載板鑽孔工具與服務。",
+            "en": "The two supply electronics-grade PI film and drilling tools and services for PCBs and IC substrates."
+          },
+          "timing": {
+            "zh": "12 月 18 日公布。",
+            "en": "Announced December 18."
+          },
+          "unknowns": {
+            "zh": "尖點投資金額、兩家新增產能與完工時程均未揭露。",
+            "en": "Topoint Technology's amount, added capacity and completion dates for both were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "達邁投資金額",
+            "en": "Taimide Tech investment"
+          },
+          "current": 0.95,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "投資計畫",
+            "en": "Investment plan"
+          },
+          "owner": {
+            "zh": "經濟部投資台灣事務所，由中央社報導",
+            "en": "MOEA Invest Taiwan Office, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180201.aspx",
+          "kind": "規劃估算，企業投資計畫",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期"
+        },
+        {
+          "name": {
+            "zh": "尖點預計創造本國就業",
+            "en": "Topoint Technology expected domestic jobs"
+          },
+          "current": 353,
+          "unit": "個職缺",
+          "period": {
+            "zh": "投資計畫",
+            "en": "Investment plan"
+          },
+          "owner": {
+            "zh": "經濟部投資台灣事務所，由中央社報導",
+            "en": "MOEA Invest Taiwan Office, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180201.aspx",
+          "kind": "規劃估算，企業投資計畫",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "預估值，無可比基期"
+        },
+        {
+          "name": {
+            "zh": "三大投資方案累計投資",
+            "en": "Cumulative investment under three programs"
+          },
+          "current": 3190.1,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "截至 2026 年 12 月 18 日",
+            "en": "As of December 18, 2026"
+          },
+          "owner": {
+            "zh": "經濟部投資台灣事務所，由中央社報導",
+            "en": "MOEA Invest Taiwan Office, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180201.aspx",
+          "kind": "官方統計，累計核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "累計值，未列可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "PI 膜與 PCB、IC 載板鑽孔屬於電子材料與零組件的上游環節，兩家都在台灣擴產並導入智慧產線。對精密電源與量測設備業者而言，值得追問的是新增產線的設備組合、是否涉及雷射或電漿製程，以及載板鑽孔需求與 AI 伺服器載板的關聯；投資規模不大，尖點金額也未公布，難以估計設備需求。",
+        "en": "PI film and drilling for PCBs and IC substrates sit upstream in electronic materials and components, and both companies are adding smart lines in Taiwan. For precision power and measurement suppliers, worth asking is the tool mix for the new lines, whether laser or plasma processes are involved, and how substrate drilling demand ties to AI server substrates; the amounts are modest and Topoint Technology's is undisclosed, so equipment demand is hard to estimate."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "trendforce-ic-design-ranking",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "集邦：第三季全球前十大 IC 設計業者營收 1,685.7 億美元、年增 81%，聯發科排名第五",
+        "en": "TrendForce: top 10 IC design firms' Q3 revenue rises 81% to US$168.57 billion, with MediaTek fifth"
+      },
+      "summary": {
+        "zh": "集邦科技 12 月 18 日公布 2026 年第三季全球前十大 IC 設計業者營收合計 1,685.7 億美元，年增 81%；輝達以 1,090.82 億美元居首，博通 246.36 億美元、超微 133.77 億美元、高通 90.15 億美元，台灣的聯發科以 52.52 億美元排名第五。集邦預估第四季 IC 設計營收將維持季增趨勢。",
+        "en": "TrendForce said on December 18 that the world's top 10 IC design firms had combined Q3 2026 revenue of US$168.57 billion, up 81% year over year, led by Nvidia at US$109.08 billion, followed by Broadcom at US$24.64 billion, AMD at US$13.38 billion and Qualcomm at US$9.02 billion, with Taiwan's MediaTek fifth at US$5.25 billion. TrendForce expects IC design revenue to keep growing quarter on quarter in Q4."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "中央社報導，輝達與博通營收均較去年同期倍增，高通年減 8%，超微與聯發科的成長率未見報導。這份排名統計 IC 設計公司營收，其晶片多委由晶圓代工廠生產；集邦 12 月 10 日另公布第三季前十大晶圓代工營收季增 13.9%、達 609.4 億美元。報導未列出第六至十名，集邦原始新聞稿也未開啟。",
+            "en": "CNA reported that Nvidia's and Broadcom's revenue doubled from a year earlier and Qualcomm's fell 8%, with no growth rates given for AMD or MediaTek. The ranking covers chip design firms, whose chips are largely made by foundries; on December 10 TrendForce separately reported that top 10 foundry revenue rose 13.9% quarter on quarter to US$60.94 billion in Q3. The report did not list sixth to tenth place, and TrendForce's own release was not opened."
+          }
+        }
+      ],
+      "metric": "1,685.7 億美元",
+      "metricLabel": {
+        "zh": "前十大 IC 設計營收合計",
+        "en": "Top 10 IC design revenue"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 集邦第三季 IC 設計排名",
+            "en": "CNA · TrendForce Q3 IC design ranking"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "美國；台灣",
+          "en": "United States; Taiwan"
+        },
+        "industries": {
+          "zh": "IC 設計；AI 晶片",
+          "en": "IC design; AI chips"
+        },
+        "chain": {
+          "zh": "晶片設計至晶圓代工",
+          "en": "Chip design to foundry"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "前十大 IC 設計營收年增 81%。",
+            "en": "Top 10 IC design revenue rose 81% year over year."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "IC 設計營收規模反映委外晶圓代工與封測的需求來源。",
+            "en": "IC design revenue reflects the demand base for outsourced foundry and packaging."
+          },
+          "timing": {
+            "zh": "第三季數據，12 月 18 日公布。",
+            "en": "Q3 data, released December 18."
+          },
+          "unknowns": {
+            "zh": "報導未列第六至十名與部分業者成長率，集邦原始新聞稿未開啟。",
+            "en": "The report omitted places six to ten and some growth rates, and TrendForce's release was not opened."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "前十大營收合計",
+            "en": "Top 10 combined revenue"
+          },
+          "current": 168.57,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+          "kind": "媒體引述，研究機構統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.81,
+          "baseStatus": "報導未列去年同期金額"
+        },
+        {
+          "name": {
+            "zh": "輝達營收",
+            "en": "Nvidia revenue"
+          },
+          "current": 109.082,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+          "kind": "媒體引述，研究機構統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導僅稱年增一倍"
+        },
+        {
+          "name": {
+            "zh": "博通營收",
+            "en": "Broadcom revenue"
+          },
+          "current": 24.636,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+          "kind": "媒體引述，研究機構統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導僅稱年增一倍"
+        },
+        {
+          "name": {
+            "zh": "超微營收",
+            "en": "AMD revenue"
+          },
+          "current": 13.377,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+          "kind": "媒體引述，研究機構統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導未列成長率"
+        },
+        {
+          "name": {
+            "zh": "高通營收",
+            "en": "Qualcomm revenue"
+          },
+          "current": 9.015,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+          "kind": "媒體引述，研究機構統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": -0.08,
+          "baseStatus": "報導未列去年同期金額"
+        },
+        {
+          "name": {
+            "zh": "聯發科營收",
+            "en": "MediaTek revenue"
+          },
+          "current": 5.252,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第三季",
+            "en": "Q3 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由中央社報導",
+            "en": "TrendForce, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180204.aspx",
+          "kind": "媒體引述，研究機構統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導未列成長率"
+        }
+      ],
+      "ceoView": {
+        "zh": "IC 設計營收集中於 AI 晶片業者，代表晶圓代工與先進封裝的需求來源仍以少數客戶為主。對供應晶圓廠製程電源與測試設備的業者而言，值得追問的是這些業者第四季對先進製程與封裝產能的追加需求，以及聯發科等台灣業者的投片變化；排名只反映營收，無法直接推算晶圓投片量。",
+        "en": "IC design revenue is concentrated among AI chip companies, so foundry and advanced packaging demand still rests on a few customers. For suppliers of fab process power and test equipment, worth asking is these firms' added demand for leading-edge and packaging capacity in Q4 and how wafer starts from Taiwanese firms such as MediaTek change; the ranking reflects revenue only and cannot be converted into wafer starts."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "美光哪些說法來自新聞稿，哪些來自法說會？",
+        "en": "Which Micron figures come from the release and which from the call?"
+      },
+      "text": {
+        "zh": "營收、淨利、毛利率、資本支出與第二季財測出自新聞稿；DRAM 與 NAND 營收拆分、HBM 售罄、HBM 市場規模與新加坡等地專案進度則出自法說會逐字稿。",
+        "en": "Revenue, net income, margin, capex and Q2 guidance come from the release; the DRAM and NAND split, the HBM sell-out, the HBM market size and progress at Singapore and other sites come from the call transcript."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "南亞科的產能目標前後如何變化？",
+        "en": "How have Nanya's capacity targets changed?"
+      },
+      "text": {
+        "zh": "8 月報導的 5A 新廠規劃為 2028 年月產 3 萬片、2029 年 3.59 萬片、最大約 4.5 萬片；12 月公布的目標延伸至 2030 年底月產 5 萬片，未說明是否包含其他廠區。",
+        "en": "August reports put the 5A plan at 30,000 wafers a month in 2028, 35,900 in 2029 and about 45,000 at most; the December target runs to 50,000 a month by end-2030, without saying whether other sites are included."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "馬來西亞出口數據還缺哪些細節？",
+        "en": "What detail is still missing from Malaysia's export data?"
+      },
+      "text": {
+        "zh": "報導有電子電機出口金額與去年同期金額，但沒有官方年增率、各目的地金額，也沒有晶片與伺服器等細項。",
+        "en": "Reports give E&E export amounts for both years but no official growth rate, no amounts by destination and no breakdown into chips, servers or other items."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考備註",
+      "en": "Reference notes"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "美光財務數字依 SEC 8-K 所附新聞稿，HBM 與 DRAM、NAND 拆分依法說會逐字稿；南亞科、敬鵬與投資台灣案依中央社報導，未開啟原始公告；馬來西亞出口依媒體引述統計局與投資貿易及工業部，官方細表未開啟；IC 設計排名依中央社轉述集邦資料；美光勞資調解僅有公司說法。",
+    "en": "Micron's financials rely on the release filed with its SEC 8-K, and the HBM statements and DRAM and NAND split on the call transcript. Nanya, Chin Poon and the Invest Taiwan cases rely on CNA reports rather than the filings. Malaysia's export data rely on media accounts of the statistics department and trade ministry, whose tables were not opened. The IC design ranking is CNA's account of TrendForce data, and the Micron labor mediation carries only the company's account."
+  }
+}

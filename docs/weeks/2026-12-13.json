@@ -1,21 +1,59 @@
 {
   "weekStart": "2026-12-13",
-  "generatedAt": "2026-12-17T18:30:00+00:00",
+  "generatedAt": "2026-12-18T11:59:00+00:00",
   "throughline": {
-    "zh": "台灣提出十年 2GW 算力規劃，電價維持每度 3.7823 元，央行則升息半碼至 2.125%。供應鏈端，台積電公告德州 2 奈米廠並核准購地，聯電與新加坡 Silicon Box 合作面板級封裝，新加坡 11 月電子出口年增 149.2%；鴻佰晶片失竊案與美國參議院聽證，則讓 AI 晶片流向管控成為焦點。",
-    "en": "Taiwan set a ten-year 2 GW computing target, kept the power price at NT$3.7823 per kWh and raised the discount rate to 2.125%. In the supply chain, TSMC filed its Texas 2nm fab and land purchase, UMC and Singapore's Silicon Box teamed up on panel-level packaging and Singapore's November electronics exports rose 149.2%, while a chip theft at Hon Po and a U.S. Senate hearing put controls on AI chip flows in focus."
+    "zh": "台灣提出十年 2GW 算力規劃，電價維持每度 3.7823 元，央行升息半碼至 2.125%。供應鏈端，美光季營收 636.13 億美元並稱 2027 年 HBM 已售罄，南亞科通過 2027 年資本支出上限 3,028 億元，台積電公告德州 2 奈米廠；馬來西亞 11 月出口年增 75.4%、新加坡電子出口年增 149.2%，鴻佰晶片失竊案則讓 AI 晶片流向管控成為焦點。",
+    "en": "Taiwan set a ten-year 2 GW computing target, kept the power price at NT$3.7823 per kWh and raised the discount rate to 2.125%. In the supply chain, Micron reported quarterly revenue of US$63.61 billion and said its 2027 HBM is sold out, Nanya approved a 2027 capex ceiling of NT$302.8 billion and TSMC filed its Texas 2nm fab, while Malaysia's November exports rose 75.4%, Singapore's electronics exports rose 149.2% and a chip theft at Hon Po put controls on AI chip flows in focus."
   },
   "highlights": [
     {
-      "id": "taiwan-computing-and-chip-turnover",
-      "category": "taiwan",
+      "id": "memory-results-and-chip-rankings",
+      "category": "tech",
       "title": {
-        "zh": "台灣算力、園區與半導體營收",
-        "en": "Taiwan computing, science parks and chip sector turnover"
+        "zh": "美光財報、記憶體擴產與 IC 設計排名",
+        "en": "Micron results, memory expansion and IC design rankings"
       },
       "summary": {
-        "zh": "台灣政府提出十年建置至少 2GW 算力設施的規劃，國科會稱台積電已明確表達進駐龍科三期意願、終期用電約 645MW，桃園市府另稱需增設 161kV 饋線。上櫃半導體 11 月營收年增 86%，竹科管理局估 2027 年園區營業額可望達 2.95 兆元。",
-        "en": "Taiwan set a ten-year plan for at least 2 GW of computing infrastructure, and the science council said TSMC has clearly expressed interest in Longtan Phase 3, which needs about 645 MW, while Taoyuan said a new 161 kV feeder is required. TPEx semiconductor revenue rose 86% in November, and the Hsinchu park bureau sees 2027 turnover reaching NT$2.95 trillion."
+        "zh": "美光上季營收 636.13 億美元，稱 2027 年 HBM 已售罄並估本季營收約 680 億美元；南亞科通過 2027 年資本支出上限 3,028 億元，5A 新廠 2027 年第一季起裝機。集邦估第三季前十大 IC 設計業者營收年增 81%、2027 年 NAND 位元供給成長 25% 至 30%，SK 海力士人員則稱擬在馬來西亞設記憶體後段廠，美光與桃園工會調解未達協議。",
+        "en": "Micron posted quarterly revenue of US$63.61 billion, said its 2027 HBM is sold out and guided about US$68.0 billion for this quarter, while Nanya approved a 2027 capex ceiling of NT$302.8 billion with 5A tool move-in from Q1 2027. TrendForce put Q3 revenue of the top 10 IC design firms up 81% and 2027 NAND bit supply growth at 25% to 30%, SK hynix staff said a memory back-end plant in Malaysia is planned, and Micron's mediation with its Taoyuan union ended without a deal."
+      },
+      "references": [
+        {
+          "date": "2026-12-19",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-19",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-19",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-13",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-19",
+          "storyId": 4
+        }
+      ]
+    },
+    {
+      "id": "taiwan-computing-power-and-rates",
+      "category": "taiwan",
+      "title": {
+        "zh": "台灣算力、園區、碳交易、電價與利率",
+        "en": "Taiwan computing, science parks, carbon trading, power prices and rates"
+      },
+      "summary": {
+        "zh": "台灣提出十年建置至少 2GW 算力設施的規劃，國科會稱台積電已表達進駐龍科三期意願、終期用電約 645MW，上櫃半導體 11 月營收年增 86%。碳排放交易試行平台啟動，電價維持平均每度 3.7823 元，央行 12 月 17 日升息半碼至 2.125%。",
+        "en": "Taiwan set a ten-year plan for at least 2 GW of computing infrastructure, the science council said TSMC has expressed interest in Longtan Phase 3 with about 645 MW of demand, and TPEx semiconductor revenue rose 86% in November. An emissions trading trial launched, the average power price stayed at NT$3.7823 per kWh and the central bank raised the discount rate to 2.125% on December 17."
       },
       "references": [
         {
@@ -37,11 +75,27 @@
         {
           "date": "2026-12-13",
           "storyId": 3
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-14",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 5
         }
       ]
     },
     {
-      "id": "process-memory-and-export-controls",
+      "id": "process-fabs-trade-and-export-controls",
       "category": "tech",
       "title": {
         "zh": "先進製程、海外建廠、經貿協議與晶片管控",
@@ -69,14 +123,6 @@
           "storyId": 5
         },
         {
-          "date": "2026-12-13",
-          "storyId": 7
-        },
-        {
-          "date": "2026-12-14",
-          "storyId": 4
-        },
-        {
           "date": "2026-12-16",
           "storyId": 6
         },
@@ -107,6 +153,60 @@
       ]
     },
     {
+      "id": "sea-data-center-capacity-and-power",
+      "category": "global",
+      "title": {
+        "zh": "東南亞資料中心、電子出口與工業電力",
+        "en": "Southeast Asian data centers, electronics exports and industrial power"
+      },
+      "summary": {
+        "zh": "馬來西亞 11 月出口年增 75.4% 至 2,368.9 億令吉，電子電機出口 1,227.2 億令吉；新加坡 11 月電子產品出口年增 149.2%，官方歸因於 AI 相關需求。新加坡經發局與 AWS 擬再配置 100MW 資料中心容量，勝科入股泰國 B.Grimm 工業區燃氣電廠，泰國工業區管理局保留 647 公頃土地給資料中心與半導體。",
+        "en": "Malaysia's November exports rose 75.4% to RM236.89 billion, with E&E exports at RM122.72 billion, and Singapore's November electronics exports rose 149.2%, which officials tied to AI demand. Singapore's EDB and AWS plan a further 100 MW of data center capacity, Sembcorp bought into B.Grimm gas plants in Thai industrial estates, and Thailand reserved 647 hectares for data centers and chips."
+      },
+      "references": [
+        {
+          "date": "2026-12-19",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 9
+        },
+        {
+          "date": "2026-12-13",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-15",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-16",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-17",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-18",
+          "storyId": 2
+        }
+      ]
+    },
+    {
       "id": "ai-server-materials-and-modules",
       "category": "tech",
       "title": {
@@ -114,8 +214,8 @@
         "en": "Equipment, packaging, materials and factory expansion"
       },
       "summary": {
-        "zh": "台灣高科技設備產值估 2026 年約 6,110 億元、2027 年 7,527 億元，Touch Taiwan 明年更名 Tech Taiwan 並以先進封裝為主。聯電與 Silicon Box 合作面板級封裝，矽品向愛德萬測試取得約 95.66 億元設備，日月光另在高雄與檳城擴充廠區，斗山、臻鼎、光寶與 CPE 也在泰越馬擴產。",
-        "en": "Taiwan's high-tech equipment output is estimated at about NT$611 billion in 2026 and NT$752.7 billion in 2027, with Touch Taiwan becoming Tech Taiwan and centering on advanced packaging. UMC and Silicon Box teamed up on panel-level packaging, SPIL bought about NT$9.57 billion of Advantest equipment, ASE expanded sites in Kaohsiung and Penang, and Doosan, Zhen Ding, Lite-On and CPE added capacity in Thailand, Vietnam and Malaysia."
+        "zh": "台灣高科技設備產值估 2026 年約 6,110 億元、2027 年 7,527 億元，聯電與 Silicon Box 合作面板級封裝，矽品向愛德萬測試取得約 95.66 億元設備。日月光在高雄與檳城擴充廠區，敬鵬通過泰國子公司增資上限 28.7 億元，達邁納入投資台灣並升級 PI 膜產線，斗山、臻鼎與光寶也在泰越擴產。",
+        "en": "Taiwan's high-tech equipment output is estimated at about NT$611 billion in 2026 and NT$752.7 billion in 2027, UMC and Silicon Box teamed up on panel-level packaging, and SPIL bought about NT$9.57 billion of Advantest equipment. ASE expanded sites in Kaohsiung and Penang, Chin Poon approved up to NT$2.87 billion for its Thai unit, Taimide Tech joined the Invest Taiwan program to upgrade PI film lines, and Doosan, Zhen Ding and Lite-On added capacity in Thailand and Vietnam."
       },
       "references": [
         {
@@ -173,86 +273,14 @@
         {
           "date": "2026-12-17",
           "storyId": 5
-        }
-      ]
-    },
-    {
-      "id": "sea-data-center-capacity-and-power",
-      "category": "global",
-      "title": {
-        "zh": "東南亞資料中心容量、工業電力與經濟展望",
-        "en": "Southeast Asian data center capacity, industrial power and outlook"
-      },
-      "summary": {
-        "zh": "新加坡經發局與 AWS 簽署合作備忘錄，擬再配置 100MW 資料中心容量；新加坡 11 月電子產品出口年增 149.2%，官方歸因於 AI 相關需求。勝科入股泰國 B.Grimm 工業區燃氣電廠，泰國工業區管理局保留 647 公頃土地給資料中心與半導體；彭博整理美國資料顯示，今年前 10 月馬泰占美國數位處理單元出口 21.2%。",
-        "en": "Singapore's EDB signed an MOU with AWS on a proposed 100 MW of new data center capacity, and Singapore's November electronics exports rose 149.2%, which officials tied to AI demand. Sembcorp bought into B.Grimm gas plants in Thai industrial estates, Thailand reserved 647 hectares for data centers and chips, and Bloomberg's tally of U.S. data shows Malaysia and Thailand took 21.2% of U.S. digital processing unit exports in Jan to Oct."
-      },
-      "references": [
-        {
-          "date": "2026-12-15",
-          "storyId": 2
         },
         {
-          "date": "2026-12-15",
-          "storyId": 4
-        },
-        {
-          "date": "2026-12-15",
-          "storyId": 9
-        },
-        {
-          "date": "2026-12-13",
+          "date": "2026-12-19",
           "storyId": 5
         },
         {
-          "date": "2026-12-15",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-16",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-17",
+          "date": "2026-12-19",
           "storyId": 6
-        },
-        {
-          "date": "2026-12-17",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-18",
-          "storyId": 2
-        }
-      ]
-    },
-    {
-      "id": "carbon-and-power-pricing",
-      "category": "taiwan",
-      "title": {
-        "zh": "碳排放交易、電價與利率",
-        "en": "Emissions trading, power prices and interest rates"
-      },
-      "summary": {
-        "zh": "台灣碳排放交易試行平台啟動，台積電、日月光、台灣美光與台電等 19 家企業集團 2027 年起優先參與拍賣。電價審議會 12 月 16 日決議電價維持平均每度 3.7823 元；央行 12 月 17 日升息半碼，重貼現率升至 2.125%，並刪除工業區閒置土地抵押貸款規定。",
-        "en": "Taiwan launched an emissions trading trial with 19 business groups, including TSMC, ASE, Micron Taiwan and Taipower, joining auctions from 2027. The December 16 rate panel kept the average power price at NT$3.7823 per kWh, and on December 17 the central bank raised the discount rate by 12.5 basis points to 2.125% and dropped its rule on loans against idle industrial land."
-      },
-      "references": [
-        {
-          "date": "2026-12-14",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-14",
-          "storyId": 8
-        },
-        {
-          "date": "2026-12-17",
-          "storyId": 1
-        },
-        {
-          "date": "2026-12-18",
-          "storyId": 5
         }
       ]
     }
