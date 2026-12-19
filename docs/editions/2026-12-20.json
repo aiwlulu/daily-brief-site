@@ -1,0 +1,1241 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T12:06:07Z",
+  "coverage": {
+    "focus": {
+      "zh": "美國實體清單新增 47 個實體、緯創台美墨越擴產、核二再運轉計畫送審、泰國資料中心投資占比、宇川南科二期與機器人聯盟成立",
+      "en": "The U.S. Entity List's 47 additions, Wistron's expansion in Taiwan, the U.S., Mexico and Vietnam, Kuosheng's restart plan, data centers' share of Thai investment, Yuchuan's science park plant and a new robot alliance"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "美國新增 47 個出口管制實體，新加坡、台灣與馬來西亞條目合計 34 筆，多與 AI 伺服器和雲端算力有關；同週緯創通過新竹約 106.8 億元及美墨越擴產案，聯合國貿發會議也指出泰國今年預估投資 75% 為數位基礎建設，伺服器出貨管制與區域算力投資在同一週出現新數字。",
+    "en": "The U.S. added 47 entities to its export blacklist, with 34 entries in Singapore, Taiwan and Malaysia mostly tied to AI servers and cloud compute; the same week Wistron approved about NT$10.68 billion for Hsinchu plus U.S., Mexico and Vietnam spending, and UNCTAD said digital infrastructure is 75% of Thailand's projected investment this year, putting new figures on both server shipment controls and regional compute investment."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "美國實體清單新增 47 個實體，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，經濟部將訪查涉案業者。",
+        "en": "The U.S. added 47 entities to its Entity List, with 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia; Taiwan's economy ministry will visit the firms."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "緯創通過新竹廠約 106.8 億元擴建，德州追加 1.084 億美元、越南最高 4,062.7 萬美元。",
+        "en": "Wistron approved about NT$10.68 billion for Hsinchu, US$108.4 million more for Texas and up to US$40.627 million for Vietnam."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "台電提送核二再運轉計畫，核安會先做程序審查，台電稱不代表已獲准重啟。",
+        "en": "Taipower submitted Kuosheng's restart plan; the regulator starts with a procedural review, and Taipower says no restart is approved yet."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "聯合國貿發會議：數位基礎建設占泰國今年預估投資 75%，其餘年減 21%。",
+        "en": "UNCTAD: digital infrastructure is 75% of Thailand's projected investment this year, and the rest is down 21%."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "宇川精材南科二期動土，前驅物廠區擴大逾 8 倍，預計 2029 年上半年投產。",
+        "en": "Yuchuan broke ground on a precursor plant expansion more than eight times its current site, due in the first half of 2029."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "bis-entity-list-ai-chip-diversion",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "美國將 47 個實體列入出口管制清單，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，經濟部稱將訪查涉案業者",
+        "en": "U.S. adds 47 entities to its Entity List, including 13 Singapore, 12 Taiwan and 9 Malaysia entries; Taiwan's economy ministry says it will visit the firms"
+      },
+      "summary": {
+        "zh": "美國商務部產業安全局 12 月 18 日起將 47 個實體列入實體清單，所有受出口管理規則管轄的品項都需許可證，審查採推定拒絕，多數條目與先進晶片、伺服器流向未授權用戶有關。按國別列出的條目中新加坡 13 筆、台灣 12 筆（10 家企業與 2 名個人）、馬來西亞 9 筆；經濟部 19 日表示將檢視涉案業者出口資料並實地訪查，部分已遭地檢署起訴。",
+        "en": "The U.S. Bureau of Industry and Security (BIS) added 47 entities to its Entity List effective December 18, requiring a license for all items subject to export rules with a presumption of denial; most entries concern advanced chips and servers diverted to unauthorized users. Country listings include 13 entries in Singapore, 12 in Taiwan (10 companies and two individuals) and 9 in Malaysia, and Taiwan's economy ministry said on December 19 it will review the firms' export data and visit them, adding that some have already been indicted."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "規則預定 12 月 22 日刊登聯邦公報，涵蓋巴西、中國、法國、印尼、日本、馬來西亞、巴基斯坦、新加坡、南韓、台灣、泰國與阿聯共 12 個司法管轄區。台灣條目中，天虎國際物流、飛虎智能、華運國際物流、長頴國際貿易、商富、德晉科技、速朋科技、優必達台灣與兩名個人被指涉及將先進半導體與伺服器轉給未授權用戶；阿普洛科技與瑞仕通科技則被認定在最終用途查核中有拖延、迴避或誤導行為，構成先進運算品項流向中國研究用途的風險。東南亞部分包括 Aolani Cloud、Novagate Cloud、ZData 與 Titan AI Tech 等在新加坡、馬來西亞的關聯公司，以及印尼的 Megaspeed 子公司與泰國的 Novagate Cloud，名單以雲端算力與 AI 伺服器相關業者為主。",
+            "en": "The rule is scheduled for Federal Register publication on December 22 and covers 12 jurisdictions: Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the UAE. Among the Taiwan entries, Air Tiger Express Logistics, Flying Tiger Technology, Fortune Global Logistics, Long Wins, Shang Fu, Skardin, Super Pendl, Ubitus Taiwan and two individuals are cited for diverting advanced semiconductors and servers to unauthorized end users, while Alprotek Technology and Redstone Auto Electrics are cited for dilatory, evasive or misleading conduct during end-use checks and a risk of diverting advanced computing items to China's research. Southeast Asian entries include affiliates of Aolani Cloud, Novagate Cloud, ZData and Titan AI Tech in Singapore and Malaysia, Megaspeed's Indonesian unit and Novagate Cloud in Thailand, mostly cloud computing and AI server businesses."
+          }
+        },
+        {
+          "label": {
+            "zh": "各方說法",
+            "en": "What the parties said"
+          },
+          "text": {
+            "zh": "經濟部表示台美將持續合作打擊違規轉運，會檢視相關業者出口資料、訪查業者，若違反台灣貿易法規將進一步處理，並稱今年已辦理 18 場宣導說明會。Investing.com 報導指出，飛虎與長頴兩家公司本身未遭起訴，但其高階員工已與一名輝達經理一同被起訴。The Edge 報導 Aolani Cloud 執行長否認公司參與走私。商務部長 Lutnick 稱今年最終用途查核件數創紀錄，比往年多 40%。中央社訪問的台經院研究員劉佩真表示，名單集中在物流、貿易與系統業者，可能使零組件與伺服器代工廠的出貨查核時間拉長；報導發出時，受訪的台灣業者均未回應。",
+            "en": "Taiwan's economy ministry said Taiwan and the U.S. will keep working together against illegal transshipment, that it will review the firms' export data and visit them, and that it will act further if Taiwan's trade rules were breached; it said it has held 18 outreach sessions this year. Investing.com reported that Flying Tiger and Long Wins have not themselves been charged, but senior employees of both were indicted alongside an Nvidia manager. The Edge reported that Aolani Cloud's chief executive denies any involvement in smuggling. Commerce Secretary Lutnick said end-use checks this year were a record, 40% more than in any other year. Liu Pei-chen of the Taiwan Institute of Economic Research told CNA the list focuses on logistics, trading and systems firms and could lengthen shipment checks for component and server contract manufacturers; none of the Taiwanese firms had replied to CNA by publication."
+          }
+        },
+        {
+          "label": {
+            "zh": "時間與適用範圍",
+            "en": "Timing and scope"
+          },
+          "text": {
+            "zh": "規則生效日早於公報刊登日四天。12 月 18 日前已裝運的實際訂單，若在 2027 年 1 月 19 日前完成出口，可依原規定放行。輝達執行長黃仁勳 12 月 11 日在美國眾議院情報委員會作證前提供的講稿則稱，輝達將以租賃方式向區域雲端業者提供完整 Vera Rubin 系統並保留所有權，該安排與本次清單為兩項不同措施。",
+            "en": "The rule took effect four days before its Federal Register publication date. Shipments already en route on December 18 under actual orders may proceed under prior terms if completed by January 19, 2027. Separately, remarks Nvidia CEO Jensen Huang prepared for a December 11 House Intelligence Committee hearing said Nvidia would lease complete Vera Rubin systems to regional cloud operators and keep ownership; that arrangement is a separate measure from this listing."
+          }
+        }
+      ],
+      "metric": "47 項",
+      "metricLabel": {
+        "zh": "實體清單新增",
+        "en": "Entity List additions"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "聯邦公報 · 實體清單新增與修訂規則（公開檢閱版）",
+            "en": "Federal Register · Entity List additions and revisions (public inspection)"
+          },
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 經濟部回應實體清單",
+            "en": "Liberty Times · Economy ministry response"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5677789",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 台灣業者入列與專家看法",
+            "en": "CNA · Taiwan firms listed and analyst views"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612190121.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Yahoo Finance · 台灣將調查入列業者",
+            "en": "Yahoo Finance · Taiwan to investigate listed firms"
+          },
+          "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Edge Malaysia · 馬來西亞與新加坡實體",
+            "en": "The Edge Malaysia · Malaysian and Singaporean entities"
+          },
+          "url": "https://theedgemalaysia.com/node/830396",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "南華早報 · 輝達 Vera Rubin 租賃安排",
+            "en": "SCMP · Nvidia Vera Rubin leasing plan"
+          },
+          "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "美國；台灣；新加坡；馬來西亞；印尼；泰國；中國",
+          "en": "United States; Taiwan; Singapore; Malaysia; Indonesia; Thailand; China"
+        },
+        "industries": {
+          "zh": "AI 伺服器；先進半導體；資料中心算力；物流與貿易",
+          "en": "AI servers; advanced semiconductors; data-center compute; logistics and trade"
+        },
+        "chain": {
+          "zh": "晶片與伺服器出貨至資料中心算力，出口管制與投資政策",
+          "en": "Chips and servers shipped to data-center compute; export controls and investment policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "入列實體取得受管制品項須申請許可，審查採推定拒絕。",
+            "en": "Listed entities need a license for covered items, reviewed under a presumption of denial."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "47 個實體中有 34 筆條目列在新加坡、台灣與馬來西亞，多與 AI 晶片、伺服器及雲端算力有關。",
+            "en": "Of the listings, 34 entries are in Singapore, Taiwan and Malaysia, mostly tied to AI chips, servers and cloud compute."
+          },
+          "timing": {
+            "zh": "12 月 18 日生效，12 月 22 日刊登公報，已裝運訂單須在 2027 年 1 月 19 日前完成出口。",
+            "en": "Effective December 18, published December 22; en-route shipments must be completed by January 19, 2027."
+          },
+          "unknowns": {
+            "zh": "規則稱新增 47 個實體，但按國別列出的條目為 51 筆，部分公司同時列在兩地；入列不等同刑事起訴，經濟部未說明哪些業者已遭起訴，也未公布訪查結果。",
+            "en": "The rule says 47 entities but lists 51 country entries because some firms appear under two jurisdictions; listing is not a criminal charge, and the ministry did not say which firms were indicted or release any inspection results."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "新增實體",
+            "en": "Entities added"
+          },
+          "current": 47,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 12 月 18 日生效規則",
+            "en": "Rule effective Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "美國商務部產業安全局，聯邦公報公開檢閱版",
+            "en": "U.S. Commerce Department BIS, Federal Register public inspection copy"
+          },
+          "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "新加坡條目",
+            "en": "Singapore entries"
+          },
+          "current": 13,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 12 月 18 日生效規則",
+            "en": "Rule effective Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "美國商務部產業安全局，聯邦公報公開檢閱版",
+            "en": "U.S. Commerce Department BIS, Federal Register public inspection copy"
+          },
+          "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "依規則國別條目計算"
+        },
+        {
+          "name": {
+            "zh": "台灣條目",
+            "en": "Taiwan entries"
+          },
+          "current": 12,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 12 月 18 日生效規則",
+            "en": "Rule effective Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "美國商務部產業安全局，聯邦公報公開檢閱版",
+            "en": "U.S. Commerce Department BIS, Federal Register public inspection copy"
+          },
+          "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "依規則國別條目計算，含 2 名個人"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞條目",
+            "en": "Malaysia entries"
+          },
+          "current": 9,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 12 月 18 日生效規則",
+            "en": "Rule effective Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "美國商務部產業安全局，聯邦公報公開檢閱版",
+            "en": "U.S. Commerce Department BIS, Federal Register public inspection copy"
+          },
+          "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "依規則國別條目計算"
+        }
+      ],
+      "ceoView": {
+        "zh": "名單集中在轉運 AI 伺服器與提供遠端算力的業者，新加坡、台灣與馬來西亞條目合計占多數，牽動東南亞資料中心與伺服器組裝的出貨查核。對供應資料中心電源轉換與測試量測設備的業者而言，值得追問的是經銷與系統整合客戶的最終用戶查核是否需要加強，以及已在途訂單的完成期限；個別公司是否違規與後續處分仍未確定，不足以據此調整客戶判斷。",
+        "en": "The list centres on firms that move AI servers or sell remote compute, with Singapore, Taiwan and Malaysia accounting for most entries, which touches shipment checks for Southeast Asian data centers and server assembly. For suppliers of data-center power conversion and test equipment, worth asking is whether end-user checks on distributors and integrators need tightening and how the January 19 deadline affects orders in transit; whether individual firms broke rules and what penalties follow is still unsettled."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "wistron-ai-server-capex",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "緯創董事會通過新竹廠擴建約 106.8 億元，並增資美國、墨西哥與越南據點",
+        "en": "Wistron's board approves about NT$10.68 billion for its Hsinchu plant and more spending in the U.S., Mexico and Vietnam"
+      },
+      "summary": {
+        "zh": "緯創 12 月 18 日董事會通過多項資本支出與投資案，新竹縣廠區新增約 106.8 億元擴建、主要用於新一代 AI 產品，並以不高於 5.9 億元向耕鼎生技購買台南廠房。海外部分包括德州廠追加 1.084 億美元、加州研發中心 WisLab 增資 1.67 億美元、墨西哥子公司增資約 1,800 萬美元、越南廠最高 4,062.7 萬美元擴充網通產能；工商時報估計台美墨越合計逾 211 億元。",
+        "en": "Wistron's board on December 18 approved several capital spending and investment cases: about NT$10.68 billion more for its Hsinchu County site, mainly for next-generation AI products, and the purchase of a Tainan plant from Kengding Biotech for no more than NT$590 million. Overseas, it added US$108.4 million for its Texas plant, a US$167 million capital injection into its California R&D unit WisLab, about US$18 million for its Mexico subsidiary and up to US$40.627 million to expand networking capacity in Vietnam; Commercial Times put the total across Taiwan, the U.S., Mexico and Vietnam above NT$21.1 billion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "緯創是 AI 伺服器代工廠，中央社報導此次投資是為因應 AI 伺服器需求。工商時報指出新竹廠區正在擴大出貨，台南廠房位於南部科學園區、樓地板面積約 5,856 坪；德州 Westport D2 廠原規劃投資上限 1.465 億美元，追加後調整為 2.55 億美元，加州 WisLab 增資用於研發中心擴建的建物改良，越南投資用於建物改良與機器設備。緯創本月稍早曾說明德州伺服器廠導入數位孿生與影像分析。",
+            "en": "Wistron assembles AI servers, and CNA reported the spending is meant to meet AI server demand. Commercial Times said the Hsinchu site is ramping shipments and that the Tainan plant, in the Southern Taiwan Science Park, has about 5,856 ping of floor space. The Texas Westport D2 plant had a ceiling of US$146.5 million, now raised to US$255 million; the WisLab injection funds building improvements for the R&D center expansion, and the Vietnam spending covers building improvements and machinery. Earlier this month Wistron described digital twins and image analytics at its Texas server plant."
+          }
+        },
+        {
+          "label": {
+            "zh": "解讀數字",
+            "en": "Reading the numbers"
+          },
+          "text": {
+            "zh": "各項金額以不同幣別公布：新竹與台南以新台幣計，美國、墨西哥與越南以美元計。德州的 1.084 億美元為追加金額，不是廠區總投資；工商時報所稱逾 211 億元的合計，與報導逐項列出的金額加總不一致，報導未說明差異。",
+            "en": "Amounts are disclosed in different currencies: Hsinchu and Tainan in Taiwan dollars, and the U.S., Mexico and Vietnam in U.S. dollars. The US$108.4 million for Texas is an addition, not the site's total; the Commercial Times total of more than NT$21.1 billion does not match the sum of the itemized amounts, and the report did not explain the gap."
+          }
+        }
+      ],
+      "metric": "106.8 億元",
+      "metricLabel": {
+        "zh": "新竹廠新增擴建",
+        "en": "Added Hsinchu spending"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 緯創董事會投資案",
+            "en": "CNA · Wistron board investments"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180291.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報 · 緯創國內外擴產",
+            "en": "Commercial Times · Wistron expansion"
+          },
+          "url": "https://www.ctee.com.tw/news/20261219700134-439901",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "台灣新竹縣廠區與台南南部科學園區（專案廠址），另有美國德州、加州、墨西哥與越南據點",
+        "en": "Project sites in Hsinchu County and the Southern Taiwan Science Park, Tainan, plus sites in Texas, California, Mexico and Vietnam"
+      },
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "台灣；美國；墨西哥；越南",
+          "en": "Taiwan; United States; Mexico; Vietnam"
+        },
+        "industries": {
+          "zh": "AI 伺服器；網通設備；ODM 代工",
+          "en": "AI servers; networking equipment; ODM manufacturing"
+        },
+        "chain": {
+          "zh": "伺服器 ODM 整機組裝與網通產能，投資擴廠",
+          "en": "Server ODM assembly and networking capacity; plant investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "新竹約 106.8 億元、台南購廠不高於 5.9 億元，德州追加 1.084 億美元，越南最高 4,062.7 萬美元。",
+            "en": "About NT$10.68 billion in Hsinchu, up to NT$590 million for a Tainan plant, US$108.4 million more for Texas and up to US$40.627 million for Vietnam."
+          },
+          "demand": {
+            "zh": "公司稱投資因應 AI 伺服器需求，未揭露訂單數量。",
+            "en": "The company tied the spending to AI server demand but gave no order volumes."
+          },
+          "fdi": {
+            "zh": "對美國、墨西哥與越南子公司增資或追加資本支出。",
+            "en": "Capital injections or added capex for U.S., Mexico and Vietnam subsidiaries."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣、北美與越南伺服器及網通組裝產能同時擴充。",
+            "en": "Server and networking assembly capacity is expanding in Taiwan, North America and Vietnam at once."
+          },
+          "timing": {
+            "zh": "12 月 18 日董事會決議，報導未列完工或量產時程。",
+            "en": "Board resolutions on December 18; no completion or production schedule was reported."
+          },
+          "unknowns": {
+            "zh": "內容依中央社與工商時報報導，未開啟公開資訊觀測站公告；新竹廠新增產能規模、各案時程及合計逾 211 億元的計算方式均未揭露。",
+            "en": "Details come from CNA and Commercial Times rather than the exchange filings; the added Hsinchu capacity, timelines and how the NT$21.1 billion total was calculated were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "新竹廠區新增擴建",
+            "en": "Added Hsinchu spending"
+          },
+          "current": 10.684,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月 18 日董事會決議",
+            "en": "Board resolutions, Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "緯創董事會，由工商時報報導",
+            "en": "Wistron board, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261219700134-439901",
+          "kind": "公司目標，董事會核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "台南購廠上限",
+            "en": "Tainan plant purchase ceiling"
+          },
+          "current": 0.59,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月 18 日董事會決議",
+            "en": "Board resolutions, Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "緯創董事會，由工商時報報導",
+            "en": "Wistron board, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261219700134-439901",
+          "kind": "公司目標，董事會核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "加州 WisLab 增資",
+            "en": "WisLab capital injection"
+          },
+          "current": 0.167,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 18 日董事會決議",
+            "en": "Board resolutions, Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "緯創董事會，由工商時報報導",
+            "en": "Wistron board, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261219700134-439901",
+          "kind": "公司目標，董事會核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "德州廠追加資本支出",
+            "en": "Added Texas capex"
+          },
+          "current": 0.1084,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 18 日董事會決議",
+            "en": "Board resolutions, Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "緯創董事會，由工商時報報導",
+            "en": "Wistron board, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261219700134-439901",
+          "kind": "公司目標，董事會核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "追加後總額 2.55 億美元，原上限 1.465 億美元"
+        },
+        {
+          "name": {
+            "zh": "越南廠資本支出上限",
+            "en": "Vietnam capex ceiling"
+          },
+          "current": 0.040627,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 18 日董事會決議",
+            "en": "Board resolutions, Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "緯創董事會，由工商時報報導",
+            "en": "Wistron board, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261219700134-439901",
+          "kind": "公司目標，董事會核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "墨西哥子公司增資",
+            "en": "Mexico subsidiary injection"
+          },
+          "current": 0.018,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 18 日董事會決議",
+            "en": "Board resolutions, Dec 18, 2026"
+          },
+          "owner": {
+            "zh": "緯創董事會，由工商時報報導",
+            "en": "Wistron board, reported by Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261219700134-439901",
+          "kind": "公司目標，董事會核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "緯創同時擴充新竹、德州、墨西哥與越南的伺服器與網通產能，涉及機櫃組裝、測試與廠務供電。對供應伺服器電源轉換與產線測試量測設備的業者而言，值得追問的是新竹新增產能對應哪一代 AI 平台、各廠量產時程與測試設備採購方式；目前只有董事會金額，產能與時程未揭露，不足以推估設備需求。",
+        "en": "Wistron is adding server and networking capacity in Hsinchu, Texas, Mexico and Vietnam at once, which touches rack assembly, test and plant power. For suppliers of server power conversion and production test and measurement equipment, worth asking is which AI platform generation the Hsinchu capacity serves, when each site ramps and how test equipment is sourced; only board-approved amounts are public, with no capacity or timing to size equipment demand."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "kuosheng-nuclear-restart",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台電向核安會提送核二廠再運轉計畫並申請換發運轉執照，核安會先做程序審查",
+        "en": "Taipower submits its Kuosheng nuclear plant restart plan and license application; the regulator starts with a procedural review"
+      },
+      "summary": {
+        "zh": "台電 12 月 18 日向核能安全委員會提送核二廠再運轉計畫並申請運轉執照換發，計畫涵蓋機組現況與時程、人力訓練、再運轉工作與定期維護、運轉期間規範及品質驗證稽核五大面向。核安會表示將先確認文件完整再進行實質審查，並將舉辦地方說明會；台電強調提送計畫不代表已獲准重啟。",
+        "en": "Taipower on December 18 submitted its restart plan for the Kuosheng nuclear power plant to the Nuclear Safety Commission and applied to have its operating license reissued; the plan covers unit status and schedule, staffing and training, restart work and periodic maintenance, operating-period rules, and quality verification and audits. The commission said it will confirm the documents are complete before a substantive review and will hold local briefings, and Taipower stressed that submitting the plan does not mean a restart has been approved."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與電力供應",
+            "en": "Industry background and power supply"
+          },
+          "text": {
+            "zh": "核二廠位於新北市萬里，2 號機裝置容量 98.5 萬瓩，2023 年 3 月依法屆滿 40 年運轉期停機。自由時報報導，經濟部 12 月 9 日表示將在年底前提送計畫；核二先前因須自爐心退出燃料棒而延後，9 月部分燃料棒退出後已在原廠同意下展開自主安全檢查。核三廠再運轉計畫 3 月 27 日提送、9 月 24 日獲核安會核准，約歷時半年，但自主安檢預估需 1.5 至 2 年。",
+            "en": "Kuosheng is in Wanli, New Taipei; its Unit 2, rated at 985 MW, was shut in March 2023 when its 40-year license expired. Liberty Times reported that the economy ministry said on December 9 it would submit the plan by year-end, and that Kuosheng had been delayed because fuel rods had to be removed from the core; after some were removed in September, self-inspection began with the original manufacturer's approval. Maanshan's restart plan was submitted on March 27 and approved on September 24, about half a year, but its self-inspection is estimated to take 1.5 to 2 years."
+          }
+        },
+        {
+          "label": {
+            "zh": "審查程序",
+            "en": "Review process"
+          },
+          "text": {
+            "zh": "依核子反應器設施運轉執照申請審核辦法第 16 條之 1，核安會將組成外部學者與會內人員的專案審查團隊，進行安全審查與現場視察，並參考核三廠審查經驗；計畫核准後台電仍須執行再運轉工作，提交執行成果報告，另分階段提交老化評估與管理、輻射相關稽核評估及耐震安全評估等自主安檢報告。全部通過且執照換發後，機組才能重啟。",
+            "en": "Under Article 16-1 of the rules on reactor operating license applications, the commission will form a review team of outside scholars and staff to conduct safety reviews and on-site inspections, drawing on the Maanshan review. After any approval, Taipower must still carry out the restart work and file a results report, and submit staged self-inspection reports on aging assessment and management, radiation audits and seismic safety. The units can restart only after all reviews pass and the license is reissued."
+          }
+        }
+      ],
+      "metric": "98.5 萬瓩",
+      "metricLabel": {
+        "zh": "核二 2 號機裝置容量",
+        "en": "Kuosheng Unit 2 capacity"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 台電提送核二再運轉計畫",
+            "en": "CNA · Taipower submits Kuosheng plan"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180231.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 核二再運轉計畫送審",
+            "en": "Economic Daily News · Kuosheng plan submitted"
+          },
+          "url": "https://udn.com/news/story/7238/9948944",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 核安會審查程序",
+            "en": "Liberty Times · Regulator review process"
+          },
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5677337",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 核二重啟尚待關卡",
+            "en": "Liberty Times · Remaining restart steps"
+          },
+          "url": "https://tw.news.yahoo.com/%E6%A0%B8%E9%9B%BB-1-%E5%8F%B0%E9%9B%BB%E6%A0%B8%E4%BA%8C%E5%86%8D%E9%81%8B%E8%BD%89%E8%A8%88%E7%95%AB%E4%BB%8A%E9%80%81%E6%A0%B8%E5%AE%89%E6%9C%83-%E5%B0%9A%E6%9C%892%E5%A4%A7%E9%97%9C%E8%A6%81%E9%97%96-084416417.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "數位時代 · 核二 2 號機停機（2023 年）",
+            "en": "Business Next · Kuosheng Unit 2 shutdown (2023)"
+          },
+          "url": "https://www.bnext.com.tw/article/74424/nuclear-plant-shutdown-taiwan",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "台灣新北市萬里區核二廠（專案廠址）",
+        "en": "Kuosheng plant, Wanli District, New Taipei, Taiwan (project site)"
+      },
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電力；核能發電；工業用電",
+          "en": "Power; nuclear generation; industrial electricity"
+        },
+        "chain": {
+          "zh": "電力供應與供電政策",
+          "en": "Power supply and electricity policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "核二若重啟將增加北部基載電力，牽動半導體與資料中心用電來源。",
+            "en": "A Kuosheng restart would add baseload power in northern Taiwan, where chip and data-center demand is concentrated."
+          },
+          "timing": {
+            "zh": "12 月 18 日提送，核安會先做程序審查，未公布審查期限。",
+            "en": "Submitted December 18; the commission begins with a procedural review and set no deadline."
+          },
+          "unknowns": {
+            "zh": "核二重啟時程、1 號機狀態、預估發電量與自主安檢完成時間均未公布；核安會原始公告未開啟，內容依媒體報導。",
+            "en": "No restart date, Unit 1 status, expected output or self-inspection completion date was given; the commission's own notice was not opened and details come from media reports."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "核二 2 號機裝置容量",
+            "en": "Kuosheng Unit 2 capacity"
+          },
+          "current": 985,
+          "unit": "MW",
+          "period": {
+            "zh": "2023 年停機時",
+            "en": "At 2023 shutdown"
+          },
+          "owner": {
+            "zh": "數位時代報導",
+            "en": "Business Next report"
+          },
+          "sourceUrl": "https://www.bnext.com.tw/article/74424/nuclear-plant-shutdown-taiwan",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "裝置容量，非發電量"
+        }
+      ],
+      "ceoView": {
+        "zh": "核二再運轉計畫進入審查，若通過將增加北部基載電源，影響晶圓廠與資料中心可取得的電力。對供應半導體製程電源與資料中心電源設備的業者而言，值得追問的是核安會審查期限、核二重啟後的實際可用容量，以及電力條件對北部新廠時程的影響；目前只有送審，重啟與否及時程都不確定。",
+        "en": "With Kuosheng's restart plan under review, an approval would add baseload power in northern Taiwan, affecting the electricity available to fabs and data centers. For suppliers of semiconductor process power and data-center power equipment, worth asking is how long the review takes, how much capacity would actually return and how power availability bears on new northern fabs; only the submission has happened, and whether or when a restart occurs is uncertain."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "unctad-thailand-data-center-investment",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "聯合國貿發會議：泰國投資委員會今年預估投資 75% 為數位基礎建設，排除後年減 21%",
+        "en": "UNCTAD says digital infrastructure is 75% of Thailand's projected investment this year, and the rest is down 21%"
+      },
+      "summary": {
+        "zh": "聯合國貿發會議投資研究處處長 Richard Bolwijn 12 月 17 日在曼谷演講時表示，依泰國投資委員會預估，數位基礎建設占泰國今年預估投資的 75%，排除後投資年減 21%；泰國 2025 年外人直接投資成長 30%，全球僅 6%。他稱大型資料中心專案在電力、水與土地有限下排擠其他投資，並建議與技術移轉及研發連結。",
+        "en": "UNCTAD investment research director Richard Bolwijn said in Bangkok on December 17 that, based on Board of Investment (BOI) projections, digital infrastructure makes up 75% of Thailand's projected investment this year and the remainder is down 21%; Thailand's FDI grew 30% in 2025 against 6% globally. He said large data-center projects crowd out other investment given a finite pool of electricity, water and space, and urged linking them to technology transfer and R&D."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "演講主題為《2026 年東協投資報告》與泰國在無形經濟的機會。Bolwijn 指出全球流向策略產業的外人直接投資占比，已由 2020 年約 16% 升至接近一半；他也表示泰國在研發方面最落後，補貼規模難以與其他國家競爭，並以「工廠不易搬遷，但構想很容易轉移」說明無形資產投資的流動性。",
+            "en": "The talk covered the ASEAN Investment Report 2026 and Thailand's opportunities in the intangible economy. Bolwijn said the share of global FDI going to strategic sectors has risen from about 16% in 2020 to nearly half, and that Thailand lags most on R&D, with subsidies that cannot match other countries'; he noted that \"a factory is not easily moved, but an idea is very easily shifted.\""
+          }
+        }
+      ],
+      "metric": "75%",
+      "metricLabel": {
+        "zh": "數位基礎建設占預估投資",
+        "en": "Digital infrastructure share of projected investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "The Nation · 聯合國貿發會議談泰國投資",
+            "en": "The Nation · UNCTAD on Thai investment"
+          },
+          "url": "https://www.nationthailand.com/business/economy/40074758",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "泰國曼谷（演講地點）",
+        "en": "Bangkok, Thailand (venue of the talk)"
+      },
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "泰國；東協",
+          "en": "Thailand; ASEAN"
+        },
+        "industries": {
+          "zh": "資料中心；數位基礎建設；製造業投資",
+          "en": "Data centers; digital infrastructure; manufacturing investment"
+        },
+        "chain": {
+          "zh": "資料中心投資與電力、水資源，外資與投資政策",
+          "en": "Data-center investment, power and water; FDI and investment policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "數位基礎建設占今年預估投資 75%，其餘投資年減 21%。",
+            "en": "Digital infrastructure is 75% of projected investment; the rest is down 21%."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "泰國 2025 年外人直接投資成長 30%。",
+            "en": "Thailand's FDI grew 30% in 2025."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "資料中心投資占比上升，與製造業爭用電力、水與土地。",
+            "en": "Data centers are taking a larger share of investment and competing with manufacturing for power, water and land."
+          },
+          "timing": {
+            "zh": "12 月 17 日演講，數據為 2026 年預估與 2025 年實績。",
+            "en": "Talk on December 17; figures are 2026 projections and 2025 results."
+          },
+          "unknowns": {
+            "zh": "數據來自單一媒體對演講的報導，投資委員會原始預估金額與報告全文未開啟；21% 為排除數位基礎建設後的預估變化，不是已發生的投資。",
+            "en": "Figures come from one media account of the talk; the BOI's underlying amounts and the report were not opened, and the 21% is a projection excluding digital infrastructure, not realized investment."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "數位基礎建設占預估投資",
+            "en": "Digital infrastructure share"
+          },
+          "current": 0.75,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 BOI 預估投資",
+            "en": "BOI 2026 investment projection"
+          },
+          "owner": {
+            "zh": "聯合國貿發會議投資研究處處長 Richard Bolwijn，由 The Nation 報導",
+            "en": "UNCTAD investment research director Richard Bolwijn, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/economy/40074758",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "排除數位基礎建設後投資變化",
+            "en": "Investment change excluding digital"
+          },
+          "current": -0.21,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 BOI 預估，排除數位基礎建設",
+            "en": "BOI 2026 projection, excluding digital infrastructure"
+          },
+          "owner": {
+            "zh": "聯合國貿發會議投資研究處處長 Richard Bolwijn，由 The Nation 報導",
+            "en": "UNCTAD investment research director Richard Bolwijn, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/economy/40074758",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導未列金額"
+        },
+        {
+          "name": {
+            "zh": "泰國外人直接投資成長",
+            "en": "Thailand FDI growth"
+          },
+          "current": 0.3,
+          "unit": "%",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "聯合國貿發會議投資研究處處長 Richard Bolwijn，由 The Nation 報導",
+            "en": "UNCTAD investment research director Richard Bolwijn, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/economy/40074758",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導未列金額；全球同期成長 6%"
+        }
+      ],
+      "ceoView": {
+        "zh": "泰國投資預估高度集中在資料中心，同時與製造業爭用電力與水。對供應資料中心電源、冷卻相關量測與工業電源的業者而言，值得追問的是這些專案的電力取得與興建進度，以及製造業投資減少是否延後工廠設備採購；目前只有預估比例，缺少金額與專案時程。",
+        "en": "Thailand's projected investment is heavily concentrated in data centers, which compete with manufacturing for power and water. For suppliers of data-center power, cooling-related measurement and industrial power, worth asking is how these projects secure grid power and how fast they build, and whether weaker manufacturing investment delays factory equipment purchases; only projected shares are available, without amounts or project schedules."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "yuchuan-stsp-precursor-plant",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "宇川精材南科二期動土，薄膜沉積前驅物廠區將擴大逾 8 倍，預計 2029 年上半年投產",
+        "en": "Yuchuan Precision Materials breaks ground on phase II in the Southern Taiwan Science Park, expanding its precursor site more than eightfold"
+      },
+      "summary": {
+        "zh": "半導體前驅物供應商宇川精材 12 月 17 日在南部科學園區舉行二期廠動土，信傳媒報導土建工程發包 10.9 億元，連同機電與生產設備總投資估 30 億至 40 億元，新建樓地板面積逾 2.7 萬平方公尺，擴建後廠區約 9,540 坪、為現有規模 8 倍以上，預計 2029 年上半年完工投產。",
+        "en": "Semiconductor precursor supplier Yuchuan Precision Materials broke ground on December 17 on its phase II plant in the Southern Taiwan Science Park. CMMedia reported a NT$1.09 billion civil works contract and an estimated NT$3 billion to NT$4 billion total including utilities and production equipment, more than 27,000 square meters of new floor space and a site of about 9,540 ping after expansion, more than eight times today's, with completion and production expected in the first half of 2029."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "宇川生產用於化學氣相沉積與原子層沉積的高純度前驅物與特用化學品，報導稱 2024 年起供貨晶圓代工大廠，需求來自 HBM、矽光子、共同封裝光學與邊緣 AI 感測元件，未列客戶名稱。董事長郭文哲表示新廠是對客戶「質優量穩」供應承諾的實踐，典禮有南科管理局與櫃買中心代表出席。",
+            "en": "Yuchuan makes high-purity precursors and specialty chemicals for chemical vapor deposition and atomic layer deposition; reports say it has supplied major foundries since 2024, with demand tied to HBM, silicon photonics, co-packaged optics and edge AI sensors, and named no customers. Chairman Kuo Wen-che called the plant a concrete step on its commitment to steady, high-quality supply; officials from the science park administration and the Taipei Exchange attended."
+          }
+        }
+      ],
+      "metric": "30 億至 40 億元",
+      "metricLabel": {
+        "zh": "估計總投資",
+        "en": "Estimated total investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "信傳媒 · 宇川南科二期動土",
+            "en": "CMMedia · Yuchuan phase II groundbreaking"
+          },
+          "url": "https://tw.news.yahoo.com/%E5%AE%87%E5%B7%9D%E7%B2%BE%E6%9D%90%E5%8D%97%E7%A7%91%E5%BB%A0%E4%BA%8C%E6%9C%9F%E5%8B%95%E5%9C%9F-%E6%BA%96%E5%8F%B0%E5%8D%97%E5%B8%82%E9%95%B7%E9%99%B3%E4%BA%AD%E5%A6%83%E5%88%B0%E5%A0%B4%E7%A5%9D%E8%B3%80-030037695.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "民視新聞 · 南北半導體擴廠",
+            "en": "FTV News · Chip plant expansions"
+          },
+          "url": "https://www.ftvnews.com.tw/news/detail/2026C19W0304",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "台灣台南市南部科學園區宇川精材二期廠（專案廠址）",
+        "en": "Yuchuan phase II plant, Southern Taiwan Science Park, Tainan, Taiwan (project site)"
+      },
+      "market": {
+        "eventDate": "2026-12-17",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體材料；前驅物；薄膜沉積",
+          "en": "Semiconductor materials; precursors; thin-film deposition"
+        },
+        "chain": {
+          "zh": "材料供應至晶圓製造，園區投資",
+          "en": "Materials supply for wafer fabrication; science park investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "土建發包 10.9 億元，總投資估 30 億至 40 億元。",
+            "en": "NT$1.09 billion civil works; total estimated at NT$3 billion to NT$4 billion."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "在地前驅物產能擴充，供應晶圓廠沉積製程。",
+            "en": "Local precursor capacity expands for fab deposition processes."
+          },
+          "timing": {
+            "zh": "12 月 17 日動土，預計 2029 年上半年完工投產。",
+            "en": "Ground broken December 17; completion and production expected in the first half of 2029."
+          },
+          "unknowns": {
+            "zh": "總投資為媒體估算，公司未公布產能數字與客戶；未開啟公司公告。",
+            "en": "Total investment is a media estimate; the company gave no capacity figures or customers, and its filing was not opened."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "土建工程發包",
+            "en": "Civil works contract"
+          },
+          "current": 1.09,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "南科二期擴建",
+            "en": "STSP phase II expansion"
+          },
+          "owner": {
+            "zh": "信傳媒報導",
+            "en": "CMMedia report"
+          },
+          "sourceUrl": "https://tw.news.yahoo.com/%E5%AE%87%E5%B7%9D%E7%B2%BE%E6%9D%90%E5%8D%97%E7%A7%91%E5%BB%A0%E4%BA%8C%E6%9C%9F%E5%8B%95%E5%9C%9F-%E6%BA%96%E5%8F%B0%E5%8D%97%E5%B8%82%E9%95%B7%E9%99%B3%E4%BA%AD%E5%A6%83%E5%88%B0%E5%A0%B4%E7%A5%9D%E8%B3%80-030037695.html",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "來源未列可比基期"
+        },
+        {
+          "name": {
+            "zh": "估計總投資上限",
+            "en": "Estimated total investment, upper end"
+          },
+          "current": 4.0,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "南科二期擴建",
+            "en": "STSP phase II expansion"
+          },
+          "owner": {
+            "zh": "信傳媒報導",
+            "en": "CMMedia report"
+          },
+          "sourceUrl": "https://tw.news.yahoo.com/%E5%AE%87%E5%B7%9D%E7%B2%BE%E6%9D%90%E5%8D%97%E7%A7%91%E5%BB%A0%E4%BA%8C%E6%9C%9F%E5%8B%95%E5%9C%9F-%E6%BA%96%E5%8F%B0%E5%8D%97%E5%B8%82%E9%95%B7%E9%99%B3%E4%BA%AD%E5%A6%83%E5%88%B0%E5%A0%B4%E7%A5%9D%E8%B3%80-030037695.html",
+          "kind": "規劃估算，媒體估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "估計區間 30 億至 40 億元"
+        },
+        {
+          "name": {
+            "zh": "新建樓地板面積",
+            "en": "New floor space"
+          },
+          "current": 27000,
+          "unit": "平方公尺",
+          "period": {
+            "zh": "南科二期規劃",
+            "en": "STSP phase II plan"
+          },
+          "owner": {
+            "zh": "信傳媒報導",
+            "en": "CMMedia report"
+          },
+          "sourceUrl": "https://tw.news.yahoo.com/%E5%AE%87%E5%B7%9D%E7%B2%BE%E6%9D%90%E5%8D%97%E7%A7%91%E5%BB%A0%E4%BA%8C%E6%9C%9F%E5%8B%95%E5%9C%9F-%E6%BA%96%E5%8F%B0%E5%8D%97%E5%B8%82%E9%95%B7%E9%99%B3%E4%BA%AD%E5%A6%83%E5%88%B0%E5%A0%B4%E7%A5%9D%E8%B3%80-030037695.html",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導稱逾 2.7 萬平方公尺"
+        }
+      ],
+      "ceoView": {
+        "zh": "宇川擴充供應沉積製程的前驅物產能，連結晶圓廠 CVD 與 ALD 製程擴充。對供應沉積與蝕刻設備射頻電源的業者而言，值得追問的是哪些客戶製程帶動材料需求，以及新廠 2029 年投產時對應的晶圓廠擴產節奏；投資金額為媒體估算，客戶與產能未揭露。",
+        "en": "Yuchuan is expanding precursor capacity for deposition, which tracks foundry CVD and ALD process growth. For suppliers of RF power for deposition and etch tools, worth asking is which customer processes drive the material demand and how the 2029 start lines up with fab expansions; the investment is a media estimate and customers and capacity were not disclosed."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "taiwan-robot-application-alliance",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣智慧機器人應用聯盟成立，逾 300 家會員，華碩共同執行長胡書賓任會長",
+        "en": "Taiwan Smart Robot Application Alliance launches with more than 300 members, chaired by ASUS co-CEO Hu Shu-pin"
+      },
+      "summary": {
+        "zh": "台灣智慧機器人應用聯盟（TIRAA）12 月 18 日成立，由智慧城市產業聯盟轄下特別興趣小組升格，會員逾 300 家，涵蓋關鍵零組件、系統整合、研發、安全認證與場域應用，由華碩共同執行長胡書賓擔任會長。聯盟未來一年將推動供應鏈模組化與共通標準、與日本、歐美及東南亞組織合作，並加速醫療、餐飲、物流與巡檢應用商業化。",
+        "en": "The Taiwan Smart Robot Application Alliance (TIRAA) launched on December 18, upgraded from a special interest group under the Taiwan Smart City Industry Alliance, with more than 300 members spanning key components, system integration, R&D, safety certification and field applications, chaired by ASUS co-CEO Hu Shu-pin. Over the next year it plans to push modular building blocks and common standards, partner with groups in Japan, Europe, the U.S. and Southeast Asia, and speed commercialization in medical, food service, logistics and inspection uses."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "該小組由工研院、台南市政府與台灣智慧城市產業聯盟於去年 10 月 8 日成立，初期僅數十家企業，智慧城市產業聯盟第 60 次例會通過升格。中央社報導稱這是國內規模最大的智慧機器人產業推動組織。胡書賓在會中也表示，華碩在美國晶片出口管制上合規合法，輝達與下游廠商都必須遵守。",
+            "en": "The group was set up on October 8 last year by ITRI, the Tainan City Government and the Taiwan Smart City Industry Alliance, starting with a few dozen companies, and the alliance's 60th regular meeting approved the upgrade. CNA described it as Taiwan's largest smart robotics promotion organization. Hu also said at the event that ASUS complies with U.S. chip export controls and that Nvidia and downstream firms must all comply."
+          }
+        }
+      ],
+      "metric": "逾 300 家",
+      "metricLabel": {
+        "zh": "聯盟會員",
+        "en": "Alliance members"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 台灣機器人聯盟啟動",
+            "en": "CNA · Robot alliance launch"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612180302.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-18",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "智慧機器人；工業自動化；系統整合",
+          "en": "Smart robots; industrial automation; system integration"
+        },
+        "chain": {
+          "zh": "零組件至系統整合與終端場域自動化",
+          "en": "Components through system integration to end-use automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "機器人零組件、整合與驗證業者組成產業聯盟，推動共通標準。",
+            "en": "Robot component, integration and certification firms form an alliance to set common standards."
+          },
+          "timing": {
+            "zh": "12 月 18 日成立，工作計畫為未來一年。",
+            "en": "Launched December 18 with a one-year work plan."
+          },
+          "unknowns": {
+            "zh": "會員名單、經費與具體標準時程未公布，活動地點未見報導。",
+            "en": "Membership, funding and a standards timeline were not released, and the venue was not reported."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "聯盟會員",
+            "en": "Alliance members"
+          },
+          "current": 300,
+          "unit": "家",
+          "period": {
+            "zh": "2026 年 12 月成立時",
+            "en": "At launch, Dec 2026"
+          },
+          "owner": {
+            "zh": "台灣智慧機器人應用聯盟，由中央社報導",
+            "en": "TIRAA, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612180302.aspx",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導稱逾 300 家"
+        }
+      ],
+      "ceoView": {
+        "zh": "機器人零組件、整合與安全驗證業者集結推動共通標準，連結工廠自動化與服務型機器人應用。對供應精密馬達驅動電源與量測儀器的業者而言，值得追問的是聯盟標準會涵蓋哪些模組與驗證項目，以及會員採購由誰主導；目前只有組織目標，沒有採購或標準時程。",
+        "en": "Robot component, integration and safety certification firms are organizing around common standards, linking factory automation and service robots. For suppliers of precision motor-drive power and measurement instruments, worth asking is which modules and verification items the standards will cover and who drives member purchasing; only organizational goals exist so far, with no purchasing or standards timeline."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "台灣入列條目的理由有何不同？",
+        "en": "How do the reasons for the Taiwan entries differ?"
+      },
+      "text": {
+        "zh": "規則把十筆台灣條目歸為涉及將先進半導體與伺服器轉給未授權用戶，另兩家公司則是因最終用途查核時的拖延或誤導行為，被認定有流向中國研究用途的風險；入列是出口許可限制，不是刑事判決。",
+        "en": "The rule ties ten Taiwan entries to diverting advanced chips and servers to unauthorized users, while two firms are listed for stalling or misleading conduct during end-use checks and a risk of diversion to China's research; listing is a license restriction, not a criminal verdict."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "緯創各項投資金額如何對照？",
+        "en": "How do Wistron's amounts compare?"
+      },
+      "text": {
+        "zh": "新竹約 106.8 億元與台南不高於 5.9 億元以新台幣計，德州 1.084 億美元為追加額、追加後總額 2.55 億美元，加州 1.67 億美元、墨西哥約 1,800 萬美元與越南最高 4,062.7 萬美元以美元計；報導的逾 211 億元合計未逐項說明。",
+        "en": "Hsinchu's about NT$10.68 billion and Tainan's up to NT$590 million are in Taiwan dollars; Texas's US$108.4 million is an addition bringing the total to US$255 million, and California's US$167 million, Mexico's about US$18 million and Vietnam's up to US$40.627 million are in U.S. dollars; the reported NT$21.1 billion total was not itemized."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "核二重啟還要經過哪些步驟？",
+        "en": "What steps remain before Kuosheng could restart?"
+      },
+      "text": {
+        "zh": "核安會先做程序審查再實質審查並現場視察；計畫核准後台電要執行再運轉工作、提交成果報告，並分階段送老化、輻射與耐震等自主安檢報告，最後須換發運轉執照。核三廠計畫從提送到核准約半年。",
+        "en": "The commission runs a procedural review, then a substantive review with site inspections; after approval Taipower must do the restart work, file a results report and submit staged self-inspection reports on aging, radiation and seismic safety, and the license must be reissued. Maanshan's plan took about half a year from submission to approval."
+      }
+    }
+  ],
+  "context": [
+    {
+      "title": {
+        "zh": "輝達 Vera Rubin 租賃安排（12 月 11 日）",
+        "en": "Nvidia's Vera Rubin leasing plan (December 11)"
+      },
+      "text": {
+        "zh": "南華早報 12 月 11 日報導，黃仁勳為美國眾議院情報委員會聽證準備的講稿稱，輝達將以租賃方式向區域雲端業者提供 Vera Rubin 系統並保留所有權，與美國政府協調後即時生效；講稿寫道雲端業者無法轉售不屬於自己的系統。中央社 12 月 19 日整理分析師看法，認為此舉可能拉長台灣伺服器組裝的驗證流程。",
+        "en": "SCMP reported on December 11 that remarks Jensen Huang prepared for a House Intelligence Committee hearing said Nvidia would lease Vera Rubin systems to regional cloud operators and keep ownership, effective immediately in coordination with the U.S. government, noting that a cloud provider cannot resell systems it does not own. CNA on December 19 summarized analysts who said this could lengthen verification for Taiwan's server assemblers."
+      }
+    }
+  ],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "實體清單內容依聯邦公報公開檢閱版規則，經濟部回應依自由時報與中央社報導；緯創投資案依中央社與工商時報，未開啟公開資訊觀測站公告；核二內容依媒體報導，核安會原始公告未開啟；泰國投資數據來自單一媒體對演講的報導；宇川總投資為媒體估算。",
+    "en": "Entity List details come from the Federal Register public inspection copy of the rule, and the economy ministry's response from Liberty Times and CNA. Wistron's investments rely on CNA and Commercial Times rather than the exchange filings. Kuosheng details rely on media reports, not the regulator's notice. Thailand's investment figures come from one media account of the talk, and Yuchuan's total investment is a media estimate."
+  }
+}
