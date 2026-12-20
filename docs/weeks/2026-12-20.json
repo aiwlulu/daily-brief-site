@@ -1,26 +1,60 @@
 {
   "weekStart": "2026-12-20",
-  "generatedAt": "2026-12-19T12:06:22+00:00",
+  "generatedAt": "2026-12-20T13:30:00+00:00",
   "throughline": {
-    "zh": "美國新增 47 個出口管制實體，新加坡、台灣與馬來西亞條目合計 34 筆；緯創通過新竹與美墨越擴產，台電提送核二再運轉計畫，聯合國貿發會議指出泰國今年預估投資 75% 為數位基礎建設。",
-    "en": "The U.S. added 47 entities to its export blacklist, with 34 entries in Singapore, Taiwan and Malaysia; Wistron approved expansion in Hsinchu, the U.S., Mexico and Vietnam, Taipower submitted Kuosheng's restart plan, and UNCTAD said digital infrastructure is 75% of Thailand's projected investment this year."
+    "zh": "美國新增 47 個出口管制實體，台灣與東南亞條目占多數，智邦與德晉相繼回應；同週金居、金像電與緯創公布台灣與海外擴產，泰國則有數位基礎建設占今年預估投資 75% 的數字。",
+    "en": "The U.S. added 47 entities to its export blacklist, mostly in Taiwan and Southeast Asia, and Accton and Skardin responded; the same week Co-Tech, Gold Circuit and Wistron announced expansion at home and abroad, and UNCTAD put digital infrastructure at 75% of Thailand's projected investment this year."
   },
   "highlights": [
     {
       "id": "entity-list-ai-chip-diversion",
       "category": "global",
       "title": {
-        "zh": "美國實體清單新增 47 個實體",
-        "en": "U.S. adds 47 entities to its Entity List"
+        "zh": "美國實體清單新增 47 個實體，業者回應與查核延伸",
+        "en": "U.S. Entity List adds 47 entities as firms respond and checks widen"
       },
       "summary": {
-        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，多與 AI 晶片、伺服器轉運及雲端算力有關。經濟部表示將檢視涉案業者出口資料並實地訪查，部分業者已遭起訴。",
-        "en": "From December 18 the U.S. Commerce Department added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia, mostly tied to AI chip and server diversion and cloud compute. Taiwan's economy ministry said it will review the firms' export data and visit them, adding that some have been indicted."
+        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，經濟部將訪查涉案業者。智邦英文名被列為華運國際物流別名，智邦稱非列管實體並將申請更正；CNBC 另報導輝達要求雲端業者查核下游用戶。",
+        "en": "From December 18 the U.S. added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia, and Taiwan's economy ministry will visit the firms. Accton's English name appears as an alias of Fortune Global Logistics, which Accton says is an error it will ask to correct, and CNBC reported Nvidia asking cloud providers to vet downstream users."
       },
       "references": [
         {
           "date": "2026-12-20",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-21",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-21",
+          "storyId": 5
+        }
+      ]
+    },
+    {
+      "id": "taiwan-pcb-southeast-asia",
+      "category": "global",
+      "title": {
+        "zh": "台系電路板與材料業者的東南亞產能",
+        "en": "Taiwanese board and materials capacity in Southeast Asia"
+      },
+      "summary": {
+        "zh": "金居通過馬來西亞居林銅箔廠投資，上限約 130 億元，金像電泰國子公司擬以約 4.35 億泰銖購地建廠。泰鼎泰國子公司一廠 12 月 20 日起火，公司稱產能可移轉，初步評估無重大影響。",
+        "en": "Co-Tech approved a Kulim, Malaysia copper foil plant capped at about NT$13 billion, and Gold Circuit's Thai unit plans to buy land for about 435 million baht for a plant. A fire hit Tai Ding's Thai Plant 1 on December 20; the company says output can shift and sees no material impact on a preliminary basis."
+      },
+      "references": [
+        {
+          "date": "2026-12-21",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-21",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-21",
+          "storyId": 3
         }
       ]
     },

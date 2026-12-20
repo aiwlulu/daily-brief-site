@@ -1,0 +1,928 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-20T13:30:00Z",
+ "coverage": {
+  "focus": {
+   "zh": "金居馬來西亞銅箔廠、智邦與德晉回應實體清單、泰鼎泰國廠火災、金像電泰國購地與輝達要求雲端業者查核下游",
+   "en": "Co-Tech's Malaysian copper foil plant, Accton's and Skardin's responses to the Entity List, a fire at Tai Ding's Thai plant, Gold Circuit's Thai land purchase and Nvidia's downstream checks for cloud providers"
+  },
+  "approach": "facts-first"
+ },
+ "throughline": {
+  "zh": "12 月 18 日至 20 日，金居通過馬來西亞居林銅箔廠投資上限約 130 億元、金像電泰國子公司擬購地約 4.35 億泰銖，泰鼎泰國一廠則發生火災，台系電路板與材料業者的東南亞產能同時出現擴充與營運事件；出口管制方面，智邦與德晉回應實體清單列名，CNBC 也報導輝達要求雲端業者查核下游用戶，合規查核延伸到物流與算力出租環節。",
+  "en": "From December 18 to 20, Co-Tech approved a Malaysian copper foil plant capped at about NT$13 billion, Gold Circuit's Thai unit moved to buy land for about 435 million baht and a fire hit Tai Ding's Thai Plant 1, putting both expansion and an operational incident on Taiwanese board and materials makers' Southeast Asian capacity; on export controls, Accton and Skardin responded to their Entity List mentions and CNBC reported Nvidia asking cloud providers to vet downstream users, extending checks into logistics and compute rental."
+ },
+ "brief": [
+  {
+   "id": 1,
+   "text": {
+    "zh": "金居通過馬來西亞居林銅箔廠投資，上限約 130 億元，2027 年至 2029 年執行，公告未列產能。",
+    "en": "Co-Tech approved a Kulim, Malaysia copper foil plant capped at about NT$13 billion for 2027 to 2029, with no capacity disclosed."
+   }
+  },
+  {
+   "id": 2,
+   "text": {
+    "zh": "智邦英文名被列為華運國際物流別名，智邦稱非列管實體並將申請更正；德晉稱是前員工個人行為。",
+    "en": "Accton's English name is listed as an alias of Fortune Global Logistics; Accton says it is not listed and will seek a correction, and Skardin blames a former employee."
+   }
+  },
+  {
+   "id": 3,
+   "text": {
+    "zh": "泰鼎泰國子公司 Apex Circuit 一廠 12 月 20 日起火，一小時內控制無傷亡，公司稱產能可移轉。",
+    "en": "Fire hit Tai Ding's Apex Circuit Plant 1 in Thailand on December 20; contained in an hour with no injuries, and output can shift, the company says."
+   }
+  },
+  {
+   "id": 5,
+   "text": {
+    "zh": "CNBC：輝達要求雲端業者通報疑似出口違規並查核下游用戶；技嘉稱出貨送審約 14 道關卡。",
+    "en": "CNBC: Nvidia asks cloud providers to report suspected export breaches and vet downstream users; Gigabyte cites about 14 review checkpoints."
+   }
+  },
+  {
+   "id": 4,
+   "text": {
+    "zh": "金像電泰國子公司擬以約 4.35 億泰銖購買巴真武里府約 121.66 萊土地建廠。",
+    "en": "Gold Circuit's Thai unit plans to buy about 121.66 rai in Prachin Buri for about 435 million baht for a plant."
+   }
+  }
+ ],
+ "stories": [
+  {
+   "id": 1,
+   "topic": "co-tech-malaysia-copper-foil",
+   "category": "tech",
+   "pick": true,
+   "depth": "lead",
+   "title": {
+    "zh": "金居董事會通過馬來西亞吉打州居林銅箔廠投資，金額上限約 130 億元，2027 年至 2029 年執行",
+    "en": "Co-Tech's board approves a copper foil plant in Kulim, Kedah, Malaysia, capped at about NT$13 billion over 2027 to 2029"
+   },
+   "summary": {
+    "zh": "銅箔廠金居 12 月 18 日公告，董事會通過在馬來西亞吉打州居林工業區興建銅箔廠房並購置設備，預估金額上限約 130 億元，執行期間為 2027 年第一季至 2029 年第四季，資金來自自有資金與外部融資。公告稱投資是因應 AI、高速運算與高速傳輸產品對高階低粗糙度（HVLP）銅箔的需求，但未揭露新廠產能。",
+    "en": "Copper foil maker Co-Tech said on December 18 that its board approved building a copper foil plant and buying equipment in Kulim Industrial Park, Kedah, Malaysia, with spending capped at about NT$13 billion from the first quarter of 2027 to the fourth quarter of 2029, funded internally and by outside financing. The filing cites demand for high-grade, very low profile (HVLP) copper foil from AI, high-speed computing and high-speed transmission products, but gives no plant capacity."
+   },
+   "sections": [
+    {
+     "label": {
+      "zh": "產業背景與供應鏈",
+      "en": "Industry and supply-chain background"
+     },
+     "text": {
+      "zh": "HVLP 銅箔是高頻高速銅箔基板的材料，再由電路板廠製成 AI 伺服器與高速網通設備使用的多層板。鉅亨網 10 月 20 日報導，金居規劃在馬來西亞生產 HVLP4 等級銅箔，整體規劃年產能 3 萬噸，分兩期建置，第一期預計 2028 年第三至第四季開出、第二期 2029 年下半年啟動，當時估計投資 80 億至 100 億元，並規劃在台發行約 70 億元可轉換公司債；報導列出的目標客戶為在馬來西亞設廠的台光電，以及在泰國設廠的台燿、騰輝-KY 與聯茂等銅箔基板廠。",
+      "en": "HVLP copper foil is the conductor layer in high-frequency, high-speed copper clad laminates, which board makers turn into multilayer boards for AI servers and fast networking gear. Cnyes reported on October 20 that Co-Tech planned HVLP4-grade foil in Malaysia with total planned capacity of 30,000 tonnes a year in two phases, the first due in the third or fourth quarter of 2028 and the second starting in the second half of 2029, at an estimated NT$8 billion to NT$10 billion, funded partly by about NT$7 billion of convertible bonds in Taiwan; it named laminate makers Elite Material, with a Malaysian plant, and Taiwan Union Technology, Ventec and ITEQ, with Thai plants, as target customers."
+     }
+    },
+    {
+     "label": {
+      "zh": "公布數據與比較",
+      "en": "Published figures"
+     },
+     "text": {
+      "zh": "12 月 18 日公告的上限約 130 億元，高於 10 月報導估計的 80 億至 100 億元，執行期間也提前從 2027 年第一季開始，但公告未說明兩者差異是否來自產能或規格調整。FTNN 新聞網引述公司數據，金居 11 月營收 11.09 億元，年增 54.95%，前 11 月營收 107.23 億元，年增 50.41%，報導指出投資上限已超過前 11 月累計營收。",
+      "en": "The December 18 cap of about NT$13 billion is above the NT$8 billion to NT$10 billion estimate reported in October, and the spending window now starts in the first quarter of 2027; the filing does not say whether capacity or specifications changed. FTNN, citing company figures, reported November revenue of NT$1.109 billion, up 54.95% year on year, and January to November revenue of NT$10.723 billion, up 50.41%, noting that the cap exceeds revenue for the first 11 months."
+     }
+    }
+   ],
+   "metric": "130 億元",
+   "metricLabel": {
+    "zh": "馬來西亞銅箔廠投資上限",
+    "en": "Malaysia copper foil plant cap"
+   },
+   "confidence": {
+    "zh": "高",
+    "en": "High"
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "金居 · 重大訊息公告（Yahoo 股市轉載）",
+      "en": "Co-Tech · Exchange filing (Yahoo Finance reprint)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%87%91%E5%B1%85%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E9%80%9A%E9%81%8E%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E9%8A%85%E7%AE%94%E5%BB%A0%E6%8A%95%E8%B3%87%E8%A8%88%E7%95%AB-073019395.html",
+     "type": "First-hand"
+    },
+    {
+     "name": {
+      "zh": "中央社 · 金居馬來西亞投資計畫",
+      "en": "CNA · Co-Tech Malaysia investment plan"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612183010.aspx",
+     "type": "Second-hand"
+    },
+    {
+     "name": {
+      "zh": "鉅亨網 · 金居 HVLP4 擴產規劃",
+      "en": "Cnyes · Co-Tech HVLP4 capacity plan"
+     },
+     "url": "https://news.cnyes.com/news/id/6634187",
+     "type": "Second-hand"
+    },
+    {
+     "name": {
+      "zh": "FTNN 新聞網 · 金居營收與建廠",
+      "en": "FTNN · Co-Tech revenue and plant plan"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E8%91%A3%E4%BA%8B%E6%9C%83%E6%8B%8D%E6%9D%BF%E7%A0%B8130%E5%84%84-pcb%E9%8A%85%E7%AE%94%E5%A4%A7%E5%BB%A0-%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E6%9A%B4%E5%A2%9E5%E6%88%90-%E8%B5%B4%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%BB%BA%E5%BB%A0%E6%90%B6%E6%94%BBai%E5%95%86%E6%A9%9F-105000862.html",
+     "type": "Second-hand"
+    }
+   ],
+   "location": {
+    "zh": "專案地點：馬來西亞吉打州居林工業區（公告所列廠址）；10 月報導曾稱廠址位於檳城一帶。",
+    "en": "Project site: Kulim Industrial Park, Kedah, Malaysia (as stated in the filing); an October report had placed it near Penang."
+   },
+   "market": {
+    "eventDate": "2026-12-18",
+    "countries": {
+     "zh": "台灣；馬來西亞；泰國",
+     "en": "Taiwan; Malaysia; Thailand"
+    },
+    "industries": {
+     "zh": "PCB 材料；HVLP 銅箔；銅箔基板；AI 伺服器",
+     "en": "PCB materials; HVLP copper foil; copper clad laminates; AI servers"
+    },
+    "chain": {
+     "zh": "銅箔材料供應至銅箔基板與 PCB 載板，再到伺服器；海外投資",
+     "en": "Copper foil materials for laminates and boards, then servers; overseas investment"
+    },
+    "changes": {
+     "investment": {
+      "zh": "董事會通過馬來西亞銅箔廠投資，上限約 130 億元。",
+      "en": "The board approved a Malaysian copper foil plant capped at about NT$13 billion."
+     },
+     "demand": {
+      "zh": "公告稱 AI 與高速傳輸產品帶動 HVLP 銅箔需求，未提供數量。",
+      "en": "The filing cites AI and high-speed transmission demand for HVLP foil without volumes."
+     },
+     "fdi": {
+      "zh": "台灣業者對馬來西亞投資，執行期間 2027 年第一季至 2029 年第四季。",
+      "en": "A Taiwanese investment in Malaysia, to be spent from Q1 2027 to Q4 2029."
+     }
+    },
+    "facts": {
+     "relevance": {
+      "zh": "高階銅箔產能移往東南亞，靠近當地銅箔基板與電路板廠。",
+      "en": "High-end foil capacity moves to Southeast Asia, near regional laminate and board makers."
+     },
+     "timing": {
+      "zh": "12 月 18 日董事會通過，投資期間 2027 年至 2029 年。",
+      "en": "Board approval December 18; spending runs 2027 to 2029."
+     },
+     "unknowns": {
+      "zh": "公告未揭露產能、規格與分期時程，3 萬噸為 10 月媒體報導的規劃數字；營收數據依媒體轉述，未開啟公開資訊觀測站原始資料。",
+      "en": "The filing gives no capacity, specification or phasing; 30,000 tonnes is an October media figure, and revenue numbers come from media rather than the exchange's own data."
+     }
+    }
+   },
+   "metrics": [
+    {
+     "name": {
+      "zh": "投資金額上限",
+      "en": "Investment cap"
+     },
+     "current": 13.0,
+     "unit": "NTD billion",
+     "period": {
+      "zh": "2027 年第一季至 2029 年第四季",
+      "en": "Q1 2027 to Q4 2029"
+     },
+     "owner": {
+      "zh": "金居，重大訊息公告",
+      "en": "Co-Tech exchange filing"
+     },
+     "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%87%91%E5%B1%85%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E9%80%9A%E9%81%8E%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E9%8A%85%E7%AE%94%E5%BB%A0%E6%8A%95%E8%B3%87%E8%A8%88%E7%95%AB-073019395.html",
+     "kind": "規劃估算，公司公告",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "公告未列可比基期"
+    },
+    {
+     "name": {
+      "zh": "前 11 月營收",
+      "en": "January to November revenue"
+     },
+     "current": 10.723,
+     "unit": "NTD billion",
+     "period": {
+      "zh": "2026-01 至 2026-11",
+      "en": "Jan to Nov 2026"
+     },
+     "owner": {
+      "zh": "金居，由 FTNN 新聞網報導",
+      "en": "Co-Tech, reported by FTNN"
+     },
+     "sourceUrl": "https://tw.stock.yahoo.com/news/%E8%91%A3%E4%BA%8B%E6%9C%83%E6%8B%8D%E6%9D%BF%E7%A0%B8130%E5%84%84-pcb%E9%8A%85%E7%AE%94%E5%A4%A7%E5%BB%A0-%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E6%9A%B4%E5%A2%9E5%E6%88%90-%E8%B5%B4%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%BB%BA%E5%BB%A0%E6%90%B6%E6%94%BBai%E5%95%86%E6%A9%9F-105000862.html",
+     "kind": "公司實績，媒體轉述",
+     "comparison": "YoY",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": 0.5041,
+     "baseStatus": "報導未列去年同期金額"
+    },
+    {
+     "name": {
+      "zh": "規劃年產能",
+      "en": "Planned annual capacity"
+     },
+     "current": 30000,
+     "unit": "噸",
+     "period": {
+      "zh": "10 月報導規劃",
+      "en": "October reported plan"
+     },
+     "owner": {
+      "zh": "鉅亨網報導",
+      "en": "Cnyes report"
+     },
+     "sourceUrl": "https://news.cnyes.com/news/id/6634187",
+     "kind": "規劃估算，媒體報導",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "12 月公告未列產能"
+    }
+   ],
+   "ceoView": {
+    "zh": "新廠鎖定 AI 伺服器與高速網通用的高階銅箔，地點靠近在馬來西亞與泰國設廠的銅箔基板業者，屬於電路板材料端的區域產能擴充。對供應製程電源與量測設備的業者而言，值得追問的是銅箔電解製程的用電與整流設備規格、2027 年起的設備採購時點，以及產能是否仍維持報導中的 3 萬噸；公告未列產能與分期，目前不足以據此估計設備需求。",
+    "en": "The plant targets high-grade foil for AI servers and fast networking and sits near laminate makers with Malaysian and Thai plants, a regional capacity addition at the board-materials stage. For suppliers of process power and measurement equipment, worth asking is what power and rectifier specifications the electrolytic foil lines need, when equipment buying starts from 2027, and whether capacity is still the reported 30,000 tonnes; with no capacity or phasing in the filing, equipment demand cannot yet be estimated."
+   }
+  },
+  {
+   "id": 2,
+   "topic": "bis-entity-list-ai-chip-diversion",
+   "category": "taiwan",
+   "pick": true,
+   "depth": "lead",
+   "title": {
+    "zh": "追蹤：智邦英文名被列為華運國際物流別名，智邦稱非列管實體並將申請美方更正；德晉稱列名源於前員工個人行為",
+    "en": "Follow-up: Accton's English name appears as an alias of listed Fortune Global Logistics; Accton says it is not a listed entity and will seek a correction, while Skardin blames a former employee"
+   },
+   "summary": {
+    "zh": "美國 12 月 18 日生效的實體清單新增條目中，華運國際物流的別名包含「Accton Technology Corporation」，與網通設備廠智邦英文名稱相同。智邦 12 月 19 日晚間發布重大訊息，表示公司並非列管實體、與華運無持股或控制關係，已暫停華運承作的倉儲與報關運輸作業，將向美國產業安全局申請刪除該別名；德晉科技同日表示，事由為今年 7 月已遭免職的前員工私人行為，將委任律師尋求移出清單。",
+    "en": "Among the Entity List additions effective December 18, the entry for Fortune Global Logistics lists \"Accton Technology Corporation\" as an alias, the same English name as network equipment maker Accton. In a filing on the evening of December 19, Accton said it is not a listed entity and has no equity or control ties to Fortune Global, has stopped all warehousing, customs and transport work Fortune did for it, and will ask the U.S. Bureau of Industry and Security to remove the alias; the same day Skardin Industrial said its listing stems from the private conduct of a former employee dismissed in July and that it will hire counsel to seek removal."
+   },
+   "sections": [
+    {
+     "label": {
+      "zh": "產業背景與供應鏈",
+      "en": "Industry and supply-chain background"
+     },
+     "text": {
+      "zh": "聯邦公報公開檢閱版規則中，華運國際物流條目列出 4 個別名與 7 處地址，分布在桃園大園、八德，新北與台北，許可要求涵蓋所有受出口管理規則管轄的品項，審查採推定拒絕。中央社報導，智邦與華運只有兩項合約：一是桃園自由貿易港區倉庫租約，金額約 4.53 億元，於 2025 年 12 月公告；二是報關與運輸服務，智邦稱已改由其他合規物流業者承接，營運不受影響。德晉的條目列出「Dejin Technology」等別名與新北、高雄加工出口區、台南及台北 4 處地址，公司表示其 AI 業務是資料中心機房與廠房的租賃與維運。",
+      "en": "In the Federal Register public inspection copy, the Fortune Global Logistics entry lists four aliases and seven addresses in Taoyuan's Dayuan and Bade districts, New Taipei and Taipei, with a license required for all items subject to export rules and a presumption of denial. CNA reported that Accton's only dealings with Fortune are two contracts: a warehouse lease in the Taoyuan Free Trade Zone worth about NT$453 million, disclosed in December 2025, and customs and transport services, which Accton says other compliant logistics firms have taken over without affecting operations. Skardin's entry lists aliases including Dejin Technology and four addresses in New Taipei, the Kaohsiung Export Processing Zone, Tainan and Taipei; the company says its AI business is leasing and operating data center buildings and facilities."
+     }
+    },
+    {
+     "label": {
+      "zh": "各方說法",
+      "en": "What the parties said"
+     },
+     "text": {
+      "zh": "智邦表示公司獨立經營，並非華運的別名、子公司或關係企業，將委任美國出口管制律師向產業安全局最終用戶審查委員會申請刪除別名欄位中的公司名稱。一名物流業人士向中央社表示，華運主要是智邦的報關行與房東，別名可能是誤植。德晉在重大訊息中稱從未從事未經授權的管制晶片或伺服器出口與轉運，評估列名對財務與業務無重大影響。同一規則也列入優必達台灣與日本的 Ubitus KK，風傳媒報導優必達 2024 年 3 月宣布獲輝達投資但未公布金額，報導未取得優必達回應。",
+      "en": "Accton said it is independently run and is not an alias, subsidiary or affiliate of Fortune, and that it will hire U.S. export control counsel to ask BIS's End-User Review Committee to remove its name from the alias field. A logistics industry source told CNA that Fortune mainly served as Accton's customs broker and landlord and that the alias was likely a mix-up. Skardin said in its filing that it has never exported or transshipped controlled chips or servers without authorization and expects no material financial or business impact. The same rule lists Ubitus Taiwan and Japan's Ubitus KK; Storm Media reported that Ubitus announced an Nvidia investment in March 2024 without disclosing the amount, and carried no response from Ubitus."
+     }
+    }
+   ],
+   "metric": "4 個別名",
+   "metricLabel": {
+    "zh": "華運條目列出的別名",
+    "en": "Aliases on the Fortune Global entry"
+   },
+   "confidence": {
+    "zh": "高",
+    "en": "High"
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "聯邦公報 · 實體清單新增規則（公開檢閱版）",
+      "en": "Federal Register · Entity List additions (public inspection)"
+     },
+     "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+     "type": "First-hand"
+    },
+    {
+     "name": {
+      "zh": "中央社 · 智邦與德晉回應",
+      "en": "CNA · Accton and Skardin responses"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612190163.aspx",
+     "type": "Second-hand"
+    },
+    {
+     "name": {
+      "zh": "風傳媒 · 優必達台日公司入列",
+      "en": "Storm Media · Ubitus Taiwan and Japan listed"
+     },
+     "url": "https://www.storm.mg/article/11192637",
+     "type": "Second-hand"
+    }
+   ],
+   "market": {
+    "eventDate": "2026-12-19",
+    "countries": {
+     "zh": "台灣；美國；日本",
+     "en": "Taiwan; United States; Japan"
+    },
+    "industries": {
+     "zh": "網通設備；AI 伺服器；物流與報關；資料中心",
+     "en": "Networking equipment; AI servers; logistics and customs; data centers"
+    },
+    "chain": {
+     "zh": "網通設備與伺服器出貨物流，出口管制與投資政策",
+     "en": "Networking and server shipment logistics; export controls and investment policy"
+    },
+    "changes": {
+     "investment": {
+      "zh": "未揭露相關內容。",
+      "en": "None was disclosed."
+     },
+     "demand": {
+      "zh": "智邦已改由其他物流業者承接倉儲、報關與運輸。",
+      "en": "Accton has moved warehousing, customs and transport to other logistics firms."
+     },
+     "fdi": {
+      "zh": "未揭露相關內容。",
+      "en": "None was disclosed."
+     }
+    },
+    "facts": {
+     "relevance": {
+      "zh": "出口管制條目的別名牽涉一家未被列管的上市網通廠，物流與報關環節的合規查核受到關注。",
+      "en": "An alias in a listing touches an unlisted networking maker, drawing attention to compliance checks in logistics and customs."
+     },
+     "timing": {
+      "zh": "規則 12 月 18 日生效、12 月 22 日刊登公報；智邦與德晉 12 月 19 日發布重大訊息。",
+      "en": "Rule effective December 18 and published December 22; Accton and Skardin filed statements on December 19."
+     },
+     "unknowns": {
+      "zh": "產業安全局未說明華運條目為何列入智邦英文名，也未回應更正申請；德晉與智邦的說法為公司單方陳述，能否移出或更正取決於美方審查。",
+      "en": "BIS has not explained why Accton's English name is on the Fortune entry or responded to any request; Skardin's and Accton's accounts are their own, and removal or correction depends on U.S. review."
+     }
+    }
+   },
+   "metrics": [
+    {
+     "name": {
+      "zh": "華運條目別名",
+      "en": "Aliases on Fortune Global entry"
+     },
+     "current": 4,
+     "unit": "項",
+     "period": {
+      "zh": "2026 年 12 月 18 日生效規則",
+      "en": "Rule effective Dec 18, 2026"
+     },
+     "owner": {
+      "zh": "美國商務部產業安全局，聯邦公報公開檢閱版",
+      "en": "U.S. Commerce Department BIS, Federal Register public inspection copy"
+     },
+     "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+     "kind": "官方陳述",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "依規則條目計算"
+    },
+    {
+     "name": {
+      "zh": "華運條目地址",
+      "en": "Addresses on Fortune Global entry"
+     },
+     "current": 7,
+     "unit": "處",
+     "period": {
+      "zh": "2026 年 12 月 18 日生效規則",
+      "en": "Rule effective Dec 18, 2026"
+     },
+     "owner": {
+      "zh": "美國商務部產業安全局，聯邦公報公開檢閱版",
+      "en": "U.S. Commerce Department BIS, Federal Register public inspection copy"
+     },
+     "sourceUrl": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+     "kind": "官方陳述",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "依規則條目計算"
+    },
+    {
+     "name": {
+      "zh": "智邦與華運倉庫租約",
+      "en": "Accton warehouse lease with Fortune"
+     },
+     "current": 0.453,
+     "unit": "NTD billion",
+     "period": {
+      "zh": "2025 年 12 月公告合約",
+      "en": "Contract disclosed Dec 2025"
+     },
+     "owner": {
+      "zh": "智邦，由中央社報導",
+      "en": "Accton, reported by CNA"
+     },
+     "sourceUrl": "https://www.cna.com.tw/news/afe/202612190163.aspx",
+     "kind": "媒體引述，公司說明",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "單一合約金額"
+    }
+   ],
+   "ceoView": {
+    "zh": "事件顯示出口管制條目可能透過別名牽動未被列管的網通與伺服器業者，物流、報關與倉儲環節成為查核重點。對銷售資料中心電源與量測設備的業者而言，值得追問的是客戶與其物流、報關夥伴是否出現在名單別名欄位，以及出貨前的名單比對是否涵蓋別名；智邦的更正申請與德晉的移除申請結果都未確定，不宜據此判斷個別客戶。",
+    "en": "The case shows a listing can reach an unlisted networking or server maker through an alias, putting logistics, customs and warehousing under scrutiny. For sellers of data-center power and measurement equipment, worth asking is whether customers or their logistics and customs partners appear in alias fields and whether pre-shipment screening checks aliases; the outcome of Accton's correction request and Skardin's removal effort is unknown, so it is no basis for judging individual customers."
+   }
+  },
+  {
+   "id": 3,
+   "topic": "tai-ding-apex-thailand-fire",
+   "category": "global",
+   "pick": true,
+   "depth": "lead",
+   "title": {
+    "zh": "泰鼎-KY 泰國子公司 Apex Circuit 一廠 12 月 20 日起火，一小時內控制無人傷亡，公司稱受影響產能可移轉",
+    "en": "Fire hits Tai Ding's Apex Circuit Plant 1 in Thailand on December 20; contained within an hour with no injuries, and the company says output can shift"
+   },
+   "summary": {
+    "zh": "印刷電路板廠泰鼎-KY 12 月 20 日公告，泰國子公司 Apex Circuit (Thailand) 一廠當地時間中午 12 時 30 分發生火災，在消防協助下一小時內控制，無人員傷亡。公司正評估廠房與生產設備損失並辦理保險理賠，表示受影響產能可移至其他廠區，初步評估對整體生產、出貨與財務業務尚無重大影響；公告未列損失金額與起火原因。",
+    "en": "Printed circuit board maker Tai Ding said on December 20 that a fire broke out at 12:30 local time at Plant 1 of its Thai subsidiary Apex Circuit (Thailand) and was brought under control within an hour with firefighters' help, with no injuries. The company is assessing damage to buildings and production equipment and filing insurance claims, says affected output can move to other plants, and on a preliminary basis expects no material effect on production, shipments, finances or business; the filing gives no loss estimate or cause."
+   },
+   "sections": [
+    {
+     "label": {
+      "zh": "產業背景與供應鏈",
+      "en": "Industry and supply-chain background"
+     },
+     "text": {
+      "zh": "中央社 2024 年 10 月報導，泰鼎在泰國經營逾 20 年，被稱為泰國最大的台系印刷電路板供應商，當時月產能上限約 100 萬平方公尺；同月泰鼎與南韓 Isu Petasys 合資成立 ISU-APEX，泰鼎持股 15%，雙方在伺服器業務合作，並藉此進入高層數電路板市場。泰國近年聚集多家台系電路板廠，同週金像電泰國子公司公告購地建廠，敬鵬也通過參與泰國子公司現金增資。",
+      "en": "CNA reported in October 2024 that Tai Ding had operated in Thailand for more than 20 years, was described as the largest Taiwanese PCB supplier there, and had maximum monthly capacity of about 1 million square meters; that month it formed ISU-APEX with South Korea's Isu Petasys, holding 15%, to cooperate on server boards and enter the high-layer-count board market. Several Taiwanese board makers have clustered in Thailand; the same week Gold Circuit's Thai unit announced a land purchase for a plant, and Chin Poon approved joining a capital increase at its Thai subsidiary."
+     }
+    },
+    {
+     "label": {
+      "zh": "事件經過與公司說明",
+      "en": "What happened and what the company said"
+     },
+     "text": {
+      "zh": "公告由發言人吳森田代子公司發布，稱廠房與生產設備均有投保火險，公司正配合當地單位調查起火原因並加強廠區安全管理。公告未說明一廠位於泰國哪個地區、主要生產的產品類別、停工範圍與復工時程，也未量化產能移轉比例。",
+      "en": "Spokesperson Wu Sen-tien issued the filing on the subsidiary's behalf, saying buildings and equipment are covered by fire insurance and that the company is working with local authorities on the cause while tightening site safety. The filing does not say where in Thailand Plant 1 is, what it mainly makes, how much of it stopped, when it will restart or how much output will be shifted."
+     }
+    }
+   ],
+   "metric": "1 小時",
+   "metricLabel": {
+    "zh": "火勢控制所需時間",
+    "en": "Time to bring the fire under control"
+   },
+   "confidence": {
+    "zh": "中",
+    "en": "Medium"
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "泰鼎-KY · 子公司火災重大訊息（Yahoo 股市轉載）",
+      "en": "Tai Ding · Subsidiary fire filing (Yahoo Finance reprint)"
+     },
+     "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BB%A3%E9%87%8D%E8%A6%81%E5%AD%90%E5%85%AC%E5%8F%B8-apex-circuit-thailand-112711408.html",
+     "type": "First-hand"
+    },
+    {
+     "name": {
+      "zh": "中央社 · 泰鼎與 Isu Petasys 合資（2024 年 10 月）",
+      "en": "CNA · Tai Ding and Isu Petasys joint venture (Oct 2024)"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202410140209.aspx",
+     "type": "Second-hand"
+    }
+   ],
+   "location": {
+    "zh": "事故廠區：泰國 Apex Circuit (Thailand) 一廠；公告未列城市。",
+    "en": "Incident site: Apex Circuit (Thailand) Plant 1, Thailand; the filing gives no city."
+   },
+   "market": {
+    "eventDate": "2026-12-20",
+    "countries": {
+     "zh": "泰國；台灣；南韓",
+     "en": "Thailand; Taiwan; South Korea"
+    },
+    "industries": {
+     "zh": "印刷電路板；伺服器板；電子製造",
+     "en": "Printed circuit boards; server boards; electronics manufacturing"
+    },
+    "chain": {
+     "zh": "PCB 載板製造，供應伺服器與電子產品",
+     "en": "PCB and board manufacturing supplying servers and electronics"
+    },
+    "changes": {
+     "investment": {
+      "zh": "未揭露相關內容。",
+      "en": "None was disclosed."
+     },
+     "demand": {
+      "zh": "公司稱受影響產能可移至其他廠區，未量化。",
+      "en": "The company says affected output can move to other plants, without figures."
+     },
+     "fdi": {
+      "zh": "未揭露相關內容。",
+      "en": "None was disclosed."
+     }
+    },
+    "facts": {
+     "relevance": {
+      "zh": "泰國為台系電路板廠的重要生產基地，單一廠區事故的影響取決於產能移轉能力。",
+      "en": "Thailand is a major base for Taiwanese board makers, and the effect of one plant's fire depends on how output can be shifted."
+     },
+     "timing": {
+      "zh": "12 月 20 日中午起火，一小時內控制；損失與理賠仍在評估。",
+      "en": "Fire started at midday December 20 and was contained within an hour; losses and claims are still being assessed."
+     },
+     "unknowns": {
+      "zh": "公告未列損失金額、起火原因、受影響產品與復工時程，「無重大影響」為公司初步評估；月產能為 2024 年報導數字，未必反映現況；未開啟公開資訊觀測站原始公告。",
+      "en": "No loss amount, cause, affected products or restart timetable were given, and \"no material impact\" is the company's preliminary view; the monthly capacity figure is from 2024 and may be outdated; the original exchange filing was read via a reprint."
+     }
+    }
+   },
+   "metrics": [
+    {
+     "name": {
+      "zh": "火勢控制時間",
+      "en": "Time to contain the fire"
+     },
+     "current": 1,
+     "unit": "小時",
+     "period": {
+      "zh": "2026 年 12 月 20 日事故",
+      "en": "Dec 20, 2026 incident"
+     },
+     "owner": {
+      "zh": "泰鼎-KY，重大訊息公告",
+      "en": "Tai Ding exchange filing"
+     },
+     "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BB%A3%E9%87%8D%E8%A6%81%E5%AD%90%E5%85%AC%E5%8F%B8-apex-circuit-thailand-112711408.html",
+     "kind": "官方陳述，公司公告",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "單一事件"
+    },
+    {
+     "name": {
+      "zh": "月產能上限（2024 年報導）",
+      "en": "Maximum monthly capacity (2024 report)"
+     },
+     "current": 1000000,
+     "unit": "平方公尺／月",
+     "period": {
+      "zh": "2024 年 10 月報導",
+      "en": "As reported Oct 2024"
+     },
+     "owner": {
+      "zh": "中央社報導",
+      "en": "CNA report"
+     },
+     "sourceUrl": "https://www.cna.com.tw/news/afe/202410140209.aspx",
+     "kind": "媒體引述，背景數據",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "2024 年數字，非本次事件"
+    }
+   ],
+   "ceoView": {
+    "zh": "事故發生在台系電路板廠集中的泰國，公司稱產能可移轉且初步評估影響有限，屬於單一廠區的營運事件。對供應電子製造測試量測與電源設備的業者而言，值得追問的是受損設備是否需要更換、保險理賠與重建時程，以及一廠原本承接的產品類別；目前損失與停工範圍未公布，不足以判斷設備補充需求。",
+    "en": "The fire hit a plant in Thailand's cluster of Taiwanese board makers, and the company says output can shift with limited impact on a preliminary basis, making it a single-site operational event. For suppliers of test, measurement and power equipment to electronics makers, worth asking is whether damaged tools need replacing, how long insurance claims and rebuilding take, and what products Plant 1 made; with losses and downtime undisclosed, replacement demand cannot be judged."
+   }
+  },
+  {
+   "id": 4,
+   "topic": "gold-circuit-thailand-land",
+   "category": "global",
+   "pick": false,
+   "depth": "standard",
+   "title": {
+    "zh": "金像電泰國子公司擬購巴真武里府土地約 121.66 萊，總價約 4.35 億泰銖，用於建廠",
+    "en": "Gold Circuit's Thai unit plans to buy about 121.66 rai in Prachin Buri for around 435 million baht to build a plant"
+   },
+   "summary": {
+    "zh": "電路板廠金像電 12 月 18 日公告，泰國子公司 GCE (Thailand) 擬向 304 Industrial Park 7 公司購買巴真武里府 568 號地塊，面積約 121.66 萊（約 19.46 萬平方公尺），每萊 358 萬泰銖，總價約 4.35 億泰銖，中央社換算約新台幣 4.22 億元，用途為興建廠房。報導未說明新廠產品、產能、投資總額與時程。",
+    "en": "Board maker Gold Circuit said on December 18 that its Thai unit GCE (Thailand) plans to buy Plot 568 in Prachin Buri province from 304 Industrial Park 7 Co., about 121.66 rai (roughly 194,600 square meters) at 3.58 million baht per rai, for about 435 million baht, or about NT$422 million by CNA's conversion, to build a plant. The report does not give the plant's products, capacity, total investment or timetable."
+   },
+   "sections": [
+    {
+     "label": {
+      "zh": "產業背景與供應鏈",
+      "en": "Industry and supply-chain background"
+     },
+     "text": {
+      "zh": "金像電是伺服器與網通設備的電路板供應商，本次交易的賣方為 304 Industrial Park 7 公司。同週台系電路板與材料業者在東南亞的消息還包括敬鵬參與泰國子公司增資、金居通過馬來西亞銅箔廠投資，以及泰鼎泰國一廠火災。本次購地只交代土地與價格，後續建廠金額須待公司另行公告。",
+      "en": "Gold Circuit supplies boards for servers and networking equipment, and the seller in this deal is 304 Industrial Park 7 Co. Other news the same week from Taiwanese board and materials makers in Southeast Asia includes Chin Poon's capital increase at its Thai unit, Co-Tech's Malaysian copper foil plant and the fire at Tai Ding's Thai Plant 1. This filing covers only the land and its price; construction spending would need a separate announcement."
+     }
+    }
+   ],
+   "metric": "121.66 萊",
+   "metricLabel": {
+    "zh": "購地面積",
+    "en": "Land area"
+   },
+   "confidence": {
+    "zh": "中",
+    "en": "Medium"
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "中央社 · 金像電泰國子公司購地",
+      "en": "CNA · Gold Circuit Thai unit land purchase"
+     },
+     "url": "https://www.cna.com.tw/news/afe/202612183009.aspx",
+     "type": "Second-hand"
+    }
+   ],
+   "location": {
+    "zh": "專案地點：泰國巴真武里府 568 號地塊，賣方為 304 Industrial Park 7 公司（擬建廠址）。",
+    "en": "Project site: Plot 568, Prachin Buri province, Thailand, sold by 304 Industrial Park 7 Co. (planned plant site)."
+   },
+   "market": {
+    "eventDate": "2026-12-18",
+    "countries": {
+     "zh": "泰國；台灣",
+     "en": "Thailand; Taiwan"
+    },
+    "industries": {
+     "zh": "印刷電路板；伺服器板；網通",
+     "en": "Printed circuit boards; server boards; networking"
+    },
+    "chain": {
+     "zh": "PCB 載板製造，供應伺服器；海外投資",
+     "en": "PCB manufacturing for servers; overseas investment"
+    },
+    "changes": {
+     "investment": {
+      "zh": "購地約 4.35 億泰銖，約新台幣 4.22 億元。",
+      "en": "Land purchase of about 435 million baht, about NT$422 million."
+     },
+     "demand": {
+      "zh": "未揭露相關內容。",
+      "en": "None was disclosed."
+     },
+     "fdi": {
+      "zh": "台灣業者在泰國購地建廠。",
+      "en": "A Taiwanese firm buys land in Thailand for a plant."
+     }
+    },
+    "facts": {
+     "relevance": {
+      "zh": "台系電路板廠持續在泰國擴充廠地。",
+      "en": "Taiwanese board makers keep adding plant land in Thailand."
+     },
+     "timing": {
+      "zh": "12 月 18 日公告董事會決議。",
+      "en": "Board decision announced December 18."
+     },
+     "unknowns": {
+      "zh": "僅有中央社報導，未開啟公司公告；新廠產品、產能、建廠金額與時程均未公布。",
+      "en": "Only CNA's report was read, not the filing; products, capacity, construction spending and timing were not disclosed."
+     }
+    }
+   },
+   "metrics": [
+    {
+     "name": {
+      "zh": "購地金額",
+      "en": "Land purchase price"
+     },
+     "current": 0.422,
+     "unit": "NTD billion",
+     "period": {
+      "zh": "2026 年 12 月 18 日決議",
+      "en": "Decision of Dec 18, 2026"
+     },
+     "owner": {
+      "zh": "金像電，由中央社報導並換算",
+      "en": "Gold Circuit, reported and converted by CNA"
+     },
+     "sourceUrl": "https://www.cna.com.tw/news/afe/202612183009.aspx",
+     "kind": "媒體引述，約 4.35 億泰銖",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "單筆交易"
+    },
+    {
+     "name": {
+      "zh": "購地總價（泰銖）",
+      "en": "Land price in baht"
+     },
+     "current": 435000000,
+     "unit": "泰銖",
+     "period": {
+      "zh": "2026 年 12 月 18 日決議",
+      "en": "Decision of Dec 18, 2026"
+     },
+     "owner": {
+      "zh": "金像電，由中央社報導",
+      "en": "Gold Circuit, reported by CNA"
+     },
+     "sourceUrl": "https://www.cna.com.tw/news/afe/202612183009.aspx",
+     "kind": "媒體引述，約 121.66 萊、每萊 358 萬泰銖",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "單筆交易"
+    }
+   ],
+   "ceoView": {
+    "zh": "購地顯示伺服器電路板產能持續在泰國擴充，但目前只有土地交易。對供應電子製造電源與測試設備的業者而言，值得追問的是新廠建置與設備進駐時程、產品是否為高層數伺服器板，以及當地供電條件；建廠金額與產能未公布，現階段無法推估設備規模。",
+    "en": "The purchase points to continued server-board capacity growth in Thailand, though so far it is only a land deal. For suppliers of power and test equipment to electronics makers, worth asking is when construction and tool move-in happen, whether the plant will make high-layer server boards, and what local power supply looks like; with no construction budget or capacity disclosed, equipment scale cannot yet be estimated."
+   }
+  },
+  {
+   "id": 5,
+   "topic": "nvidia-neocloud-downstream-vetting",
+   "category": "global",
+   "pick": false,
+   "depth": "standard",
+   "title": {
+    "zh": "CNBC：輝達要求出租算力的雲端業者通報疑似出口管制違規，並查核下游再下一層用戶",
+    "en": "CNBC: Nvidia asks AI cloud providers to report suspected export breaches and vet their customers' customers"
+   },
+   "summary": {
+    "zh": "CNBC 12 月 18 日依其審閱的文件報導，輝達要求出租其晶片算力的雲端業者通報疑似違反出口管制的情況，查核直接客戶以外的下游用戶並在輝達要求時提供紀錄，美國境外的業者須使用輝達 Fleet Intelligence 追蹤工具。輝達拒絕置評，美國商務部產業安全局未回應；技嘉董事長葉培城同日接受採訪時表示，旗下算力出貨送審約有 14 道關卡、至少 10 週。",
+    "en": "CNBC reported on December 18, based on documents it reviewed, that Nvidia is asking cloud providers that rent out its chips to report suspected export control breaches, to vet users beyond their direct customers and provide records on request, and that providers outside the U.S. must use Nvidia's Fleet Intelligence tracking tool. Nvidia declined to comment and BIS did not respond; separately, Gigabyte chairman Yeh Pei-cheng said in an interview published December 19 that its compute export approvals pass about 14 checkpoints and take at least 10 weeks."
+   },
+   "sections": [
+    {
+     "label": {
+      "zh": "產業背景與供應鏈",
+      "en": "Industry and supply-chain background"
+     },
+     "text": {
+      "zh": "TNW 轉述 CNBC 報導，相關文件是在美國限制中國企業遠端使用先進 AI 晶片的規則於 11 月 19 日生效後發出；新加坡晶片經銷商 SourceIT 一名業務表示，客戶身分查核流程變得更長，部分未具名的晶片賣家則表示，若算力出租給中國企業將不供應 GPU。商業周刊報導、科技新報轉載的採訪中，技嘉旗下算力業務稱每次出口審查成本逾 100 萬元由公司吸收，並稱輝達自 2025 年 12 月起要求客戶提供資料中心座標或接受現場查核、每兩個月抽查一次，公司另以 IP 監控偵測轉租。",
+      "en": "TNW, relaying CNBC, said the documents were shared after a U.S. rule restricting Chinese companies' remote access to advanced AI chips took effect on November 19; a salesperson at Singapore chip reseller SourceIT described longer know-your-customer checks, and some unnamed chip sellers said they would not supply GPUs if capacity is rented to Chinese firms. In a Business Weekly interview reprinted by TechNews, Gigabyte's compute business said each export review costs more than NT$1 million, borne by the company, that Nvidia has required data center coordinates or on-site checks with spot checks every two months since December 2025, and that it monitors IP addresses to detect subleasing."
+     }
+    }
+   ],
+   "metric": "14 道",
+   "metricLabel": {
+    "zh": "技嘉稱算力出貨送審關卡",
+    "en": "Export review checkpoints cited by Gigabyte"
+   },
+   "confidence": {
+    "zh": "中",
+    "en": "Medium"
+   },
+   "sources": [
+    {
+     "name": {
+      "zh": "TNW · 轉述 CNBC 輝達雲端業者文件報導",
+      "en": "TNW · Relaying CNBC on Nvidia cloud provider documents"
+     },
+     "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+     "type": "Second-hand"
+    },
+    {
+     "name": {
+      "zh": "科技新報 · 技嘉算力中心與出貨審查（轉載商業周刊）",
+      "en": "TechNews · Gigabyte compute center and export reviews (Business Weekly reprint)"
+     },
+     "url": "https://technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+     "type": "Second-hand"
+    }
+   ],
+   "market": {
+    "eventDate": "2026-12-18",
+    "countries": {
+     "zh": "美國；新加坡；台灣；中國",
+     "en": "United States; Singapore; Taiwan; China"
+    },
+    "industries": {
+     "zh": "AI 晶片；雲端算力；資料中心；伺服器",
+     "en": "AI chips; cloud compute; data centers; servers"
+    },
+    "chain": {
+     "zh": "晶片與伺服器出貨至資料中心算力，出口管制與投資政策",
+     "en": "Chips and servers shipped to data-center compute; export controls and investment policy"
+    },
+    "changes": {
+     "investment": {
+      "zh": "未揭露相關內容。",
+      "en": "None was disclosed."
+     },
+     "demand": {
+      "zh": "雲端業者須查核下游用戶並保存紀錄，部分賣家表示不供貨給轉租中國企業的業者。",
+      "en": "Cloud providers must vet downstream users and keep records; some sellers say they will not supply providers renting to Chinese firms."
+     },
+     "fdi": {
+      "zh": "未揭露相關內容。",
+      "en": "None was disclosed."
+     }
+    },
+    "facts": {
+     "relevance": {
+      "zh": "出租 GPU 算力的雲端業者與台灣伺服器業者的合規查核範圍擴大到下游用戶。",
+      "en": "Compliance checks for GPU cloud renters and Taiwanese server firms now extend to downstream users."
+     },
+     "timing": {
+      "zh": "CNBC 12 月 18 日報導；美國遠端存取規則 11 月 19 日生效。",
+      "en": "CNBC reported December 18; the U.S. remote access rule took effect November 19."
+     },
+     "unknowns": {
+      "zh": "內容依 CNBC 審閱的文件，經 TNW 轉述，CNBC 原文未開啟，輝達未證實；未具名業者的說法無法查證；技嘉的關卡數與成本為公司說法。",
+      "en": "The account rests on documents CNBC reviewed, relayed by TNW; CNBC's article was not opened and Nvidia has not confirmed it; unnamed sellers' remarks cannot be checked, and Gigabyte's figures are its own."
+     }
+    }
+   },
+   "metrics": [
+    {
+     "name": {
+      "zh": "出貨送審關卡",
+      "en": "Export review checkpoints"
+     },
+     "current": 14,
+     "unit": "項",
+     "period": {
+      "zh": "2026 年 12 月採訪",
+      "en": "Dec 2026 interview"
+     },
+     "owner": {
+      "zh": "技嘉，由商業周刊報導",
+      "en": "Gigabyte, reported by Business Weekly"
+     },
+     "sourceUrl": "https://technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+     "kind": "媒體引述，公司說法",
+     "comparison": "無",
+     "base": null,
+     "basePeriod": null,
+     "reportedRate": null,
+     "baseStatus": "來源未列可比基期"
+    }
+   ],
+   "ceoView": {
+    "zh": "報導顯示 GPU 算力的合規責任正往雲端業者與下游用戶延伸，東南亞與台灣的算力出租業者查核成本與時間增加。對供應資料中心電源與量測設備的業者而言，值得追問的是客戶的資料中心專案是否因審查拉長而延後、新加坡與馬來西亞算力業者的設備採購節奏，以及輝達文件是否正式公布；目前內容來自未公開文件的轉述，尚不足以判斷需求變化。",
+    "en": "The reports suggest compliance duties for GPU compute are extending to cloud providers and their downstream users, adding cost and time for compute renters in Southeast Asia and Taiwan. For suppliers of data-center power and measurement equipment, worth asking is whether customers' data center projects slip as reviews lengthen, how Singapore and Malaysia compute providers pace equipment buying, and whether Nvidia's documents are made public; the account relays unpublished documents, too thin to judge any change in demand."
+   }
+  }
+ ],
+ "deep": [
+  {
+   "id": 1,
+   "question": {
+    "zh": "金居 12 月公告與 10 月報導的規劃有何不同？",
+    "en": "How does Co-Tech's December filing differ from the October plan?"
+   },
+   "text": {
+    "zh": "10 月報導的規劃為檳城一帶、年產 3 萬噸 HVLP4 銅箔、估計投資 80 億至 100 億元，第一期 2028 年下半年開出；12 月公告的廠址為吉打州居林工業區，金額上限約 130 億元，執行期間 2027 年第一季至 2029 年第四季，但未列產能與分期。",
+    "en": "The October report described a plant near Penang with 30,000 tonnes a year of HVLP4 foil, an estimated NT$8 billion to NT$10 billion and first output in the second half of 2028; the December filing names Kulim Industrial Park in Kedah, a cap of about NT$13 billion and spending from Q1 2027 to Q4 2029, without capacity or phasing."
+   }
+  },
+  {
+   "id": 2,
+   "question": {
+    "zh": "智邦名稱出現在別名欄位代表什麼？",
+    "en": "What does Accton's name in an alias field mean?"
+   },
+   "text": {
+    "zh": "規則將「Accton Technology Corporation」列在華運國際物流條目的別名中，智邦本身沒有獨立條目；智邦表示將向最終用戶審查委員會申請刪除該別名，美方是否受理及時程未公布。",
+    "en": "The rule lists \"Accton Technology Corporation\" among the aliases on the Fortune Global Logistics entry, and Accton has no entry of its own; Accton says it will ask the End-User Review Committee to delete the alias, and whether or when the U.S. acts has not been announced."
+   }
+  },
+  {
+   "id": 5,
+   "question": {
+    "zh": "輝達的要求與 11 月生效的美國規則是什麼關係？",
+    "en": "How do Nvidia's requirements relate to the U.S. rule from November?"
+   },
+   "text": {
+    "zh": "報導僅稱相關文件在限制中國企業遠端使用先進 AI 晶片的規則 11 月 19 日生效後發出，未說明文件是否由該規則直接要求；技嘉另稱輝達自 2025 年 12 月起就要求客戶提供資料中心座標或現場查核。",
+    "en": "Reports say only that the documents followed the November 19 rule limiting Chinese firms' remote access to advanced AI chips, not whether the rule requires them; Gigabyte separately says Nvidia has required data center coordinates or on-site checks since December 2025."
+   }
+  }
+ ],
+ "context": [],
+ "memo": {
+  "title": {
+   "zh": "參考",
+   "en": "Reference"
+  },
+  "items": []
+ },
+ "lower": [],
+ "verificationNote": {
+  "zh": "金居與泰鼎內容依公司重大訊息的 Yahoo 股市轉載及中央社、FTNN 報導，未開啟公開資訊觀測站原始公告；金居 3 萬噸產能為 10 月媒體報導的規劃，12 月公告未列產能；金像電購地僅有中央社報導；輝達對雲端業者的要求來自 CNBC 審閱的文件並經 TNW 轉述，CNBC 原文未開啟，輝達未置評。",
+  "en": "Co-Tech and Tai Ding details come from Yahoo Finance reprints of their exchange filings plus CNA and FTNN, not the exchange's own pages; Co-Tech's 30,000-tonne capacity is an October media figure and the December filing gives none; Gold Circuit's land purchase rests on CNA alone; Nvidia's requirements come from documents CNBC reviewed, relayed by TNW, as CNBC's article was not opened and Nvidia declined to comment."
+ }
+}
