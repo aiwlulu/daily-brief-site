@@ -1,0 +1,925 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T13:30:00Z",
+  "coverage": {
+    "focus": {
+      "zh": "美國參議院通過 AI 晶片出口管制法案、新應材與東麗合資生產聚醯亞胺、緯謙主權 AI 算力平台上線、矽品馬來西亞廠務工程與 Metfone 柬埔寨資料中心",
+      "en": "The U.S. Senate's AI chip export control package, Advanced Echem and Toray's polyimide joint venture, WITS's sovereign AI compute platform, SPIL's Malaysian facility works and Metfone's Cambodian data center"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "美國參議院 12 月 20 日通過要求出口先進 AI 晶片具備位置追蹤或庫存監控的法案，隔天緯謙上線設於國網中心台南據點的主權 AI 算力平台，董事長稱每顆 GPU 的位置都應可追蹤；同日新應材宣布與東麗合資在台生產半導體用聚醯亞胺，日月光投控也公告矽品馬來西亞子公司約 5.3 億元廠務工程，出口管制收緊的同時，台灣與東南亞的算力、材料與封測投資仍持續推進。",
+    "en": "The U.S. Senate on December 20 passed bills requiring location tracking or inventory monitoring for exported advanced AI chips, and the next day WITS launched a sovereign AI compute platform hosted at NCHC's Tainan site, with its chairman saying every GPU's location should be traceable; the same day Advanced Echem announced a polyimide joint venture with Toray in Taiwan and ASE disclosed about NT$530 million of facility works at SPIL's Malaysian unit, so compute, materials and packaging investment in Taiwan and Southeast Asia kept moving as export controls tightened."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "美國參議院 12 月 20 日一致同意通過 4 項出口管制法案，含出口晶片位置追蹤與設備維修許可，眾議院排定 21 日表決。",
+        "en": "The U.S. Senate passed four export control bills on December 20, including tracking for exported chips and tool-servicing permits; the House set a vote for December 21."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "緯謙 WiMaaS 主權 AI 算力平台上線，設於國網中心台南據點，報導稱國網中心電力已接近滿載。",
+        "en": "WITS launched its WiMaaS sovereign AI compute platform at NCHC's Tainan site, where power is reported to be nearly fully used."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "新應材與東麗合資在台生產半導體用聚醯亞胺，東麗持股 51%，新應材出資約 1.97 億元取得 49%。",
+        "en": "Advanced Echem and Toray will make semiconductor polyimide in Taiwan, with Toray at 51% and Advanced Echem investing about NT$197 million for 49%."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "矽品馬來西亞子公司取得約 5.3 億元廠務工程，合約期至 2027 年 8 月底，對應廠區未揭露。",
+        "en": "SPIL's Malaysian unit signed about NT$530 million of facility works running to end-August 2027; the plant was not named."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "Metfone 在柬埔寨干丹省動工逾 6000 萬美元資料中心，7.5MW、750 個機櫃，2028 年第一季啟用。",
+        "en": "Metfone began a data center of more than US$60 million in Kandal, Cambodia, with 7.5MW and 750 racks, due in Q1 2028."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "us-ai-chip-export-legislation",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "美國參議院一致同意通過 AI 晶片與設備出口管制法案組合，眾議院排定 12 月 21 日表決",
+        "en": "U.S. Senate passes an AI chip and chipmaking-tool export control package by unanimous consent, with a House vote set for December 21"
+      },
+      "summary": {
+        "zh": "據彭博報導，美國參議院 12 月 20 日以一致同意方式通過涵蓋 4 項法案的出口管制組合，包括限制向中國出售 Blackwell 等級晶片、要求出口的先進 AI 晶片具備位置追蹤或庫存監控，以及限制對中國銷售與維修晶片製造設備。眾議院排定 12 月 21 日以三分之二多數門檻表決；緯創數技投控暨緯謙科技董事長黃柏漙 21 日表示，技術上每顆 GPU 的位置與流向都應可追蹤，公司將遵循輝達的管理方式。",
+        "en": "The U.S. Senate on December 20 passed by unanimous consent an export control package of four bills, Bloomberg reported, covering limits on Blackwell-class chip sales to China, location tracking or inventory monitoring for advanced AI chips shipped abroad, and curbs on selling and servicing chipmaking tools for China. The House scheduled a vote for December 21 under a two-thirds threshold; the chairman of Wistron Digital Technology Holding and its unit WITS said on December 21 that every GPU's location and movement should be technically traceable and that the company will follow Nvidia's management approach."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "法案內容",
+            "en": "What the package contains"
+          },
+          "text": {
+            "zh": "彭博 12 月 20 日報導，這套法案在參議院經一夜協商後以一致同意通過，報導發出時條文尚未公布。內容包括四部分：AI Overwatch Act 旨在阻止輝達等業者向中國及其他受關注國家出售 Blackwell 等級晶片，參議院版本應聯想要求，把其中一節的適用對象限縮為中國軍方企業，共和黨參議員提里斯因此解除先前對法案的擱置；Chip Security Act 指示美國商務部要求出口的先進 AI 晶片具備位置追蹤或庫存監控；MATCH Act 限制艾司摩爾、東京威力科創等設備商可對中國銷售的製程設備，並規定維修受限設備須取得美方許可，參議院助理稱該部分文字未變動；BLADE Act 則針對以蒸餾方式擷取美國封閉模型能力的行為。",
+            "en": "Bloomberg reported on December 20 that the package was negotiated overnight and passed the Senate by unanimous consent, with its text not yet released when the report ran. It has four parts: the AI Overwatch Act aims to stop Nvidia and other chipmakers from selling Blackwell-class chips to China and other countries of concern, with the Senate version limiting one section to Chinese military companies at Lenovo's request, after which Republican Senator Thom Tillis lifted his hold; the Chip Security Act directs the Commerce Department to require location tracking or inventory monitoring on advanced AI chips sent abroad; the MATCH Act restricts which chipmaking tools suppliers such as ASML and Tokyo Electron can sell to China and requires U.S. permission to service restricted tools, language a Senate aide said was unchanged; and the BLADE Act targets extracting capabilities from closed U.S. AI models through distillation."
+          }
+        },
+        {
+          "label": {
+            "zh": "台灣供應鏈背景",
+            "en": "Taiwan supply-chain background"
+          },
+          "text": {
+            "zh": "這些晶片條款原本併入年度國防授權法，因該法在參議院卡關而另行處理，彭博稱參議院文字與眾議院已排定表決的版本幾乎相同。風傳媒將此案與兩天前的實體清單連結：美國商務部 12 月 18 日起將 12 個目的地共 47 個實體列入清單，其中包括 10 家台灣企業與 2 名個人，經濟部 12 月 19 日表示將檢視其出口資料並訪查業者。緯謙在 12 月 21 日上線主權 AI 算力平台後，董事長黃柏漙對媒體表示，相關營運安排仍在評估，公司也在研究晶片未來是否可能以租賃取代出售，並認為從服務角度算力仍可取得。",
+            "en": "The chip provisions were first attached to the annual defense authorization bill and were handled separately after that bill stalled in the Senate; Bloomberg said the Senate text is nearly identical to bills the House had already scheduled. Storm Media linked the vote to the Entity List action two days earlier, when the Commerce Department added 47 entities in 12 destinations from December 18, including 10 Taiwanese companies and two individuals, and Taiwan's economy ministry said on December 19 it would review their export data and visit the firms. After WITS launched its sovereign AI compute platform on December 21, its chairman told reporters that business arrangements are still being evaluated, that the company is studying whether chips might one day be leased rather than sold, and that compute should remain obtainable from a service standpoint."
+          }
+        }
+      ],
+      "metric": "4 項法案",
+      "metricLabel": {
+        "zh": "參議院通過的出口管制法案數",
+        "en": "Export control bills in the Senate package"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "彭博 · 參議院通過 AI 晶片出口管制（Spokesman-Review 轉載）",
+            "en": "Bloomberg · Senate passes AI chip export controls (Spokesman-Review reprint)"
+          },
+          "url": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "風傳媒 · 參議院通過晶片出口管制與實體清單背景",
+            "en": "Storm Media · Senate chip curbs and Entity List background"
+          },
+          "url": "https://world.storm.mg/articles/1192810",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 緯謙董事長談美國晶片法案",
+            "en": "CNA · WITS chairman on the U.S. chip bill"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612210093.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-20",
+        "countries": {
+          "zh": "美國；中國；台灣",
+          "en": "United States; China; Taiwan"
+        },
+        "industries": {
+          "zh": "AI 晶片；半導體設備；伺服器",
+          "en": "AI chips; semiconductor equipment; servers"
+        },
+        "chain": {
+          "zh": "設備與晶片出口管制，延伸至伺服器整機出貨與算力服務",
+          "en": "Export controls on equipment and chips, reaching server shipments and compute services"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "demand": {
+            "zh": "法案限制對中國及受關注國家出售先進晶片與設備，未揭露金額影響。",
+            "en": "The bills restrict advanced chip and tool sales to China and countries of concern; no value impact was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "位置追蹤與設備維修許可條款觸及出口晶片的伺服器整機與設備業者。",
+            "en": "Tracking and tool-servicing provisions touch server makers that ship exported chips and equipment suppliers."
+          },
+          "timing": {
+            "zh": "參議院 12 月 20 日通過，眾議院排定 12 月 21 日表決，通過後送交總統。",
+            "en": "Senate passage on December 20; House vote scheduled for December 21, after which the bill would go to the president."
+          },
+          "unknowns": {
+            "zh": "報導發出時條文尚未公布，位置追蹤適用的晶片範圍、施行時程與眾議院表決結果在本刊發布時均未確定；法案內容依彭博與風傳媒報導，未取得國會原始文件。",
+            "en": "The text had not been released when Bloomberg reported, so which chips the tracking covers, the effective dates and the House result were unknown at publication; details come from Bloomberg and Storm Media rather than congressional documents."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "參議院通過的法案數",
+            "en": "Bills in the Senate package"
+          },
+          "current": 4,
+          "unit": "項",
+          "period": {
+            "zh": "2026 年 12 月 20 日通過",
+            "en": "Passed Dec 20, 2026"
+          },
+          "owner": {
+            "zh": "彭博",
+            "en": "Bloomberg"
+          },
+          "sourceUrl": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/",
+          "kind": "媒體引述，四項法案組合",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "法案組合，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "位置追蹤與庫存監控若成為出口條件，伺服器整機廠與資料中心的出貨文件與現場查核會增加。對供應伺服器電源與量測設備的業者而言，值得追問的是追蹤要求是否延伸到整機或機櫃層級、MATCH Act 的維修許可是否涵蓋製程電源等零組件；條文與眾議院結果未定，現階段不宜推估影響範圍。",
+        "en": "If location tracking or inventory monitoring becomes an export condition, server makers and data centers face more shipping paperwork and site checks. For suppliers of server power and measurement equipment, worth asking is whether tracking extends to systems or racks and whether the MATCH Act's servicing permits reach components such as process power units; with the text and the House outcome unsettled, the scope is not yet possible to estimate."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "aemc-toray-polyimide-jv",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "新應材與東麗合資在台生產半導體用聚醯亞胺，東麗持股 51%、新應材出資約 1.97 億元取得 49%",
+        "en": "Advanced Echem Materials and Toray form a Taiwan joint venture for semiconductor polyimide, with Toray at 51% and the Taiwanese firm investing about NT$197 million for 49%"
+      },
+      "summary": {
+        "zh": "半導體特化材料廠新應材 12 月 21 日宣布與日本東麗合資成立「新應材東麗」，在台灣製造與銷售半導體製程用聚醯亞胺材料，東麗持股 51%，新應材出資約 1.97 億元取得 49%。鏡報稱合資公司設於桃園，預計 2027 年 2 月成立，尚待主管機關核准；各報導均未揭露產能與總資本額。",
+        "en": "Specialty chemicals maker Advanced Echem Materials said on December 21 it will form TORAY AEMC with Japan's Toray to make and sell polyimide materials for semiconductor processes in Taiwan, with Toray holding 51% and the Taiwanese firm investing about NT$197 million for 49%. Mirror Media said the venture will be in Taoyuan and is expected to be set up in February 2027 pending approvals; no report disclosed capacity or total capital."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "聚醯亞胺是晶片製程與封裝中常用的高分子材料，鏡報報導合資公司產品將用於保護層、絕緣層與先進封裝。依新應材新聞稿，東麗長期開發並供應以半導體用聚醯亞胺塗布劑為主的電子材料；新應材則經營台灣半導體特用化學品市場，也供應微影製程特用材料。雙方表示，合資將結合東麗的材料設計與高分子技術，以及新應材在台灣的製造、品管與客戶服務，建立先進製程用聚醯亞胺的在地生產據點，深化與台灣晶片製造商的合作，之後再拓展全球市場。",
+            "en": "Polyimide is a polymer widely used in chipmaking and packaging, and Mirror Media reported the venture's products will serve protective layers, insulation layers and advanced packaging. According to Advanced Echem's release, Toray has long developed and supplied electronic materials led by semiconductor polyimide coatings, while Advanced Echem serves Taiwan's specialty semiconductor chemicals market and also supplies lithography materials. The partners said the venture will pair Toray's material design and polymer technology with Advanced Echem's local manufacturing, quality control and customer service to build a local production base for advanced-process polyimide and work more closely with Taiwanese chipmakers, before expanding globally."
+          }
+        },
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published figures"
+          },
+          "text": {
+            "zh": "中央社依公司新聞稿報導，新應材預計出資約 1.97 億元取得 49% 股權，東麗持有 51%。鏡報另指出，投資合約預計於 12 月簽署，東麗 2025 年營收約 2 兆 5851 億日圓，新應材 2025 年營收約 42.6 億元。合資公司的總資本額、廠房規模與量產時間表尚未公布。",
+            "en": "CNA, citing the company's release, reported that Advanced Echem plans to invest about NT$197 million for a 49% stake, with Toray holding 51%. Mirror Media added that the investment contract is due to be signed in December, that Toray's 2025 revenue was about 2.5851 trillion yen and that Advanced Echem's 2025 revenue was about NT$4.26 billion. The venture's total capital, plant size and production timetable have not been announced."
+          }
+        }
+      ],
+      "metric": "1.97 億元",
+      "metricLabel": {
+        "zh": "新應材出資金額",
+        "en": "Advanced Echem's investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 新應材與東麗合資",
+            "en": "CNA · Advanced Echem and Toray joint venture"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612210163.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 新應材東麗合資公司",
+            "en": "Economic Daily News · TORAY AEMC joint venture"
+          },
+          "url": "https://money.udn.com/money/story/5612/9953771",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · 東麗攜新應材在台設合資公司",
+            "en": "MoneyDJ · Toray and Advanced Echem form Taiwan venture"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c6455e1b-8ecc-4b7d-a29c-60c8905747b5",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "鏡報 · 合資公司預計 2027 年 2 月成立（Yahoo 新聞轉載）",
+            "en": "Mirror Media · venture expected in February 2027 (Yahoo News reprint)"
+          },
+          "url": "https://tw.news.yahoo.com/%E6%96%B0%E6%87%89%E6%9D%90%E6%94%9C%E6%97%A5%E6%9C%AC%E7%99%BE%E5%B9%B4%E6%9D%90%E6%96%99%E5%A4%A7%E5%BB%A0%E6%9D%B1%E9%BA%97%E6%88%90%E7%AB%8B%E5%90%88%E8%B3%87%E5%85%AC%E5%8F%B8-%E6%90%B6%E6%94%BB%E8%81%9A%E9%86%AF%E4%BA%9E%E8%83%BA%E6%9D%90%E6%96%99%E5%95%86%E6%A9%9F-%E6%98%8E%E5%B9%B42%E6%9C%88%E6%88%90%E7%AB%8B-072000877.html",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：台灣，鏡報稱合資公司設於桃園（預定公司所在地，其他報導未載明廠址）。",
+        "en": "Project site: Taiwan; Mirror Media says the venture will be based in Taoyuan (planned company location; other reports give no site)."
+      },
+      "market": {
+        "eventDate": "2026-12-21",
+        "countries": {
+          "zh": "台灣；日本",
+          "en": "Taiwan; Japan"
+        },
+        "industries": {
+          "zh": "半導體材料；先進封裝；晶圓製造",
+          "en": "Semiconductor materials; advanced packaging; wafer fabrication"
+        },
+        "chain": {
+          "zh": "材料供應晶圓製造與先進封裝",
+          "en": "Materials for wafer fabrication and advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "新應材出資約 1.97 億元取得 49%。",
+            "en": "Advanced Echem invests about NT$197 million for 49%."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "日本東麗在台合資設立生產據點，持股 51%。",
+            "en": "Japan's Toray takes 51% of a Taiwan production venture."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "半導體用聚醯亞胺轉為在台灣生產與技術服務。",
+            "en": "Semiconductor polyimide moves toward local production and service in Taiwan."
+          },
+          "timing": {
+            "zh": "12 月 21 日宣布，鏡報稱預計 2027 年 2 月成立。",
+            "en": "Announced December 21; Mirror Media says it is expected to be set up in February 2027."
+          },
+          "unknowns": {
+            "zh": "未開啟公開資訊觀測站原始公告；總資本額、產能、廠址與量產時程未公布，桃園地點與 2027 年 2 月成立時程僅見於鏡報，且須經主管機關核准。",
+            "en": "The exchange filing was not opened; total capital, capacity, site and production timing were not disclosed, and the Taoyuan location and February 2027 timing appear only in Mirror Media and need regulatory approval."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "新應材出資金額",
+            "en": "Advanced Echem's investment"
+          },
+          "current": 0.197,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "合資協議",
+            "en": "Joint venture agreement"
+          },
+          "owner": {
+            "zh": "新應材新聞稿，由中央社報導",
+            "en": "Advanced Echem release, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612210163.aspx",
+          "kind": "規劃估算，合資出資額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新設合資公司，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "東麗持股",
+            "en": "Toray stake"
+          },
+          "current": 0.51,
+          "unit": "%",
+          "period": {
+            "zh": "合資協議持股",
+            "en": "Joint venture shareholding"
+          },
+          "owner": {
+            "zh": "新應材新聞稿，由中央社報導",
+            "en": "Advanced Echem release, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612210163.aspx",
+          "kind": "公司目標，合資協議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新設合資公司，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "新應材持股",
+            "en": "Advanced Echem stake"
+          },
+          "current": 0.49,
+          "unit": "%",
+          "period": {
+            "zh": "合資協議持股",
+            "en": "Joint venture shareholding"
+          },
+          "owner": {
+            "zh": "新應材新聞稿，由中央社報導",
+            "en": "Advanced Echem release, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612210163.aspx",
+          "kind": "公司目標，合資協議",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新設合資公司，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "在台生產聚醯亞胺代表晶圓廠與封裝廠的材料供應更貼近產線，後續會帶動塗布、固化與檢測製程的設備需求。對供應製程電源與量測儀器的業者而言，值得追問的是合資工廠的規模、設備採購時點，以及產品對應的是前段保護層還是先進封裝；產能與廠址細節未公布，現階段只能視為材料在地化的訊號。",
+        "en": "Local polyimide production brings materials closer to fab and packaging lines and could draw tools for coating, curing and inspection. For suppliers of process power and measurement instruments, worth asking is the plant's scale, when it buys equipment and whether products target front-end protective layers or advanced packaging; with capacity and site undisclosed, this is so far only a sign of materials localization."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "wits-wimaas-sovereign-ai-compute",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "緯謙主權 AI 算力平台 WiMaaS 上線，運算設於國網中心台南據點，採 H200 與 B300 叢集",
+        "en": "WITS launches its WiMaaS sovereign AI compute platform, hosted at NCHC's Tainan site on H200 and B300 clusters"
+      },
+      "summary": {
+        "zh": "緯創旗下緯謙科技 12 月 21 日宣布 WiMaaS 國家主權 AI 算力平台正式上線，依 iThome 報導，GPU 伺服器為緯謙自有，設於國網中心台南據點，由國網中心提供空間、電力與網路，以預付 Token 儲值計價。報導指出國網中心電力已接近滿載，擴充將於元旦後洽談；GPU 數量與用電規模未揭露。",
+        "en": "Wistron unit WITS said on December 21 that its WiMaaS sovereign AI compute platform is live; iThome reported that the GPU servers are owned by WITS and hosted at NCHC's Tainan site, with NCHC supplying space, power and network, and that usage is billed from prepaid token balances. The report said NCHC's power is nearly fully used and expansion talks will start after New Year; GPU counts and power draw were not disclosed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "資料中心與供電背景",
+            "en": "Data center and power background"
+          },
+          "text": {
+            "zh": "iThome 報導，WiMaaS 以 H200 叢集提供模型推論，B300 叢集用於金融大型語言模型訓練，國網中心負責場地、電力與網路。緯謙表示現有算力不足，將持續增購自有設備，但國網中心電力已接近用滿，擴充需在元旦後再談；緯謙也在洽談使用國網中心自有 GPU 提供商業服務，尚未定案。經濟日報與風傳媒報導，平台由數位發展部、國家發展委員會與國科會支持，國網中心主任張朝亮出席上線活動。",
+            "en": "iThome reported that WiMaaS runs model inference on H200 clusters and trains a financial large language model on B300 clusters, with NCHC providing space, power and network. WITS said current capacity is insufficient and it will keep adding its own equipment, but NCHC's power is nearly fully used and expansion must wait for talks after New Year; WITS is also negotiating to use NCHC's own GPUs for commercial service, not yet agreed. Economic Daily News and Storm Media reported that the Ministry of Digital Affairs, the National Development Council and the National Science and Technology Council back the platform, and NCHC's director attended the launch."
+          }
+        },
+        {
+          "label": {
+            "zh": "服務與採購安排",
+            "en": "Service and procurement terms"
+          },
+          "text": {
+            "zh": "平台依實際輸入與輸出的 Token 用量計費而非 GPU 時數，緯謙宣稱年度服務水準 99.5%。目前有三個模型列入政府共同供應契約，包括以 Gemma 3 為基礎的 TAIDE、Gemma 4 31B 與 GPT-OSS-120B，採購單位為 1 億個輸入或輸出 Token，共 6 個品項、效期一年。數位發展部部長林宜敬在活動中介紹「台灣 AI Token 工廠」構想，目標是建立境內 AI Token 供應體系；緯謙初期鎖定政府、金融與醫療等受監管產業。",
+            "en": "The platform bills by actual input and output tokens rather than GPU hours, and WITS claims a 99.5% annual service level. Three models are on the government joint supply contract, a TAIDE model built on Gemma 3, Gemma 4 31B and GPT-OSS-120B, sold in units of 100 million input or output tokens across six line items valid for one year. The digital affairs minister presented a Taiwan AI Token Factory initiative to build a domestic token supply system, and WITS is initially targeting regulated sectors such as government, finance and healthcare."
+          }
+        }
+      ],
+      "metric": "99.5%",
+      "metricLabel": {
+        "zh": "宣稱年度服務水準",
+        "en": "Claimed annual service level"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "iThome · 緯謙主權 AI 平臺 WiMaaS 上線",
+            "en": "iThome · WITS launches WiMaaS"
+          },
+          "url": "https://www.ithome.com.tw/news/181521",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "風傳媒 · 緯謙推 WiMaaS 國家主權 AI 算力平台",
+            "en": "Storm Media · WITS unveils WiMaaS sovereign AI platform"
+          },
+          "url": "https://www.storm.mg/article/11193018",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 緯謙助攻主權 AI 算力平台上線",
+            "en": "Economic Daily News · WITS sovereign AI platform goes live"
+          },
+          "url": "https://money.udn.com/money/story/5612/9953169",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "運算設施：台灣台南，國研院國家高速網路與計算中心台南據點（設備所在地，依 iThome 報導）。",
+        "en": "Compute site: Tainan, Taiwan, at the National Center for High-performance Computing's Tainan facility (equipment site, per iThome)."
+      },
+      "market": {
+        "eventDate": "2026-12-21",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "AI 算力服務；資料中心；GPU 伺服器",
+          "en": "AI compute services; data centers; GPU servers"
+        },
+        "chain": {
+          "zh": "資料中心算力服務，受機房電力限制",
+          "en": "Data center compute services, constrained by site power"
+        },
+        "changes": {
+          "investment": {
+            "zh": "緯謙將持續增購自有 GPU 設備，金額未揭露。",
+            "en": "WITS will keep adding its own GPU equipment; no amount was disclosed."
+          },
+          "demand": {
+            "zh": "緯謙稱現有算力不足以因應需求。",
+            "en": "WITS says current capacity is short of demand."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "境內算力服務直接受國網中心機房電力上限影響。",
+            "en": "Domestic compute service is bound by the power ceiling at NCHC's site."
+          },
+          "timing": {
+            "zh": "12 月 21 日上線，擴充洽談排在元旦後。",
+            "en": "Launched December 21; expansion talks set for after New Year."
+          },
+          "unknowns": {
+            "zh": "GPU 數量、用電規模與投資金額均未揭露；台南據點、B300 叢集與電力接近滿載等細節僅見於 iThome 報導。",
+            "en": "GPU counts, power draw and investment were not disclosed; the Tainan site, the B300 cluster and the near-full power detail appear only in iThome."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "宣稱年度服務水準",
+            "en": "Claimed annual service level"
+          },
+          "current": 0.995,
+          "unit": "%",
+          "period": {
+            "zh": "年度",
+            "en": "Annual"
+          },
+          "owner": {
+            "zh": "緯謙，由 iThome 報導",
+            "en": "WITS, reported by iThome"
+          },
+          "sourceUrl": "https://www.ithome.com.tw/news/181521",
+          "kind": "公司目標，服務水準承諾",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "服務承諾，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "政府共同供應契約品項",
+            "en": "Government joint supply contract line items"
+          },
+          "current": 6,
+          "unit": "項",
+          "period": {
+            "zh": "效期一年",
+            "en": "One-year validity"
+          },
+          "owner": {
+            "zh": "緯謙，由 iThome 報導",
+            "en": "WITS, reported by iThome"
+          },
+          "sourceUrl": "https://www.ithome.com.tw/news/181521",
+          "kind": "媒體引述，每單位 1 億個 Token",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新上線服務，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "報導點出國網中心電力已接近滿載，境內主權算力的擴充速度可能先受機房供電與散熱限制。對供應資料中心電源轉換與量測設備的業者而言，值得追問的是元旦後擴充洽談涉及的電力容量、B300 叢集的機櫃功率，以及是否另覓機房；GPU 數量與用電未公布，需求規模仍無法估算。",
+        "en": "The report that NCHC's power is nearly maxed out suggests domestic sovereign compute may grow only as fast as site power and cooling allow. For suppliers of data-center power conversion and measurement gear, worth asking is how much power the post-New Year expansion talks involve, what rack power the B300 cluster draws and whether another site will be used; with GPU counts and power undisclosed, demand cannot yet be sized."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "spil-malaysia-facility-works",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "日月光投控公告矽品馬來西亞子公司取得約 5.3 億元廠務工程，合約期至 2027 年 8 月底",
+        "en": "ASE says SPIL's Malaysian unit takes on facility works of about NT$530 million, under a contract running to end-August 2027"
+      },
+      "summary": {
+        "zh": "日月光投控 12 月 21 日公告，旗下 Siliconware Precision Malaysia 取得廠務工程合約，金額 5 億 3018 萬餘元，合約期至 2027 年 8 月 31 日。中央社報導未列交易相對人、工程內容與對應廠區；矽品 2024 年 5 月在檳城峇都加輿科技園區動工的 P1 廠，投資額為 60 億令吉。",
+        "en": "ASE Technology Holding said on December 21 that its unit Siliconware Precision Malaysia signed a facility engineering contract worth about NT$530.19 million, running to August 31, 2027. CNA's report does not name the counterparty, the scope or which plant it serves; SPIL broke ground on its RM6 billion P1 plant at Bandar Cassia Technology Park in Penang in May 2024."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "依馬來西亞投資發展局 2024 年 5 月 24 日新聞稿，矽品馬來西亞 P1 廠位於檳城峇都加輿科技園區，占地 8 公頃，投資 60 億令吉，預計在 15 年內創造近 3000 個技術職缺，服務項目包括晶圓凸塊、晶圓級封裝、覆晶封裝與測試。這次公告的廠務工程通常涵蓋廠房內的機電與潔淨室等系統，但中央社報導僅列金額與合約期，未說明是否屬於 P1 廠或新增產能。",
+            "en": "According to a May 24, 2024 release from the Malaysian Investment Development Authority, SPIL's Malaysia P1 plant sits on 8 hectares at Bandar Cassia Technology Park in Penang, with RM6 billion of investment, nearly 3,000 skilled jobs expected over 15 years and services including wafer bumping, wafer-level packaging, flip chip and test. Facility engineering typically covers a plant's mechanical, electrical and cleanroom systems, but CNA's report gives only the amount and contract term, not whether it is for P1 or new capacity."
+          }
+        }
+      ],
+      "metric": "5.3 億元",
+      "metricLabel": {
+        "zh": "廠務工程金額",
+        "en": "Facility works contract"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 日月光投控馬國子公司取得廠務工程",
+            "en": "CNA · ASE Malaysian unit facility works"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612213004.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "馬來西亞投資發展局 · 矽品檳城新廠動土（2024 年）",
+            "en": "MIDA · SPIL Penang plant groundbreaking (2024)"
+          },
+          "url": "https://www.mida.gov.my/media-release/spil-breaks-ground-on-new-rm6-billion-semiconductor-packaging-and-testing-facility/",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：馬來西亞，公告未載明廠區；矽品馬來西亞 P1 廠位於檳城峇都加輿科技園區（既有廠址，依 2024 年投資局新聞稿）。",
+        "en": "Project site: Malaysia, plant not named in the filing; SPIL's Malaysia P1 plant is at Bandar Cassia Technology Park, Penang (existing site, per MIDA's 2024 release)."
+      },
+      "market": {
+        "eventDate": "2026-12-21",
+        "countries": {
+          "zh": "馬來西亞；台灣",
+          "en": "Malaysia; Taiwan"
+        },
+        "industries": {
+          "zh": "封裝測試；廠務工程",
+          "en": "Packaging and test; facility engineering"
+        },
+        "chain": {
+          "zh": "封裝測試廠房建置",
+          "en": "Packaging and test plant build-out"
+        },
+        "changes": {
+          "investment": {
+            "zh": "廠務工程合約約 5.3 億元。",
+            "en": "Facility works contract of about NT$530 million."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "台灣封測業者在馬來西亞的廠房工程支出。",
+            "en": "Plant engineering spending by a Taiwanese packager in Malaysia."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台系封測業者持續在馬來西亞投入廠房建置。",
+            "en": "A Taiwanese packager keeps spending on plant build-out in Malaysia."
+          },
+          "timing": {
+            "zh": "12 月 21 日公告，合約期至 2027 年 8 月 31 日。",
+            "en": "Announced December 21; contract runs to August 31, 2027."
+          },
+          "unknowns": {
+            "zh": "僅有中央社報導，未開啟原始公告；交易相對人、工程內容與對應廠區均未揭露。",
+            "en": "Only CNA's report was read, not the filing; the counterparty, scope and plant were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "廠務工程合約金額",
+            "en": "Facility works contract value"
+          },
+          "current": 0.53,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "合約期至 2027 年 8 月 31 日",
+            "en": "Contract to Aug 31, 2027"
+          },
+          "owner": {
+            "zh": "日月光投控，由中央社報導",
+            "en": "ASE Technology Holding, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612213004.aspx",
+          "kind": "媒體引述，交易公告",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "單筆交易"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測廠的廠務工程常先於設備進駐，可視為馬來西亞封裝產能建置仍在進行的訊號。對供應封裝與測試設備電源、量測儀器的業者而言，值得追問的是工程對應哪一座廠、後續設備採購時程與製程類型；目前只有合約金額，無法推估設備需求。",
+        "en": "Facility works at a packaging plant usually come before tool move-in, so this signals continued build-out of packaging capacity in Malaysia. For suppliers of power and measurement gear for packaging and test tools, worth asking is which plant the work serves, when equipment purchases follow and what processes it will run; with only a contract value, tool demand cannot be estimated."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "metfone-cambodia-data-center",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "越南 Viettel 旗下柬埔寨電信 Metfone 在干丹省動工逾 6000 萬美元資料中心，IT 容量 7.5MW",
+        "en": "Viettel's Cambodian carrier Metfone breaks ground on a data center of more than US$60 million in Kandal, with 7.5MW of IT capacity"
+      },
+      "summary": {
+        "zh": "越通社報導，越南軍方電信集團 Viettel 旗下的柬埔寨業者 Metfone 12 月 20 日在干丹省達克茂市動工興建資料中心，投資逾 6000 萬美元，規劃 7.5MW IT 容量與 750 個機櫃，目標 Uptime Tier 3 以上，預計 2028 年第一季啟用。報導未說明電力來源與主要客戶。",
+        "en": "Vietnam News Agency reported that Metfone, the Cambodian carrier owned by Vietnam's military-run Viettel, broke ground on December 20 on a data center in Ta Khmau, Kandal province, investing more than US$60 million for 7.5MW of IT capacity and 750 racks at Uptime Tier 3 or higher, with operations due in the first quarter of 2028. The report does not give the power source or main customers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "資料中心背景",
+            "en": "Data center background"
+          },
+          "text": {
+            "zh": "越通社報導，Ta Khmau 資料中心占地 1 萬平方公尺、建築面積 3000 平方公尺，將提供伺服器主機代管、雲端運算與 IT 基礎設施解決方案，是 Metfone 從電信業者轉型為科技公司的一環。中央社東協快訊指出，Metfone 行動用戶逾 1000 萬、市占率逾 45%。這是柬埔寨規模相對小型的資料中心，報導未提及使用 GPU 或 AI 伺服器。",
+            "en": "Vietnam News Agency reported that the Ta Khmau data center will sit on 10,000 square meters with 3,000 square meters of floor area and offer colocation, cloud computing and IT infrastructure services, as part of Metfone's shift from carrier to technology company. CNA's ASEAN roundup said Metfone has more than 10 million mobile subscribers and over 45% market share. It is a relatively small facility, and the report does not mention GPUs or AI servers."
+          }
+        }
+      ],
+      "metric": "7.5MW",
+      "metricLabel": {
+        "zh": "IT 容量",
+        "en": "IT capacity"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "越通社 · Viettel 柬埔寨資料中心動工（VietnamPlus）",
+            "en": "Vietnam News Agency · Viettel Cambodia data center groundbreaking (VietnamPlus)"
+          },
+          "url": "https://www.vietnamplus.vn/viettel-campuchia-khoi-cong-trung-tam-du-lieu-hon-60-trieu-usd-post1155720.vnp",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 12 月 21 日東協快訊",
+            "en": "CNA · ASEAN briefs for December 21"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612213002.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：柬埔寨干丹省達克茂市（資料中心建設地點）。",
+        "en": "Project site: Ta Khmau, Kandal province, Cambodia (data center construction site)."
+      },
+      "market": {
+        "eventDate": "2026-12-20",
+        "countries": {
+          "zh": "柬埔寨；越南",
+          "en": "Cambodia; Vietnam"
+        },
+        "industries": {
+          "zh": "資料中心；電信",
+          "en": "Data centers; telecommunications"
+        },
+        "chain": {
+          "zh": "資料中心機房建置",
+          "en": "Data center construction"
+        },
+        "changes": {
+          "investment": {
+            "zh": "投資逾 6000 萬美元。",
+            "en": "Investment of more than US$60 million."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "越南國營電信集團在柬埔寨投資資料中心。",
+            "en": "A Vietnamese state carrier invests in a Cambodian data center."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "東南亞中小型市場也開始新建 Tier 3 等級資料中心。",
+            "en": "Smaller Southeast Asian markets are adding Tier 3 data centers too."
+          },
+          "timing": {
+            "zh": "12 月 20 日動工，預計 2028 年第一季啟用。",
+            "en": "Construction began December 20; operations due in Q1 2028."
+          },
+          "unknowns": {
+            "zh": "依越通社報導，電力來源、供應商與主要客戶均未揭露。",
+            "en": "Per Vietnam News Agency, the power source, suppliers and main customers were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "投資金額",
+            "en": "Investment"
+          },
+          "current": 0.06,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2028 年第一季啟用前",
+            "en": "Through Q1 2028 start-up"
+          },
+          "owner": {
+            "zh": "Viettel 柬埔寨，由越通社報導",
+            "en": "Viettel Cambodia, reported by Vietnam News Agency"
+          },
+          "sourceUrl": "https://www.vietnamplus.vn/viettel-campuchia-khoi-cong-trung-tam-du-lieu-hon-60-trieu-usd-post1155720.vnp",
+          "kind": "規劃估算，逾 6000 萬美元",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新建專案，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "IT 容量",
+            "en": "IT capacity"
+          },
+          "current": 7.5,
+          "unit": "MW",
+          "period": {
+            "zh": "設計容量",
+            "en": "Design capacity"
+          },
+          "owner": {
+            "zh": "Viettel 柬埔寨，由越通社報導",
+            "en": "Viettel Cambodia, reported by Vietnam News Agency"
+          },
+          "sourceUrl": "https://www.vietnamplus.vn/viettel-campuchia-khoi-cong-trung-tam-du-lieu-hon-60-trieu-usd-post1155720.vnp",
+          "kind": "產品規格，設計值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新建專案，無比較基期"
+        },
+        {
+          "name": {
+            "zh": "機櫃數",
+            "en": "Racks"
+          },
+          "current": 750,
+          "unit": "個機櫃",
+          "period": {
+            "zh": "設計容量",
+            "en": "Design capacity"
+          },
+          "owner": {
+            "zh": "Viettel 柬埔寨，由越通社報導",
+            "en": "Viettel Cambodia, reported by Vietnam News Agency"
+          },
+          "sourceUrl": "https://www.vietnamplus.vn/viettel-campuchia-khoi-cong-trung-tam-du-lieu-hon-60-trieu-usd-post1155720.vnp",
+          "kind": "產品規格，設計值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新建專案，無比較基期"
+        }
+      ],
+      "ceoView": {
+        "zh": "7.5MW、750 個機櫃換算每櫃平均約 10kW，屬一般企業與雲端代管的密度，而非高密度 AI 機櫃。對供應資料中心配電與不斷電設備的業者而言，值得追問的是採購方式、承包商與電網供電條件；報導未提供這些細節，規模也較小，需求影響有限且難以量化。",
+        "en": "At 7.5MW across 750 racks, the average is about 10kW per rack, typical of enterprise and cloud colocation rather than dense AI racks. For suppliers of data-center power distribution and backup equipment, worth asking is how procurement works, who the contractors are and what grid supply looks like; the report gives none of this, and the project is small, so any demand effect is limited and hard to quantify."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "參議院通過的版本與先前納入國防授權法的版本有何差異？",
+        "en": "How does the Senate package differ from the version once in the defense bill?"
+      },
+      "text": {
+        "zh": "彭博報導，晶片條款原本併入年度國防授權法，因該法卡關而另行協商；參議院版本應聯想要求，把 AI Overwatch Act 其中一節限縮為中國軍方企業，MATCH Act 文字則未變動，整體與眾議院已排定表決的版本幾乎相同。",
+        "en": "Bloomberg reported that the chip provisions were first in the annual defense bill and were negotiated separately after it stalled; the Senate version, at Lenovo's request, limits one AI Overwatch Act section to Chinese military companies, leaves the MATCH Act language unchanged and is nearly identical to the bills the House had scheduled."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "WiMaaS 的算力放在哪裡、如何計價？",
+        "en": "Where does WiMaaS run, and how is it billed?"
+      },
+      "text": {
+        "zh": "iThome 報導，緯謙自有的 H200 與 B300 GPU 伺服器設於國網中心台南據點，由國網中心提供空間、電力與網路；平台以預付 Token 儲值、依實際輸入輸出 Token 計費，三個模型已列入政府共同供應契約，以 1 億個 Token 為採購單位。",
+        "en": "iThome reported that WITS-owned H200 and B300 GPU servers sit at NCHC's Tainan site, which supplies space, power and network; customers prepay token balances billed on actual input and output tokens, and three models are on the government joint supply contract in units of 100 million tokens."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "新應材東麗的聚醯亞胺用在哪些製程？",
+        "en": "Where will TORAY AEMC's polyimide be used?"
+      },
+      "text": {
+        "zh": "鏡報報導，產品將用於半導體保護層、絕緣層與先進封裝；東麗既有產品以半導體用聚醯亞胺塗布劑為主，合資公司目標是在台建立先進製程用聚醯亞胺的生產據點並提供在地技術服務。",
+        "en": "Mirror Media reported the products will serve semiconductor protective layers, insulation layers and advanced packaging; Toray's existing line is led by semiconductor polyimide coatings, and the venture aims to set up local production of advanced-process polyimide with on-site technical service in Taiwan."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "美國法案內容依彭博與風傳媒報導，條文在報導發出時尚未公布，眾議院表決結果在本刊發布時未知；新應材合資案未開啟公開資訊觀測站公告，桃園地點與 2027 年 2 月成立時程僅見於鏡報；WiMaaS 的台南據點、B300 叢集與電力接近滿載僅見於 iThome，GPU 數量未揭露；矽品廠務工程僅有中央社報導，交易相對人與廠區未揭露；Metfone 資料中心依越通社報導。",
+    "en": "The U.S. bill details come from Bloomberg and Storm Media, the text was unreleased when reported and the House result was unknown at publication; the Advanced Echem filing was not opened, and the Taoyuan site and February 2027 timing appear only in Mirror Media; WiMaaS's Tainan site, B300 cluster and near-full power appear only in iThome, with GPU counts undisclosed; SPIL's facility works rest on CNA alone, without counterparty or plant; Metfone's data center rests on Vietnam News Agency."
+  }
+}
