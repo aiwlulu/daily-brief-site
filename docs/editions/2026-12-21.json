@@ -37,8 +37,8 @@
   {
    "id": 5,
    "text": {
-    "zh": "CNBC：輝達要求雲端業者通報疑似出口違規並查核下游用戶；技嘉稱出貨送審約 14 道關卡。",
-    "en": "CNBC: Nvidia asks cloud providers to report suspected export breaches and vet downstream users; Gigabyte cites about 14 review checkpoints."
+    "zh": "據 TNW 轉述 CNBC，輝達要求雲端業者通報疑似出口管制違規，並查核直接客戶以外的用戶。",
+    "en": "TNW, citing CNBC, reports that Nvidia asks cloud providers to report suspected export-control breaches and vet users beyond their direct customers."
    }
   },
   {
@@ -182,7 +182,7 @@
       "zh": "投資金額上限",
       "en": "Investment cap"
      },
-     "current": 13.0,
+     "current": 13,
      "unit": "NTD billion",
      "period": {
       "zh": "2027 年第一季至 2029 年第四季",
@@ -761,8 +761,8 @@
     "en": "CNBC: Nvidia asks AI cloud providers to report suspected export breaches and vet their customers' customers"
    },
    "summary": {
-    "zh": "CNBC 12 月 18 日依其審閱的文件報導，輝達要求出租其晶片算力的雲端業者通報疑似違反出口管制的情況，查核直接客戶以外的下游用戶並在輝達要求時提供紀錄，美國境外的業者須使用輝達 Fleet Intelligence 追蹤工具。輝達拒絕置評，美國商務部產業安全局未回應；技嘉董事長葉培城同日接受採訪時表示，旗下算力出貨送審約有 14 道關卡、至少 10 週。",
-    "en": "CNBC reported on December 18, based on documents it reviewed, that Nvidia is asking cloud providers that rent out its chips to report suspected export control breaches, to vet users beyond their direct customers and provide records on request, and that providers outside the U.S. must use Nvidia's Fleet Intelligence tracking tool. Nvidia declined to comment and BIS did not respond; separately, Gigabyte chairman Yeh Pei-cheng said in an interview published December 19 that its compute export approvals pass about 14 checkpoints and take at least 10 weeks."
+    "zh": "據 TNW 轉述，CNBC 於 12 月 18 日引述其審閱的文件報導，輝達要求出租其晶片算力的雲端業者通報疑似出口管制違規、查核直接客戶以外的用戶，並在輝達要求時提供查核紀錄。輝達拒絕置評，美國商務部產業安全局未回應。",
+    "en": "According to TNW’s account of CNBC’s December 18 report, documents reviewed by CNBC ask cloud providers renting out Nvidia chip capacity to report suspected export-control breaches, vet users beyond their direct customers, and provide vetting records to Nvidia on request. Nvidia declined to comment, and the U.S. Bureau of Industry and Security did not respond."
    },
    "sections": [
     {
@@ -771,16 +771,11 @@
       "en": "Industry and supply-chain background"
      },
      "text": {
-      "zh": "TNW 轉述 CNBC 報導，相關文件是在美國限制中國企業遠端使用先進 AI 晶片的規則於 11 月 19 日生效後發出；新加坡晶片經銷商 SourceIT 一名業務表示，客戶身分查核流程變得更長，部分未具名的晶片賣家則表示，若算力出租給中國企業將不供應 GPU。商業周刊報導、科技新報轉載的採訪中，技嘉旗下算力業務稱每次出口審查成本逾 100 萬元由公司吸收，並稱輝達自 2025 年 12 月起要求客戶提供資料中心座標或接受現場查核、每兩個月抽查一次，公司另以 IP 監控偵測轉租。",
-      "en": "TNW, relaying CNBC, said the documents were shared after a U.S. rule restricting Chinese companies' remote access to advanced AI chips took effect on November 19; a salesperson at Singapore chip reseller SourceIT described longer know-your-customer checks, and some unnamed chip sellers said they would not supply GPUs if capacity is rented to Chinese firms. In a Business Weekly interview reprinted by TechNews, Gigabyte's compute business said each export review costs more than NT$1 million, borne by the company, that Nvidia has required data center coordinates or on-site checks with spot checks every two months since December 2025, and that it monitors IP addresses to detect subleasing."
+      "zh": "TNW 轉述 CNBC 稱，文件是在美國限制中國企業遠端使用先進 AI 晶片的規則於 11 月 19 日生效後發出；新加坡晶片經銷商 SourceIT 的一名業務表示，客戶查核所需時間拉長。作為背景，輝達早在 11 月 30 日就公告，將要求美國境外的新興雲端業者使用 Fleet Intelligence，以核對產品身分與位置。另據《商業周刊》12 月 10 日刊出的採訪，技嘉旗下技鋼的一名主管稱，公司出貨或出租算力須經 14 道查核；報導估計流程至少需 10 週。這是技鋼個案，不是通用規定。",
+      "en": "TNW, relaying CNBC, said the documents went out after a U.S. rule restricting Chinese companies’ remote access to advanced AI chips took effect on November 19. A salesperson at Singapore chip reseller SourceIT described longer vetting. Separately, Nvidia announced on November 30 that it would require non-U.S. neocloud providers to use Fleet Intelligence to verify product identity and location. In a December 10 Business Weekly interview, an executive at Gigabyte subsidiary Giga Computing described 14 checks for its shipments or compute rentals; the publication estimated at least 10 weeks. Those figures describe the company’s process, not a general requirement."
      }
     }
    ],
-   "metric": "14 道",
-   "metricLabel": {
-    "zh": "技嘉稱算力出貨送審關卡",
-    "en": "Export review checkpoints cited by Gigabyte"
-   },
    "confidence": {
     "zh": "中",
     "en": "Medium"
@@ -796,10 +791,18 @@
     },
     {
      "name": {
-      "zh": "科技新報 · 技嘉算力中心與出貨審查（轉載商業周刊）",
-      "en": "TechNews · Gigabyte compute center and export reviews (Business Weekly reprint)"
+      "zh": "輝達 · 11 月 30 日出口管制合規公告",
+      "en": "Nvidia · November 30 export-control compliance announcement"
      },
-     "url": "https://technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
+     "type": "First-hand"
+    },
+    {
+     "name": {
+      "zh": "商業周刊 · 12 月 10 日技鋼採訪",
+      "en": "Business Weekly · December 10 Giga Computing interview"
+     },
+     "url": "https://www.businessweekly.com.tw/business/blog/3023750",
      "type": "Second-hand"
     }
    ],
@@ -823,8 +826,8 @@
       "en": "None was disclosed."
      },
      "demand": {
-      "zh": "雲端業者須查核下游用戶並保存紀錄，部分賣家表示不供貨給轉租中國企業的業者。",
-      "en": "Cloud providers must vet downstream users and keep records; some sellers say they will not supply providers renting to Chinese firms."
+      "zh": "據轉述，文件要求雲端業者查核下游用戶；報導未提供量化的採購變化。",
+      "en": "The reported documents call for downstream vetting by cloud providers; the report gives no quantified change in purchasing."
      },
      "fdi": {
       "zh": "未揭露相關內容。",
@@ -833,47 +836,28 @@
     },
     "facts": {
      "relevance": {
-      "zh": "出租 GPU 算力的雲端業者與台灣伺服器業者的合規查核範圍擴大到下游用戶。",
-      "en": "Compliance checks for GPU cloud renters and Taiwanese server firms now extend to downstream users."
+      "zh": "媒體報導指向雲端業者的下游查核；技鋼的審查流程是另一宗台灣業者個案。",
+      "en": "The media report concerns downstream vetting by cloud providers; Giga Computing’s review process is a separate example from Taiwan."
      },
      "timing": {
-      "zh": "CNBC 12 月 18 日報導；美國遠端存取規則 11 月 19 日生效。",
-      "en": "CNBC reported December 18; the U.S. remote access rule took effect November 19."
+      "zh": "CNBC 於 12 月 18 日報導下游查核；Fleet Intelligence 要求已見於輝達 11 月 30 日公告。",
+      "en": "CNBC reported on downstream vetting on December 18; Nvidia had already announced the Fleet Intelligence requirement on November 30."
      },
      "unknowns": {
-      "zh": "內容依 CNBC 審閱的文件，經 TNW 轉述，CNBC 原文未開啟，輝達未證實；未具名業者的說法無法查證；技嘉的關卡數與成本為公司說法。",
-      "en": "The account rests on documents CNBC reviewed, relayed by TNW; CNBC's article was not opened and Nvidia has not confirmed it; unnamed sellers' remarks cannot be checked, and Gigabyte's figures are its own."
+      "zh": "下游查核細節來自 TNW 轉述 CNBC；輝達的公開公告不證實這些文件的個別要求。",
+      "en": "Details of downstream checks come from TNW’s account of CNBC’s reporting; Nvidia’s public announcement does not confirm the specific terms of those documents."
      }
     }
    },
-   "metrics": [
-    {
-     "name": {
-      "zh": "出貨送審關卡",
-      "en": "Export review checkpoints"
-     },
-     "current": 14,
-     "unit": "項",
-     "period": {
-      "zh": "2026 年 12 月採訪",
-      "en": "Dec 2026 interview"
-     },
-     "owner": {
-      "zh": "技嘉，由商業周刊報導",
-      "en": "Gigabyte, reported by Business Weekly"
-     },
-     "sourceUrl": "https://technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
-     "kind": "媒體引述，公司說法",
-     "comparison": "無",
-     "base": null,
-     "basePeriod": null,
-     "reportedRate": null,
-     "baseStatus": "來源未列可比基期"
-    }
-   ],
    "ceoView": {
-    "zh": "報導顯示 GPU 算力的合規責任正往雲端業者與下游用戶延伸，東南亞與台灣的算力出租業者查核成本與時間增加。對供應資料中心電源與量測設備的業者而言，值得追問的是客戶的資料中心專案是否因審查拉長而延後、新加坡與馬來西亞算力業者的設備採購節奏，以及輝達文件是否正式公布；目前內容來自未公開文件的轉述，尚不足以判斷需求變化。",
-    "en": "The reports suggest compliance duties for GPU compute are extending to cloud providers and their downstream users, adding cost and time for compute renters in Southeast Asia and Taiwan. For suppliers of data-center power and measurement equipment, worth asking is whether customers' data center projects slip as reviews lengthen, how Singapore and Malaysia compute providers pace equipment buying, and whether Nvidia's documents are made public; the account relays unpublished documents, too thin to judge any change in demand."
+    "zh": "若報導所述查核延長專案時程，資料中心電源與量測設備業者可向客戶確認是否有調整驗收或交付日期。文件未公開，技鋼個案也不足以推估其他業者的審查時間或設備需求。",
+    "en": "If the reported checks lengthen project schedules, data-center power and measurement suppliers can ask customers whether delivery or acceptance dates have changed. The documents are not public, and Giga Computing’s example does not establish other providers’ review times or equipment demand."
+   },
+   "metrics": [],
+   "metric": "",
+   "metricLabel": {
+    "zh": "未公布量化數據",
+    "en": "No quantified data disclosed"
    }
   }
  ],
