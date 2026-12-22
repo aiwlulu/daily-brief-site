@@ -1,0 +1,955 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T14:40:00Z",
+  "coverage": {
+    "focus": {
+      "zh": "美國眾議院通過晶片出口管制法案與經濟部回應、台灣 11 月外銷訂單創新高、菲律賓數位產業外資研究與華邦電設備採購",
+      "en": "The U.S. House's chip export control vote and Taiwan's response, Taiwan's record November export orders, a Philippine study on digital-sector FDI and Winbond's equipment purchases"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "美國眾議院 12 月 21 日通過含晶片位置追蹤與設備管制的出口管制法案，經濟部隔天表示台廠以代工為主、將與客戶共同遵守；同日經濟部公布 11 月外銷訂單年增 79.4% 創新高，美國接單年增 96.9%，但部分東協伺服器廠商因須申請美國出口許可、產品暫存倉庫，東協接單較 10 月減少。",
+    "en": "The U.S. House on December 21 passed an export control package with chip location tracking and equipment provisions, and Taiwan's economy ministry said the next day that Taiwanese firms, mainly contract manufacturers, will comply alongside customers; the same day the ministry reported record November export orders, up 79.4% with U.S. orders up 96.9%, while ASEAN orders fell from October as some server makers there awaited U.S. export permits with products held in warehouses."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "美國眾議院以 331 票對 0 票通過晶片出口管制法案，送交川普；經濟部稱台廠將與客戶共同遵守。",
+        "en": "The U.S. House passed the chip export control package 331-0 and sent it to Trump; Taiwan's ministry says firms will comply alongside customers."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "11 月外銷訂單 1309.8 億美元、年增 79.4%，美國接單年增 96.9%，東協接單因出口許可較 10 月減少。",
+        "en": "November export orders hit US$130.98 billion, up 79.4%, with U.S. orders up 96.9% and ASEAN orders down from October on export permits."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "菲律賓研究：開放外資後 ICT 投資核准年均減少 67.2%，資料中心占外資 ICT 專案成本 6.8%。",
+        "en": "A Philippine study finds average ICT investment approvals fell 67.2% after reforms, with data centers at 6.8% of foreign-backed ICT project costs."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "華邦電公告向台灣艾司摩爾累計採購約 13.5 億元設備，類型與廠區未揭露。",
+        "en": "Winbond disclosed about NT$1.35 billion of cumulative equipment purchases from ASML Taiwan, with tool type and fab not disclosed."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "us-ai-chip-export-legislation",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：美國眾議院以 331 票對 0 票通過晶片出口管制法案，送交川普簽署；經濟部稱台廠將與客戶共同遵守",
+        "en": "Follow-up: U.S. House passes the chip export control package 331-0 and sends it to Trump; Taiwan's economy ministry says local firms will comply alongside customers"
+      },
+      "summary": {
+        "zh": "美國眾議院 12 月 21 日以 331 票對 0 票通過參議院前一天通過的晶片出口管制法案，送交總統川普簽署，白宮未立即表態是否簽署。經濟部 12 月 22 日表示，台灣業者在高階 AI 晶片供應鏈主要負責代工、不直接參與後續銷售，將與客戶一同遵守規定，晶片位置追蹤功能原則上由美國 IC 設計業者主導。",
+        "en": "The U.S. House voted 331-0 on December 21 to pass the chip export control package the Senate approved the day before, sending it to President Donald Trump; the White House did not immediately say whether he would sign. Taiwan's Ministry of Economic Affairs said on December 22 that Taiwanese firms mainly manufacture advanced AI chips to customer designs and do not sell them on, will comply alongside customers, and that location tracking is in principle a matter for U.S. chip designers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "法案內容",
+            "en": "What the package contains"
+          },
+          "text": {
+            "zh": "美國廣播公司與路透報導，參議院 12 月 20 日一致同意通過這套法案，眾議院 12 月 21 日下午以 331 票對 0 票表決通過。中央社與焦點台灣指出，法案名為出口管制現代化法案，整合人工智慧監督法案（AI Overwatch Act）、晶片安全法案（Chip Security Act）與硬體技術管制多邊協調法案（MATCH Act）三部法案；中央社報導，法案限制對中國、俄羅斯、伊朗、北韓等國出售最先進的美國晶片，期限至少 18 個月，並要求晶片內建可追蹤位置的機制。美國廣播公司報導，法案依國會訂定的效能指標把晶片分為兩級，輝達 Blackwell 屬「限制」級，較舊的 H200 屬「涵蓋」級。路透報導，法案要求企業追蹤晶片流向以遏止走私，並施壓盟國限制對中國銷售與維修先進晶片製造設備，包括艾司摩爾的浸潤式深紫外光微影設備；Quartz 引述眾議院外交委員會民主黨首席議員米克斯稱，每次批准特定晶片售往中國都須通知國會。",
+            "en": "ABC News and Reuters reported that the Senate passed the package by unanimous consent on December 20 and the House approved it 331-0 on the afternoon of December 21. CNA and Focus Taiwan said it is titled the Export Controls Modernization Act and combines the AI Overwatch Act, the Chip Security Act and the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act; CNA reported that it bars sales of the most advanced U.S. chips to China, Russia, Iran and North Korea for at least 18 months and requires location tracking in chips. ABC News reported that it sets two chip tiers on performance metrics set by Congress, with Nvidia's Blackwell chips \"restricted\" and the older H200 \"covered\". Reuters reported that it requires companies to track chips to curb smuggling and presses allies to limit sales and maintenance of advanced chipmaking equipment to China, including ASML's immersion deep ultraviolet lithography tools; Quartz cited Representative Gregory Meeks, the top Democrat on the House Foreign Affairs Committee, as saying Congress must be notified each time certain chips are approved for sale to China."
+          }
+        },
+        {
+          "label": {
+            "zh": "台灣供應鏈背景",
+            "en": "Taiwan supply-chain background"
+          },
+          "text": {
+            "zh": "經濟部 12 月 22 日表示，台灣廠商在全球高階 AI 晶片供應鏈主要承接代工，依客戶設計生產，不直接參與產品銷售；位置追蹤屬晶片架構與軟硬體設計，原則上由美國 IC 設計業者主導，晶圓代工業者依客戶規格配合製程。經濟部也說，先進半導體製造設備主要來自美國、歐洲與日本大廠，台灣業者多依設備大廠規格提供零組件與模組，整機組裝由設備大廠完成，國內業者會配合其法遵要求；待美方釐清細節後，經濟部將提供法遵諮詢與輔導。路透報導，法案將影響艾司摩爾與日本設備商，中國外交部 12 月 21 日表示將敦促美方不要把貿易問題政治化。",
+            "en": "The Ministry of Economic Affairs said on December 22 that Taiwanese firms mainly act as contract manufacturers in the advanced AI chip supply chain, building to customer designs without selling the finished products; location tracking is part of chip architecture and hardware and software design, led in principle by U.S. chip designers, with foundries following customer specifications. It added that advanced chipmaking tools come mainly from U.S., European and Japanese makers, that Taiwanese suppliers largely provide components and modules to those makers' specifications while the toolmakers handle final assembly, and that local firms will follow the toolmakers' compliance requirements; it plans compliance guidance once U.S. details are clear. Reuters reported that the bill would affect ASML and Japanese equipment makers, and China's foreign ministry said on December 21 it would urge the U.S. not to politicize trade issues."
+          }
+        }
+      ],
+      "metric": "331 比 0",
+      "metricLabel": {
+        "zh": "眾議院表決",
+        "en": "House vote"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "美國廣播公司 · 眾議院通過晶片出口管制法案",
+            "en": "ABC News · House passes chip export control package"
+          },
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "路透（CP24 轉載）· 參眾兩院通過晶片出口管制法案",
+            "en": "Reuters via CP24 · Senate and House approve chip export bill"
+          },
+          "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Quartz · 眾議院 331 票對 0 票通過",
+            "en": "Quartz · House passes bill 331-0"
+          },
+          "url": "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 經濟部回應晶片出口管制法案",
+            "en": "CNA · Economy ministry on the chip export bill"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612220154.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "焦點台灣 · 台廠將遵守美國新晶片出口規定",
+            "en": "Focus Taiwan · Taiwan firms to comply with new U.S. chip export rules"
+          },
+          "url": "https://focustaiwan.tw/business/202612220017",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-21",
+        "countries": {
+          "zh": "美國；台灣；中國",
+          "en": "United States; Taiwan; China"
+        },
+        "industries": {
+          "zh": "AI 晶片；晶圓代工；半導體設備；出口管制",
+          "en": "AI chips; foundry; semiconductor equipment; export controls"
+        },
+        "chain": {
+          "zh": "晶片設計、晶圓代工至設備零組件",
+          "en": "Chip design and wafer foundry to equipment components"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "法案限制先進晶片售往中國等國，並要求晶片位置追蹤；實際影響待簽署與執行細則。",
+            "en": "The bill limits advanced chip sales to China and other countries and requires location tracking; effects depend on signing and implementing rules."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "法案涉及台灣代工的先進 AI 晶片與台灣業者供應的設備零組件，經濟部已表態配合。",
+            "en": "The bill touches advanced AI chips made by Taiwanese foundries and equipment components supplied by Taiwanese firms, and the economy ministry has said they will comply."
+          },
+          "timing": {
+            "zh": "參議院 12 月 20 日、眾議院 12 月 21 日（美國時間）通過，經濟部 12 月 22 日回應，尚待總統簽署。",
+            "en": "Passed by the Senate on December 20 and the House on December 21 (U.S. time); the ministry responded December 22; awaiting the president's signature."
+          },
+          "unknowns": {
+            "zh": "法案內容依美國廣播公司、路透、Quartz 與中央社報導，未開啟國會條文；12 月 20 日彭博報導曾列出第四部 BLADE Act，路透與中央社則只列三部，最終納入範圍以條文為準。川普是否簽署、晶片分級指標與追蹤執行方式均未確定。",
+            "en": "Bill details rest on ABC News, Reuters, Quartz and CNA, not the congressional text; Bloomberg's December 20 report listed a fourth part, the BLADE Act, while Reuters and CNA list three, so the final scope depends on the text. Whether Trump signs, the tier metrics and how tracking will be enforced remain open."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "眾議院贊成票",
+            "en": "House votes in favor"
+          },
+          "current": 331,
+          "unit": "votes",
+          "period": {
+            "zh": "2026 年 12 月 21 日表決",
+            "en": "Vote on Dec 21, 2026"
+          },
+          "owner": {
+            "zh": "美國眾議院，由美國廣播公司與路透報導",
+            "en": "U.S. House, reported by ABC News and Reuters"
+          },
+          "sourceUrl": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "kind": "官方陳述，表決結果",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "反對票為 0，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "先進晶片出售限制最短期限",
+            "en": "Minimum term of advanced chip sales limit"
+          },
+          "current": 18,
+          "unit": "個月",
+          "period": {
+            "zh": "法案生效後",
+            "en": "After enactment"
+          },
+          "owner": {
+            "zh": "中央社報導",
+            "en": "Reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220154.aspx",
+          "kind": "媒體引述，法案內容",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "法案條文未開啟。"
+        }
+      ],
+      "ceoView": {
+        "zh": "法案同時觸及先進晶片的出口分級與晶片製造設備的銷售與維修，若盟國跟進，設備維修服務的範圍也可能受影響。對精密電源與量測設備業者而言，值得追問的是 MATCH Act 對設備子系統與維修的定義、是否涵蓋電漿與射頻電源等零組件，以及經濟部所稱的法遵輔導內容；在川普簽署與執行細則公布前，具體影響無法評估。",
+        "en": "The package covers both export tiers for advanced chips and the sale and servicing of chipmaking tools, so servicing scope could be affected if allies follow. For suppliers of precision power and measurement gear, worth asking is how the MATCH Act defines tool subsystems and servicing, whether components such as plasma and RF power are covered, and what compliance guidance Taiwan's ministry offers; until Trump signs and rules are issued, the effect cannot be assessed."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "taiwan-export-orders",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣 11 月外銷訂單 1309.8 億美元、年增 79.4% 創單月新高，經濟部預估全年約 1.2 兆美元",
+        "en": "Taiwan's November export orders hit a monthly record of US$130.98 billion, up 79.4%, and the economy ministry sees about US$1.2 trillion for the year"
+      },
+      "summary": {
+        "zh": "經濟部 12 月 22 日公布，11 月外銷訂單 1309.8 億美元，年增 79.4%，創單月新高並連續 22 個月成長，前 11 月累計 1 兆 740 億美元、年增 60.9%。統計處長黃偉傑表示，客戶自研晶片與整櫃出貨的伺服器訂單推升金額，但部分東協伺服器廠商因美國出口管制須申請許可、產品暫存倉庫，11 月接單較上月減少。",
+        "en": "Taiwan's Ministry of Economic Affairs said on December 22 that November export orders reached a monthly record of US$130.98 billion, up 79.4% year on year and the 22nd straight rise, with January to November at US$1.074 trillion, up 60.9%. Statistics director Huang Wei-chieh said custom chip and full-rack server orders lifted the total, while some Southeast Asian server makers booked fewer orders than in October because U.S. export controls require permits and some products sit in warehouses."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "依中央社報導的經濟部數據，11 月電子產品接單 578.4 億美元、年增 104.9%，資訊通信產品 496.2 億美元、年增 85.1%，基本金屬製品與機械產品各 24.3 億美元，分別年增 25.6% 與 35%，光學器材年減 2.9%。地區別方面，美國接單 560.1 億美元、年增 96.9%，為單月新高；東協 250.4 億美元、年增 83.9%；中國大陸及香港 157.5 億美元、年增 26.4%；歐洲 143.2 億美元、年增 50.4%。經濟部預估 12 月接單 1231 億至 1270 億美元，年增 61.6% 至 66.7%，全年 1 兆 1971 億至 1 兆 2010 億美元，年增 61% 至 61.5%。",
+            "en": "According to ministry data reported by CNA, November orders for electronic products were US$57.84 billion, up 104.9%, and for information and communication products US$49.62 billion, up 85.1%; base metals and machinery were each US$2.43 billion, up 25.6% and 35%, while optical equipment fell 2.9%. By region, U.S. orders were a monthly record US$56.01 billion, up 96.9%; ASEAN US$25.04 billion, up 83.9%; mainland China and Hong Kong US$15.75 billion, up 26.4%; and Europe US$14.32 billion, up 50.4%. The ministry forecasts December orders of US$123.1 billion to US$127.0 billion, up 61.6% to 66.7%, and a full-year total of US$1.1971 trillion to US$1.2010 trillion, up 61% to 61.5%."
+          }
+        },
+        {
+          "label": {
+            "zh": "供應鏈背景與數字解讀",
+            "en": "Supply-chain background and reading the numbers"
+          },
+          "text": {
+            "zh": "黃偉傑表示，客戶自研晶片（ASIC）相關訂單成長快速，伺服器整櫃出貨訂單較多，產品組裝程度與價值較高，推升接單金額。經濟部 10 月外銷訂單新聞稿顯示，10 月東協接單為 287.8 億美元，11 月降至 250.4 億美元；黃偉傑說，部分東協伺服器廠商因美國出口管制須申請許可，部分產品暫存倉庫，短期可能增加庫存並延後出貨，他認為屬短期影響。外銷訂單是台灣廠商接獲的訂單，包含海外生產部分，與海關出口統計不同；10 月海外生產比為 48.7%。",
+            "en": "Huang said orders tied to customers' in-house chips (ASICs) grew quickly and more server orders shipped as full racks, with higher assembly content and value lifting the total. The ministry's October release put ASEAN orders at US$28.78 billion that month, against US$25.04 billion in November; Huang said some ASEAN server makers must apply for U.S. export permits, leaving some products in warehouses, which may raise inventory and delay shipments in the short term, an effect he called temporary. Export orders count orders received by Taiwanese firms, including goods made overseas, and differ from customs export data; the overseas production ratio was 48.7% in October."
+          }
+        }
+      ],
+      "metric": "1309.8 億美元",
+      "metricLabel": {
+        "zh": "11 月外銷訂單",
+        "en": "November export orders"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 11 月外銷訂單創高",
+            "en": "CNA · November export orders hit a record"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612220183.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 經濟部估全年外銷訂單破 1.2 兆美元",
+            "en": "CNA · Ministry sees full-year orders above US$1.2 trillion"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟部 · 10 月外銷訂單新聞稿",
+            "en": "MOEA · October export orders release"
+          },
+          "url": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=128812",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-22",
+        "countries": {
+          "zh": "台灣；美國；東協；中國大陸及香港；歐洲",
+          "en": "Taiwan; United States; ASEAN; mainland China and Hong Kong; Europe"
+        },
+        "industries": {
+          "zh": "伺服器；ASIC 晶片設計；電子產品；資訊通信",
+          "en": "Servers; ASIC chip design; electronic products; ICT products"
+        },
+        "chain": {
+          "zh": "晶片設計至伺服器 ODM 整機",
+          "en": "Chip design to server ODM systems"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "11 月外銷訂單年增 79.4%，美國接單年增 96.9%；東協接單較 10 月減少。",
+            "en": "November orders rose 79.4% year on year and U.S. orders 96.9%; ASEAN orders fell from October."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "伺服器與 ASIC 訂單是外銷訂單成長主因，東協伺服器接單受美國出口許可影響。",
+            "en": "Server and ASIC orders drove the growth, and ASEAN server orders were affected by U.S. export permits."
+          },
+          "timing": {
+            "zh": "經濟部 12 月 22 日公布 11 月數據與 12 月、全年預估。",
+            "en": "The ministry released November data and December and full-year forecasts on December 22."
+          },
+          "unknowns": {
+            "zh": "11 月數字依中央社報導，未開啟經濟部 11 月新聞稿全文；11 月日本接單、海外生產比與月增率未見於報導，出口許可對東協接單的影響規模未量化。",
+            "en": "November figures come from CNA, not the ministry's full November release; Japan orders, the overseas production ratio and month-on-month change for November were not reported, and the size of the permit effect on ASEAN orders was not quantified."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "外銷訂單",
+            "en": "Export orders"
+          },
+          "current": 130.98,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220183.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.794,
+          "baseStatus": "報導未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "電子產品接單",
+            "en": "Electronic products orders"
+          },
+          "current": 57.84,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 1.049,
+          "baseStatus": "報導未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "資訊通信產品接單",
+            "en": "ICT products orders"
+          },
+          "current": 49.62,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.851,
+          "baseStatus": "報導未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "美國接單",
+            "en": "Orders from the U.S."
+          },
+          "current": 56.01,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.969,
+          "baseStatus": "報導未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "東協接單",
+            "en": "Orders from ASEAN"
+          },
+          "current": 25.04,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.839,
+          "baseStatus": "報導未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "中國大陸及香港接單",
+            "en": "Orders from mainland China and Hong Kong"
+          },
+          "current": 15.75,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.264,
+          "baseStatus": "報導未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "歐洲接單",
+            "en": "Orders from Europe"
+          },
+          "current": 14.32,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220248.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.504,
+          "baseStatus": "報導未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "前 11 月累計外銷訂單",
+            "en": "Export orders, January to November"
+          },
+          "current": 1074.0,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan–Nov 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處，由中央社報導",
+            "en": "MOEA Department of Statistics, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612220183.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.609,
+          "baseStatus": "報導未列去年同期金額。"
+        },
+        {
+          "name": {
+            "zh": "東協接單（10 月）",
+            "en": "Orders from ASEAN (October)"
+          },
+          "current": 28.78,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "經濟部統計處",
+            "en": "MOEA Department of Statistics"
+          },
+          "sourceUrl": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=128812",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.922,
+          "baseStatus": "新聞稿未列去年同月金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "訂單成長集中在 ASIC 與整櫃伺服器，代表資料中心機櫃層級的電源與散熱需求仍在擴大。對資料中心電源轉換與量測設備業者而言，值得追問的是東協伺服器廠暫存倉庫的產品何時取得出口許可、整櫃出貨比重如何變化；訂單金額含組裝價值，無法直接換算成電源模組數量。",
+        "en": "Order growth centers on ASICs and full-rack servers, suggesting rack-level power and cooling demand in data centers is still expanding. For makers of data-center power conversion and measurement gear, worth asking is when warehoused products at ASEAN server makers get export permits and how the share of full-rack shipments changes; order values include assembly value and cannot be converted into power module volumes."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "philippines-digital-fdi",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "菲律賓發展研究院研究：數位產業開放外資後，ICT 投資核准年均額較開放前減少 67.2%，資料中心占外資專案成本 6.8%",
+        "en": "PIDS study: Philippine ICT investment approvals average 67.2% less a year after foreign-ownership reforms, with data centers at 6.8% of foreign-backed project costs"
+      },
+      "summary": {
+        "zh": "菲律賓發展研究院 12 月 21 日發布的研究指出，2022 至 2025 年 ICT 投資核准年均 924.2 億披索，較 2018 至 2019 年的 2816.7 億披索減少 67.2%，2025 年 ICT 占淨外人直接投資比重降至 0.4%。2022 至 2025 年有外資參與、在投資署登記的 23 件 ICT 專案中，資料中心專案成本為 244.1 億披索、占 6.8%，研究並指菲律賓 2025 年電網電價每百萬瓦時 154 美元，高於印尼與越南。",
+        "en": "A Philippine Institute for Development Studies paper released on December 21 found ICT investment approvals averaged PHP 92.42 billion a year in 2022 to 2025, 67.2% below the 2018 to 2019 average of PHP 281.67 billion, and ICT's share of net FDI fell to 0.4% in 2025. Among 23 foreign-backed ICT projects registered with the Board of Investments in 2022 to 2025, data centers accounted for PHP 24.41 billion, or 6.8% of project costs, and the authors note a 2025 grid tariff of US$154 per MWh, above Indonesia and Vietnam."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "研究內容",
+            "en": "What the study found"
+          },
+          "text": {
+            "zh": "馬尼拉公報 12 月 22 日報導，這份題為〈數位產業開放與早期投資成果〉的討論文件由研究員 Ramonette Serafica 等三人撰寫，檢視菲律賓在 2021 至 2022 年修訂公共服務法、外國投資法與零售業開放法後的投資表現。依菲律賓統計署資料，2022 至 2025 年 ICT 投資核准年均 924.2 億披索，其中外資 430 億披索、占 46.6%；依菲律賓央行資料，ICT 淨外人直接投資 2022 至 2025 年年均 1.11 億美元，低於 2019 年高峰 3.571 億美元，ICT 占淨外人直接投資比重由 2019 年的 4.1% 降至 2025 年的 0.4%。有外資股權的數位業公司年均登記家數增加 19.3%，但年均外資認購資本減少 16.5%。",
+            "en": "The Manila Bulletin reported on December 22 that the discussion paper, titled \"Liberalization and Early Investment Outcomes in the Philippine Digital Sector\" and written by research fellow Ramonette Serafica and two co-authors, reviews investment after the Philippines amended its Public Service Act, Foreign Investments Act and Retail Trade Liberalization Act in 2021 and 2022. Using Philippine Statistics Authority data, ICT investment approvals averaged PHP 92.42 billion a year in 2022 to 2025, of which PHP 43 billion, or 46.6%, was foreign; central bank data show ICT net FDI averaged US$111 million a year in 2022 to 2025, below the 2019 peak of US$357.1 million, and ICT's share of net FDI fell from 4.1% in 2019 to 0.4% in 2025. Average annual registrations of digital firms with foreign equity rose 19.3%, while average annual foreign subscribed capital fell 16.5%."
+          }
+        },
+        {
+          "label": {
+            "zh": "資料中心與電力背景",
+            "en": "Data center and power background"
+          },
+          "text": {
+            "zh": "研究指出，2022 至 2025 年在投資署登記、有外資參與的 23 件 ICT 專案總成本 3607.2 億披索，其中電信與網路基礎設施 3354.3 億披索、占 93%，資料中心 244.1 億披索、占 6.8%；作者提醒專案成本不等於外資實際出資或外人直接投資流入。研究也指出菲律賓 2025 年電網電價每百萬瓦時 154 美元，屬東南亞偏高水準，高於同為資料中心投資地的印尼與越南。依經濟合作暨發展組織外人直接投資限制指數，菲律賓在 2025 年受檢視的六個東協經濟體中限制最多，2024 年占東協外人直接投資 3.16%。",
+            "en": "The study says 23 foreign-backed ICT projects registered with the Board of Investments in 2022 to 2025 had combined costs of PHP 360.72 billion, of which telecom and network infrastructure took PHP 335.43 billion, or 93%, and data centers PHP 24.41 billion, or 6.8%; the authors caution that project costs are not foreign investors' direct contributions or actual FDI inflows. It cites a 2025 grid tariff of US$154 per MWh, among the highest in Southeast Asia and above Indonesia and Vietnam, which compete for data center investment. On the OECD FDI Regulatory Restrictiveness Index, the Philippines was the most restrictive of six ASEAN economies examined in 2025, and it took 3.16% of ASEAN FDI in 2024."
+          }
+        }
+      ],
+      "metric": "-67.2%",
+      "metricLabel": {
+        "zh": "ICT 投資核准年均額變化",
+        "en": "Change in average ICT investment approvals"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "馬尼拉公報 · 菲律賓發展研究院數位投資研究",
+            "en": "Manila Bulletin · PIDS digital investment study"
+          },
+          "url": "https://mb.com.ph/2026/12/22/ict-investment-approvals-plunge-67-after-liberalization-foreign-inflows-still-below-pre-pandemic-peakpids",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "菲律賓發展研究院 · 數位產業外資研究計畫頁",
+            "en": "PIDS · Digital sector FDI research project page"
+          },
+          "url": "https://pids.gov.ph/research/public/view?id=1909",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-21",
+        "countries": {
+          "zh": "菲律賓；印尼；越南",
+          "en": "Philippines; Indonesia; Vietnam"
+        },
+        "industries": {
+          "zh": "資料中心；電信網路；外人直接投資；電價",
+          "en": "Data centers; telecom networks; FDI; power tariffs"
+        },
+        "chain": {
+          "zh": "資料中心與外資投資政策",
+          "en": "Data centers and FDI policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "ICT 投資核准年均額較開放前減少 67.2%。",
+            "en": "Average ICT investment approvals fell 67.2% from before the reforms."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "ICT 占淨外人直接投資比重由 2019 年 4.1% 降至 2025 年 0.4%。",
+            "en": "ICT's share of net FDI fell from 4.1% in 2019 to 0.4% in 2025."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "研究提供菲律賓資料中心外資專案規模與電價，並與印尼、越南比較。",
+            "en": "The study sizes foreign-backed data center projects in the Philippines and compares power tariffs with Indonesia and Vietnam."
+          },
+          "timing": {
+            "zh": "討論文件 12 月 21 日發布，資料涵蓋 2018 至 2025 年。",
+            "en": "The paper was released December 21, with data covering 2018 to 2025."
+          },
+          "unknowns": {
+            "zh": "數字依馬尼拉公報報導，未開啟討論文件全文；菲律賓發展研究院計畫頁的計畫名稱與報導所稱文件標題不同。研究為政策研究機構分析，作者也提醒專案成本不等於實際外資流入。",
+            "en": "Figures come from the Manila Bulletin, not the full paper; the PIDS project page uses a different title from the paper named in the report. The study is a policy institute's analysis, and the authors caution that project costs are not actual FDI inflows."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "ICT 投資核准年均額變化",
+            "en": "Change in average annual ICT investment approvals"
+          },
+          "current": -0.672,
+          "unit": "%",
+          "period": {
+            "zh": "2022–2025 年均對 2018–2019 年均",
+            "en": "2022–2025 average vs 2018–2019 average"
+          },
+          "owner": {
+            "zh": "菲律賓發展研究院，由馬尼拉公報報導",
+            "en": "PIDS, reported by the Manila Bulletin"
+          },
+          "sourceUrl": "https://mb.com.ph/2026/12/22/ict-investment-approvals-plunge-67-after-liberalization-foreign-inflows-still-below-pre-pandemic-peakpids",
+          "kind": "官方統計，研究計算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "披索金額未以圖表單位呈現，基期見內文。"
+        },
+        {
+          "name": {
+            "zh": "電信與網路基礎設施占外資 ICT 專案成本",
+            "en": "Telecom and network share of foreign-backed ICT project costs"
+          },
+          "current": 0.93,
+          "unit": "%",
+          "period": {
+            "zh": "2022 至 2025 年",
+            "en": "2022 to 2025"
+          },
+          "owner": {
+            "zh": "菲律賓發展研究院，由馬尼拉公報報導",
+            "en": "PIDS, reported by the Manila Bulletin"
+          },
+          "sourceUrl": "https://mb.com.ph/2026/12/22/ict-investment-approvals-plunge-67-after-liberalization-foreign-inflows-still-below-pre-pandemic-peakpids",
+          "kind": "官方統計，投資署登記專案",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "占比數字，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "資料中心占外資 ICT 專案成本",
+            "en": "Data center share of foreign-backed ICT project costs"
+          },
+          "current": 0.068,
+          "unit": "%",
+          "period": {
+            "zh": "2022 至 2025 年",
+            "en": "2022 to 2025"
+          },
+          "owner": {
+            "zh": "菲律賓發展研究院，由馬尼拉公報報導",
+            "en": "PIDS, reported by the Manila Bulletin"
+          },
+          "sourceUrl": "https://mb.com.ph/2026/12/22/ict-investment-approvals-plunge-67-after-liberalization-foreign-inflows-still-below-pre-pandemic-peakpids",
+          "kind": "官方統計，投資署登記專案",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "占比數字，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "ICT 占淨外人直接投資比重",
+            "en": "ICT share of net FDI"
+          },
+          "current": 0.004,
+          "unit": "%",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "菲律賓發展研究院引用菲律賓央行資料，由馬尼拉公報報導",
+            "en": "PIDS citing central bank data, reported by the Manila Bulletin"
+          },
+          "sourceUrl": "https://mb.com.ph/2026/12/22/ict-investment-approvals-plunge-67-after-liberalization-foreign-inflows-still-below-pre-pandemic-peakpids",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.041,
+          "basePeriod": {
+            "zh": "2019 年",
+            "en": "2019"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源公布比較基期。"
+        },
+        {
+          "name": {
+            "zh": "電網電價",
+            "en": "Grid tariff"
+          },
+          "current": 154,
+          "unit": "USD/MWh",
+          "period": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "owner": {
+            "zh": "菲律賓發展研究院，由馬尼拉公報報導",
+            "en": "PIDS, reported by the Manila Bulletin"
+          },
+          "sourceUrl": "https://mb.com.ph/2026/12/22/ict-investment-approvals-plunge-67-after-liberalization-foreign-inflows-still-below-pre-pandemic-peakpids",
+          "kind": "媒體引述，研究引用",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導未列其他國家數字。"
+        }
+      ],
+      "ceoView": {
+        "zh": "研究顯示菲律賓外資 ICT 專案以電信網路為主，資料中心占比小，且電價高於印尼與越南。對資料中心電源轉換業者而言，值得追問的是 244.1 億披索資料中心專案的容量與建置時程、電價是否影響外資選址；研究數字為登記成本而非實際投入，無法據以判斷設備需求。",
+        "en": "The study shows foreign-backed ICT projects in the Philippines are mostly telecom networks, with a small data center share and power prices above Indonesia and Vietnam. For data-center power conversion suppliers, worth asking is the capacity and timing of the PHP 24.41 billion in data center projects and whether tariffs shape site choices; the figures are registered costs, not actual spending, so equipment demand cannot be inferred."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "winbond-asml-equipment",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "華邦電公告向台灣艾司摩爾累計取得機器設備約 13.5 億元，供生產使用",
+        "en": "Winbond discloses cumulative equipment purchases of about NT$1.35 billion from ASML Taiwan for production"
+      },
+      "summary": {
+        "zh": "華邦電 12 月 22 日公告，2025 年 12 月 28 日至 2026 年 12 月 22 日向台灣艾司摩爾累計訂購供營業用機器設備一批，金額 13 億 5224 萬餘元，供生產使用，交易相對人為非關係人。公告未載明設備類型、數量明細與使用廠區。",
+        "en": "Winbond disclosed on December 22 that from December 28, 2025 to December 22, 2026 it ordered a lot of production equipment from ASML Taiwan worth a cumulative NT$1.352 billion, for production use, from an unrelated counterparty. The filing does not specify the tool type, quantities or which fab will use it."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "依 Yahoo 股市轉載的公告，交易標的為供營業用之機器設備一批，累計金額新台幣 1,352,247,015 元，交易期間自 2025 年 12 月 28 日至 2026 年 12 月 22 日，交易相對人台灣艾司摩爾科技為非關係人，用途為供生產使用。艾司摩爾是微影設備供應商，台灣子公司負責在台銷售與服務，但公告未說明這批設備是曝光機、零組件或其他項目，也未說明用於哪座晶圓廠；此類累計取得公告是依法規門檻申報，金額涵蓋近一年的多筆訂單。",
+            "en": "According to the filing as reproduced on Yahoo Finance Taiwan, the purchase is one lot of operating equipment with a cumulative value of NT$1,352,247,015 for the period December 28, 2025 to December 22, 2026, bought from ASML Taiwan, an unrelated party, for production use. ASML supplies lithography equipment and its Taiwan unit handles local sales and service, but the filing does not say whether the lot is exposure tools, parts or other items, or which fab it is for; such cumulative filings are made under disclosure thresholds and cover multiple orders over nearly a year."
+          }
+        }
+      ],
+      "metric": "13.5 億元",
+      "metricLabel": {
+        "zh": "累計設備採購金額",
+        "en": "Cumulative equipment purchases"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Yahoo 股市 · 華邦電訂購機器設備公告",
+            "en": "Yahoo Finance Taiwan · Winbond equipment purchase filing"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E9%82%A6%E9%9B%BB-%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%A8%82%E8%B3%BC%E6%A9%9F%E5%99%A8%E8%A8%AD%E5%82%99%E5%85%AC%E5%91%8A-075400592.html",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-22",
+        "countries": {
+          "zh": "台灣；荷蘭",
+          "en": "Taiwan; Netherlands"
+        },
+        "industries": {
+          "zh": "記憶體；DRAM；NAND；半導體設備",
+          "en": "Memory; DRAM; NAND; semiconductor equipment"
+        },
+        "chain": {
+          "zh": "設備至記憶體晶圓製造",
+          "en": "Equipment to memory wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "累計設備採購約 13.5 億元。",
+            "en": "Cumulative equipment purchases of about NT$1.35 billion."
+          },
+          "demand": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣記憶體廠向微影設備商採購生產設備。",
+            "en": "A Taiwanese memory maker buys production equipment from a lithography supplier."
+          },
+          "timing": {
+            "zh": "12 月 22 日公告，涵蓋 2025 年 12 月 28 日至 2026 年 12 月 22 日的累計交易。",
+            "en": "Filed December 22, covering cumulative orders from December 28, 2025 to December 22, 2026."
+          },
+          "unknowns": {
+            "zh": "未開啟公開資訊觀測站原始公告，依 Yahoo 股市轉載內容；設備類型、數量、使用廠區與交期均未揭露。",
+            "en": "The original exchange filing was not opened; details come from Yahoo Finance Taiwan's reproduction. Tool type, quantity, fab and delivery timing were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "向台灣艾司摩爾累計設備採購",
+            "en": "Cumulative equipment purchases from ASML Taiwan"
+          },
+          "current": 1.352,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025-12-28 至 2026-12-22",
+            "en": "Dec 28, 2025 to Dec 22, 2026"
+          },
+          "owner": {
+            "zh": "華邦電公告",
+            "en": "Winbond filing"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E9%82%A6%E9%9B%BB-%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%A8%82%E8%B3%BC%E6%A9%9F%E5%99%A8%E8%A8%AD%E5%82%99%E5%85%AC%E5%91%8A-075400592.html",
+          "kind": "公司實績，交易公告",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "累計交易，無比較基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "記憶體廠持續向微影設備商下單，可視為產線擴充或更新仍在進行。對供應蝕刻、沉積製程電源的業者而言，值得追問的是華邦電後續是否有其他前段設備採購、對應哪座廠與製程世代；公告只揭露累計金額與交易對象，無法推估整體擴產規模。",
+        "en": "A memory maker keeps ordering from a lithography supplier, suggesting line expansion or upgrades continue. For suppliers of power for etch and deposition processes, worth asking is whether Winbond follows with other front-end tool purchases, and for which fab and process node; the filing gives only a cumulative value and counterparty, so total expansion cannot be estimated."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "法案對設備維修的規定與台灣設備零組件業者有何關聯？",
+        "en": "How do the bill's servicing provisions relate to Taiwanese equipment component suppliers?"
+      },
+      "text": {
+        "zh": "路透報導，法案施壓盟國限制對中國銷售與維修先進晶片製造設備；經濟部說，台灣業者多依國際設備大廠規格提供零組件與模組，整機組裝由設備大廠完成，國內業者會配合設備大廠的法遵要求。設備維修的具體範圍要待條文與執行細則公布。",
+        "en": "Reuters reported that the bill presses allies to limit sales and servicing of advanced chipmaking tools to China; Taiwan's ministry said local firms mostly supply components and modules to the specifications of international toolmakers, which assemble the systems, and will follow those makers' compliance requirements. The exact servicing scope awaits the text and implementing rules."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "東協接單為何較 10 月減少？",
+        "en": "Why did ASEAN orders fall from October?"
+      },
+      "text": {
+        "zh": "經濟部 10 月新聞稿列東協接單 287.8 億美元，11 月為 250.4 億美元。統計處長黃偉傑說，部分東協伺服器廠商因美國出口管制須申請許可，部分產品暫存倉庫，短期可能增加庫存並延後出貨，他認為屬短期影響。",
+        "en": "The ministry's October release put ASEAN orders at US$28.78 billion, against US$25.04 billion in November. Statistics director Huang Wei-chieh said some ASEAN server makers must apply for U.S. export permits and some products sit in warehouses, which may raise inventory and delay shipments in the short term, an effect he called temporary."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "菲律賓研究中的專案成本與外資流入有何不同？",
+        "en": "How do project costs differ from FDI inflows in the Philippine study?"
+      },
+      "text": {
+        "zh": "研究列出 23 件有外資參與的 ICT 專案總成本 3607.2 億披索，其中資料中心 244.1 億披索；作者說明專案成本不等於外資實際出資或外人直接投資流入，央行資料顯示 2022 至 2025 年 ICT 淨外人直接投資年均僅 1.11 億美元。",
+        "en": "The study lists PHP 360.72 billion in costs for 23 foreign-backed ICT projects, including PHP 24.41 billion for data centers; the authors note project costs are not foreign investors' contributions or FDI inflows, and central bank data show ICT net FDI averaged only US$111 million a year in 2022 to 2025."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "美國法案內容依美國廣播公司、路透、Quartz 與中央社報導，未開啟國會條文，各報導對納入的子法案數量說法不一，川普是否簽署未定；11 月外銷訂單依中央社報導，未開啟經濟部 11 月新聞稿；菲律賓研究依馬尼拉公報報導，未開啟討論文件全文；華邦電設備採購依 Yahoo 股市轉載公告，設備類型與廠區未揭露。",
+    "en": "U.S. bill details rest on ABC News, Reuters, Quartz and CNA, not the congressional text; reports differ on how many component bills it includes, and whether Trump signs is open. November export orders come from CNA, not the ministry's November release; the Philippine study rests on the Manila Bulletin, not the full paper; Winbond's purchase rests on Yahoo Finance Taiwan's reproduction of the filing, with tool type and fab undisclosed."
+  }
+}

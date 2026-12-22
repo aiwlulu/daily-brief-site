@@ -1,21 +1,21 @@
 {
   "weekStart": "2026-12-20",
-  "generatedAt": "2026-12-21T13:30:00+00:00",
+  "generatedAt": "2026-12-22T14:40:00+00:00",
   "throughline": {
-    "zh": "美國新增 47 個出口管制實體、參議院再通過含出口晶片位置追蹤的法案，台灣與東南亞業者相繼回應；同週金居、金像電、矽品與新應材公布台灣與東南亞的擴產與合資，泰國與柬埔寨的資料中心投資也有新數字。",
-    "en": "The U.S. added 47 entities to its export blacklist and the Senate passed bills including tracking for exported chips, drawing responses from Taiwanese and Southeast Asian firms; the same week Co-Tech, Gold Circuit, SPIL and Advanced Echem announced expansion and joint ventures in Taiwan and Southeast Asia, and Thailand and Cambodia added data center investment figures."
+    "zh": "美國新增 47 個出口管制實體，國會再通過含出口晶片位置追蹤的法案，台灣與東南亞業者及經濟部相繼回應；同週台灣 11 月外銷訂單創新高，金居、金像電、矽品與新應材公布擴產與合資，泰國、柬埔寨與菲律賓的資料中心投資也有新數字。",
+    "en": "The U.S. added 47 entities to its export blacklist and Congress passed a package including tracking for exported chips, drawing responses from Taiwanese and Southeast Asian firms and Taiwan's economy ministry; the same week Taiwan posted record November export orders, Co-Tech, Gold Circuit, SPIL and Advanced Echem announced expansion and joint ventures, and Thailand, Cambodia and the Philippines added data center investment figures."
   },
   "highlights": [
     {
       "id": "entity-list-ai-chip-diversion",
       "category": "global",
       "title": {
-        "zh": "美國出口管制收緊：實體清單新增 47 個實體，參議院通過晶片法案",
-        "en": "U.S. export controls tighten: 47 Entity List additions and a Senate chip package"
+        "zh": "美國出口管制收緊：實體清單新增 47 個實體，國會通過晶片法案",
+        "en": "U.S. export controls tighten: 47 Entity List additions and Congress passes a chip package"
       },
       "summary": {
-        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，智邦稱其英文名被誤列為別名並將申請更正，TNW 轉述 CNBC 報導輝達要求雲端業者查核下游用戶。參議院 12 月 20 日一致同意通過含出口晶片位置追蹤與設備維修許可的 4 項法案，眾議院排定 21 日表決。",
-        "en": "From December 18 the U.S. added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia; Accton says its English name was wrongly listed as an alias, and TNW, citing CNBC, reported Nvidia asking cloud providers to vet downstream users. On December 20 the Senate passed four bills by unanimous consent, including tracking for exported chips and tool-servicing permits, with a House vote set for December 21."
+        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，智邦稱其英文名被誤列為別名並將申請更正，TNW 轉述 CNBC 報導輝達要求雲端業者查核下游用戶。參議院 12 月 20 日、眾議院 21 日以 331 票對 0 票通過含出口晶片位置追蹤與設備管制的法案，送交川普簽署，經濟部表示台廠將與客戶共同遵守。",
+        "en": "From December 18 the U.S. added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia; Accton says its English name was wrongly listed as an alias, and TNW, citing CNBC, reported Nvidia asking cloud providers to vet downstream users. The Senate on December 20 and the House on December 21, by 331-0, passed a package including tracking for exported chips and equipment controls, sending it to Trump, and Taiwan's economy ministry said local firms will comply alongside customers."
       },
       "references": [
         {
@@ -33,6 +33,52 @@
         {
           "date": "2026-12-22",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-23",
+          "storyId": 1
+        }
+      ]
+    },
+    {
+      "id": "server-materials-and-automation-capacity",
+      "category": "taiwan",
+      "title": {
+        "zh": "伺服器訂單、算力、材料與設備投資",
+        "en": "Server orders, compute, materials and equipment spending"
+      },
+      "summary": {
+        "zh": "台灣 11 月外銷訂單 1309.8 億美元、年增 79.4% 創新高，經濟部歸因於 ASIC 與整櫃伺服器訂單；緯創通過新竹廠約 106.8 億元擴建，華邦電公告向台灣艾司摩爾累計採購約 13.5 億元設備。宇川精材南科二期動土，新應材與東麗合資生產聚醯亞胺，緯謙主權 AI 算力平台在國網中心台南據點上線，台灣智慧機器人應用聯盟也宣布成立。",
+        "en": "Taiwan's November export orders hit a record US$130.98 billion, up 79.4%, which the ministry tied to ASIC and full-rack server orders; Wistron approved about NT$10.68 billion for its Hsinchu plant, and Winbond disclosed about NT$1.35 billion of cumulative equipment purchases from ASML Taiwan. Yuchuan broke ground on a Southern Taiwan Science Park plant, Advanced Echem and Toray formed a polyimide venture, WITS launched a sovereign AI compute platform at NCHC's Tainan site, and a Taiwan robot application alliance launched."
+      },
+      "references": [
+        {
+          "date": "2026-12-23",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-20",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-23",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-22",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-22",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-20",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-20",
+          "storyId": 6
         }
       ]
     },
@@ -67,49 +113,15 @@
       ]
     },
     {
-      "id": "server-materials-and-automation-capacity",
-      "category": "taiwan",
-      "title": {
-        "zh": "伺服器、算力、材料與機器人產業擴充",
-        "en": "Server, compute, materials and robotics expansion"
-      },
-      "summary": {
-        "zh": "緯創董事會通過新竹廠約 106.8 億元擴建並追加海外資本支出，宇川精材南科二期動土，新應材與東麗合資在台生產半導體用聚醯亞胺。緯謙主權 AI 算力平台在國網中心台南據點上線，報導稱機房電力已接近滿載；台灣智慧機器人應用聯盟也宣布成立。",
-        "en": "Wistron's board approved about NT$10.68 billion for its Hsinchu plant plus overseas spending, Yuchuan broke ground on a Southern Taiwan Science Park plant, and Advanced Echem and Toray formed a venture to make semiconductor polyimide in Taiwan. WITS launched a sovereign AI compute platform at NCHC's Tainan site, where power is reported nearly fully used, and the Taiwan Smart Robot Application Alliance launched."
-      },
-      "references": [
-        {
-          "date": "2026-12-20",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-22",
-          "storyId": 2
-        },
-        {
-          "date": "2026-12-22",
-          "storyId": 3
-        },
-        {
-          "date": "2026-12-20",
-          "storyId": 5
-        },
-        {
-          "date": "2026-12-20",
-          "storyId": 6
-        }
-      ]
-    },
-    {
       "id": "southeast-asia-data-center-investment",
       "category": "global",
       "title": {
-        "zh": "東南亞資料中心投資",
-        "en": "Southeast Asian data center investment"
+        "zh": "東南亞資料中心投資與外資數據",
+        "en": "Southeast Asian data center investment and FDI figures"
       },
       "summary": {
-        "zh": "聯合國貿發會議依泰國投資委員會預估指出，數位基礎建設占泰國今年預估投資 75%，其餘投資年減 21%。柬埔寨電信 Metfone 也在干丹省動工逾 6000 萬美元、7.5MW 的資料中心，預計 2028 年第一季啟用。",
-        "en": "UNCTAD, citing Thai Board of Investment projections, said digital infrastructure is 75% of Thailand's projected investment this year and the rest is down 21%. Cambodian carrier Metfone also began building a data center of more than US$60 million and 7.5MW in Kandal, due in Q1 2028."
+        "zh": "聯合國貿發會議依泰國投資委員會預估指出，數位基礎建設占泰國今年預估投資 75%，柬埔寨 Metfone 也在干丹省動工逾 6000 萬美元、7.5MW 的資料中心。菲律賓發展研究院研究則指出，當地開放外資後 ICT 投資核准年均減少 67.2%，資料中心占外資 ICT 專案成本 6.8%。",
+        "en": "UNCTAD, citing Thai Board of Investment projections, said digital infrastructure is 75% of Thailand's projected investment this year, and Cambodia's Metfone began a data center of more than US$60 million and 7.5MW in Kandal. A Philippine Institute for Development Studies paper found ICT investment approvals averaged 67.2% less after foreign-ownership reforms, with data centers at 6.8% of foreign-backed ICT project costs."
       },
       "references": [
         {
@@ -119,6 +131,10 @@
         {
           "date": "2026-12-22",
           "storyId": 5
+        },
+        {
+          "date": "2026-12-23",
+          "storyId": 3
         }
       ]
     },
