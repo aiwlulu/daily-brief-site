@@ -1,9 +1,9 @@
 {
   "weekStart": "2026-12-20",
-  "generatedAt": "2026-12-22T14:40:00+00:00",
+  "generatedAt": "2026-12-23T12:40:00+00:00",
   "throughline": {
-    "zh": "美國新增 47 個出口管制實體，國會再通過含出口晶片位置追蹤的法案，台灣與東南亞業者及經濟部相繼回應；同週台灣 11 月外銷訂單創新高，金居、金像電、矽品與新應材公布擴產與合資，泰國、柬埔寨與菲律賓的資料中心投資也有新數字。",
-    "en": "The U.S. added 47 entities to its export blacklist and Congress passed a package including tracking for exported chips, drawing responses from Taiwanese and Southeast Asian firms and Taiwan's economy ministry; the same week Taiwan posted record November export orders, Co-Tech, Gold Circuit, SPIL and Advanced Echem announced expansion and joint ventures, and Thailand, Cambodia and the Philippines added data center investment figures."
+    "zh": "美國新增 47 個出口管制實體，國會再通過含出口晶片位置追蹤的法案，川普尚未表態是否簽署；同週台灣 11 月外銷訂單與工業生產都創新高，京元電、景碩、金居、矽品與 Qnity 公布測試、載板、材料與封測投資，泰國、柬埔寨與菲律賓的資料中心投資也有新數字。",
+    "en": "The U.S. added 47 entities to its export blacklist and Congress passed a package including tracking for exported chips, which Trump has not yet said he will sign; the same week Taiwan posted record November export orders and industrial output, KYEC, Kinsus, Co-Tech, SPIL and Qnity announced test, substrate, materials and packaging investments, and Thailand, Cambodia and the Philippines added data center investment figures."
   },
   "highlights": [
     {
@@ -14,8 +14,8 @@
         "en": "U.S. export controls tighten: 47 Entity List additions and Congress passes a chip package"
       },
       "summary": {
-        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，智邦稱其英文名被誤列為別名並將申請更正，TNW 轉述 CNBC 報導輝達要求雲端業者查核下游用戶。參議院 12 月 20 日、眾議院 21 日以 331 票對 0 票通過含出口晶片位置追蹤與設備管制的法案，送交川普簽署，經濟部表示台廠將與客戶共同遵守。",
-        "en": "From December 18 the U.S. added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia; Accton says its English name was wrongly listed as an alias, and TNW, citing CNBC, reported Nvidia asking cloud providers to vet downstream users. The Senate on December 20 and the House on December 21, by 331-0, passed a package including tracking for exported chips and equipment controls, sending it to Trump, and Taiwan's economy ministry said local firms will comply alongside customers."
+        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆，智邦稱其英文名被誤列為別名並將申請更正，TNW 轉述 CNBC 報導輝達要求雲端業者查核下游用戶。參議院 12 月 20 日、眾議院 21 日以 331 票對 0 票通過含出口晶片位置追蹤與設備管制的法案，經濟部表示台廠將與客戶共同遵守，川普 22 日則說「再看看」，艾司摩爾正評估對其中國維修義務的影響。",
+        "en": "From December 18 the U.S. added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia; Accton says its English name was wrongly listed as an alias, and TNW, citing CNBC, reported Nvidia asking cloud providers to vet downstream users. The Senate on December 20 and the House on December 21, by 331-0, passed a package including tracking for exported chips and equipment controls; Taiwan's ministry said local firms will comply, Trump said on December 22 \"we'll see\", and ASML is reviewing the effect on its servicing in China."
       },
       "references": [
         {
@@ -37,6 +37,10 @@
         {
           "date": "2026-12-23",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-24",
+          "storyId": 6
         }
       ]
     },
@@ -44,17 +48,21 @@
       "id": "server-materials-and-automation-capacity",
       "category": "taiwan",
       "title": {
-        "zh": "伺服器訂單、算力、材料與設備投資",
-        "en": "Server orders, compute, materials and equipment spending"
+        "zh": "伺服器訂單、工業生產、材料與自動化投資",
+        "en": "Server orders, industrial output, materials and automation spending"
       },
       "summary": {
-        "zh": "台灣 11 月外銷訂單 1309.8 億美元、年增 79.4% 創新高，經濟部歸因於 ASIC 與整櫃伺服器訂單；緯創通過新竹廠約 106.8 億元擴建，華邦電公告向台灣艾司摩爾累計採購約 13.5 億元設備。宇川精材南科二期動土，新應材與東麗合資生產聚醯亞胺，緯謙主權 AI 算力平台在國網中心台南據點上線，台灣智慧機器人應用聯盟也宣布成立。",
-        "en": "Taiwan's November export orders hit a record US$130.98 billion, up 79.4%, which the ministry tied to ASIC and full-rack server orders; Wistron approved about NT$10.68 billion for its Hsinchu plant, and Winbond disclosed about NT$1.35 billion of cumulative equipment purchases from ASML Taiwan. Yuchuan broke ground on a Southern Taiwan Science Park plant, Advanced Echem and Toray formed a polyimide venture, WITS launched a sovereign AI compute platform at NCHC's Tainan site, and a Taiwan robot application alliance launched."
+        "zh": "台灣 11 月外銷訂單 1309.8 億美元、年增 79.4%，工業生產指數年增 29.38%，兩者皆創新高，經濟部歸因於 AI 與半導體擴產，並稱美國對東南亞晶片管制使庫存增加屬短期；緯創通過新竹廠約 106.8 億元擴建，華邦電向台灣艾司摩爾累計採購約 13.5 億元設備，Qnity 以 3800 萬美元收購新竹科學園區廠區。宇川精材南科二期動土，新應材與東麗合資生產聚醯亞胺，緯謙主權 AI 算力平台上線，鴻海與川崎重工則簽署 AI 機器人合資備忘錄。",
+        "en": "Taiwan's November export orders of US$130.98 billion, up 79.4%, and industrial output, up 29.38%, both hit records, which the ministry tied to AI and chip expansion while calling the inventory build from U.S. curbs on Southeast Asia short term; Wistron approved about NT$10.68 billion for its Hsinchu plant, Winbond disclosed about NT$1.35 billion of equipment purchases from ASML Taiwan, and Qnity agreed to buy a Hsinchu Science Park campus for US$38 million. Yuchuan broke ground in the Southern Taiwan Science Park, Advanced Echem and Toray formed a polyimide venture, WITS launched a sovereign AI compute platform, and Hon Hai and Kawasaki signed an AI robotics venture MOU."
       },
       "references": [
         {
           "date": "2026-12-23",
           "storyId": 2
+        },
+        {
+          "date": "2026-12-24",
+          "storyId": 3
         },
         {
           "date": "2026-12-20",
@@ -63,6 +71,10 @@
         {
           "date": "2026-12-23",
           "storyId": 4
+        },
+        {
+          "date": "2026-12-24",
+          "storyId": 2
         },
         {
           "date": "2026-12-22",
@@ -77,6 +89,10 @@
           "storyId": 5
         },
         {
+          "date": "2026-12-24",
+          "storyId": 5
+        },
+        {
           "date": "2026-12-20",
           "storyId": 6
         }
@@ -86,14 +102,22 @@
       "id": "taiwan-pcb-southeast-asia",
       "category": "global",
       "title": {
-        "zh": "台系電路板、材料與封測業者的東南亞產能",
-        "en": "Taiwanese board, materials and packaging capacity in Southeast Asia"
+        "zh": "台系載板、電路板、材料與封測擴產",
+        "en": "Taiwanese substrate, board, materials and test capacity"
       },
       "summary": {
-        "zh": "金居通過馬來西亞居林銅箔廠投資，上限約 130 億元，金像電泰國子公司擬以約 4.35 億泰銖購地建廠，泰鼎泰國一廠 12 月 20 日起火。矽品馬來西亞子公司另取得約 5.3 億元廠務工程，合約期至 2027 年 8 月底。",
-        "en": "Co-Tech approved a Kulim, Malaysia copper foil plant capped at about NT$13 billion, Gold Circuit's Thai unit plans to buy land for about 435 million baht, and a fire hit Tai Ding's Thai Plant 1 on December 20. SPIL's Malaysian unit also signed about NT$530 million of facility works running to end-August 2027."
+        "zh": "京元電 2027 年資本支出 392 億元，較今年 500 億元減少約 21.6%、設備支出持平並續擴 HPC 測試產能，景碩再通過 146.5 億元、累計 744.5 億元擴充 ABF 載板。金居通過馬來西亞居林銅箔廠投資，上限約 130 億元，金像電泰國子公司擬購地建廠，泰鼎泰國一廠 12 月 20 日起火，矽品馬來西亞子公司另取得約 5.3 億元廠務工程。",
+        "en": "KYEC set 2027 capital spending at NT$39.2 billion, about 21.6% below this year's NT$50 billion, with equipment spending flat and HPC test capacity still growing, and Kinsus approved another NT$14.65 billion, NT$74.45 billion in total, for ABF substrates. Co-Tech approved a Kulim, Malaysia copper foil plant capped at about NT$13 billion, Gold Circuit's Thai unit plans to buy land, a fire hit Tai Ding's Thai Plant 1 on December 20, and SPIL's Malaysian unit signed about NT$530 million of facility works."
       },
       "references": [
+        {
+          "date": "2026-12-24",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-24",
+          "storyId": 4
+        },
         {
           "date": "2026-12-21",
           "storyId": 1

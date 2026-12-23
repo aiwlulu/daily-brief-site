@@ -1,0 +1,1153 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T12:40:00Z",
+  "coverage": {
+    "focus": {
+      "zh": "京元電與景碩的測試與載板資本支出、Qnity 收購新竹科學園區廠區、台灣 11 月工業生產創高、鴻海與川崎機器人合資，以及晶片出口管制法案的簽署變數",
+      "en": "KYEC's and Kinsus's test and substrate spending, Qnity's Hsinchu Science Park campus purchase, Taiwan's record November industrial output, a Hon Hai and Kawasaki robotics venture, and the open question of whether the chip export bill is signed"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "經濟部 12 月 23 日公布 11 月機械設備業生產年增 26.87%、單月創新高，歸因於半導體業者持續擴產；同日京元電公布 2027 年資本支出 392 億元、設備支出與今年相當，Qnity 也宣布以 3800 萬美元收購新竹科學園區廠區，景碩兩天前則再通過 146.5 億元擴充 ABF 載板。",
+    "en": "Taiwan's economy ministry said on December 23 that November machinery output rose 26.87% to a monthly record on continued chipmaker expansion; the same day KYEC set 2027 capital spending at NT$39.2 billion with equipment spending flat, Qnity agreed to buy a Hsinchu Science Park campus for US$38 million, and two days earlier Kinsus approved another NT$14.65 billion for ABF substrates."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "京元電 2027 年資本支出 392 億元，較今年 500 億元減少約 21.6%，設備支出與今年相當。",
+        "en": "KYEC sets 2027 capex at NT$39.2 billion, about 21.6% below this year's NT$50 billion, with equipment spending flat."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "11 月工業生產指數年增 29.38% 創新高；經濟部稱美國對東南亞晶片管制使庫存增加，屬短期。",
+        "en": "November industrial output rose 29.38% to a record; the ministry calls the inventory build from U.S. curbs on Southeast Asia short term."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "Qnity 以 3800 萬美元收購新竹科學園區廠區，預計 2028 年下半年營運。",
+        "en": "Qnity agrees to buy a Hsinchu Science Park campus for US$38 million, operating from the second half of 2028."
+      }
+    },
+    {
+      "id": 6,
+      "text": {
+        "zh": "川普對是否簽署晶片出口管制法案說「再看看」，艾司摩爾正評估對中國維修義務的影響。",
+        "en": "Trump says \"we'll see\" on signing the chip export bill, and ASML is reviewing the effect on its servicing in China."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "景碩再通過 146.5 億元資本支出、累計 744.5 億元擴充 ABF 載板。",
+        "en": "Kinsus approves another NT$14.65 billion, NT$74.45 billion in total, for ABF substrate capacity."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "kyec-capex",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "京元電 2027 年資本支出 392 億元、較今年 500 億元減少約 21.6%，設備支出與今年相當並續擴高效能運算測試產能",
+        "en": "KYEC sets 2027 capital spending at NT$39.2 billion, about 21.6% below this year's NT$50 billion, with equipment spending flat and HPC test capacity still expanding"
+      },
+      "summary": {
+        "zh": "晶圓測試廠京元電 12 月 23 日董事會通過 2027 年合併資本支出 392.03 億元，其中台灣母公司 315 億元、海外子公司 77 億元。經濟日報報導，金額較今年上修後的歷史高點 500 億元減少 21.6%，主因廠房與無塵室等基礎建設已陸續完成，設備相關支出與今年相當，持續擴充高效能運算（HPC）測試產能。",
+        "en": "Chip tester KYEC's board on December 23 approved consolidated 2027 capital spending of NT$39.203 billion, NT$31.5 billion at the Taiwan parent and NT$7.7 billion at overseas units. The Economic Daily News reported that this is 21.6% below this year's record NT$50 billion, raised earlier in the year, mainly because plant and cleanroom construction is largely complete, while equipment spending stays at this year's level to keep expanding high-performance computing (HPC) test capacity."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "中央社報導，京元電 12 月 23 日公布 2027 年合併資本支出計畫 392.03 億元，台灣母公司 315 億元、海外子公司 77 億元；公司說明明年廠房建設相關資本支出較今年減少，設備相關資本支出規模與今年相當，現有測試產能最佳化與 HPC 測試產能擴增將同步進行。自由時報與經濟日報報導，京元電 2026 年資本支出原訂 393.72 億元，年中因 AI 與高效能運算晶片測試需求上修至 500 億元，創歷史新高；經濟日報計算 2027 年金額較此減少 21.6%，自由時報則寫約 21%。",
+            "en": "CNA reported that KYEC announced on December 23 a consolidated 2027 capital spending plan of NT$39.203 billion, with NT$31.5 billion at the Taiwan parent and NT$7.7 billion at overseas subsidiaries; the company said plant construction spending will fall from this year while equipment spending stays at this year's scale, and that it will optimize existing test capacity while adding HPC test capacity. The Liberty Times and the Economic Daily News reported that KYEC's 2026 budget was originally NT$39.372 billion and was raised during the year to a record NT$50 billion on demand for AI and HPC chip testing; the Economic Daily News put the 2027 decline at 21.6%, while the Liberty Times wrote about 21%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "京元電承接晶圓測試與成品測試，位於晶圓製造之後、系統組裝之前的測試環節，AI 加速器與高效能運算晶片的測試時間與機台需求較一般晶片高。中央社引述京元電說法，人工智慧算力需求維持強勁成長趨勢；自由時報報導，京元電表示 2026 至 2028 年資本支出將較過去 3 年顯著提升，並與客戶提前規劃先進測試產能。公司未公布 2027 年支出在測試機台、燒機設備與廠區間的分配，也未說明海外子公司 77 億元用於哪些據點。",
+            "en": "KYEC provides wafer probing and final test, the stage after wafer fabrication and before system assembly, where AI accelerators and HPC chips need longer test times and more equipment than ordinary chips. CNA cited KYEC as saying demand for AI computing continues to grow strongly; the Liberty Times reported KYEC saying capital spending in 2026 to 2028 will be markedly higher than in the previous three years and that it plans advanced test capacity with customers in advance. The company did not break down 2027 spending among testers, burn-in equipment and sites, or say where the NT$7.7 billion for overseas units will go."
+          }
+        }
+      ],
+      "metric": "392 億元",
+      "metricLabel": {
+        "zh": "2027 年合併資本支出",
+        "en": "2027 consolidated capex"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 京元電 2027 年資本支出",
+            "en": "CNA · KYEC 2027 capital spending"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612230225.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 京元電資本支出年減約 21%",
+            "en": "Liberty Times · KYEC capex down about 21%"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681672",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 京元電董事會通過資本支出",
+            "en": "Economic Daily News · KYEC board approves capex"
+          },
+          "url": "https://money.udn.com/money/story/5612/9958283",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體測試；AI 晶片；高效能運算",
+          "en": "Semiconductor test; AI chips; high-performance computing"
+        },
+        "chain": {
+          "zh": "晶圓製造後的晶圓測試與成品測試",
+          "en": "Wafer probing and final test after wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "2027 年合併資本支出 392.03 億元，較 2026 年 500 億元減少約 21.6%，設備支出與今年相當。",
+            "en": "2027 consolidated capex of NT$39.203 billion, about 21.6% below 2026's NT$50 billion, with equipment spending flat."
+          },
+          "demand": {
+            "zh": "公司稱 AI 算力需求維持強勁成長，持續擴充 HPC 測試產能。",
+            "en": "The company says AI compute demand keeps growing strongly and it continues adding HPC test capacity."
+          },
+          "fdi": {
+            "zh": "海外子公司編列 77 億元，據點未揭露。",
+            "en": "NT$7.7 billion is set for overseas units; locations were not disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "AI 與高效能運算晶片測試產能的年度投資規模。",
+            "en": "Annual investment in test capacity for AI and HPC chips."
+          },
+          "timing": {
+            "zh": "12 月 23 日董事會通過並公布，適用 2027 年。",
+            "en": "Approved and announced December 23 for 2027."
+          },
+          "unknowns": {
+            "zh": "2026 年 500 億元的基期與減幅依自由時報與經濟日報報導，未開啟公開資訊觀測站公告；支出在機台、燒機設備與各廠區間的分配與海外據點未揭露。",
+            "en": "The NT$50 billion 2026 base and the decline rest on the Liberty Times and Economic Daily News, not the exchange filing; the split among testers, burn-in equipment and sites, and the overseas locations, were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年合併資本支出",
+            "en": "2027 consolidated capital spending"
+          },
+          "current": 39.203,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "京元電，由中央社與經濟日報報導",
+            "en": "KYEC, reported by CNA and the Economic Daily News"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230225.aspx",
+          "kind": "公司目標，董事會通過預算",
+          "comparison": "YoY",
+          "base": 50.0,
+          "basePeriod": "2026",
+          "reportedRate": -0.216,
+          "baseStatus": "基期為 2026 年上修後的 500 億元，依經濟日報與自由時報報導；減幅 21.6% 為經濟日報所列。"
+        },
+        {
+          "name": {
+            "zh": "台灣母公司資本支出",
+            "en": "Taiwan parent capital spending"
+          },
+          "current": 31.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "京元電，由中央社報導",
+            "en": "KYEC, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230225.aspx",
+          "kind": "公司目標，董事會通過預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布母公司 2026 年金額。"
+        },
+        {
+          "name": {
+            "zh": "海外子公司資本支出",
+            "en": "Overseas subsidiaries capital spending"
+          },
+          "current": 7.7,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "京元電，由中央社報導",
+            "en": "KYEC, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230225.aspx",
+          "kind": "公司目標，董事會通過預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布海外子公司 2026 年金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "測試產能擴充以機台為主、廠房支出下降，代表新增投入集中在測試機、燒機與相關電源與溫控設備。對精密電源與量測設備業者而言，值得追問的是 HPC 測試與燒機所需的高功率電源與量測規格、海外子公司 77 億元落在哪些據點，以及 2028 年「顯著提升」的具體規模；設備品項分配未公布前，無法判斷相關需求的大小。",
+        "en": "With plant spending falling and equipment spending flat, new outlays center on testers, burn-in systems and their power and thermal gear. For suppliers of precision power and measurement equipment, worth asking is what high-power supply and measurement specifications HPC test and burn-in need, where the NT$7.7 billion for overseas units will go, and how large the 'marked increase' through 2028 will be; without an equipment breakdown, the size of related demand cannot be judged."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "qnity-hsinchu-campus",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "Qnity 以 3800 萬美元收購新竹科學園區既有廠區，擴充先進晶片與先進封裝材料產能，預計 2028 年下半年營運",
+        "en": "Qnity agrees to buy an existing Hsinchu Science Park campus for US$38 million to expand advanced chip and packaging materials capacity, targeting operations in the second half of 2028"
+      },
+      "summary": {
+        "zh": "半導體材料商 Qnity Electronics 12 月 23 日宣布，以 3800 萬美元收購位於新竹科學園區、緊鄰其現有據點的廠區，土地約 21.5 萬平方英尺、建物約 29.7 萬平方英尺，含生產區、無塵室、倉儲與研究實驗室。交易預計 2027 年上半年完成，須經主管機關核准，新廠區預計 2028 年下半年開始營運；賣方與產能數字未揭露。",
+        "en": "Semiconductor materials maker Qnity Electronics announced on December 23 that it agreed to buy a campus in Hsinchu Science Park, next to its existing site, for US$38 million, with about 215,000 square feet of land and 297,000 square feet of buildings including production areas, cleanrooms, warehousing and research labs. Closing is expected in the first half of 2027, subject to regulatory approval, and operations are due to start in the second half of 2028; the seller and capacity figures were not disclosed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "交易內容",
+            "en": "Deal terms"
+          },
+          "text": {
+            "zh": "Qnity 新聞稿指出，這項 3800 萬美元的策略投資用於擴充其在台灣的先進半導體製造與研發能力，服務先進晶片與先進封裝，提供橫跨前段與後段製程的整合材料解決方案；後續階段還規劃增加更多功能與研究設施。執行長 Jon Kemp 表示，公司選擇收購既有廠區而非自建，新廠區緊鄰現有新竹據點，可提供未來產能，並與客戶的技術藍圖與長期需求一致。",
+            "en": "Qnity's release said the US$38 million strategic investment expands its advanced semiconductor manufacturing and R&D capabilities in Taiwan, serving advanced chips and advanced packaging with integrated materials solutions across front-end and back-end processes, with more capabilities and research facilities planned in later phases. Chief Executive Jon Kemp said the company chose to buy a ready-built site rather than build one, and that the campus next to its Hsinchu footprint provides future capacity aligned with customers' roadmaps and long-term demand."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "Qnity 自稱是橫跨半導體價值鏈的技術供應商，提供晶片製造與電子系統高速傳輸所需的高效能材料，為標普 500 指數成分股。新聞稿說，這次擴充建立在其新竹 20 年的營運基礎上，並延續公司 2026 年 3 月宣布、同樣位於新竹科學園區的 6150 萬美元先進創新與製造中心（AIMC）投資。新竹科學園區聚集晶圓代工與先進封裝產能，材料供應商在客戶廠區附近設廠，可縮短材料驗證與供貨距離，但新聞稿未說明新廠區生產哪些材料品項或服務哪些客戶。",
+            "en": "Qnity describes itself as a technology provider across the semiconductor value chain, supplying high-performance materials for chipmaking and high-speed transmission in electronic systems, and is an S&P 500 constituent. The release said the expansion builds on 20 years in Hsinchu and follows the US$61.5 million Advanced Innovation and Manufacturing Center (AIMC) investment it announced in March 2026, also in Hsinchu Science Park. The park hosts foundry and advanced packaging capacity, and materials suppliers locating near customers can shorten qualification and delivery distances, but the release does not say which materials the new campus will make or which customers it will serve."
+          }
+        }
+      ],
+      "metric": "3800 萬美元",
+      "metricLabel": {
+        "zh": "廠區收購金額",
+        "en": "Campus purchase price"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "location": {
+        "zh": "台灣新竹市，新竹科學園區（專案廠區，緊鄰 Qnity 現有據點）",
+        "en": "Hsinchu Science Park, Hsinchu, Taiwan (project site, next to Qnity's existing site)"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Qnity · 收購台灣廠區新聞稿",
+            "en": "Qnity · Taiwan campus acquisition release"
+          },
+          "url": "https://ir.qnityelectronics.com/press-releases/detail/89/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "半導體材料；先進封裝；晶圓製造",
+          "en": "Semiconductor materials; advanced packaging; wafer fabrication"
+        },
+        "chain": {
+          "zh": "材料供應至晶圓製造與先進封裝",
+          "en": "Materials supply to wafer fabrication and advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "以 3800 萬美元收購新竹科學園區廠區，2028 年下半年營運。",
+            "en": "Buys a Hsinchu Science Park campus for US$38 million, operating from the second half of 2028."
+          },
+          "demand": {
+            "zh": "公司稱擴充是為因應 AI 帶動的先進晶片與先進封裝需求。",
+            "en": "The company ties the expansion to AI-driven demand for advanced chips and packaging."
+          },
+          "fdi": {
+            "zh": "美國材料商擴大在台製造與研發據點。",
+            "en": "A U.S. materials maker expands manufacturing and R&D in Taiwan."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "美國半導體材料商在台灣先進晶片與封裝聚落擴充產能。",
+            "en": "A U.S. semiconductor materials maker adds capacity in Taiwan's advanced chip and packaging cluster."
+          },
+          "timing": {
+            "zh": "12 月 23 日宣布，預計 2027 年上半年完成交易、2028 年下半年營運。",
+            "en": "Announced December 23; closing expected in the first half of 2027 and operations in the second half of 2028."
+          },
+          "unknowns": {
+            "zh": "賣方、生產材料品項、產能與客戶未揭露；交易須經主管機關核准，面積為新聞稿約數。",
+            "en": "The seller, materials, capacity and customers were not disclosed; the deal needs regulatory approval, and areas are approximate figures from the release."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "廠區收購金額",
+            "en": "Campus purchase price"
+          },
+          "current": 0.038,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 12 月 23 日宣布",
+            "en": "Announced Dec 23, 2026"
+          },
+          "owner": {
+            "zh": "Qnity 新聞稿",
+            "en": "Qnity release"
+          },
+          "sourceUrl": "https://ir.qnityelectronics.com/press-releases/detail/89/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
+          "kind": "公司陳述，交易金額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "一次性收購，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "土地面積",
+            "en": "Land area"
+          },
+          "current": 215000,
+          "unit": "平方英尺",
+          "period": {
+            "zh": "收購廠區",
+            "en": "Campus to be acquired"
+          },
+          "owner": {
+            "zh": "Qnity 新聞稿",
+            "en": "Qnity release"
+          },
+          "sourceUrl": "https://ir.qnityelectronics.com/press-releases/detail/89/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
+          "kind": "公司陳述，約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "建物面積",
+            "en": "Building area"
+          },
+          "current": 297000,
+          "unit": "平方英尺",
+          "period": {
+            "zh": "收購廠區",
+            "en": "Campus to be acquired"
+          },
+          "owner": {
+            "zh": "Qnity 新聞稿",
+            "en": "Qnity release"
+          },
+          "sourceUrl": "https://ir.qnityelectronics.com/press-releases/detail/89/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
+          "kind": "公司陳述，約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "先進創新與製造中心投資",
+            "en": "AIMC investment"
+          },
+          "current": 0.0615,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 3 月宣布",
+            "en": "Announced Mar 2026"
+          },
+          "owner": {
+            "zh": "Qnity 新聞稿",
+            "en": "Qnity release"
+          },
+          "sourceUrl": "https://ir.qnityelectronics.com/press-releases/detail/89/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
+          "kind": "公司陳述，先前投資",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "另一項投資，非比較基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "新廠區鎖定先進晶片與先進封裝所用材料，2028 年下半年才開始營運，近期影響在於材料商在新竹擴充的時程。對精密電源與量測設備業者而言，值得追問的是新廠區是否包含使用電漿或高溫製程的材料生產線、無塵室與廠務設備的採購時程，以及後續階段的研究設施規模；新聞稿未揭露材料品項與產能，相關設備需求無從估計。",
+        "en": "The campus targets materials for advanced chips and packaging and will not operate until the second half of 2028, so the near-term signal is the timing of a materials maker's Hsinchu expansion. For suppliers of precision power and measurement gear, worth asking is whether the campus includes material lines using plasma or high-temperature processes, when cleanroom and facility equipment will be bought, and how large later research facilities will be; with materials and capacity undisclosed, related equipment demand cannot be estimated."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "taiwan-industrial-production",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "台灣 11 月工業生產指數 156.91、年增 29.38% 創新高，機械設備業年增 26.87%；經濟部稱美國對東南亞晶片管制使庫存增加，屬短期影響",
+        "en": "Taiwan's November industrial production index hits a record 156.91, up 29.38%, with machinery up 26.87%; the economy ministry says U.S. chip curbs on Southeast Asia have raised inventory, a short-term effect"
+      },
+      "summary": {
+        "zh": "經濟部 12 月 23 日公布，11 月工業生產指數 156.91、年增 29.38%，製造業生產指數 161.41、年增 31.42%，皆創單月新高，電子零組件業年增 39.55%，機械設備業年增 26.87%。統計處副處長陳玉芳說，美國 11 月中旬加強對印尼、馬來西亞、新加坡、泰國與巴西的先進半導體管制後，已觀察到相關庫存增加，但台廠主要客戶在歐美，評估屬短期影響。",
+        "en": "Taiwan's Ministry of Economic Affairs said on December 23 that the November industrial production index reached a monthly record of 156.91, up 29.38%, and the manufacturing index 161.41, up 31.42%, with electronic components up 39.55% and machinery up 26.87%. Deputy statistics director Chen Yu-fang said related inventory has risen since the U.S. tightened advanced chip controls on Indonesia, Malaysia, Singapore, Thailand and Brazil in mid-November, but that Taiwanese firms' main customers are in Europe and the U.S. and the effect is short term."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "依中央社報導的經濟部數據，11 月電子零組件業年增 39.55%，連續 35 個月成長，經濟部歸因於 AI 應用需求強勁與半導體供應鏈擴增，廠商配合出貨時程調整產品組合；電腦電子產品及光學製品業年增 35.97%，連續 41 個月成長；機械設備業年增 26.87%，單月指數創新高，主因半導體業者持續擴產與 AI 供應鏈外溢需求；基本金屬業年增 12.40%，化學材料及肥料業年減 3.13%。前 11 月工業生產指數 136.86、年增 22.23%，製造業 139.53、年增 23.67%。經濟部預估 12 月製造業生產指數年增 18.2% 至 21.8%，全年增幅 23.1% 至 23.5%。",
+            "en": "According to ministry data reported by CNA, electronic components rose 39.55% in November, the 35th straight gain, which the ministry tied to strong AI demand and a larger semiconductor supply chain, with makers adjusting product mix to shipment schedules; computers, electronics and optical products rose 35.97%, a 41st straight gain; machinery rose 26.87% to a monthly record, mainly on continued chipmaker expansion and spillover demand from the AI supply chain; basic metals rose 12.40% and chemical materials and fertilizers fell 3.13%. For January to November, the industrial index was 136.86, up 22.23%, and manufacturing 139.53, up 23.67%. The ministry projects December manufacturing output up 18.2% to 21.8% and full-year growth of 23.1% to 23.5%."
+          }
+        },
+        {
+          "label": {
+            "zh": "供應鏈背景與出口管制",
+            "en": "Supply-chain background and export controls"
+          },
+          "text": {
+            "zh": "中央社報導，美國商務部工業暨安全局 11 月中旬宣布新規，對印尼、馬來西亞、新加坡、泰國與巴西的先進半導體出口、再出口與境內移轉都須取得許可。陳玉芳表示，已觀察到相關庫存量增加，但台灣伺服器市場主要在歐美，美方管制主要針對東南亞，通過審查即可出貨，短期可能影響出貨與庫存，隨許可核發將逐步恢復正常。經濟部前一天公布的 11 月外銷訂單也提到，部分東協伺服器廠商因須申請許可、產品暫存倉庫，11 月東協接單較 10 月減少。",
+            "en": "CNA reported that the U.S. Bureau of Industry and Security announced rules in mid-November requiring licenses for exports, re-exports and in-country transfers of advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand and Brazil. Chen said related inventory has risen, but Taiwan's server market is mainly in Europe and the U.S., the controls mainly target Southeast Asia, and approved shipments can proceed, so shipments and inventory may be affected in the short term and should normalize as licenses are issued. The ministry's November export orders release a day earlier also said some ASEAN server makers booked fewer orders than in October as they applied for licenses and held products in warehouses."
+          }
+        }
+      ],
+      "metric": "29.38%",
+      "metricLabel": {
+        "zh": "11 月工業生產年增率",
+        "en": "November industrial output growth"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 11 月工業生產指數創高",
+            "en": "CNA · November industrial production record"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612230315.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 11 月工業生產續創高",
+            "en": "Liberty Times · November industrial output record"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681876",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "台灣；美國；東南亞",
+          "en": "Taiwan; United States; Southeast Asia"
+        },
+        "industries": {
+          "zh": "電子零組件；半導體；伺服器；機械設備",
+          "en": "Electronic components; semiconductors; servers; machinery"
+        },
+        "chain": {
+          "zh": "設備、晶圓製造至伺服器生產；出口管制",
+          "en": "Equipment and wafer fabrication to server production; export controls"
+        },
+        "changes": {
+          "investment": {
+            "zh": "經濟部稱半導體業者持續擴產帶動機械設備業生產。",
+            "en": "The ministry says continued chipmaker expansion lifted machinery output."
+          },
+          "demand": {
+            "zh": "AI 與高效能運算需求推升電子零組件與電腦電子產品生產；美國對東南亞晶片管制使相關庫存增加。",
+            "en": "AI and HPC demand lifted components and computer output; U.S. chip curbs on Southeast Asia raised related inventory."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣半導體、伺服器與設備產業的月度生產統計，並說明美國對東南亞管制的影響。",
+            "en": "Monthly output statistics for Taiwan's chip, server and equipment industries, with the ministry's view of U.S. curbs on Southeast Asia."
+          },
+          "timing": {
+            "zh": "12 月 23 日公布 11 月統計。",
+            "en": "November data released December 23."
+          },
+          "unknowns": {
+            "zh": "數據依中央社與自由時報報導，未開啟經濟部新聞稿；對東南亞管制影響的評估為經濟部說法，庫存增加幅度未公布。連續成長月數各報導寫法不一，未列入。",
+            "en": "Figures rest on CNA and the Liberty Times, not the ministry's release; the view on the Southeast Asia curbs is the ministry's, and the size of the inventory rise was not published. Reports differ on the count of consecutive monthly gains, so it is omitted."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "工業生產指數",
+            "en": "Industrial production index"
+          },
+          "current": 156.91,
+          "unit": "指數點",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov 2026"
+          },
+          "owner": {
+            "zh": "經濟部，由中央社報導",
+            "en": "MOEA, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230315.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.2938,
+          "baseStatus": "報導未列去年同月指數。"
+        },
+        {
+          "name": {
+            "zh": "製造業生產指數",
+            "en": "Manufacturing production index"
+          },
+          "current": 161.41,
+          "unit": "指數點",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov 2026"
+          },
+          "owner": {
+            "zh": "經濟部，由中央社報導",
+            "en": "MOEA, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230315.aspx",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.3142,
+          "baseStatus": "報導未列去年同月指數。"
+        },
+        {
+          "name": {
+            "zh": "電子零組件業年增率",
+            "en": "Electronic components growth"
+          },
+          "current": 0.3955,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov 2026"
+          },
+          "owner": {
+            "zh": "經濟部，由中央社報導",
+            "en": "MOEA, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230315.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "年增率本身即為對去年同月比較。"
+        },
+        {
+          "name": {
+            "zh": "電腦電子產品及光學製品業年增率",
+            "en": "Computers, electronics and optical products growth"
+          },
+          "current": 0.3597,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov 2026"
+          },
+          "owner": {
+            "zh": "經濟部，由中央社報導",
+            "en": "MOEA, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230315.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "年增率本身即為對去年同月比較。"
+        },
+        {
+          "name": {
+            "zh": "機械設備業年增率",
+            "en": "Machinery growth"
+          },
+          "current": 0.2687,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "Nov 2026"
+          },
+          "owner": {
+            "zh": "經濟部，由中央社報導",
+            "en": "MOEA, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230315.aspx",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "年增率本身即為對去年同月比較。"
+        }
+      ],
+      "ceoView": {
+        "zh": "機械設備業單月指數創新高，經濟部歸因於半導體擴產，與晶圓廠及封測廠的設備投入一致；東南亞管制造成的庫存增加則落在伺服器出貨端。對精密電源與量測設備業者而言，值得追問的是機械設備業成長中半導體設備的占比、東南亞伺服器出口許可的核發進度，以及 12 月預估是否維持；經濟部未公布庫存增加幅度，管制的實際影響仍難量化。",
+        "en": "Machinery output hit a monthly record that the ministry ties to chipmaker expansion, consistent with equipment spending at fabs and test plants, while the inventory build from Southeast Asia curbs sits on the server shipment side. For suppliers of precision power and measurement gear, worth asking is how much of machinery growth is semiconductor equipment, how fast U.S. licenses for Southeast Asian server exports are issued, and whether the December projection holds; with no figure for the inventory rise, the curbs' actual effect remains hard to quantify."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "kinsus-abf-capex",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "景碩再通過 146.5 億元資本支出、累計 744.5 億元，購置廠房擴充 ABF 載板產能",
+        "en": "Kinsus approves another NT$14.65 billion of capital spending, bringing the total to NT$74.45 billion, to buy plants and expand ABF substrate capacity"
+      },
+      "summary": {
+        "zh": "載板廠景碩 12 月 21 日晚間公告，董事會核准新增資本支出 146.5 億元，加上 10 月底核准的 598 億元，合計 744.5 億元，主要購買廠房、擴充 ABF 載板產能。公司說明這筆資金支應未來 3 年每年至少 200 億元的資本支出，範圍涵蓋既有廠區、桃園幼獅廠與中壢新廠用地，將依客戶需求與市況彈性調整。",
+        "en": "Substrate maker Kinsus disclosed on the evening of December 21 that its board approved NT$14.65 billion of additional capital spending, which with NT$59.8 billion approved in late October totals NT$74.45 billion, mainly to buy plants and expand ABF substrate capacity. The company said the funds cover capital spending of at least NT$20 billion a year over the next three years across existing sites, its Youshi plant in Taoyuan and a planned new plant in Zhongli, adjusted to customer demand and market conditions."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "ABF 載板承載高階處理器與 AI 加速器晶片，位於晶圓製造之後、先進封裝與伺服器組裝之前。中央社報導，資金來源為自有資金或銀行融資，實際付款依執行進度與付款條件而定，景碩並表示不排除持續增加資本支出。中央社也回顧，景碩 11 月中旬曾說輝達持續協商多個廠區投資計畫，目標至少到 2030 年穩定掌握載板產能，輝達並以逾 10 億美元現金投資購置幼獅廠擴充設備，規劃 2027 年下半年後供應載板；這些為公司先前說法，本次公告未更新輝達投資細節。",
+            "en": "ABF substrates carry high-end processors and AI accelerators, sitting after wafer fabrication and before advanced packaging and server assembly. CNA reported that funding will come from internal cash or bank loans, with payments tied to progress and terms, and that Kinsus did not rule out further increases. CNA also recalled that Kinsus said in mid-November that Nvidia was negotiating investment plans at several sites to secure substrate capacity through at least 2030, and that Nvidia is investing more than US$1 billion in cash to equip the Youshi plant for supply from the second half of 2027; these are earlier company statements, and the new filing did not update the Nvidia details."
+          }
+        }
+      ],
+      "metric": "146.5 億元",
+      "metricLabel": {
+        "zh": "新增資本支出",
+        "en": "Additional capex"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "location": {
+        "zh": "台灣桃園市，幼獅廠與中壢新廠用地（專案廠區）",
+        "en": "Youshi plant and planned Zhongli plant site, Taoyuan, Taiwan (project sites)"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 景碩續增資本支出",
+            "en": "CNA · Kinsus raises capital spending"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612210270.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ（Yahoo 股市轉載）· 景碩新增 146.5 億元資本支出",
+            "en": "MoneyDJ via Yahoo Finance Taiwan · Kinsus adds NT$14.65 billion capex"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E6%99%AF%E7%A2%A9%E9%80%9A%E9%81%8E%E6%96%B0%E5%A2%9E146-5%E5%84%84%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA-%E7%BA%8C%E6%8E%A8%E9%80%B2%E7%94%A2%E8%83%BD%E6%93%B4%E5%85%85-002200036.html",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-21",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "ABF 載板；先進封裝；AI 晶片",
+          "en": "ABF substrates; advanced packaging; AI chips"
+        },
+        "chain": {
+          "zh": "載板至先進封裝",
+          "en": "Substrates to advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "新增 146.5 億元，累計 744.5 億元，未來 3 年每年至少 200 億元。",
+            "en": "NT$14.65 billion added, NT$74.45 billion in total, at least NT$20 billion a year for three years."
+          },
+          "demand": {
+            "zh": "公司稱依客戶需求擴充 AI 晶片用 ABF 載板產能。",
+            "en": "The company says it is expanding ABF capacity for AI chips in line with customer demand."
+          },
+          "fdi": {
+            "zh": "先前說法：輝達以逾 10 億美元現金投資幼獅廠設備。",
+            "en": "Earlier statement: Nvidia is investing more than US$1 billion in cash in Youshi plant equipment."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "AI 晶片用 ABF 載板的產能投資規模與時程。",
+            "en": "Scale and timing of ABF substrate capacity investment for AI chips."
+          },
+          "timing": {
+            "zh": "12 月 21 日晚間公告，支應未來 3 年。",
+            "en": "Disclosed the evening of December 21, covering the next three years."
+          },
+          "unknowns": {
+            "zh": "依中央社與 MoneyDJ 報導，未開啟公開資訊觀測站公告；董事會開會日期、各廠區產能與新增產能規模未揭露，輝達投資細節為 11 月的公司說法。",
+            "en": "Rests on CNA and MoneyDJ, not the exchange filing; the board meeting date, capacity by site and added output were not disclosed, and the Nvidia details are company statements from November."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "新增資本支出",
+            "en": "Additional capital spending"
+          },
+          "current": 14.65,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 12 月 21 日公告",
+            "en": "Disclosed Dec 21, 2026"
+          },
+          "owner": {
+            "zh": "景碩，由中央社報導",
+            "en": "Kinsus, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612210270.aspx",
+          "kind": "公司目標，董事會核准預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "與 10 月底核准的 598 億元為不同批次，非比較基期。"
+        },
+        {
+          "name": {
+            "zh": "累計核准資本支出",
+            "en": "Cumulative approved capital spending"
+          },
+          "current": 74.45,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "10 月底與 12 月核准合計",
+            "en": "Late Oct and Dec approvals combined"
+          },
+          "owner": {
+            "zh": "景碩，由中央社報導",
+            "en": "Kinsus, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612210270.aspx",
+          "kind": "公司目標，董事會核准預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "合計值，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "每年資本支出需求下限",
+            "en": "Minimum annual capital spending"
+          },
+          "current": 20.0,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "未來 3 年每年",
+            "en": "Each of the next three years"
+          },
+          "owner": {
+            "zh": "景碩，由中央社報導",
+            "en": "Kinsus, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612210270.aspx",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司未公布對照年度金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "景碩的支出以購置廠房為主，產能何時開出取決於設備進駐與客戶認證。對精密電源與量測設備業者而言，值得追問的是幼獅與中壢廠的設備採購時程、載板製程中電鍍與檢測設備的需求，以及輝達投資的設備何時到位；公告未揭露產能規模，相關設備需求無法估算。",
+        "en": "Kinsus's spending is mostly for buying plants, so when capacity comes online depends on tool installation and customer qualification. For suppliers of precision power and measurement gear, worth asking is when Youshi and Zhongli will buy equipment, what plating and inspection tools substrate lines need, and when Nvidia-funded equipment arrives; with capacity undisclosed, related equipment demand cannot be estimated."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "foxconn-kawasaki-robotics",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "鴻海與川崎重工簽署備忘錄，將在台灣合資成立 AI 機器人公司，先做工廠與醫院用半人形機器人",
+        "en": "Hon Hai and Kawasaki Heavy Industries sign an MOU for a Taiwan AI robotics joint venture, starting with semi-humanoid robots for factories and hospitals"
+      },
+      "summary": {
+        "zh": "鴻海集團與子公司廣宇 12 月 22 日和日本川崎重工簽署合作備忘錄，將在台灣成立 AI 機器人合資公司，鴻海創投基金與廣宇合計持股 51%。新公司初期以川崎的工業與人形機器人技術開發標準化半人形機器人，先導入智慧工廠與醫院，之後再擴及資料中心與半導體產業；資本額與川崎持股未揭露。",
+        "en": "Hon Hai Technology Group and its unit Pan-International signed a memorandum of understanding with Japan's Kawasaki Heavy Industries on December 22 to form an AI robotics joint venture in Taiwan, with Hon Hai's venture fund and Pan-International together holding 51%. The venture will first develop standardized semi-humanoid robots on Kawasaki's industrial and humanoid technology for smart factories and hospitals, later extending to data centers and the semiconductor industry; capital and Kawasaki's stake were not disclosed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "產業背景與分工",
+            "en": "Industry background and roles"
+          },
+          "text": {
+            "zh": "台北時報與台灣英文新聞引述中央社報導，廣宇負責供應鏈、製造與系統整合，配合鴻海的智慧製造、電動車與智慧城市平台；川崎提供機器人本體的運動控制技術、硬體製造能力與部署經驗。新公司初期營收來源包括機器人銷售與租賃、自動化系統設計與整合、設備維護與 AI 代理訂閱服務，長期則規劃以機器人收集的資料發展新營收。報導未引述具名高層，也未說明新公司名稱、資本額、設立時程與首批產品推出時間。",
+            "en": "The Taipei Times and Taiwan News, citing CNA, reported that Pan-International will handle supply chain, manufacturing and system integration in line with Hon Hai's smart manufacturing, electric vehicle and smart city platforms, while Kawasaki contributes motion control for robot bodies, hardware manufacturing and deployment experience. Early revenue is to come from robot sales and leasing, automation design and integration, equipment maintenance and AI agent subscriptions, with a longer-term plan to build revenue from data collected by robots. The reports quote no named executives and do not give the venture's name, capital, setup timetable or first product launch."
+          }
+        }
+      ],
+      "metric": "51%",
+      "metricLabel": {
+        "zh": "鴻海方合計持股",
+        "en": "Hon Hai side's combined stake"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "location": {
+        "zh": "台灣（合資公司總部所在地，城市未揭露）",
+        "en": "Taiwan (joint venture headquarters; city not disclosed)"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "台北時報 · 鴻海與川崎成立 AI 機器人合資",
+            "en": "Taipei Times · Hon Hai and Kawasaki AI robotics venture"
+          },
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869931",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "台灣英文新聞 · 鴻海與川崎規劃機器人合資",
+            "en": "Taiwan News · Foxconn and Kawasaki plan robotics JV"
+          },
+          "url": "https://www.taiwannews.com.tw/news/6491762",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-22",
+        "countries": {
+          "zh": "台灣；日本",
+          "en": "Taiwan; Japan"
+        },
+        "industries": {
+          "zh": "工業自動化；機器人；智慧工廠",
+          "en": "Industrial automation; robotics; smart factories"
+        },
+        "chain": {
+          "zh": "工廠自動化與終端應用，後續擴及資料中心與半導體",
+          "en": "Factory automation and end use, later data centers and semiconductors"
+        },
+        "changes": {
+          "investment": {
+            "zh": "合資公司資本額未揭露，鴻海創投基金與廣宇合計持股 51%。",
+            "en": "Capital was not disclosed; Hon Hai's venture fund and Pan-International hold 51% combined."
+          },
+          "demand": {
+            "zh": "初期鎖定智慧工廠與醫院，後續擴及資料中心與半導體產業。",
+            "en": "Initial focus on smart factories and hospitals, later data centers and semiconductors."
+          },
+          "fdi": {
+            "zh": "日本川崎重工參與在台合資，持股比例未揭露。",
+            "en": "Japan's Kawasaki joins a Taiwan venture; its stake was not disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣電子代工集團與日本機器人廠合作開發工廠用半人形機器人，並規劃進入半導體與資料中心場域。",
+            "en": "A Taiwanese electronics group and a Japanese robot maker team up on factory semi-humanoid robots, with plans for semiconductor and data center sites."
+          },
+          "timing": {
+            "zh": "12 月 22 日簽署備忘錄，設立時程未揭露。",
+            "en": "MOU signed December 22; setup timetable not disclosed."
+          },
+          "unknowns": {
+            "zh": "內容依台北時報與台灣英文新聞轉述中央社報導，未開啟雙方新聞稿；備忘錄不具最終協議效力，公司名稱、資本額、川崎持股與產品時程未揭露。",
+            "en": "Details rest on the Taipei Times and Taiwan News citing CNA, not the companies' releases; an MOU is not a final agreement, and the name, capital, Kawasaki's stake and product timing were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "鴻海創投基金與廣宇合計持股",
+            "en": "Combined stake of Hon Hai venture fund and Pan-International"
+          },
+          "current": 0.51,
+          "unit": "%",
+          "period": {
+            "zh": "合資公司規劃",
+            "en": "Planned joint venture"
+          },
+          "owner": {
+            "zh": "鴻海，由台北時報引述中央社報導",
+            "en": "Hon Hai, reported by the Taipei Times citing CNA"
+          },
+          "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869931",
+          "kind": "公司陳述，持股規劃",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新設公司，無比較基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "合資初期鎖定工廠與醫院，半導體與資料中心是後續市場，對設備供應鏈的影響要等產品進入這些場域。對精密電源與量測設備業者而言，值得追問的是半人形機器人在晶圓廠或資料中心執行哪些搬運或巡檢工作、所需的馬達驅動與電源模組規格，以及合資公司何時正式設立；備忘錄階段資訊有限，尚無法評估需求。",
+        "en": "The venture starts with factories and hospitals, with semiconductors and data centers later, so any effect on equipment supply chains waits until products reach those sites. For suppliers of precision power and measurement gear, worth asking is what handling or inspection tasks semi-humanoid robots would do in fabs or data centers, what motor drive and power module specifications they need, and when the venture is formally set up; at the MOU stage, information is too thin to assess demand."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "us-ai-chip-export-legislation",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：川普未表態是否簽署晶片出口管制法案，歐盟、艾司摩爾與中國商務部回應",
+        "en": "Follow-up: Trump stays noncommittal on the chip export control bill as the EU, ASML and China's commerce ministry respond"
+      },
+      "summary": {
+        "zh": "美國廣播公司報導，川普 12 月 22 日（美國時間）在佛州海湖莊園被問到是否簽署國會兩院一致通過的晶片出口管制法案時說「再看看，我正在看」，並向華爾街日報表示擔心法案可能使晶片股大跌。台北時報報導，歐洲理事會主席科斯塔批評域外出口管制措施，艾司摩爾表示正評估法案對其中國維修義務的影響，中國商務部則稱將採取措施維護自身權益。",
+        "en": "ABC News reported that Trump, asked on December 22 (U.S. time) at Mar-a-Lago whether he would sign the chip export control package both chambers passed unanimously, said \"We'll see, I'm looking at it now\", and told the Wall Street Journal he worried it could drive chip stocks down substantially. The Taipei Times reported that European Council President Antonio Costa criticized extraterritorial export controls, ASML said it is reviewing the bill's effect on its servicing obligations in China, and China's commerce ministry said it would act to protect its interests."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "各方回應與供應鏈背景",
+            "en": "Responses and supply-chain background"
+          },
+          "text": {
+            "zh": "美國廣播公司報導，川普說法案「剛送到」，他前一週也曾說晶片出口「很難控制」。報導指出，法案依國會訂定的效能指標分兩級：「限制」級包括輝達 Blackwell，商務部不得對中國境內企業核發出口許可；「涵蓋」級包括較舊的 H200，商務部可在通知國會 15 天後核發許可，法案也要求追蹤運往海外的先進 AI 資料中心晶片。台北時報報導，歐洲理事會主席科斯塔說域外出口管制「違背」歐盟經濟安全與防止技術外流的共同原則；艾司摩爾表示正評估影響，並警告法案可能削弱其在中國的維修義務、使智慧財產面臨風險並加速替代方案；中國商務部指美方對包括 AI 在內的技術合作施加「瘋狂限制」。經濟部先前已表示台廠將與客戶共同遵守。",
+            "en": "ABC News reported that Trump said he had \"just got\" the bill, and the previous week called chip exports \"very hard to control\". The report said the bill sets two tiers on congressional performance metrics: \"restricted\" chips, including Nvidia's Blackwell, for which Commerce may not license exports to companies in China, and \"covered\" chips, including the older H200, which Commerce may license with 15 days' notice to Congress; it also requires tracking of advanced AI data center chips shipped abroad. The Taipei Times reported that Costa said extraterritorial export controls \"run counter to\" the EU's shared principles of economic security and preventing technology leakage; ASML said it is reviewing the impact and warned the bill could weaken its servicing obligations in China, put intellectual property at risk and speed up alternatives; and China's commerce ministry accused the U.S. of \"frantic restrictions\" on technology cooperation including AI. Taiwan's economy ministry had already said local firms will comply alongside customers."
+          }
+        }
+      ],
+      "metric": "15 天",
+      "metricLabel": {
+        "zh": "涵蓋級晶片許可前通知國會期間",
+        "en": "Congressional notice before licensing covered chips"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "美國廣播公司 · 川普未表態是否簽署",
+            "en": "ABC News · Trump noncommittal on signing"
+          },
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "台北時報 · 各方對美國晶片管制反應不一",
+            "en": "Taipei Times · Reactions to new US chip curbs mixed"
+          },
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-22",
+        "countries": {
+          "zh": "美國；中國；歐盟；荷蘭；台灣",
+          "en": "United States; China; European Union; Netherlands; Taiwan"
+        },
+        "industries": {
+          "zh": "AI 晶片；半導體設備；出口管制",
+          "en": "AI chips; semiconductor equipment; export controls"
+        },
+        "chain": {
+          "zh": "晶片設計、晶圓代工至設備銷售與維修",
+          "en": "Chip design and foundry to equipment sales and servicing"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "法案若生效，Blackwell 級晶片不得售予中國境內企業，H200 級須通知國會後核發許可。",
+            "en": "If enacted, Blackwell-class chips could not be licensed to companies in China, and H200-class licenses would need congressional notice."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "法案涉及台灣代工的先進 AI 晶片與晶片設備的維修，歐盟與艾司摩爾已表達疑慮。",
+            "en": "The bill covers advanced AI chips made by Taiwanese foundries and the servicing of chip tools, and the EU and ASML have raised concerns."
+          },
+          "timing": {
+            "zh": "川普 12 月 22 日（美國時間）表態，簽署期限依台北時報報導為 10 天。",
+            "en": "Trump spoke December 22 (U.S. time); the Taipei Times put the window to sign at 10 days."
+          },
+          "unknowns": {
+            "zh": "內容依美國廣播公司與台北時報報導，未開啟法案條文與艾司摩爾、歐盟原始聲明；依美國憲法，總統 10 天期限不含週日，國會休會時未簽署可能形成擱置否決，川普最終是否簽署未定。",
+            "en": "Details rest on ABC News and the Taipei Times, not the bill text or ASML and EU statements; under the U.S. Constitution the president's 10 days exclude Sundays, and an unsigned bill can be pocket-vetoed if Congress adjourns, so whether Trump signs remains open."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "涵蓋級晶片核發許可前通知國會期間",
+            "en": "Notice to Congress before licensing covered chips"
+          },
+          "current": 15,
+          "unit": "天",
+          "period": {
+            "zh": "法案內容",
+            "en": "Bill provision"
+          },
+          "owner": {
+            "zh": "美國廣播公司報導",
+            "en": "Reported by ABC News"
+          },
+          "sourceUrl": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+          "kind": "媒體引述，法案內容",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "法案條文未開啟。"
+        }
+      ],
+      "ceoView": {
+        "zh": "艾司摩爾對維修義務的疑慮顯示，法案對設備端的影響可能不只在新機銷售，也在既有機台的維修服務。對精密電源與量測設備業者而言，值得追問的是 MATCH Act 對設備子系統與備品維修的定義、歐盟是否提出對應措施，以及川普是否在期限內簽署；在簽署與執行細則確定前，影響範圍無法評估。",
+        "en": "ASML's concern over servicing suggests the bill's effect on toolmakers may reach servicing of installed tools, not only new sales. For suppliers of precision power and measurement gear, worth asking is how the MATCH Act defines tool subsystems and spare-part servicing, whether the EU responds with measures, and whether Trump signs within the window; until signing and implementing rules are settled, the scope cannot be assessed."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "京元電資本支出減少，代表測試產能擴充放緩嗎？",
+        "en": "Does KYEC's lower capex mean slower test capacity growth?"
+      },
+      "text": {
+        "zh": "依公司說明，2027 年減少的主要是廠房與無塵室建設支出，因前期基礎建設已陸續完成；設備相關支出與 2026 年相當，並持續擴充 HPC 測試產能。自由時報報導，公司表示 2026 至 2028 年資本支出將較過去 3 年顯著提升，但機台與廠區的分配未公布。",
+        "en": "According to the company, the 2027 decline is mainly in plant and cleanroom construction, as earlier infrastructure is largely complete; equipment spending matches 2026 and HPC test capacity keeps growing. The Liberty Times reported the company saying 2026 to 2028 spending will be markedly higher than the prior three years, but the split among tools and sites was not published."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "美國對東南亞的晶片管制如何反映在台灣統計？",
+        "en": "How do U.S. chip curbs on Southeast Asia show up in Taiwan's statistics?"
+      },
+      "text": {
+        "zh": "經濟部 12 月 22 日說，部分東協伺服器廠商因須申請美國許可、產品暫存倉庫，11 月東協接單較 10 月減少；12 月 23 日統計處副處長陳玉芳說已觀察到相關庫存增加，但台灣伺服器主要客戶在歐美，隨許可核發出貨將逐步恢復。兩項說法都未給出庫存或延後出貨的金額。",
+        "en": "The ministry said on December 22 that some ASEAN server makers booked fewer November orders than in October as they applied for U.S. licenses and held products in warehouses; on December 23 deputy statistics director Chen Yu-fang said related inventory has risen, but Taiwan's main server customers are in Europe and the U.S. and shipments should recover as licenses are issued. Neither statement gives a value for the inventory or delayed shipments."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "Qnity 新竹廠區與先前的 AIMC 投資有何不同？",
+        "en": "How does Qnity's new Hsinchu campus differ from its earlier AIMC investment?"
+      },
+      "text": {
+        "zh": "Qnity 2026 年 3 月宣布在新竹科學園區投資 6150 萬美元建立先進創新與製造中心；12 月 23 日宣布的是另以 3800 萬美元收購緊鄰既有據點的現成廠區，含生產區、無塵室、倉儲與實驗室，預計 2028 年下半年營運。兩項投資的產能與材料品項都未揭露。",
+        "en": "In March 2026 Qnity announced a US$61.5 million Advanced Innovation and Manufacturing Center in Hsinchu Science Park; on December 23 it announced a separate US$38 million purchase of a ready-built campus next to its existing site, with production areas, cleanrooms, warehousing and labs, due to operate in the second half of 2028. Capacity and materials for both investments were not disclosed."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "京元電、景碩與 11 月工業生產數據依中央社、自由時報、經濟日報與 MoneyDJ 報導，未開啟公開資訊觀測站公告與經濟部新聞稿；鴻海與川崎合資依台北時報與台灣英文新聞轉述中央社，未開啟雙方新聞稿；出口管制法案後續依美國廣播公司與台北時報報導，川普是否簽署未定。Qnity 交易依公司新聞稿，賣方與產能未揭露。",
+    "en": "KYEC, Kinsus and November industrial output figures rest on CNA, the Liberty Times, the Economic Daily News and MoneyDJ, not the exchange filings or the ministry's release; the Hon Hai and Kawasaki venture rests on the Taipei Times and Taiwan News citing CNA, not the companies' releases; the export bill follow-up rests on ABC News and the Taipei Times, and whether Trump signs is open. The Qnity deal rests on the company's release, with seller and capacity undisclosed."
+  }
+}
