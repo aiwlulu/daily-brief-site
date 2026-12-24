@@ -1,0 +1,2020 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T11:56:00Z",
+  "coverage": {
+    "focus": {
+      "zh": "中國稀土管制的可能擴大與晶片設備供應、美國晶片管制法案的台灣評估、園區測試與 AI 算力投資、台廠測試設備支出、伺服器原產地爭議、記憶體價格、機械業訂單、綠電供應與泰國央行預測",
+      "en": "Possible wider Chinese rare earth curbs and chip tool supply, Taiwan's view of the U.S. chip bill, science park investments in test and AI compute, Taiwanese test equipment spending, the server origin dispute, memory prices, machinery orders, green power supply and Thailand's central bank forecasts"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "美國晶片管制法案等待川普在 1 月 1 日前決定之際，路透報導中國評估把稀土管制延伸到外國製晶片設備，經濟部則初估法案對台影響有限；同一時間，欣銓公告累計約 56 億元測試設備採購、京元電新加坡子公司取得約 23 億元廠務設備，矽格獲准投資 10 億元設竹科測試據點。",
+    "en": "As the U.S. chip export bill awaits Trump's decision by January 1, Reuters reported China is weighing rare earth controls that reach foreign-made chip tools, while Taiwan's economy ministry estimates limited impact from the bill; meanwhile Ardentec disclosed about NT$5.6 billion of cumulative test equipment purchases, KYEC's Singapore unit about NT$2.3 billion of facility equipment, and Sigurd won approval for a NT$1 billion test site in Hsinchu."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "路透報導中國考慮擴大稀土出口管制，可能及於外國製晶片設備；北京未宣布措施，經濟部稱不樂見。",
+        "en": "Reuters says China is weighing wider rare earth curbs that could reach foreign-made chip tools; Beijing has announced nothing, and Taiwan says it does not want this."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "經濟部初估美國晶片管制法案對台影響有限；川普須在 1 月 1 日前決定，美中休戰延長至 7 月 10 日。",
+        "en": "Taiwan estimates limited impact from the U.S. chip bill; Trump must decide by January 1, and the U.S.-China truce runs to July 10."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "國科會核准 8 件園區投資 26.33 億元，含矽格 10 億元測試據點與 13 億元 AI 資料中心。",
+        "en": "Taiwan approves eight park investments worth NT$2.63 billion, including Sigurd's NT$1 billion test site and a NT$1.3 billion AI data center."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "欣銓公告年內向泰瑞達與鴻勁累計取得約 56 億元測試設備。",
+        "en": "Ardentec discloses about NT$5.6 billion of test equipment bought from Teradyne and Hon Precision this year."
+      }
+    },
+    {
+      "id": 7,
+      "text": {
+        "zh": "集邦預估 2027 年第一季 DRAM 合約價漲幅收斂，NAND 多數品項下跌。",
+        "en": "TrendForce sees slower DRAM contract gains and falling prices for most NAND products in 1Q27."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "china-rare-earth-chip-tools",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "路透：中國考慮擴大稀土出口管制，可能及於外國製晶片設備；經濟部稱不樂見衝擊全球產業",
+        "en": "Reuters: China weighs wider rare earth export curbs that could reach foreign-made chip tools; Taiwan's economy ministry says it does not want to see industry hit"
+      },
+      "summary": {
+        "zh": "路透 12 月 23 日引述知情人士報導，中國正考慮擴大稀土出口限制，選項包括全面禁止出口，並評估把管制延伸到含中國稀土的外國製晶片設備，以回應美國國會通過的晶片出口管制法案。國際能源署數據顯示，2024 年中國占全球磁材用精煉稀土產量 91%；路透無法確認北京是否已決定實施，經濟部次長何晉滄 12 月 24 日表示不樂見此情況發生。",
+        "en": "Reuters reported on December 23, citing people familiar with the matter, that China is considering wider rare earth export limits, including a possible outright ban, and may extend controls to foreign-made chipmaking tools containing Chinese rare earths, in response to the chip export bill passed by the U.S. Congress. International Energy Agency data put China at 91% of refined magnet rare earth output in 2024; Reuters could not determine whether Beijing has decided to act, and Taiwan's deputy economy minister Ho Chin-tsang said on December 24 that the government does not want to see this happen."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "最新進展",
+            "en": "Latest development"
+          },
+          "text": {
+            "zh": "報導指出，中國目前對 17 種稀土元素中的 7 種及部分相關產品要求出口許可。北京 2025 年 10 月曾宣布更廣的規定，含受管制中國稀土價值達 0.1% 的部分外國製產品也須申請許可，並加強審查先進晶片設備用途，後因美中貿易休戰暫緩，暫緩期原定 2027 年 1 月 10 日屆滿。第三名消息人士說，中國官員 10 月起已警告歐洲晶片設備供應商，配合美國限制可能面臨後果；一名美國官員則說，華府預期北京會先評估法案如何執行，再決定回應方式。",
+            "en": "China now requires export licenses for seven of the 17 rare earth elements and some related products. In October 2025 Beijing announced broader rules that would have required licenses for some foreign-made products in which controlled Chinese rare earths made up as little as 0.1% of value, with closer scrutiny of advanced chip tools; it suspended them under the trade truce with Washington, with the suspension due to lapse on January 10, 2027. A third person said Chinese officials have warned European chip tool suppliers since October of consequences for complying with U.S. limits, while a U.S. official said Washington expects Beijing to assess how the bill is implemented before responding."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "稀土用於晶片設備的多個環節：聯合報列舉，氧化釔用於電漿蝕刻腔體內襯，氧化鈰用於化學機械研磨，釹、鐠、鏑、鋱則用於晶圓搬運機械手臂與精密定位平台的高性能磁鐵。該報引用的 2024 年進口統計顯示，台灣自中國進口的比重，永久磁鐵相關產品為 95.3%，稀土金屬為 60.7%；報導也說，台灣晶圓廠多向美、日、歐供應商採購，直接影響有限，但全球設備與材料廠仍高度依賴中國上游原料。艾司摩爾在年報中表示，2024 年初起已為中國的稀土限制預作準備。何晉滄 12 月 24 日在台中訪視機械業者時說，稀土是高科技、軍工與基礎產業的必要材料，後續作為會依台美對等貿易協定與投資備忘錄，與美方政策一致。",
+            "en": "Rare earths appear at several points in chip tools. The United Daily News lists yttrium oxide in plasma etch chamber linings, cerium oxide in chemical mechanical polishing, and neodymium, praseodymium, dysprosium and terbium in the high-performance magnets of wafer-handling robots and precision stages. The 2024 import statistics it cites show China supplying 95.3% of Taiwan's permanent magnet imports and 60.7% of its rare earth metals; the paper adds that Taiwanese fabs buy mostly from U.S., Japanese and European suppliers, which limits direct exposure, while global tool and materials makers still rely heavily on Chinese upstream supply. ASML said in its annual report that it has prepared for Chinese rare earth limits since early 2024. Ho, visiting machinery makers in Taichung on December 24, called rare earths essential to high-tech, defense and basic industries and said Taiwan's steps will follow its trade agreement and investment MOU with the U.S. and align with U.S. policy."
+          }
+        }
+      ],
+      "metric": "91%",
+      "metricLabel": {
+        "zh": "中國占磁材用精煉稀土產量（2024 年）",
+        "en": "China's share of refined magnet rare earths (2024)"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透，由台北時報刊登 · 中國評估稀土管制",
+            "en": "Reuters via Taipei Times · China weighs rare earth curbs"
+          },
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "路透，由 BNN Bloomberg 刊登 · 獨家報導全文",
+            "en": "Reuters via BNN Bloomberg · Exclusive report"
+          },
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 經濟部次長回應",
+            "en": "CNA · Deputy economy minister responds"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612240318.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 稀土在晶片設備的用途與進口比重",
+            "en": "United Daily News · Rare earth uses in chip tools and import shares"
+          },
+          "url": "https://udn.com/news/story/7240/9960490",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "中國；台灣；美國；荷蘭；日本",
+          "en": "China; Taiwan; United States; Netherlands; Japan"
+        },
+        "industries": {
+          "zh": "稀土材料；半導體設備；精密馬達與磁鐵",
+          "en": "Rare earth materials; semiconductor equipment; precision motors and magnets"
+        },
+        "chain": {
+          "zh": "稀土材料與零組件至晶片設備、晶圓製造",
+          "en": "Rare earth materials and components to chip tools and wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "台灣永久磁鐵相關產品進口有 95.3% 來自中國（2024 年，聯合報引用）。",
+            "en": "China supplied 95.3% of Taiwan's permanent magnet imports in 2024, as cited by the United Daily News."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "晶片設備的馬達、定位平台與蝕刻腔體使用稀土材料，上游高度集中於中國。",
+            "en": "Motors, stages and etch chambers in chip tools use rare earths whose upstream supply is concentrated in China."
+          },
+          "timing": {
+            "zh": "路透 12 月 23 日報導，經濟部 12 月 24 日回應；原暫緩期限為 2027 年 1 月 10 日。",
+            "en": "Reuters reported on December 23 and Taiwan's ministry responded on December 24; the earlier suspension was due to lapse on January 10, 2027."
+          },
+          "unknowns": {
+            "zh": "擴大管制的說法來自未具名人士，中國未宣布措施，適用市場與品項不明；美中貿易休戰已延長 6 個月，但已讀到的報導未確認稀土規定的暫緩是否一併延長。台灣進口比重由聯合報引用，統計機關未載明。",
+            "en": "The report of wider curbs rests on unnamed people; China has announced nothing, and target markets and products are unclear. The U.S. and China have since announced a six-month truce extension, but the reports reviewed do not confirm whether the rare earth suspension is extended with it. The United Daily News did not name the agency behind the import shares."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "中國占磁材用精煉稀土產量比重",
+            "en": "China's share of refined magnet rare earth output"
+          },
+          "current": 0.91,
+          "unit": "%",
+          "period": {
+            "zh": "2024 年",
+            "en": "2024"
+          },
+          "owner": {
+            "zh": "國際能源署，由路透報導",
+            "en": "IEA, reported by Reuters"
+          },
+          "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "中國占高性能燒結永久磁鐵產量比重",
+            "en": "China's share of high-performance sintered magnets"
+          },
+          "current": 0.94,
+          "unit": "%",
+          "period": {
+            "zh": "2024 年",
+            "en": "2024"
+          },
+          "owner": {
+            "zh": "國際能源署，由路透報導",
+            "en": "IEA, reported by Reuters"
+          },
+          "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "台灣永久磁鐵相關產品自中國進口比重",
+            "en": "China's share of Taiwan's permanent magnet imports"
+          },
+          "current": 0.953,
+          "unit": "%",
+          "period": {
+            "zh": "2024 年進口統計",
+            "en": "2024 import statistics"
+          },
+          "owner": {
+            "zh": "聯合報引用，統計機關未載明",
+            "en": "Cited by the United Daily News, agency not named"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9960490",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "台灣稀土金屬自中國進口比重",
+            "en": "China's share of Taiwan's rare earth metal imports"
+          },
+          "current": 0.607,
+          "unit": "%",
+          "period": {
+            "zh": "2024 年進口統計",
+            "en": "2024 import statistics"
+          },
+          "owner": {
+            "zh": "聯合報引用，統計機關未載明",
+            "en": "Cited by the United Daily News, agency not named"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9960490",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "報導把管制可能延伸的對象指向含中國稀土的外國製晶片設備，涉及馬達、定位平台與蝕刻腔體材料。對精密電源與量測設備業者而言，值得追問的是產品內磁性元件與氧化釔零件的原產地能否追溯，以及 0.1% 價值門檻若恢復適用會涵蓋哪些模組；在北京公布措施前，範圍與時程都無法評估。",
+        "en": "The report points to foreign-made chip tools containing Chinese rare earths, which touches motors, stages and etch chamber materials. For suppliers of precision power and measurement gear, worth asking is whether the origin of magnetic parts and yttria components can be traced, and which modules a revived 0.1% value threshold would catch; until Beijing publishes measures, scope and timing cannot be assessed."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "us-ai-chip-export-legislation",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：經濟部初估美國晶片管制法案對台影響有限；川普須在 1 月 1 日前決定，並警告恐引發貿易戰",
+        "en": "Follow-up: Taiwan sees limited impact from the U.S. chip export bill; Trump must decide by January 1 and warns of a trade war"
+      },
+      "summary": {
+        "zh": "經濟部貿易署副署長胡啟娟 12 月 24 日在行政院會後表示，台廠主要客戶為美國企業，受管制的東南亞客戶占比很低，初估美國晶片出口管制法案對台灣 AI 相關產品與明年經濟成長影響有限。中央社依美國國會紀錄報導，川普須在 2027 年 1 月 1 日前簽署或否決；川普 12 月 23 日警告法案可能引發大規模貿易戰，美國同日宣布與中國的貿易休戰延長 6 個月至 2027 年 7 月 10 日。",
+        "en": "Hu Chi-chuan, deputy head of Taiwan's trade administration, said on December 24 that Taiwanese firms sell mainly to U.S. companies and controlled Southeast Asian customers are a very small share, so the ministry's first estimate is limited impact from the U.S. chip export bill on AI products and next year's growth. CNA, citing the congressional record, reported that President Trump must sign or veto by January 1, 2027; Trump warned on December 23 of a large-scale trade war, the same day a six-month extension of the U.S.-China trade truce to July 10, 2027 was announced."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "最新進展",
+            "en": "Latest development"
+          },
+          "text": {
+            "zh": "胡啟娟說，經濟部已聯繫可能受影響的 AI 供應鏈業者，會持續關注美方政策與配套措施並提供協助；她未給出東南亞客戶的占比數字。行政院發言人李慧芝表示，台美在出口管制合作與資料交換上已有溝通管道。美國方面，National News Desk 報導，川普 12 月 23 日以簡訊回覆記者說，法案「很可能導致大規模貿易戰，甚至更糟」，前一天則告訴華爾街日報，法案可能使晶片股大幅下跌。",
+            "en": "Hu said the ministry has contacted AI supply-chain firms that may be affected and will track U.S. policy and implementing measures; she gave no figure for the Southeast Asian share. Cabinet spokesperson Lee Hui-chih said Taiwan and the U.S. already have channels for export control cooperation and data exchange. In the U.S., The National News Desk reported that Trump said by text message on December 23 that the bill would \"likely cause a large-scale trade war, and worse,\" a day after telling the Wall Street Journal it could push chip stocks down sharply."
+          }
+        },
+        {
+          "label": {
+            "zh": "程序與供應鏈背景",
+            "en": "Process and supply-chain background"
+          },
+          "text": {
+            "zh": "路透報導，川普 12 月 21 日收到法案，可簽署、否決或不採取行動；若否決，國會兩院須各以三分之二多數推翻，且本屆國會任期 1 月 3 日結束。報導也說，參議院計畫安排短暫會期以避免擱置否決，因此期限屆滿未簽署時法案仍會生效。法案內容涵蓋擴大國會對 AI 晶片出口的監督、要求企業追蹤晶片流向，以及促使盟友限制對中國出口晶片設備，關係到台灣代工的先進晶片、東南亞伺服器組裝與設備供應。美國財政部長貝森特與貿易代表葛里爾宣布休戰延長，中國商務部 12 月 24 日確認，並說執行細節將另行公布。",
+            "en": "Reuters reported that Trump received the bill on December 21 and can sign it, veto it or take no action; overriding a veto needs two-thirds majorities in both chambers, and the current Congress ends on January 3. It added that the Senate plans brief sessions to prevent a pocket veto, so the bill would become law if left unsigned at the deadline. The package expands congressional oversight of AI chip exports, requires companies to track chips and presses allies to limit chip tool sales to China, touching advanced chips made in Taiwan, server assembly in Southeast Asia and equipment supply. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the truce extension; China's commerce ministry confirmed it on December 24 and said implementation details will follow."
+          }
+        }
+      ],
+      "metric": "1 月 1 日",
+      "metricLabel": {
+        "zh": "川普簽署或否決法案的期限",
+        "en": "Deadline for Trump to sign or veto"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 經濟部評估影響有限",
+            "en": "CNA · Economy ministry sees limited impact"
+          },
+          "url": "https://www.cna.com.tw/news/aipl/202612240216.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "ETtoday · 行政院會後說明",
+            "en": "ETtoday · Post-cabinet briefing"
+          },
+          "url": "https://www.ettoday.net/news/20261224/3294233.htm",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "路透，由韓國時報刊登 · 法案後續程序",
+            "en": "Reuters via The Korea Times · What happens next to the bill"
+          },
+          "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "National News Desk · 川普談法案",
+            "en": "The National News Desk · Trump on the bill"
+          },
+          "url": "https://nbc16.com/news/nation-world/chip-export-restrictions-could-trigger-trade-war-and-rattle-stocks-trump-warns-congress-president",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "半島電視台 · 美中休戰延長",
+            "en": "Al Jazeera · U.S.-China truce extension"
+          },
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-24",
+        "countries": {
+          "zh": "台灣；美國；中國；東南亞",
+          "en": "Taiwan; United States; China; Southeast Asia"
+        },
+        "industries": {
+          "zh": "AI 晶片；伺服器；半導體設備；出口管制",
+          "en": "AI chips; servers; semiconductor equipment; export controls"
+        },
+        "chain": {
+          "zh": "晶片設計、晶圓代工至伺服器出貨",
+          "en": "Chip design and foundry to server shipments"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "經濟部稱受管制的東南亞客戶占台廠比重很低，未給出數字。",
+            "en": "The ministry says controlled Southeast Asian customers are a very small share, without a figure."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "法案涉及台灣代工的先進晶片、東南亞伺服器客戶與晶片設備出口。",
+            "en": "The bill touches advanced chips made in Taiwan, Southeast Asian server customers and chip tool exports."
+          },
+          "timing": {
+            "zh": "經濟部 12 月 24 日說明；川普決定期限為 2027 年 1 月 1 日。",
+            "en": "The ministry spoke on December 24; Trump's deadline is January 1, 2027."
+          },
+          "unknowns": {
+            "zh": "影響評估屬經濟部初估，未附客戶占比、金額或計算方法；川普尚未表明會簽署或否決，法案施行細則也未公布。",
+            "en": "The impact view is a preliminary ministry estimate without customer shares, amounts or method; Trump has not said whether he will sign or veto, and implementing rules are not out."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "美中貿易休戰延長期間",
+            "en": "Length of the U.S.-China truce extension"
+          },
+          "current": 6,
+          "unit": "個月",
+          "period": {
+            "zh": "至 2027 年 7 月 10 日",
+            "en": "To July 10, 2027"
+          },
+          "owner": {
+            "zh": "美國財政部與貿易代表署，由半島電視台報導",
+            "en": "U.S. Treasury and USTR, reported by Al Jazeera"
+          },
+          "sourceUrl": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "經濟部認為受管制的東南亞客戶占比很低，但沒有提供數字。對精密電源與量測設備業者而言，值得追問的是法案促使盟友限制的設備是否包含子系統與備品，以及台灣伺服器廠在東南亞的倉儲與出貨是否已因許可調整；川普的決定與施行細則未定前，影響仍無法量化。",
+        "en": "The ministry calls the share of controlled Southeast Asian customers very small but gives no number. For suppliers of precision power and measurement gear, worth asking is whether the tool limits pressed on allies would include subsystems and spares, and whether Taiwanese server makers have already changed warehousing or shipping in Southeast Asia; the effect cannot be quantified until Trump decides and rules are written."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "nstc-science-parks-investments-dec-2026",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "國科會核准 8 件園區投資案共 26.33 億元，矽格 10 億元設竹科測試據點、合通先進 13 億元建 AI 資料中心；另有 7 件增資 3,179.35 億元",
+        "en": "Taiwan approves eight science park investments worth NT$2.63 billion, including Sigurd's NT$1 billion test site and a NT$1.3 billion AI data center, plus NT$317.9 billion in capital increases"
+      },
+      "summary": {
+        "zh": "國科會科學園區審議會 12 月 23 日核准 8 件投資案、總額 26.33 億元，另通過 7 件增資案、合計 3,179.35 億元。封測廠矽格將投資 10 億元設竹科分公司，承接 AI 特殊應用晶片與 CoWoS 封裝測試；合通先進投資 13 億元，在中科虎尾園區建置高密度 AI 資料中心與 GPU 算力示範場域。國科會公告頁未列出增資公司名稱。",
+        "en": "Taiwan's science park review committee on December 23 approved eight investments worth NT$2.633 billion and seven capital increases totaling NT$317.935 billion. Chip tester Sigurd will spend NT$1 billion on a Hsinchu Science Park branch for AI ASIC and CoWoS package testing, and Hetong Advanced (romanized name) will spend NT$1.3 billion on a high-density AI data center and GPU demonstration site in the Huwei park of the Central Taiwan Science Park. The council's notice does not name the companies raising capital."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "經濟日報報導，矽格竹科分公司將作為先進半導體測試與自製測試設備的研發基地，服務包括 AI 特殊應用晶片晶圓測試、CoWoS 成品測試、系統級測試與高功率燒機，也涵蓋矽光子與高速光通訊測試，並結合國際高階機台與自有 MAP、MAP-RF 測試平台。中科方面共核准 4 件、13.7 億元：合通先進的模組化算力平台可由 2.5MW 標準單元擴充至 5MW 與 10MW 以上園區；韓國 Global Standard Technology 的台灣子公司投資 3,000 萬元，提供半導體廠廢氣處理與溫控設備服務，並規劃技術服務中心；儀兆科技投資 1,000 萬元，從事含 EUV 光罩盒在內的高分子廢料回收系統。",
+            "en": "The Economic Daily News reported that Sigurd's Hsinchu branch will be a base for advanced chip testing and in-house test equipment development, covering AI ASIC wafer testing, CoWoS final test, system-level test and high-power burn-in as well as silicon photonics and high-speed optical testing, using international high-end testers alongside its own MAP and MAP-RF platforms. In central Taiwan four cases worth NT$1.37 billion were approved: Hetong's modular compute platform scales from 2.5MW standard units to 5MW and campuses above 10MW; the Taiwan unit of South Korea's Global Standard Technology will invest NT$30 million in exhaust treatment and temperature control services for chip plants, with a planned technical service center; and Yizhao Technology (romanized name) will invest NT$10 million in polymer recycling systems that handle waste including EUV mask pods."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "另一件竹科案為日本 Lasertec 的台灣子公司雷泰光電，將在宜蘭園區建置高效能運算與軟體驗證環境，開發以 AI 為基礎的光罩缺陷檢測軟體；經濟日報報導，矽格與雷泰光電兩案合計 11.28 億元。測試位於晶圓製造與封裝之後，AI 晶片在此階段需要較長的系統級測試與燒機時間。中科管理局統計，今年已引進 20 件新投資案、合計 81.45 億元。11 月的前次審議會核准 6 件、103.07 億元。",
+            "en": "The other Hsinchu case is the Taiwan unit of Japan's Lasertec, which will set up a high-performance computing and software verification environment in the Yilan park for AI-based photomask defect inspection software; the Economic Daily News put the two Hsinchu cases at NT$1.128 billion together. Testing follows wafer fabrication and packaging, and AI chips need longer system-level test and burn-in at this stage. The Central Taiwan Science Park has brought in 20 new investments worth NT$8.145 billion this year. The previous review in November approved six cases worth NT$10.307 billion."
+          }
+        }
+      ],
+      "metric": "26.33 億元",
+      "metricLabel": {
+        "zh": "8 件園區投資案核准總額",
+        "en": "Eight approved park investments"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "國科會 · 第 38 次園區審議會公告",
+            "en": "NSTC · 38th science park review notice"
+          },
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/16517454-9b9e-4a25-9908-42736fcaa87f?l=CH",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 園區審議會通過 8 案",
+            "en": "CNA · Eight park investments approved"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612230340.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 矽格竹科分公司計畫",
+            "en": "Economic Daily News · Sigurd's Hsinchu branch"
+          },
+          "url": "https://udn.com/news/story/7240/9958855",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "蕃新聞 · 中科 4 件投資案",
+            "en": "yam News · Four Central Taiwan Science Park cases"
+          },
+          "url": "https://n.yam.com/Article/20261223166517",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "台灣；日本；韓國",
+          "en": "Taiwan; Japan; South Korea"
+        },
+        "industries": {
+          "zh": "半導體測試；矽光子；AI 資料中心；光罩檢測；製程廢氣處理設備",
+          "en": "Semiconductor test; silicon photonics; AI data centers; mask inspection; process exhaust equipment"
+        },
+        "chain": {
+          "zh": "半導體設備、先進封裝測試至 AI 資料中心",
+          "en": "Semiconductor equipment and advanced packaging test to AI data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "8 件投資案 26.33 億元、7 件增資案 3,179.35 億元。",
+            "en": "Eight investments worth NT$2.633 billion and seven capital increases worth NT$317.935 billion."
+          },
+          "demand": {
+            "zh": "未揭露需求數據。",
+            "en": "No demand figure was disclosed."
+          },
+          "fdi": {
+            "zh": "日本 Lasertec 與韓國 Global Standard Technology 的台灣子公司獲准進駐。",
+            "en": "Taiwan units of Japan's Lasertec and South Korea's Global Standard Technology were approved."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新核准案涵蓋先進測試、光罩檢測軟體、製程廢氣處理與 AI 算力場域。",
+            "en": "The approvals span advanced test, mask inspection software, process exhaust treatment and AI compute."
+          },
+          "timing": {
+            "zh": "12 月 23 日審議通過；各案量產或啟用時程未公布。",
+            "en": "Approved December 23; start dates were not published."
+          },
+          "unknowns": {
+            "zh": "增資案的公司名稱與個別金額未列於公告頁，附件無法開啟；8 件投資案中 1 件不公開。矽格與合通先進的機台數量、用電與啟用時程未揭露，虎尾場域的 2.5MW 至 10MW 屬平台規格，並非已核准的用電容量。",
+            "en": "The notice page does not name the companies raising capital or their amounts, and its attachment could not be opened; one of the eight investments is confidential. Tool counts, power use and start dates for Sigurd and Hetong were not disclosed, and the 2.5MW to 10MW range describes Hetong's platform, not approved power capacity at Huwei."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "8 件投資案核准總額",
+            "en": "Eight approved investments"
+          },
+          "current": 2.633,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "第 38 次審議會",
+            "en": "38th review"
+          },
+          "owner": {
+            "zh": "國科會",
+            "en": "NSTC"
+          },
+          "sourceUrl": "https://www.nstc.gov.tw/folksonomy/detail/16517454-9b9e-4a25-9908-42736fcaa87f?l=CH",
+          "kind": "官方陳述，核准金額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "7 件增資案合計",
+            "en": "Seven capital increases"
+          },
+          "current": 317.935,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "第 38 次審議會，增資案",
+            "en": "38th review, capital increases"
+          },
+          "owner": {
+            "zh": "國科會",
+            "en": "NSTC"
+          },
+          "sourceUrl": "https://www.nstc.gov.tw/folksonomy/detail/16517454-9b9e-4a25-9908-42736fcaa87f?l=CH",
+          "kind": "官方陳述，核准金額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "合通先進中科投資額",
+            "en": "Hetong Advanced investment"
+          },
+          "current": 1.3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "個別投資案",
+            "en": "Individual cases"
+          },
+          "owner": {
+            "zh": "國科會審議會，由中央社報導",
+            "en": "NSTC committee, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230340.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "矽格竹科分公司投資額",
+            "en": "Sigurd Hsinchu branch investment"
+          },
+          "current": 1.0,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "個別投資案",
+            "en": "Individual cases"
+          },
+          "owner": {
+            "zh": "國科會審議會，由中央社報導",
+            "en": "NSTC committee, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612230340.aspx",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "中科今年累計新投資案金額",
+            "en": "Central Taiwan park new investment this year"
+          },
+          "current": 8.145,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年至 12 月 23 日",
+            "en": "2026 through Dec 23"
+          },
+          "owner": {
+            "zh": "中科管理局，由蕃新聞刊登",
+            "en": "Central Taiwan Science Park, via yam News"
+          },
+          "sourceUrl": "https://n.yam.com/Article/20261223166517",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "矽格的計畫同時包含高功率燒機、系統級測試與自製測試平台，合通先進則以 2.5MW 為單元建置算力。對精密電源與量測設備業者而言，值得追問的是燒機與系統級測試的單站功率與溫控規格、自製平台外購哪些電源與量測模組，以及虎尾場域的配電與散熱設計；機台數量與時程未公布，規模尚無法判斷。",
+        "en": "Sigurd's plan combines high-power burn-in, system-level test and an in-house test platform, while Hetong builds compute in 2.5MW units. For suppliers of precision power and measurement gear, worth asking is the per-site power and thermal specification for burn-in and system-level test, which power and measurement modules the in-house platform buys in, and how Huwei is powered and cooled; tool counts and timing are not public, so scale cannot be judged yet."
+      },
+      "location": {
+        "zh": "台灣，矽格位於新竹科學園區、合通先進位於中部科學園區虎尾園區（專案場址）",
+        "en": "Taiwan: Hsinchu Science Park for Sigurd and the Huwei park of the Central Taiwan Science Park for Hetong Advanced (project sites)"
+      }
+    },
+    {
+      "id": 4,
+      "topic": "ardentec-test-equipment",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "欣銓公告向泰瑞達累計取得約 47.01 億元、向鴻勁取得約 9.03 億元生產設備",
+        "en": "Ardentec discloses cumulative purchases of about NT$4.70 billion from Teradyne and NT$903 million from Hon Precision"
+      },
+      "summary": {
+        "zh": "晶圓測試廠欣銓 12 月 24 日公告，3 月 25 日至 12 月 24 日向泰瑞達亞洲公司累計取得生產用機器設備約 47.01 億元，另在 1 月 19 日至 12 月 24 日向鴻勁精密取得約 9.03 億元設備，目的為因應營運需求。兩項金額都是期間累計，公告未列出機台型號、數量或安裝廠區。",
+        "en": "Chip tester Ardentec said on December 24 that it bought about NT$4.70 billion of production equipment from Teradyne (Asia) between March 25 and December 24, and about NT$903 million from Hon Precision between January 19 and December 24, to meet operating needs. Both amounts are cumulative for the periods, and the filings give no tool models, unit counts or sites."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "公告載明，向 TERADYNE (ASIA) PTE LTD 取得的設備總額為 47 億 131 萬 3,170 元，向鴻勁精密取得的設備總額為 9 億 342 萬 2,000 元；兩家交易對象都不是關係人，價格依市場行情比價與議價決定，以電匯或信用狀付款，依公司內部核決權限辦理。",
+            "en": "The filings put purchases from Teradyne (Asia) Pte Ltd at NT$4,701,313,170 and from Hon Precision at NT$903,422,000. Neither supplier is a related party; prices were set by comparison and negotiation at market rates, paid by wire transfer or letter of credit, and approved under internal authority limits."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "欣銓提供晶圓測試與成品測試服務，位於晶圓製造與封裝之間及之後的環節。泰瑞達供應自動測試設備，鴻勁供應測試分類機與溫控相關設備，兩者搭配用於晶片電性測試。京元電前一天公布 2027 年設備支出與今年相當，矽格同日也獲准在竹科設測試據點，三家測試廠在同一週都有設備或據點的新公告。",
+            "en": "Ardentec offers wafer probing and final test, which sit between and after wafer fabrication and packaging. Teradyne supplies automated test equipment and Hon Precision supplies test handlers and thermal control equipment, which work together in electrical testing. A day earlier KYEC said 2027 equipment spending will match this year, and Sigurd won approval for a Hsinchu test site, so three test houses made equipment or site announcements in the same week."
+          }
+        }
+      ],
+      "metric": "47.01 億元",
+      "metricLabel": {
+        "zh": "向泰瑞達累計取得設備金額",
+        "en": "Cumulative purchases from Teradyne"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 欣銓取得泰瑞達設備公告",
+            "en": "MoneyDJ · Ardentec filing on Teradyne equipment"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d8396c2f-81b1-4a08-a0bb-90f9bab205ba",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · 欣銓取得鴻勁設備公告",
+            "en": "MoneyDJ · Ardentec filing on Hon Precision equipment"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0da06fa1-4f80-4908-b028-c0caef3fb309",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-24",
+        "countries": {
+          "zh": "台灣；美國；新加坡",
+          "en": "Taiwan; United States; Singapore"
+        },
+        "industries": {
+          "zh": "半導體測試；測試設備",
+          "en": "Semiconductor test; test equipment"
+        },
+        "chain": {
+          "zh": "測試設備至晶圓測試與成品測試",
+          "en": "Test equipment to wafer probing and final test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "期間累計取得設備約 56.04 億元，分屬兩家供應商。",
+            "en": "Cumulative equipment purchases of about NT$5.60 billion from two suppliers."
+          },
+          "demand": {
+            "zh": "公告僅稱因應營運需求。",
+            "en": "The filings cite operating needs only."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "自動測試設備與分類機是先進晶片測試產能的主要投資項目。",
+            "en": "Automated testers and handlers are the main investment items in advanced chip test capacity."
+          },
+          "timing": {
+            "zh": "12 月 24 日公告，涵蓋年初至公告日的累計交易。",
+            "en": "Filed December 24, covering cumulative transactions through that date."
+          },
+          "unknowns": {
+            "zh": "公告未揭露機台型號、數量、安裝廠區與對應客戶，金額為期間累計，不能視為 12 月單月新增訂單。",
+            "en": "The filings do not disclose models, unit counts, sites or customers, and the amounts are cumulative rather than new December orders."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "向泰瑞達亞洲公司取得設備",
+            "en": "Equipment from Teradyne (Asia)"
+          },
+          "current": 4.701,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-03-25 至 2026-12-24",
+            "en": "Mar 25 to Dec 24, 2026"
+          },
+          "owner": {
+            "zh": "欣銓",
+            "en": "Ardentec"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d8396c2f-81b1-4a08-a0bb-90f9bab205ba",
+          "kind": "公司實績，期間累計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "向鴻勁精密取得設備",
+            "en": "Equipment from Hon Precision"
+          },
+          "current": 0.903,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-01-19 至 2026-12-24",
+            "en": "Jan 19 to Dec 24, 2026"
+          },
+          "owner": {
+            "zh": "欣銓",
+            "en": "Ardentec"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0da06fa1-4f80-4908-b028-c0caef3fb309",
+          "kind": "公司實績，期間累計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "公告把測試機與分類機兩類設備的採購金額分別列出，可看出測試廠年內的投入規模。對精密電源與量測設備業者而言，值得追問的是這批測試機的電源與量測板卡配置、分類機的主動溫控功率，以及安裝在哪些廠區；公告沒有型號與數量，不宜推算單機或市場規模。",
+        "en": "The filings separate tester and handler spending, showing the scale of one test house's outlay in the year. For suppliers of precision power and measurement gear, worth asking is the power and instrument configuration of these testers, the active thermal control power of the handlers, and which sites they went to; with no models or counts, per-tool or market size should not be inferred."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "kyec-capex",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：京元電新加坡子公司一年內累計取得約 23.07 億元廠務設備",
+        "en": "Follow-up: KYEC's Singapore unit bought about NT$2.31 billion of facility equipment over the past year"
+      },
+      "summary": {
+        "zh": "京元電 12 月 24 日代新加坡子公司 KYEC Singapore 公告，2025 年 12 月 29 日至 2026 年 12 月 24 日向當地工程業者 Brave Loong Engineering 累計取得 150 批廠務設備，總額約 23.07 億元，供營運及生產使用。京元電前一天公布的 2027 年資本支出中，海外子公司編列 77 億元，未說明各據點金額。",
+        "en": "KYEC said on December 24 on behalf of KYEC Singapore that the unit bought 150 lots of facility equipment for about NT$2.31 billion from local contractor Brave Loong Engineering between December 29, 2025 and December 24, 2026, for operations and production. KYEC's 2027 budget, announced a day earlier, sets NT$7.7 billion for overseas units without a site breakdown."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "公告列出的總額為 23 億 729 萬 6,959 元、平均每批約 1,538 萬元，交易對象不是關係人，價格依市場行情議價，由董事長核准。中央社報導，截至第三季，京元電對新加坡子公司的投資餘額約 22 億元。",
+            "en": "The filing gives a total of NT$2,307,296,959, or about NT$15.4 million a lot, from an unrelated party at negotiated market prices, approved at chairman level. CNA reported that KYEC's investment balance in the Singapore unit was about NT$2.2 billion at the end of the third quarter."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "廠務設備是無塵室、供電與空調等測試廠運作的基礎。京元電 11 月 26 日曾公告，新加坡子公司承租 West Park BizCentral 約 18.56 萬平方英尺的廠房供擴充產能與辦公使用，使用權資產約 4,252 萬新元，租期自 2027 年 6 月 1 日起 10 年，裝修期自 2026 年 12 月 1 日起。中央社報導，2027 年廠房相關支出將低於今年，設備支出與今年相當，持續擴充高效能運算測試產能。",
+            "en": "Facility equipment underpins a test plant, from cleanrooms to power supply and air conditioning. KYEC said on November 26 that the Singapore unit leased about 185,600 square feet at West Park BizCentral for capacity expansion and offices, a right-of-use asset of about S$42.5 million, for 10 years from June 1, 2027 with fit-out from December 1, 2026. CNA reported that 2027 building-related spending will fall from this year while equipment spending stays level to expand high-performance computing test capacity."
+          }
+        }
+      ],
+      "metric": "23.07 億元",
+      "metricLabel": {
+        "zh": "新加坡子公司累計取得廠務設備",
+        "en": "Singapore unit's cumulative facility equipment"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 京元電代新加坡子公司公告",
+            "en": "MoneyDJ · KYEC filing for its Singapore unit"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=997d401a-cd68-42e8-80ba-c680dc7b2c90",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 京元電新加坡子公司設備",
+            "en": "CNA · KYEC Singapore equipment"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612243003.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 11 月新加坡廠房租約",
+            "en": "CNA · November Singapore factory lease"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202611263002.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-24",
+        "countries": {
+          "zh": "新加坡；台灣",
+          "en": "Singapore; Taiwan"
+        },
+        "industries": {
+          "zh": "半導體測試；廠務設備",
+          "en": "Semiconductor test; facility equipment"
+        },
+        "chain": {
+          "zh": "廠務設備至晶圓測試與成品測試",
+          "en": "Facility equipment to wafer probing and final test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "新加坡子公司一年內累計取得廠務設備約 23.07 億元。",
+            "en": "The Singapore unit bought about NT$2.31 billion of facility equipment over the past year."
+          },
+          "demand": {
+            "zh": "未揭露需求數據。",
+            "en": "No demand figure was disclosed."
+          },
+          "fdi": {
+            "zh": "台灣測試廠在新加坡的據點投資，對子公司投資餘額約 22 億元。",
+            "en": "A Taiwanese test house's investment in Singapore, with a balance of about NT$2.2 billion."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣測試廠在東南亞建置產能的實際支出。",
+            "en": "Actual spending on Southeast Asian test capacity by a Taiwanese firm."
+          },
+          "timing": {
+            "zh": "12 月 24 日公告，為近一年累計金額。",
+            "en": "Filed December 24, cumulative over about a year."
+          },
+          "unknowns": {
+            "zh": "公告未載明設備安裝廠區、品項與測試產能；申報品名為廠務設備，中央社報導寫作營業用設備。租約廠房與這批設備的關係未說明。",
+            "en": "The filing does not state the site, item types or test capacity; it labels the goods facility equipment, while CNA's report calls them operating equipment. Any link between the leased plant and this equipment is not explained."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "新加坡子公司取得廠務設備",
+            "en": "Singapore unit facility equipment"
+          },
+          "current": 2.307,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2025-12-29 至 2026-12-24",
+            "en": "Dec 29, 2025 to Dec 24, 2026"
+          },
+          "owner": {
+            "zh": "京元電",
+            "en": "KYEC"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=997d401a-cd68-42e8-80ba-c680dc7b2c90",
+          "kind": "公司實績，期間累計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "2027 年海外子公司資本支出",
+            "en": "2027 capital spending at overseas units"
+          },
+          "current": 7.7,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "京元電，由中央社報導",
+            "en": "KYEC, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612243003.aspx",
+          "kind": "公司目標，董事會通過預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "這筆支出屬於廠務端，早於測試機台進駐的階段。對精密電源與量測設備業者而言，值得追問的是新加坡廠的供電容量、燒機區的散熱設計與機台裝機時程；設備品項與廠區未揭露，尚無法判斷對應的測試產能。",
+        "en": "This spending is on the facility side, which comes before testers move in. For suppliers of precision power and measurement gear, worth asking is the Singapore site's power capacity, cooling for burn-in areas and tool installation schedule; with item types and site undisclosed, the related test capacity cannot be judged."
+      },
+      "location": {
+        "zh": "新加坡（專案場址，公告未載明廠區）",
+        "en": "Singapore (project site; the filing does not name the plant)"
+      }
+    },
+    {
+      "id": 6,
+      "topic": "mexico-taiwan-server-origin",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "彭博：墨西哥盼把台廠 AI 伺服器零組件改記為台灣對美出口；經濟部稱未必符合美國原產地規定",
+        "en": "Bloomberg: Mexico wants Taiwanese AI server parts booked as Taiwan's exports to the U.S.; Taiwan's ministry doubts it meets origin rules"
+      },
+      "summary": {
+        "zh": "彭博報導，墨西哥要求台灣官員與製造商改變 AI 晶片與伺服器零組件的申報方式，讓組裝進伺服器的台灣零組件記為美國自台灣進口，以縮小墨西哥對美順差。經濟部 12 月 23 日表示，零組件若只在美國外貿區存放而未加工，不符實質轉型標準，此做法未必能改變原產地認定，並提醒業者據實申報。",
+        "en": "Bloomberg reported that Mexico has asked Taiwanese officials and manufacturers to change how AI chips and server parts are declared, so that Taiwanese components inside servers count as U.S. imports from Taiwan and Mexico's surplus shrinks. Taiwan's economy ministry said on December 23 that parts merely stored in a U.S. foreign trade zone without processing do not meet the substantial transformation test, so the approach may not change origin, and reminded firms to declare accurately."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "最新進展",
+            "en": "Latest development"
+          },
+          "text": {
+            "zh": "報導描述目前流程：台廠多把零組件運到加州長堤港，以過境方式進入美國、不計入美國進口，再以卡車運往墨西哥組裝成伺服器後北運，全部價值記為墨西哥出口。依墨西哥的構想，只有小部分價值歸屬墨西哥。墨國經濟部、數位機關與海關官員已與台灣政府及鴻海、緯創、緯穎等業者至少談過一輪；緯創與緯穎表示遵守當地法規、營運正常，鴻海未回應。彭博引述墨方人士說已獲華府支持，台北方面的理解則是美方已拒絕。",
+            "en": "The report describes the current flow: Taiwanese makers ship most parts to the Port of Long Beach in California, where they enter in transit without counting as U.S. imports, then truck them to Mexico for assembly into servers that go north with full value recorded as Mexican exports. Under Mexico's idea only a small part of the value would be Mexican. Officials from Mexico's economy ministry, digital agency and customs held at least one round of talks with Taiwan's government and companies including Foxconn, Wistron and Wiwynn; Wistron and Wiwynn said they follow local rules and operate normally, and Foxconn did not respond. A Mexican source told Bloomberg that Washington backs the idea, while Taipei understands that the U.S. has rejected it."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "墨西哥是台灣伺服器代工廠供應美國市場的組裝基地。台北時報刊登的彭博報導指出，2026 年前 10 個月美國對墨西哥商品貿易逆差超過 2,000 億美元，電腦與伺服器類約占 10 月逆差的四分之三；台灣 10 月對美順差達 276 億美元新高。公視引用的數據顯示，前 10 個月墨西哥對美順差 2,144 億美元，台灣為 1,980 億美元。公視也報導，國發會主委葉俊顯 12 月 23 日表示，台美已完成 301 調查相關談判，美方將於 2027 年 1 月 20 日舉行公聽會。",
+            "en": "Mexico is an assembly base from which Taiwanese server makers supply the U.S. The Bloomberg report carried by the Taipei Times said the U.S. goods deficit with Mexico exceeded US$200 billion in the first 10 months of 2026, with computers and servers about three-quarters of October's gap, and that Taiwan's surplus with the U.S. hit a record US$27.6 billion in October. Public Television Service cited 10-month surpluses with the U.S. of US$214.4 billion for Mexico and US$198.0 billion for Taiwan. It also reported National Development Council minister Yeh Chun-hsien as saying on December 23 that Taiwan and the U.S. have finished talks on the Section 301 investigation, with a U.S. public hearing on January 20, 2027."
+          }
+        }
+      ],
+      "metric": "2,144 億美元",
+      "metricLabel": {
+        "zh": "墨西哥前 10 個月對美順差",
+        "en": "Mexico's 10-month surplus with the U.S."
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "彭博，由台北時報刊登 · 墨西哥的申報構想",
+            "en": "Bloomberg via Taipei Times · Mexico's declaration proposal"
+          },
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869993",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 經濟部說明原產地規定",
+            "en": "Liberty Times · Ministry on origin rules"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5681950",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "公視 · 順差數據與 301 談判",
+            "en": "Public Television Service · Surplus figures and Section 301 talks"
+          },
+          "url": "https://news.pts.org.tw/article/841334",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "墨西哥；台灣；美國",
+          "en": "Mexico; Taiwan; United States"
+        },
+        "industries": {
+          "zh": "AI 伺服器；伺服器零組件；貿易規則",
+          "en": "AI servers; server components; trade rules"
+        },
+        "chain": {
+          "zh": "晶片與零組件至伺服器組裝、出口",
+          "en": "Chips and components to server assembly and export"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "未揭露伺服器訂單變化。",
+            "en": "No change in server orders was disclosed."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "關係台灣伺服器代工廠在墨西哥組裝、供應美國的報關方式。",
+            "en": "It concerns how Taiwanese server makers assembling in Mexico declare goods for the U.S."
+          },
+          "timing": {
+            "zh": "彭博 12 月 22 日（美國時間）報導，經濟部 12 月 23 日回應。",
+            "en": "Bloomberg reported on December 22 (U.S. time); the ministry responded on December 23."
+          },
+          "unknowns": {
+            "zh": "構想細節來自彭博引述的知情人士，墨西哥與美國未公布正式文件，雙方對華府是否支持的說法不一；彭博原始頁面未開啟，內容依台北時報刊登版本。",
+            "en": "Details come from people cited by Bloomberg; neither Mexico nor the U.S. has published a formal document, and accounts of Washington's position conflict. Bloomberg's own page was not opened; the text follows the Taipei Times version."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "墨西哥對美貿易順差",
+            "en": "Mexico's trade surplus with the U.S."
+          },
+          "current": 214.4,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-01 至 2026-10",
+            "en": "Jan–Oct 2026"
+          },
+          "owner": {
+            "zh": "公視報導引用",
+            "en": "Cited by Public Television Service"
+          },
+          "sourceUrl": "https://news.pts.org.tw/article/841334",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "台灣對美貿易順差",
+            "en": "Taiwan's trade surplus with the U.S."
+          },
+          "current": 198.0,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-01 至 2026-10",
+            "en": "Jan–Oct 2026"
+          },
+          "owner": {
+            "zh": "公視報導引用",
+            "en": "Cited by Public Television Service"
+          },
+          "sourceUrl": "https://news.pts.org.tw/article/841334",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "台灣單月對美順差",
+            "en": "Taiwan's monthly surplus with the U.S."
+          },
+          "current": 27.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "owner": {
+            "zh": "彭博，由台北時報刊登",
+            "en": "Bloomberg via Taipei Times"
+          },
+          "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869993",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "爭點在伺服器內零組件的原產地與價值如何記錄，實體組裝地點沒有改變。對精密電源與量測設備業者而言，值得追問的是電源、機櫃等模組在墨西哥組裝時的原產地文件由誰負責，以及客戶是否要求拆分申報價值；美方立場未明，構想能否執行仍不確定。",
+        "en": "The dispute is over how origin and value of parts inside servers are recorded; the assembly site itself does not change. For suppliers of precision power and measurement gear, worth asking is who holds origin paperwork for power and rack modules assembled in Mexico, and whether customers will ask for declared value to be split out; with the U.S. position unclear, it is uncertain whether the idea can be carried out."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "trendforce-memory-1q27-outlook",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：集邦預估 2027 年第一季 DRAM 合約價漲幅收斂、NAND Flash 多數品項轉跌，企業級 SSD 持平",
+        "en": "Follow-up: TrendForce sees slower DRAM contract gains and falling NAND prices in 1Q27, with enterprise SSDs flat"
+      },
+      "summary": {
+        "zh": "集邦科技 12 月 23 日更新 2027 年第一季記憶體價格預測，指美國雲端業者需求支撐 DRAM 續漲但幅度縮小，NAND Flash 供過於求，多數品項價格下跌、企業級 SSD 持平。經濟日報 12 月 24 日轉載財訊報導，集邦分析師許家源預估標準型 DRAM 合約價第一季上漲 3% 至 8%，低於今年第四季的 10% 至 15%。",
+        "en": "TrendForce on December 23 updated its first-quarter 2027 memory price forecast, saying U.S. cloud demand keeps DRAM rising at a slower pace while NAND is oversupplied, with most products falling and enterprise SSDs flat. A Wealth Magazine report carried by the Economic Daily News on December 24 quoted TrendForce analyst Hsu Chia-yuan as expecting standard DRAM contract prices to rise 3% to 8% in the quarter, below the 10% to 15% of the current quarter."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "集邦的報告摘要指出，PC、伺服器與繪圖用 DRAM 僅小幅上漲，行動 DRAM 漲幅較大，消費型 DRAM 約持平；NAND 方面，消費級 SSD 與 eMMC、UFS 下跌，晶圓跌幅最大。摘要把變化歸因於美國出口管制使中國雲端業者削減伺服器與企業級 SSD 訂單，美國雲端業者則持續加單。集邦分析師敖國鋒告訴財訊，第一季 NAND 合約價跌幅恐比先前預估的持平更大；12 月 12 日時集邦的預估為持平至下滑 5%。",
+            "en": "The report summary says PC, server and graphics DRAM will rise only slightly, mobile DRAM more, and consumer DRAM about flat; in NAND, client SSDs, eMMC and UFS will fall, with wafers dropping most. It attributes the shift to U.S. export controls leading Chinese cloud providers to cut server and enterprise SSD orders while U.S. providers keep adding. TrendForce analyst Ao Kuo-feng told Wealth Magazine that first-quarter NAND contract declines may be larger than the earlier flat estimate; on December 12 the firm's forecast was flat to down 5%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "記憶體是 AI 伺服器與 SSD 的主要零組件，供應商正把產能轉向北美客戶與 HBM。財訊報導，NAND Flash 現貨價兩週內下跌約 4 成，現貨與合約價差接近 4 成；群聯執行長潘健成說，AI 相關產品占營收 57%，短期可能出現庫存跌價損失。威剛董事長陳立白則預期，DRAM 在 2027 年仍供不應求，NAND 第二季回升，與集邦對全年走勢的看法不同。",
+            "en": "Memory is a main component of AI servers and SSDs, and suppliers are shifting output toward North American customers and HBM. Wealth Magazine reported that NAND spot prices fell about 40% in two weeks, leaving a gap of nearly 40% with contract prices; Phison chief executive K.S. Pua said AI-related products are 57% of revenue and that short-term inventory write-downs are possible. Adata chairman Simon Chen expects DRAM to stay short in 2027 and NAND to recover in the second quarter, a different view from TrendForce's for the year."
+          }
+        }
+      ],
+      "metric": "3% 至 8%",
+      "metricLabel": {
+        "zh": "標準型 DRAM 合約價第一季預估漲幅",
+        "en": "Forecast 1Q27 rise in standard DRAM contracts"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "集邦科技 · 2027 年第一季記憶體價格預測摘要",
+            "en": "TrendForce · 1Q27 memory price forecast summary"
+          },
+          "url": "https://www.trendforce.com/research/download/RP261223FW",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報，轉載財訊 · 記憶體現貨與合約價",
+            "en": "Economic Daily News, from Wealth Magazine · Memory spot and contract prices"
+          },
+          "url": "https://money.udn.com/money/story/5612/9960758",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "台灣；美國；中國；南韓",
+          "en": "Taiwan; United States; China; South Korea"
+        },
+        "industries": {
+          "zh": "DRAM；NAND Flash；SSD；HBM",
+          "en": "DRAM; NAND flash; SSD; HBM"
+        },
+        "chain": {
+          "zh": "記憶體製造至模組、SSD 與伺服器",
+          "en": "Memory manufacturing to modules, SSDs and servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "集邦稱中國雲端業者削減伺服器與企業級 SSD 訂單，美國雲端業者持續加單。",
+            "en": "TrendForce says Chinese cloud providers are cutting server and enterprise SSD orders while U.S. providers add more."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "合約價走勢影響台灣模組廠、控制晶片廠與伺服器零組件成本。",
+            "en": "Contract prices affect Taiwanese module makers, controller designers and server component costs."
+          },
+          "timing": {
+            "zh": "集邦 12 月 23 日更新；財訊報導 12 月 24 日刊出。",
+            "en": "TrendForce updated on December 23; the Wealth Magazine report ran on December 24."
+          },
+          "unknowns": {
+            "zh": "集邦公開摘要只有方向、沒有百分比，數字來自財訊訪問分析師；都屬預測。現貨跌幅由財訊報導，未說明報價來源與品項。",
+            "en": "TrendForce's public summary gives direction without percentages; the figures come from Wealth Magazine's analyst interviews and are forecasts. The spot price fall is Wealth Magazine's report, without a stated price source or product."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "標準型 DRAM 合約價漲幅下限",
+            "en": "Standard DRAM contract rise, low end"
+          },
+          "current": 0.03,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技許家源，由財訊報導",
+            "en": "TrendForce's Hsu Chia-yuan, reported by Wealth Magazine"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9960758",
+          "kind": "預測",
+          "comparison": "無",
+          "base": 0.1,
+          "basePeriod": {
+            "zh": "2026 年第四季",
+            "en": "4Q26"
+          },
+          "reportedRate": null,
+          "baseStatus": "前一季預估漲幅下限 10%"
+        },
+        {
+          "name": {
+            "zh": "標準型 DRAM 合約價漲幅上限",
+            "en": "Standard DRAM contract rise, high end"
+          },
+          "current": 0.08,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技許家源，由財訊報導",
+            "en": "TrendForce's Hsu Chia-yuan, reported by Wealth Magazine"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9960758",
+          "kind": "預測",
+          "comparison": "無",
+          "base": 0.15,
+          "basePeriod": {
+            "zh": "2026 年第四季",
+            "en": "4Q26"
+          },
+          "reportedRate": null,
+          "baseStatus": "前一季預估漲幅上限 15%"
+        }
+      ],
+      "ceoView": {
+        "zh": "預測顯示美國雲端業者加單與中國雲端業者減單同時發生，DRAM 與 NAND 走勢分歧。對精密電源與量測設備業者而言，值得追問的是記憶體廠 2027 年設備支出是否隨 NAND 價格調整、HBM 與 DRAM 產線的蝕刻與沉積裝機是否維持；價格預測與資本支出沒有直接對應，仍需各廠公布計畫確認。",
+        "en": "The forecast shows U.S. cloud orders rising while Chinese ones fall, with DRAM and NAND diverging. For suppliers of precision power and measurement gear, worth asking is whether memory makers adjust 2027 equipment budgets as NAND prices fall, and whether etch and deposition installs for HBM and DRAM lines hold; price forecasts do not map directly to capex, so each maker's plan is needed to confirm."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "hiwin-machinery-ai-demand",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "上銀估 2026 年營收年增約 25% 創新高，滾珠螺桿與線性滑軌交期逾 7 個月",
+        "en": "Hiwin expects 2026 revenue up about 25% to a record, with ball screw and linear guide lead times above seven months"
+      },
+      "summary": {
+        "zh": "上銀董事長卓文恒 12 月 24 日在經濟部次長何晉滄訪視台中機械業者時表示，2026 年營收預估年增約 25%、創歷史新高，滾珠螺桿與線性滑軌交期超過 7 個月，部分達 7.5 個月，半導體與計畫性訂單已排到明年第三、四季。同行受訪的台中精機說，新興產業客戶今年占比近 6 成。",
+        "en": "Hiwin chairman Cho Wen-heng said on December 24, during deputy economy minister Ho Chin-tsang's visit to Taichung machinery makers, that 2026 revenue should rise about 25% to a record, that lead times for ball screws and linear guides exceed seven months and reach 7.5 for some items, and that some semiconductor and planned orders run into the third and fourth quarters of next year. Victor Taichung, also visited, said new-industry customers are nearly 60% of its business this year."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "中央社報導，卓文恒說上銀今年美國市場銷售成長超過 40%，機器人業務占比由過去約 5% 至 7% 升至約 10%，目前未看到需求放緩。上銀先前公布，11 月合併營收 29.02 億元、年增 33%，前 11 月累計 277.5 億元、年增 25.9%。台中精機董事長黃明和表示，公司由汽機車與自行車零件轉向 AI 散熱、低軌衛星、半導體與流體系統，預期明年成長約 10%。",
+            "en": "CNA reported Cho as saying Hiwin's U.S. sales grew more than 40% this year, robotics rose to about 10% of business from about 5% to 7%, and demand shows no sign of slowing. Hiwin earlier reported November revenue of NT$2.902 billion, up 33%, and NT$27.75 billion for the first 11 months, up 25.9%. Victor Taichung chairman Huang Ming-ho said his company has moved from car, motorcycle and bicycle parts toward AI cooling, low-orbit satellites, semiconductors and fluid systems, and expects about 10% growth next year."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "滾珠螺桿與線性滑軌是工具機、半導體設備與自動化產線的傳動零組件，交期長短反映設備廠的備料時程。11 月初上銀公布的半導體設備傳動零件部分交期為 6.5 個月。何晉滄此行是了解業者如何因應美國晶片管制與 AI 資料中心建置的不確定性；卓文恒認為，管制與資料中心審查可能造成短期波動。黃明和說，新台幣回到約 33 元兌 1 美元、對等關稅定案，有助與日、韓同業競爭。",
+            "en": "Ball screws and linear guides are motion components for machine tools, chip equipment and automated lines, and their lead times show how far ahead equipment makers must order. In early November Hiwin put some lead times for semiconductor equipment parts at 6.5 months. Ho's visit was to hear how firms are handling uncertainty over U.S. chip controls and AI data center building; Cho said controls and data center reviews may cause short-term swings. Huang said a Taiwan dollar back near 33 per U.S. dollar and settled reciprocal tariffs help against Japanese and South Korean rivals."
+          }
+        }
+      ],
+      "metric": "25%",
+      "metricLabel": {
+        "zh": "上銀 2026 年營收預估年增率",
+        "en": "Hiwin's expected 2026 revenue growth"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 機械業者談 AI 供應鏈需求",
+            "en": "CNA · Machinery makers on AI supply-chain demand"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612240319.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "太報 · 上銀與台中精機談訂單",
+            "en": "TaiSounds · Hiwin and Victor Taichung on orders"
+          },
+          "url": "https://www.taisounds.com/news/content/77/317181",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 上銀 11 月營收",
+            "en": "United Daily News · Hiwin November revenue"
+          },
+          "url": "https://udn.com/news/story/7252/9925664",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-24",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "精密傳動零組件；工具機；自動化；半導體設備",
+          "en": "Precision motion components; machine tools; automation; semiconductor equipment"
+        },
+        "chain": {
+          "zh": "傳動零組件至半導體設備與工廠自動化",
+          "en": "Motion components to semiconductor equipment and factory automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "上銀稱部分半導體與計畫性訂單排到明年第三、四季，未看到需求放緩。",
+            "en": "Hiwin says some semiconductor and planned orders run into 3Q and 4Q next year, with no slowdown seen."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "傳動零組件交期是半導體設備與自動化設備供應的觀察點。",
+            "en": "Motion component lead times are a reference point for chip and automation equipment supply."
+          },
+          "timing": {
+            "zh": "12 月 24 日受訪說明；11 月營收於 12 月 7 日公布。",
+            "en": "Remarks made December 24; November revenue was published December 7."
+          },
+          "unknowns": {
+            "zh": "營收成長、交期與客戶占比為公司受訪說法，全年營收尚未結算；半導體訂單金額與占比未揭露。",
+            "en": "Growth, lead times and customer mix are company statements to the press and full-year revenue is not final; the value and share of semiconductor orders were not disclosed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "上銀 2026 年營收預估年增率",
+            "en": "Hiwin expected 2026 revenue growth"
+          },
+          "current": 0.25,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "上銀，由中央社報導",
+            "en": "Hiwin, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612240319.aspx",
+          "kind": "公司目標，公司預估",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "上銀累計營收",
+            "en": "Hiwin year-to-date revenue"
+          },
+          "current": 27.75,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan–Nov 2026"
+          },
+          "owner": {
+            "zh": "上銀，由聯合報報導",
+            "en": "Hiwin, reported by the United Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7252/9925664",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.259,
+          "baseStatus": "報導未列前一年同期金額。"
+        },
+        {
+          "name": {
+            "zh": "部分傳動零組件最長交期",
+            "en": "Longest lead time for some motion components"
+          },
+          "current": 7.5,
+          "unit": "個月",
+          "period": {
+            "zh": "2026 年 12 月",
+            "en": "December 2026"
+          },
+          "owner": {
+            "zh": "上銀，由中央社報導",
+            "en": "Hiwin, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612240319.aspx",
+          "kind": "公司陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "部分傳動零組件交期達 7.5 個月，部分半導體訂單排到明年第三、四季。對精密電源與量測設備業者而言，值得追問的是設備廠是否因機構件交期調整其他模組的拉貨時程，以及訂單中半導體與自動化的比重；公司未拆分訂單，無法判斷長交期來自哪個終端。",
+        "en": "Some motion component lead times reach 7.5 months, and some semiconductor orders run into the third and fourth quarters of next year. For suppliers of precision power and measurement gear, worth asking is whether toolmakers are shifting call-off dates for other modules because of mechanical parts, and how orders split between semiconductors and automation; the company gives no split, so the end market behind the long lead times is unclear."
+      },
+      "location": {
+        "zh": "台灣台中市（訪視地點，上銀與台中精機）",
+        "en": "Taichung, Taiwan (visit location: Hiwin and Victor Taichung)"
+      }
+    },
+    {
+      "id": 9,
+      "topic": "taiwan-corporate-green-power",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "經濟部回應台積電綠電疑慮：2026 年再生能源發電估逾 400 億度、直轉供逾 120 億度，可滿足產業需求",
+        "en": "Taiwan's economy ministry answers TSMC green power concerns, forecasting over 40 TWh of renewable output in 2026 and over 12 TWh of direct supply"
+      },
+      "summary": {
+        "zh": "經濟部 12 月 24 日回應媒體有關台積電綠電可能違約的報導，表示 2025 年再生能源發電 386 億度、其中直轉供 60 億度，2026 年預估發電超過 400 億度、直轉供超過 120 億度，供應可滿足產業需求。經濟部 12 月 21 日公布的調查顯示，企業綠電需求 2030 年將達 497 億度，電子資訊業需求最迫切。",
+        "en": "Taiwan's economy ministry on December 24 responded to a media report warning that TSMC may miss green power commitments, saying renewables generated 38.6 TWh in 2025, 6 TWh of it supplied directly to users, and that 2026 output should exceed 40 TWh with direct supply above 12 TWh, enough for industry. Its survey published on December 21 puts corporate green power demand at 49.7 TWh in 2030, most urgent in electronics and IT."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "自由時報報導，截至 10 月太陽光電裝置容量為 16.34GW，經濟部以屋頂型優先，再推動複合使用的地面型案場；離岸風電則採取彈性開發時程、提高融資保證成數與額度，並鼓勵公股銀行參與聯貸，2026 至 2039 年的中長期規劃也已擬定。需求調查涵蓋 988 家指標企業，2030 年需求較去年調查增加 22 億度，2035 年需求為 833 億度、增加 91 億度，連續第二年上修。",
+            "en": "The Liberty Times reported solar capacity of 16.34GW as of October, with rooftops first and dual-use ground sites next; for offshore wind the ministry is offering flexible schedules, higher loan guarantee ratios and limits, and encouraging state banks to join syndicated loans, and has drafted a plan for 2026 to 2039. The demand survey covered 988 companies; the 2030 figure is 2.2 TWh above last year's survey and the 2035 figure of 83.3 TWh is 9.1 TWh higher, the second upward revision in a row."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "半導體廠的綠電需求來自 RE100 等國際倡議、品牌客戶與供應鏈要求，以及台灣用電大戶的再生能源義務與碳費。直轉供是企業向發電業或售電業購買綠電、經電網送達的方式，與全台再生能源總發電量不同：2026 年預估總發電超過 400 億度，其中企業可直接取得的直轉供約為 120 億度。",
+            "en": "Chip makers' green power needs come from initiatives such as RE100, brand and supply-chain requirements, and Taiwan's renewable obligations for large users and its carbon fee. Direct supply is power that companies buy from generators or retailers and receive over the grid, which differs from total renewable output: of more than 40 TWh forecast for 2026, about 12 TWh would reach companies this way."
+          }
+        }
+      ],
+      "metric": "120 億度",
+      "metricLabel": {
+        "zh": "2026 年再生能源直轉供預估下限",
+        "en": "2026 direct renewable supply forecast, at least"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "自由時報 · 經濟部回應綠電供應",
+            "en": "Liberty Times · Ministry on green power supply"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5683002",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 企業綠電需求調查",
+            "en": "Economic Daily News · Corporate green power demand survey"
+          },
+          "url": "https://udn.com/news/story/7238/9953968",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-24",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "電力；再生能源；半導體製造",
+          "en": "Power; renewable energy; semiconductor manufacturing"
+        },
+        "chain": {
+          "zh": "電力供應至晶圓製造與電子業工廠",
+          "en": "Power supply to wafer fabs and electronics plants"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露相關投資變化。",
+            "en": "No investment change was disclosed."
+          },
+          "demand": {
+            "zh": "企業綠電需求預估 2030 年 497 億度、2035 年 833 億度。",
+            "en": "Corporate green power demand is forecast at 49.7 TWh in 2030 and 83.3 TWh in 2035."
+          },
+          "fdi": {
+            "zh": "未揭露相關內容。",
+            "en": "None was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "綠電供應關係台灣晶圓廠與電子業履行國際減碳承諾。",
+            "en": "Green power supply bears on Taiwanese fabs' and electronics makers' decarbonization commitments."
+          },
+          "timing": {
+            "zh": "經濟部 12 月 24 日回應；需求調查 12 月 21 日公布。",
+            "en": "The ministry responded on December 24; the survey was published on December 21."
+          },
+          "unknowns": {
+            "zh": "供應可滿足需求是經濟部說法，2026 年數字為預估；台積電的購電合約履約情形沒有在已讀報導中取得公司說明，調查也未公布各產業的需求數字。",
+            "en": "That supply is sufficient is the ministry's statement, and the 2026 figures are forecasts; the reports reviewed carry no TSMC comment on its power contracts, and the survey gives no demand figures by industry."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "再生能源直轉供電量",
+            "en": "Direct renewable supply"
+          },
+          "current": 12,
+          "unit": "TWh",
+          "period": {
+            "zh": "2026 年預估，直轉供",
+            "en": "2026 forecast, direct supply"
+          },
+          "owner": {
+            "zh": "經濟部，由自由時報報導",
+            "en": "MOEA, reported by the Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5683002",
+          "kind": "官方估計，下限",
+          "comparison": "無",
+          "base": 6,
+          "basePeriod": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "reportedRate": null,
+          "baseStatus": "2025 年為 60 億度，2026 年為超過 120 億度。"
+        },
+        {
+          "name": {
+            "zh": "再生能源發電量",
+            "en": "Renewable generation"
+          },
+          "current": 40,
+          "unit": "TWh",
+          "period": {
+            "zh": "2026 年預估，總發電",
+            "en": "2026 forecast, total output"
+          },
+          "owner": {
+            "zh": "經濟部，由自由時報報導",
+            "en": "MOEA, reported by the Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5683002",
+          "kind": "官方估計，下限",
+          "comparison": "無",
+          "base": 38.6,
+          "basePeriod": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "reportedRate": null,
+          "baseStatus": "2025 年為 386 億度，2026 年為超過 400 億度。"
+        },
+        {
+          "name": {
+            "zh": "2030 年企業綠電需求",
+            "en": "Corporate green power demand in 2030"
+          },
+          "current": 49.7,
+          "unit": "TWh",
+          "period": {
+            "zh": "2030 年預估",
+            "en": "2030 forecast"
+          },
+          "owner": {
+            "zh": "經濟部調查，由經濟日報報導",
+            "en": "MOEA survey, reported by the Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7238/9953968",
+          "kind": "預測",
+          "comparison": "預測修訂",
+          "base": 47.5,
+          "basePeriod": {
+            "zh": "2025 年調查",
+            "en": "2025 survey"
+          },
+          "reportedRate": null,
+          "baseStatus": "去年調查為 475 億度。"
+        },
+        {
+          "name": {
+            "zh": "太陽光電裝置容量",
+            "en": "Solar capacity"
+          },
+          "current": 16.34,
+          "unit": "GW",
+          "period": {
+            "zh": "截至 2026 年 10 月",
+            "en": "As of October 2026"
+          },
+          "owner": {
+            "zh": "經濟部，由自由時報報導",
+            "en": "MOEA, reported by the Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5683002",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "經濟部的數字把總發電量與企業實際可購得的直轉供分開，兩者差距約三倍。對精密電源與量測設備業者而言，值得追問的是晶圓廠是否提高對設備待機與製程用電效率的要求，以及離岸風電融資措施能否落實；台積電未回應，合約履約風險目前沒有可查證的數據。",
+        "en": "The ministry's figures separate total output from the direct supply companies can actually buy, a gap of roughly three times. For suppliers of precision power and measurement gear, worth asking is whether fabs are tightening requirements on tool idle and process power efficiency, and whether the offshore wind financing steps take hold; without a TSMC comment, contract risk has no verifiable data."
+      }
+    },
+    {
+      "id": 10,
+      "topic": "bank-of-thailand-tech-exports",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "泰國央行維持利率 1%，以科技與 AI 相關出口、投資優於預期上修 2027 年成長至 2.4%",
+        "en": "Bank of Thailand holds at 1% and lifts its 2027 growth forecast to 2.4% on stronger tech and AI exports and investment"
+      },
+      "summary": {
+        "zh": "泰國央行 12 月 23 日一致決議維持政策利率 1%，並把 2027 年經濟成長預測由 2.1% 上修至 2.4%、出口成長預測由 15% 上修至 16.5%。央行指出，科技與 AI 相關出口及投資優於預期是上修主因，但預期這股助力將逐步減弱，且科技製造需要大量進口機械與零組件，出口成長不會完全轉為國內活動。",
+        "en": "The Bank of Thailand voted unanimously on December 23 to hold its policy rate at 1%, raising its 2027 growth forecast to 2.4% from 2.1% and its export growth forecast to 16.5% from 15%. It cited stronger-than-expected technology and AI-related exports and investment, but expects that support to ease, and tech manufacturing's heavy imports of machinery and components mean export growth does not fully reach the domestic economy."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "央行把 2026 年成長預測由 2.4% 微調至 2.5%，2028 年估 2.6%；2026 年商品出口成長預測維持 22%。央行也指出，貸款成長幾乎都來自大型企業，中小企業貸款仍在萎縮。這是連續第五次維持利率，會議紀錄訂於 1 月 6 日公布，下次會議為 2027 年 3 月 3 日。",
+            "en": "The bank nudged its 2026 growth forecast to 2.5% from 2.4% and sees 2.6% in 2028; its 2026 merchandise export growth forecast stays at 22%. It said nearly all loan growth is in large companies while lending to small firms keeps shrinking. This is the fifth straight hold; minutes are due on January 6 and the next meeting is March 3, 2027."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "泰國是台系電路板、伺服器零組件與資料中心投資的東南亞據點，電子、運算設備與 AI 設備需求帶動出口。美國 11 月 19 日起對泰國等國的先進晶片出口增加許可要求，國會本週又通過管制法案；已讀的央行會議報導沒有提到晶片管制對預測的影響。",
+            "en": "Thailand is a Southeast Asian base for Taiwanese circuit board makers, server component suppliers and data center investment, and demand for electronics, computing and AI equipment is driving exports. The U.S. added license requirements for advanced chips to Thailand and others from November 19, and Congress passed further controls this week; reports on the central bank's meeting do not mention any effect of chip controls on the forecasts."
+          }
+        }
+      ],
+      "metric": "2.4%",
+      "metricLabel": {
+        "zh": "泰國 2027 年經濟成長預測",
+        "en": "Thailand's 2027 growth forecast"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "The Thaiger · 泰國央行利率決議",
+            "en": "The Thaiger · Bank of Thailand decision"
+          },
+          "url": "https://thethaiger.com/hot-news/economy/bank-of-thailand-holds-rate-1-percent-raises-2027-growth-forecast",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Thai Examiner · 出口與成長預測",
+            "en": "Thai Examiner · Export and growth forecasts"
+          },
+          "url": "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/24/bank-of-thailand-holds-rate-steady-raises-growth-projection-marginally-and-cuts-foreign-tourist-numbers/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 12 月 24 日東協快訊",
+            "en": "CNA · ASEAN brief, December 24"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612243004.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-23",
+        "countries": {
+          "zh": "泰國",
+          "en": "Thailand"
+        },
+        "industries": {
+          "zh": "電子零組件；電腦與伺服器；總體經濟預測",
+          "en": "Electronic components; computers and servers; macroeconomic forecasts"
+        },
+        "chain": {
+          "zh": "電子零組件與電腦出口至終端需求、投資",
+          "en": "Electronic components and computer exports to end demand and investment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "央行稱科技與 AI 相關投資優於先前預期，未給出金額。",
+            "en": "The bank says tech and AI-related investment beat its earlier expectations, without an amount."
+          },
+          "demand": {
+            "zh": "2026 年商品出口成長預測 22%、2027 年 16.5%。",
+            "en": "Merchandise export growth is forecast at 22% in 2026 and 16.5% in 2027."
+          },
+          "fdi": {
+            "zh": "未揭露外資金額。",
+            "en": "No foreign investment amount was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "反映東南亞電子與 AI 供應鏈出口對泰國經濟的貢獻。",
+            "en": "It shows the contribution of electronics and AI supply-chain exports to Thailand's economy."
+          },
+          "timing": {
+            "zh": "12 月 23 日決議。",
+            "en": "Decided on December 23."
+          },
+          "unknowns": {
+            "zh": "內容依媒體報導，泰國央行原始聲明未開啟；成長與出口數字都是央行預測，未拆出 AI 或資料中心的貢獻。",
+            "en": "Details rest on press reports; the bank's own statement was not opened. Growth and export figures are central bank forecasts without a breakdown for AI or data centers."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年經濟成長率",
+            "en": "2027 GDP growth"
+          },
+          "current": 0.024,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "泰國央行，由 The Thaiger 報導",
+            "en": "Bank of Thailand, reported by The Thaiger"
+          },
+          "sourceUrl": "https://thethaiger.com/hot-news/economy/bank-of-thailand-holds-rate-1-percent-raises-2027-growth-forecast",
+          "kind": "預測",
+          "comparison": "預測修訂",
+          "base": 0.021,
+          "basePeriod": {
+            "zh": "10 月預測",
+            "en": "October forecast"
+          },
+          "reportedRate": null,
+          "baseStatus": "10 月預測為 2.1%。"
+        },
+        {
+          "name": {
+            "zh": "2027 年商品出口成長率",
+            "en": "2027 merchandise export growth"
+          },
+          "current": 0.165,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "泰國央行，由 Thai Examiner 報導",
+            "en": "Bank of Thailand, reported by Thai Examiner"
+          },
+          "sourceUrl": "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/24/bank-of-thailand-holds-rate-steady-raises-growth-projection-marginally-and-cuts-foreign-tourist-numbers/",
+          "kind": "預測",
+          "comparison": "預測修訂",
+          "base": 0.15,
+          "basePeriod": {
+            "zh": "10 月預測",
+            "en": "October forecast"
+          },
+          "reportedRate": null,
+          "baseStatus": "10 月預測為 15%。"
+        },
+        {
+          "name": {
+            "zh": "2026 年商品出口成長率",
+            "en": "2026 merchandise export growth"
+          },
+          "current": 0.22,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "泰國央行，由 Thai Examiner 報導",
+            "en": "Bank of Thailand, reported by Thai Examiner"
+          },
+          "sourceUrl": "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/24/bank-of-thailand-holds-rate-steady-raises-growth-projection-marginally-and-cuts-foreign-tourist-numbers/",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "央行把上修歸因於科技與 AI 出口和投資，同時指出相關製造高度依賴進口機械與零組件。對精密電源與量測設備業者而言，值得追問的是泰國新設電子與伺服器產線的設備進口時程，以及美國許可要求是否延後資料中心裝機；央行沒有拆分產業貢獻，也未評估晶片管制。",
+        "en": "The bank ties the upgrade to tech and AI exports and investment while noting reliance on imported machinery and components. For suppliers of precision power and measurement gear, worth asking is the equipment import schedule for new electronics and server lines in Thailand, and whether U.S. license rules delay data center installs; the bank gives no industry breakdown and reports show no assessment of chip controls."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "中國先前的稀土規定如何涵蓋外國製產品？",
+        "en": "How did China's earlier rare earth rules cover foreign-made products?"
+      },
+      "text": {
+        "zh": "北京 2025 年 10 月宣布的規定，要求含受管制中國稀土、價值占比達 0.1% 的部分外國製產品申請出口許可，並加強審查先進晶片設備用途，後因美中休戰暫緩。路透這次報導的新內容，是北京評估把管制用於含中國稀土的外國製晶片設備，尚未確認是否實施。",
+        "en": "Rules announced in October 2025 would have required export licenses for some foreign-made products in which controlled Chinese rare earths made up as little as 0.1% of value, with closer scrutiny of advanced chip tools, before being suspended under the truce. What Reuters newly reports is that Beijing is weighing controls on foreign-made chip tools containing Chinese rare earths; it could not confirm a decision."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "川普若在期限前不簽署，法案會如何？",
+        "en": "What happens if Trump does not sign by the deadline?"
+      },
+      "text": {
+        "zh": "路透報導，參議院計畫安排短暫會期以避免擱置否決，因此到 2027 年 1 月 1 日未簽署也未否決時，法案仍會成為法律。若川普否決，國會須在 1 月 3 日本屆任期結束前以兩院各三分之二多數推翻，否則須重新立法。",
+        "en": "Reuters reported that the Senate plans brief sessions to prevent a pocket veto, so the bill would become law if neither signed nor vetoed by January 1, 2027. If Trump vetoes it, Congress would need two-thirds majorities in both chambers before the session ends on January 3, or the bill must start again."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "園區審議會的投資案與增資案差在哪裡？",
+        "en": "How do the review committee's investments and capital increases differ?"
+      },
+      "text": {
+        "zh": "12 月 23 日核准的 8 件投資案是新進駐或新設分公司，合計 26.33 億元；另列的 7 件增資案合計 3,179.35 億元，屬園區事業增加資本。公告頁未列出增資公司與用途，因此無法判斷這筆金額對應的廠區或時程。",
+        "en": "The eight investments approved on December 23 are new entrants or new branches totaling NT$2.633 billion; the seven capital increases listed separately total NT$317.935 billion and are park companies adding capital. The notice does not name those companies or uses, so the sites and timing behind the sum cannot be determined."
+      }
+    }
+  ],
+  "context": [],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "稀土管制擴大的說法來自路透引述的未具名人士，中國未宣布措施；墨西哥申報構想依彭博報導的刊登版本，美方立場說法不一。經濟部對晶片法案與綠電供應的評估為官方說法，未附計算方法。國科會公告未列出 3,179.35 億元增資案的公司名稱；欣銓與京元電的金額為期間累計。集邦與泰國央行的數字屬預測，央行原始聲明未開啟。",
+    "en": "Reports of wider rare earth curbs rest on unnamed people cited by Reuters, and China has announced no measures; Mexico's declaration proposal follows a republished Bloomberg report, with conflicting accounts of the U.S. position. The economy ministry's views on the chip bill and green power supply are official statements without a published method. The science council notice does not name the companies behind the NT$317.935 billion of capital increases; the Ardentec and KYEC amounts are cumulative. TrendForce and Bank of Thailand figures are forecasts, and the bank's own statement was not opened."
+  }
+}
