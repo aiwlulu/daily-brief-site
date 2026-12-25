@@ -1,21 +1,21 @@
 {
   "weekStart": "2026-12-20",
-  "generatedAt": "2026-12-24T11:56:00Z",
+  "generatedAt": "2026-12-25T11:56:19Z",
   "throughline": {
-    "zh": "美國新增 47 個出口管制實體，國會通過含出口晶片位置追蹤的法案，川普須在 1 月 1 日前決定，路透並報導中國評估擴大稀土管制；同週台灣 11 月外銷訂單與工業生產都創新高，京元電、欣銓、矽格、景碩與 Qnity 公布測試、載板與材料投資，泰國、柬埔寨與菲律賓的資料中心與科技投資也有新數字。",
-    "en": "The U.S. added 47 entities to its export blacklist and Congress passed a package including tracking for exported chips, on which Trump must decide by January 1, while Reuters reported China weighing wider rare earth curbs; the same week Taiwan posted record November export orders and industrial output, KYEC, Ardentec, Sigurd, Kinsus and Qnity announced test, substrate and materials spending, and Thailand, Cambodia and the Philippines added data center and tech investment figures."
+    "zh": "美國新增 47 個出口管制實體，國會通過晶片管制法案，川普 12 月 24 日表態將簽署，路透並報導中國評估擴大稀土管制，新加坡也將起訴 Megaspeed；同週台灣 11 月外銷訂單、工業生產與泰國出口都大幅成長，京元電、景碩、穩懋等公布投資，集邦則下修 2027 年 AI 伺服器出貨成長。",
+    "en": "The U.S. added 47 entities to its export blacklist, Congress passed a chip control bill that Trump said on December 24 he will sign, Reuters reported China weighing wider rare earth curbs, and Singapore moved to charge Megaspeed; the same week Taiwan's November orders and output and Thailand's exports rose sharply, KYEC, Kinsus, WIN Semiconductors and others announced investments, and TrendForce cut its 2027 AI server growth forecast."
   },
   "highlights": [
     {
       "id": "entity-list-ai-chip-diversion",
       "category": "global",
       "title": {
-        "zh": "美國出口管制收緊，中國評估稀土反制",
-        "en": "U.S. export controls tighten and China weighs a rare earth response"
+        "zh": "美國出口管制收緊，新加坡起訴 Megaspeed，中國評估稀土反制",
+        "en": "U.S. export controls tighten, Singapore charges Megaspeed and China weighs a rare earth response"
       },
       "summary": {
-        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，含新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆；國會兩院隨後通過含出口晶片位置追蹤與設備管制的法案，川普須在 2027 年 1 月 1 日前決定，經濟部初估對台影響有限。路透 12 月 23 日報導，中國考慮擴大稀土出口管制並可能及於外國製晶片設備，尚未宣布措施；美國同日宣布與中國的貿易休戰延長至 2027 年 7 月 10 日。",
-        "en": "From December 18 the U.S. added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia; both chambers of Congress then passed a package covering tracking of exported chips and equipment controls, on which Trump must decide by January 1, 2027, and Taiwan's ministry estimates limited impact. Reuters reported on December 23 that China is weighing wider rare earth curbs that could reach foreign-made chip tools, with nothing announced; the same day a trade truce extension to July 10, 2027 was announced."
+        "zh": "美國商務部 12 月 18 日起將 47 個實體列入實體清單，含新加坡 13 筆、台灣 12 筆、馬來西亞 9 筆；國會兩院隨後通過晶片與設備管制法案，川普 12 月 24 日表示將簽署，設備管制預留 150 天與盟友協調，經濟部初估對台影響有限。新加坡將於 12 月 28 日以兩項罪名起訴 Megaspeed，路透則報導中國考慮擴大稀土出口管制、尚未宣布措施，美中貿易休戰延長至 2027 年 7 月 10 日。",
+        "en": "From December 18 the U.S. added 47 entities to its Entity List, including 13 entries in Singapore, 12 in Taiwan and 9 in Malaysia; Congress then passed a chip and equipment control bill that Trump said on December 24 he will sign, with 150 days to align allies on tools, and Taiwan's ministry estimates limited impact. Singapore will charge Megaspeed with two counts on December 28, while Reuters reported China weighing wider rare earth curbs with nothing announced, and the U.S.-China truce was extended to July 10, 2027."
       },
       "references": [
         {
@@ -49,6 +49,14 @@
         {
           "date": "2026-12-25",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 2
         }
       ]
     },
@@ -56,12 +64,12 @@
       "id": "server-materials-and-automation-capacity",
       "category": "taiwan",
       "title": {
-        "zh": "訂單與工業生產創高，伺服器、材料、記憶體與自動化動態",
-        "en": "Record orders and output, with server, materials, memory and automation news"
+        "zh": "台灣訂單與工業生產創高，AI 伺服器成長預測下修",
+        "en": "Taiwan's orders and output hit records as AI server forecasts are cut"
       },
       "summary": {
-        "zh": "台灣 11 月外銷訂單 1309.8 億美元、年增 79.4%，工業生產指數年增 29.38%，兩者皆創新高；緯創通過新竹廠約 106.8 億元擴建，國科會核准 8 件園區投資 26.33 億元，Qnity 以 3800 萬美元收購新竹科學園區廠區，上銀估全年營收年增約 25%。經濟部認為墨西哥擬把伺服器零組件改記為台灣出口的構想未必符合美國原產地規定，集邦則預估 2027 年第一季 DRAM 合約價漲幅收斂、NAND 多數品項下跌。",
-        "en": "Taiwan's November export orders of US$130.98 billion, up 79.4%, and industrial output, up 29.38%, both hit records; Wistron approved about NT$10.68 billion for its Hsinchu plant, eight science park investments worth NT$2.63 billion were cleared, Qnity agreed to buy a Hsinchu campus for US$38 million, and Hiwin expects full-year revenue up about 25%. Taiwan's ministry doubts that Mexico's idea of booking server parts as Taiwanese exports meets U.S. origin rules, and TrendForce sees slower DRAM contract gains and falling prices for most NAND products in 1Q27."
+        "zh": "台灣 11 月外銷訂單 1309.8 億美元、年增 79.4%，工業生產指數年增 29.38%，兩者皆創新高；緯創通過新竹廠約 106.8 億元擴建，穩懋通過 41.1 億元龜山新廠房，國科會核准 8 件園區投資 26.33 億元，Qnity 以 3800 萬美元收購新竹科學園區廠區。集邦把 2027 年 AI 伺服器出貨成長下修至 28% 至 29%，預估三星 HBM 營收占比升至 40%、第一季 DRAM 合約價漲幅收斂；美國強迫勞動商品清單則新增台灣電子產品，經濟部稱屬警示。",
+        "en": "Taiwan's November export orders of US$130.98 billion, up 79.4%, and industrial output, up 29.38%, both hit records; Wistron approved about NT$10.68 billion for its Hsinchu plant, WIN Semiconductors NT$4.11 billion for a Guishan building, eight science park investments worth NT$2.63 billion were cleared, and Qnity agreed to buy a Hsinchu campus for US$38 million. TrendForce cut 2027 AI server shipment growth to 28% to 29%, sees Samsung taking 40% of HBM revenue and slower DRAM contract gains in 1Q27, while a U.S. forced labor list added Taiwan electronics, which the ministry calls a warning."
       },
       "references": [
         {
@@ -119,6 +127,22 @@
         {
           "date": "2026-12-25",
           "storyId": 7
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 4
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 10
         }
       ]
     },
@@ -130,8 +154,8 @@
         "en": "Taiwanese substrate, board, materials and test capacity"
       },
       "summary": {
-        "zh": "京元電 2027 年資本支出 392 億元，較今年 500 億元減少約 21.6%、設備支出持平，新加坡子公司近一年取得約 23.07 億元廠務設備；欣銓年內向泰瑞達與鴻勁累計取得約 56 億元測試設備，景碩再通過 146.5 億元擴充 ABF 載板。金居通過馬來西亞居林銅箔廠投資，上限約 130 億元，金像電泰國子公司擬購地建廠，泰鼎泰國一廠 12 月 20 日起火，矽品馬來西亞子公司另取得約 5.3 億元廠務工程。",
-        "en": "KYEC set 2027 capital spending at NT$39.2 billion, about 21.6% below this year's NT$50 billion with equipment spending flat, and its Singapore unit bought about NT$2.31 billion of facility equipment over the past year; Ardentec disclosed about NT$5.6 billion of test equipment from Teradyne and Hon Precision, and Kinsus approved another NT$14.65 billion for ABF substrates. Co-Tech approved a Kulim, Malaysia copper foil plant capped at about NT$13 billion, Gold Circuit's Thai unit plans to buy land, a fire hit Tai Ding's Thai Plant 1 on December 20, and SPIL's Malaysian unit signed about NT$530 million of facility works."
+        "zh": "京元電 2027 年資本支出 392 億元，較今年 500 億元減少約 21.6%、設備支出持平；欣銓年內向泰瑞達與鴻勁累計取得約 56 億元測試設備，景碩再通過 146.5 億元擴充 ABF 載板，並公告約 16.15 億元設備訂單。金居通過馬來西亞居林銅箔廠投資，上限約 130 億元，志超越南子公司增資 4000 萬美元、健鼎越南子公司取得約 5.12 億元設備，金像電泰國子公司擬購地建廠，泰鼎泰國一廠 12 月 20 日起火。",
+        "en": "KYEC set 2027 capital spending at NT$39.2 billion, about 21.6% below this year's NT$50 billion with equipment spending flat; Ardentec disclosed about NT$5.6 billion of test equipment from Teradyne and Hon Precision, and Kinsus approved another NT$14.65 billion for ABF substrates and disclosed about NT$1.62 billion of equipment orders. Co-Tech approved a Kulim, Malaysia copper foil plant capped at about NT$13 billion, Chi Chau's Vietnam unit is raising US$40 million, Tripod's Vietnam unit bought about NT$512 million of equipment, Gold Circuit's Thai unit plans to buy land, and a fire hit Tai Ding's Thai Plant 1 on December 20."
       },
       "references": [
         {
@@ -165,6 +189,14 @@
         {
           "date": "2026-12-25",
           "storyId": 5
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 7
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 8
         }
       ]
     },
@@ -172,12 +204,12 @@
       "id": "southeast-asia-data-center-investment",
       "category": "global",
       "title": {
-        "zh": "東南亞資料中心與科技投資數據",
-        "en": "Southeast Asian data center and tech investment figures"
+        "zh": "東南亞電子出口與資料中心投資數據",
+        "en": "Southeast Asian electronics exports and data center investment"
       },
       "summary": {
-        "zh": "聯合國貿發會議依泰國投資委員會預估指出，數位基礎建設占泰國今年預估投資 75%；泰國央行 12 月 23 日也以科技與 AI 相關出口和投資優於預期，把 2027 年成長預測上修至 2.4%。柬埔寨 Metfone 在干丹省動工逾 6000 萬美元、7.5MW 的資料中心，菲律賓研究則指出，開放外資後 ICT 投資核准年均減少 67.2%。",
-        "en": "UNCTAD, citing Thai Board of Investment projections, said digital infrastructure is 75% of Thailand's projected investment this year, and the Bank of Thailand on December 23 raised its 2027 growth forecast to 2.4% on stronger tech and AI exports and investment. Cambodia's Metfone began a data center of more than US$60 million and 7.5MW in Kandal, while a Philippine study found ICT investment approvals averaged 67.2% less after foreign-ownership reforms."
+        "zh": "泰國 11 月出口年增 29.7% 至 357.0 億美元，電腦設備與零組件增 48.1%，進口增 68.1%；泰國央行也以科技與 AI 相關出口優於預期，把 2027 年成長預測上修至 2.4%，聯合國貿發會議則引述預估，指數位基礎建設占泰國今年預估投資 75%。柬埔寨 Metfone 動工逾 6000 萬美元、7.5MW 的資料中心，菲律賓研究指出開放外資後 ICT 投資核准年均減少 67.2%。",
+        "en": "Thailand's November exports rose 29.7% to US$35.70 billion, with computer equipment and parts up 48.1% and imports up 68.1%; its central bank raised the 2027 growth forecast to 2.4% on stronger tech and AI exports, and UNCTAD cited projections that digital infrastructure is 75% of Thailand's investment this year. Cambodia's Metfone began a data center of more than US$60 million and 7.5MW, while a Philippine study found ICT investment approvals averaged 67.2% less after foreign-ownership reforms."
       },
       "references": [
         {
@@ -195,6 +227,10 @@
         {
           "date": "2026-12-25",
           "storyId": 10
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 3
         }
       ]
     },
@@ -202,12 +238,12 @@
       "id": "kuosheng-restart-review",
       "category": "taiwan",
       "title": {
-        "zh": "台灣電力：核二再運轉送審與綠電供應",
-        "en": "Taiwan power: Kuosheng restart review and green power supply"
+        "zh": "台灣供電目標、核二送審與電網設備規則",
+        "en": "Taiwan power targets, the Kuosheng review and grid equipment rules"
       },
       "summary": {
-        "zh": "台電 12 月 18 日向核安會提送核二再運轉計畫並申請換發運轉執照，核安會先做程序審查再實質審查，送審不代表已獲准重啟。經濟部 12 月 24 日回應台積電綠電疑慮，預估 2026 年再生能源發電超過 400 億度、直轉供超過 120 億度，並稱可滿足產業需求；企業綠電需求 2030 年估 497 億度。",
-        "en": "Taipower submitted Kuosheng's restart plan and license application to the Nuclear Safety Commission on December 18 for a procedural and then a substantive review; submission is not approval. On December 24 the economy ministry answered concerns over TSMC's green power, forecasting more than 40 TWh of renewable output and more than 12 TWh of direct supply in 2026, which it says meets industry needs, against corporate demand forecast at 49.7 TWh in 2030."
+        "zh": "經濟部 12 月 24 日表示，自主能源占比目標由今年 14% 至 15% 升至 2030 年 20%，並預估 2026 年再生能源發電超過 400 億度；台電 12 月 18 日提送核二再運轉計畫，仍在審查。美國能源部 12 月 23 日提出規則草案，擬審查外國製變壓器等電網設備，士電與中興電稱不受影響。",
+        "en": "Taiwan's economy ministry said on December 24 that it aims to raise the self-sufficient energy share from 14% to 15% this year to 20% by 2030, and forecasts more than 40 TWh of renewable output in 2026; Taipower's Kuosheng restart plan, submitted on December 18, is under review. The U.S. Energy Department on December 23 proposed reviewing foreign-made transformers and other grid gear, and Shihlin Electric and Chung-Hsin Electric said they are not affected."
       },
       "references": [
         {
@@ -217,6 +253,14 @@
         {
           "date": "2026-12-25",
           "storyId": 9
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 9
+        },
+        {
+          "date": "2026-12-26",
+          "storyId": 11
         }
       ]
     }
