@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "events": [
     {
       "id": "ocp-global-2026",
@@ -574,6 +574,32 @@
       }
     },
     {
+      "id": "ap-test-2027",
+      "start": "2027-04-21",
+      "end": "2027-04-23",
+      "type": "packaging",
+      "region": "tw",
+      "name": {
+        "zh": "2027 先進封裝與測試展",
+        "en": "Advanced Packaging and Test Show 2027"
+      },
+      "place": {
+        "zh": "台灣台北 · 南港展覽館 1 館 4 樓",
+        "en": "4F, Taipei Nangang Exhibition Center Hall 1, Taipei, Taiwan"
+      },
+      "focus": {
+        "zh": "先進封裝與測試設備、材料；與 Touch Taiwan 同期、同場地。",
+        "en": "Advanced packaging and test equipment and materials; same dates and venue as Touch Taiwan."
+      },
+      "source": {
+        "name": {
+          "zh": "先進封裝與測試展 · 官方網站",
+          "en": "Advanced Packaging and Test Show · Official site"
+        },
+        "url": "https://www.ap-test.com.tw/"
+      }
+    },
+    {
       "id": "semicon-sea-2027",
       "start": "2027-05-25",
       "end": "2027-05-27",
@@ -727,6 +753,32 @@
           "en": "OCP Foundation"
         },
         "url": "https://www.opencompute.org/news/ocp-global-summit-is-moving-to-a-new-location/"
+      }
+    },
+    {
+      "id": "tpca-2027",
+      "start": "2027-10-19",
+      "end": "2027-10-21",
+      "type": "packaging",
+      "region": "tw",
+      "name": {
+        "zh": "TPCA Show 2027 台灣電路板暨異質整合國際展覽會",
+        "en": "TPCA Show 2027 Taiwan PCB and Heterogeneous Integration Exhibition"
+      },
+      "place": {
+        "zh": "台灣台北 · 南港展覽館 1 館",
+        "en": "Taipei Nangang Exhibition Center Hall 1, Taipei, Taiwan"
+      },
+      "focus": {
+        "zh": "電路板、載板與異質整合；展名自 2027 年起擴大，並規劃玻璃核心基板與先進封裝供應鏈特展。",
+        "en": "PCBs, substrates and heterogeneous integration; the show broadens its name from 2027 and plans a special exhibition on glass core substrates and advanced packaging."
+      },
+      "source": {
+        "name": {
+          "zh": "TPCA · 2027 年展覽招募公告",
+          "en": "TPCA · 2027 exhibition announcement"
+        },
+        "url": "https://www.tpca.org.tw/web/news_detail.php?menu_no=161&mod_no=1&news_no=500794"
       }
     },
     {
