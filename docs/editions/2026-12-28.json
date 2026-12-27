@@ -1,0 +1,1563 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T10:21:37Z",
+  "coverage": {
+    "focus": {
+      "zh": "HBM4E 量產、台美貿易結構、越南與泰國外資、無塵室工程訂單與台灣電網建設",
+      "en": "HBM4E production, Taiwan-U.S. trade, foreign investment in Vietnam and Thailand, cleanroom engineering orders and Taiwan's grid construction"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "AI 硬體需求同時出現在產品、貿易與建廠數字上：SK 海力士提前量產 HBM4E，美國近 12 個月自台灣進口 2933 億美元、首度高於中國；台灣五家無塵室工程商在手訂單逾 1 兆元，亞翔的新單九成來自東南亞，海防與泰國的外資也分別年增 54% 與 11%。",
+    "en": "AI hardware demand shows up in products, trade and construction at once: SK hynix started HBM4E production early, and U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years. Five Taiwanese cleanroom builders hold more than NT$1 trillion of orders, with 90% of L&K's new contracts in Southeast Asia, while foreign investment rose 54% in Hai Phong and 11% in Thailand."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "SK 海力士提前量產 8 層 32GB HBM4E，每腳位逾 16Gbps；韓媒稱基礎晶粒由台積電在台灣生產。",
+        "en": "SK hynix started mass production of 8-high 32GB HBM4E at more than 16Gbps per pin; Korean media say TSMC makes the base die in Taiwan."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國，台灣成第三大進口來源。",
+        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years, making Taiwan the third-largest source."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "越南海防 2026 年外資估 44.55 億美元、年增 54%，含 LG Innotek 10 億美元封裝基板廠。",
+        "en": "Hai Phong drew an estimated US$4.46 billion of foreign investment in 2026, up 54%, including LG Innotek's US$1 billion substrate plant."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "台灣五家無塵室工程商在手訂單逾 1 兆元，亞翔前 11 月新單約九成來自東南亞。",
+        "en": "Five Taiwanese cleanroom builders hold more than NT$1 trillion of orders; about 90% of L&K's new contracts this year came from Southeast Asia."
+      }
+    },
+    {
+      "id": 6,
+      "text": {
+        "zh": "台電年底加速電網決標，中興電第四季得標逾 126 億元，最大單筆為大林電廠開關場。",
+        "en": "Taipower sped up grid awards; CHEM won more than NT$12.6 billion in the fourth quarter, led by a switchyard at the Dalin power plant."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "sk-hynix-hbm4e",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "SK 海力士提前量產 8 層堆疊 32GB HBM4E，每腳位速度逾 16Gbps；韓媒稱基礎晶粒由台積電代工",
+        "en": "SK hynix starts early mass production of 8-high 32GB HBM4E at more than 16Gbps per pin; Korean media say TSMC makes the base die"
+      },
+      "summary": {
+        "zh": "SK 海力士 12 月 27 日宣布完成 HBM4E 開發並提前量產，首批為 8 層堆疊、容量 32GB 的產品，每腳位傳輸速度逾 16Gbps，能效比 HBM4 提升逾 20%。《首爾經濟日報》報導，基礎晶粒由台積電以 12 奈米製程在台灣生產；公司稱初期產品供多家客戶驗證，未說明何時開始交貨。",
+        "en": "SK hynix said on December 27 that it has finished developing HBM4E and started mass production early, beginning with an 8-high, 32GB product that runs at more than 16Gbps per pin and is over 20% more power-efficient than HBM4. The Seoul Economic Daily reported that TSMC makes the base die in Taiwan on a 12nm process; the company said early units will go to several customers for qualification and gave no delivery date."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "這款產品以 8 顆 32Gb DRAM 晶粒堆疊而成，採第六代 10 奈米級（1c）製程，封裝使用 Advanced MR-MUF。公司 6 月送樣的是 12 層、48GB 版本，之後客戶需求轉向 8 層，才同步準備並先行量產；標準型 HBM4E 未來會供應 8 層與 12 層兩種。基礎晶粒位於堆疊最底層，負責 DRAM 與外部系統之間的資料傳輸，公司說明選用 12 奈米是考量效能、品質與供應穩定，新聞稿未寫出代工廠名稱。",
+            "en": "The product stacks eight 32Gb DRAM dies made on the sixth-generation 10nm-class (1c) process and uses Advanced MR-MUF packaging. SK hynix had sampled a 12-high, 48GB version in June, then prepared the 8-high version in parallel as customer demand shifted; standard HBM4E will come in both heights. The base die at the bottom of the stack handles data transfer between the DRAM and outside systems. SK hynix said it chose 12nm for performance, quality and supply stability, and its release does not name the foundry."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "HBM 供應由 SK 海力士、三星與美光三家主導。《韓國先驅報》報導，三星 2 月率先量產並交付 HBM4，5 月送出 12 層 HBM4E 樣品，10 月表示計劃 2027 年上半年量產 HBM4E、下半年放量。路透引述 Omdia 分析師 M.S. Song 指出，SK 海力士這次生產較像是向多家客戶提供商用樣品，大量生產取決於輝達 Vera Rubin Ultra 平台的時程，最快 2027 年下半年。",
+            "en": "SK hynix, Samsung and Micron dominate HBM supply. The Korea Herald reported that Samsung was first to mass-produce and deliver HBM4 in February, shipped 12-high HBM4E samples in May and said in October that it plans HBM4E mass production in the first half of 2027 with a ramp in the second half. Omdia analyst M.S. Song told Reuters that the SK hynix output looks aimed at commercial samples for several customers, and that volume production depends on the timing of Nvidia's Vera Rubin Ultra platform, possibly as early as the second half of 2027."
+          }
+        }
+      ],
+      "metric": "32GB",
+      "metricLabel": {
+        "zh": "首批量產 HBM4E 單顆容量",
+        "en": "Capacity of the first mass-produced HBM4E"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "SK 海力士 · HBM4E 量產新聞稿",
+            "en": "SK hynix · HBM4E mass production release"
+          },
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "路透，Investing.com 轉載 · 量產與分析師看法",
+            "en": "Reuters via Investing.com · Production and analyst view"
+          },
+          "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "首爾經濟日報 · 基礎晶粒與量產時程",
+            "en": "Seoul Economic Daily · Base die and schedule"
+          },
+          "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-8-layer-first",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "韓國先驅報 · 規格與三星進度",
+            "en": "The Korea Herald · Specifications and Samsung timeline"
+          },
+          "url": "https://www.koreaherald.com/article/10980844",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-27",
+        "countries": {
+          "zh": "南韓；台灣；美國",
+          "en": "South Korea; Taiwan; United States"
+        },
+        "industries": {
+          "zh": "HBM；DRAM；晶圓代工；先進封裝；AI 半導體",
+          "en": "HBM; DRAM; foundry; advanced packaging; AI semiconductors"
+        },
+        "chain": {
+          "zh": "DRAM 與基礎晶粒晶圓製造至 HBM 堆疊封裝、AI 伺服器",
+          "en": "DRAM and base-die wafer fabrication to HBM stacking and AI servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公司未公布這項產品的投資金額。",
+            "en": "The company disclosed no investment figure for this product."
+          },
+          "demand": {
+            "zh": "公司稱客戶需求轉向 8 層配置，未提供訂單數量。",
+            "en": "The company said demand is shifting to 8-high stacks but gave no order volume."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "報導中的基礎晶粒由台積電在台灣生產，HBM4E 因此與台灣晶圓代工相連。",
+            "en": "The base die is reported to be made by TSMC in Taiwan, which ties HBM4E to Taiwanese foundry output."
+          },
+          "timing": {
+            "zh": "12 月 27 日宣布；《首爾經濟日報》稱原先預期 2027 年第一季前後量產。",
+            "en": "Announced on December 27; the Seoul Economic Daily said production had been expected around the first quarter of 2027."
+          },
+          "unknowns": {
+            "zh": "公司沒有公布客戶、產量、良率或交貨時間。台積電代工基礎晶粒與供應輝達 Rubin Ultra 都出自《首爾經濟日報》，未獲公司新聞稿證實。",
+            "en": "The company did not disclose customers, volume, yield or delivery timing. TSMC's role in the base die and supply for Nvidia's Rubin Ultra come from the Seoul Economic Daily and are not confirmed in the company release."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "首批量產產品容量（8 層）",
+            "en": "Capacity of first production version (8-high)"
+          },
+          "current": 32,
+          "unit": "GB",
+          "period": {
+            "zh": "2026 年 12 月量產",
+            "en": "In production, December 2026"
+          },
+          "owner": {
+            "zh": "SK 海力士",
+            "en": "SK hynix"
+          },
+          "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "kind": "產品規格",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新規格，無前期值。"
+        },
+        {
+          "name": {
+            "zh": "6 月送樣版本容量（12 層）",
+            "en": "Capacity of June sample (12-high)"
+          },
+          "current": 48,
+          "unit": "GB",
+          "period": {
+            "zh": "2026 年 6 月送樣",
+            "en": "Sampled in June 2026"
+          },
+          "owner": {
+            "zh": "SK 海力士",
+            "en": "SK hynix"
+          },
+          "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "kind": "產品規格，樣品",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "新規格，無前期值。"
+        },
+        {
+          "name": {
+            "zh": "每腳位傳輸速度下限",
+            "en": "Minimum data rate per pin"
+          },
+          "current": 16,
+          "unit": "Gbps",
+          "period": {
+            "zh": "HBM4E 產品規格",
+            "en": "HBM4E specification"
+          },
+          "owner": {
+            "zh": "SK 海力士",
+            "en": "SK hynix"
+          },
+          "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "kind": "產品規格，超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司稱逾 16Gbps，未列 HBM4 對照值。"
+        },
+        {
+          "name": {
+            "zh": "能效較 HBM4 提升下限",
+            "en": "Minimum power-efficiency gain over HBM4"
+          },
+          "current": 0.2,
+          "unit": "%",
+          "period": {
+            "zh": "HBM4E 產品規格",
+            "en": "HBM4E specification"
+          },
+          "owner": {
+            "zh": "SK 海力士",
+            "en": "SK hynix"
+          },
+          "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "kind": "產品規格，超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公司稱提升逾 20%，未公布能耗絕對值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "8 層版本先量產，代表堆疊高度與產品組合仍隨客戶需求調整。對精密電源與量測設備業者而言，這牽涉 1c DRAM 的蝕刻與沉積電源、12 奈米基礎晶粒製程，以及堆疊後的高速測試；值得追問的是測試機台在 16Gbps 以上的量測能力，與 12 層版本何時量產。客戶驗證結果與實際放量時間都未公布，現在無法換算設備需求。",
+        "en": "Putting the 8-high version into production first shows that stack height and product mix still follow customer demand. For suppliers of precision power and measurement equipment, this touches etch and deposition power for 1c DRAM, the 12nm base die and high-speed test after stacking; worth asking is how test tools handle more than 16Gbps and when the 12-high version will follow. Qualification results and the timing of volume output are undisclosed, so equipment demand cannot be sized yet."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "us-imports-taiwan-china",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國的 2895 億美元，台灣成第三大進口來源",
+        "en": "U.S. imports from Taiwan reach US$293.3 billion over 12 months, topping China's US$289.5 billion for the first time in 34 years"
+      },
+      "summary": {
+        "zh": "中央社 12 月 27 日依美國普查局資料報導，2025 年 11 月至 2026 年 10 月，美國自台灣進口商品 2933 億美元、年增 66.8%，自中國進口 2895 億美元、年減 15.5%，台灣升為美國第三大進口來源，僅次於墨西哥與加拿大。這段期間台灣對美出口有 81.28% 是資通與視聽產品，主要來自 AI 晶片、伺服器與網路設備採購。",
+        "en": "CNA reported on December 27, citing U.S. Census Bureau data, that the United States imported US$293.3 billion of goods from Taiwan between November 2025 and October 2026, up 66.8%, against US$289.5 billion from China, down 15.5%, making Taiwan its third-largest source after Mexico and Canada. Information, communication and audio-video products made up 81.28% of Taiwan's exports to the U.S. in the period, driven by purchases of AI chips, servers and network equipment."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "前一個 12 個月期間，中國以 3428 億美元排第三，台灣為 1758 億美元、排第五。普查局的月度資料顯示，2026 年 10 月單月自台灣進口 331.0 億美元，自中國進口 327.8 億美元，兩者差距不大；6 月至 9 月則是中國較高。台灣對美出口在這 12 個月增加 1173 億美元，其中資通與視聽產品占增額約 94%。",
+            "en": "In the previous 12 months China ranked third at US$342.8 billion and Taiwan fifth at US$175.8 billion. Monthly Census data shows US$33.10 billion of imports from Taiwan in October 2026 and US$32.78 billion from China, a narrow gap; China was higher from June through September. Taiwan's exports to the U.S. grew by US$117.3 billion over the 12 months, with information, communication and audio-video products accounting for about 94% of the increase."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "兩地輸美商品結構差異很大。2025 年美國自中國進口的商品中，手機、服飾、玩具與家具等消費品占 46%，自台灣進口的商品中消費品只占 4%。台灣出口集中在伺服器、晶片與網通設備，與晶圓製造、先進封裝和伺服器組裝直接相關；中央社也轉述網友提醒，這是金額比較，高單價的 AI 晶片拉高了台灣的數字，不代表貨品數量較多。",
+            "en": "The two sell very different goods to the U.S. In 2025 consumer goods such as phones, clothing, toys and furniture made up 46% of U.S. imports from China but only 4% of those from Taiwan. Taiwan's shipments center on servers, chips and networking gear, tied directly to wafer fabrication, advanced packaging and server assembly. CNA also relayed a point made by online commenters: this compares value, not volume, and high-priced AI chips lift Taiwan's total."
+          }
+        }
+      ],
+      "metric": "2933 億美元",
+      "metricLabel": {
+        "zh": "美國近 12 個月自台灣進口金額",
+        "en": "U.S. goods imports from Taiwan over 12 months"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "美國普查局 · 對台灣貿易月度資料",
+            "en": "U.S. Census Bureau · Monthly trade with Taiwan"
+          },
+          "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "美國普查局 · 對中國貿易月度資料",
+            "en": "U.S. Census Bureau · Monthly trade with China"
+          },
+          "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 Focus Taiwan · 進口來源排名",
+            "en": "CNA Focus Taiwan · Import source ranking"
+          },
+          "url": "https://focustaiwan.tw/business/202612270008",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 商品結構與增額",
+            "en": "CNA · Product mix and growth"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612270017.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-27",
+        "countries": {
+          "zh": "台灣；美國；中國",
+          "en": "Taiwan; United States; China"
+        },
+        "industries": {
+          "zh": "AI 伺服器；半導體；網通設備；貿易統計",
+          "en": "AI servers; semiconductors; networking equipment; trade statistics"
+        },
+        "chain": {
+          "zh": "晶圓製造與先進封裝至伺服器整機出口",
+          "en": "Wafer fabrication and advanced packaging to server exports"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未涉及新投資金額。",
+            "en": "No new investment was involved."
+          },
+          "demand": {
+            "zh": "美國自台灣進口年增 66.8%，自中國年減 15.5%。",
+            "en": "U.S. imports from Taiwan rose 66.8% while those from China fell 15.5%."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "數字反映 AI 伺服器與晶片出口在台美貿易中的比重。",
+            "en": "The figures show how much AI servers and chips now weigh in Taiwan-U.S. trade."
+          },
+          "timing": {
+            "zh": "普查局於 12 月上旬公布 10 月資料；12 個月累計首度超越由中央社 12 月 27 日報導。",
+            "en": "The Census Bureau released October data in early December; CNA reported the 12-month crossover on December 27."
+          },
+          "unknowns": {
+            "zh": "統計採海關計價且未經季節調整，未區分晶片與伺服器各占多少，也可能修正。經第三地組裝後輸美的台灣零組件不會算在台灣名下。",
+            "en": "The data is on a customs basis and not seasonally adjusted, does not split chips from servers and may be revised. Taiwanese components assembled in a third country before reaching the U.S. are not counted as Taiwanese."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "自台灣進口",
+            "en": "Imports from Taiwan"
+          },
+          "current": 293.3,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2025-11 至 2026-10",
+            "en": "Nov 2025 to Oct 2026"
+          },
+          "owner": {
+            "zh": "美國普查局",
+            "en": "U.S. Census Bureau"
+          },
+          "sourceUrl": "https://www.census.gov/foreign-trade/balance/c5830.html",
+          "kind": "官方統計，12 個月累計",
+          "comparison": "YoY",
+          "base": 175.8,
+          "basePeriod": {
+            "zh": "2024-11 至 2025-10",
+            "en": "Nov 2024 to Oct 2025"
+          },
+          "reportedRate": 0.668,
+          "baseStatus": "基期與年增率由中央社依普查局資料報導。"
+        },
+        {
+          "name": {
+            "zh": "自中國進口",
+            "en": "Imports from China"
+          },
+          "current": 289.5,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2025-11 至 2026-10",
+            "en": "Nov 2025 to Oct 2026"
+          },
+          "owner": {
+            "zh": "美國普查局",
+            "en": "U.S. Census Bureau"
+          },
+          "sourceUrl": "https://www.census.gov/foreign-trade/balance/c5700.html",
+          "kind": "官方統計，12 個月累計",
+          "comparison": "YoY",
+          "base": 342.8,
+          "basePeriod": {
+            "zh": "2024-11 至 2025-10",
+            "en": "Nov 2024 to Oct 2025"
+          },
+          "reportedRate": -0.155,
+          "baseStatus": "基期與年減率由中央社依普查局資料報導。"
+        },
+        {
+          "name": {
+            "zh": "資通與視聽產品占台灣對美出口",
+            "en": "ICT and audio-video share of Taiwan's exports to the U.S."
+          },
+          "current": 0.8128,
+          "unit": "%",
+          "period": {
+            "zh": "2025-11 至 2026-10",
+            "en": "Nov 2025 to Oct 2026"
+          },
+          "owner": {
+            "zh": "台灣財政部，由中央社報導",
+            "en": "Taiwan's finance ministry, reported by CNA"
+          },
+          "sourceUrl": "https://focustaiwan.tw/business/202612270008",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "台灣對美出口的增額幾乎都來自資通與視聽產品，集中度高。對精密電源與量測設備業者而言，這些伺服器與晶片背後是晶圓廠、封測廠與機櫃電源的產能，值得追問的是增額中有多少來自出貨量、多少來自單價，以及組裝移往美國或墨西哥後統計會怎麼變。貿易金額不等於設備採購，不能直接當成需求指標。",
+        "en": "Nearly all of the growth in Taiwan's exports to the U.S. comes from one product group. For suppliers of precision power and measurement equipment, those servers and chips rest on fab, packaging and rack-power capacity; worth asking is how much of the gain is volume and how much is price, and how the data will shift as assembly moves to the U.S. or Mexico. Trade value is not equipment spending and should not be read directly as demand."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "hai-phong-2026-fdi",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "越南海防 2026 年外資估 44.55 億美元、年增 54%，LG Innotek 封裝基板廠占 10 億美元，光寶科兩度增資 3.1 億美元",
+        "en": "Hai Phong draws an estimated US$4.46 billion of foreign investment in 2026, up 54%, led by a US$1 billion LG Innotek substrate plant; Lite-On adds US$310 million"
+      },
+      "summary": {
+        "zh": "海防經濟區管理委員會 12 月 25 日公布，2026 年全市外資估 44.55 億美元，較 2025 年增加 54%，其中工業區與經濟區占 39.17 億美元。電子、電腦與光學產品占新增及擴增資本的 43.5%，代表案件包括 LG Innotek 10 億美元的半導體封裝基板廠、Rorze 增資 3.29 億美元的機器人製造，以及台灣光寶科兩次增資共 3.1 億美元。",
+        "en": "Hai Phong's economic zone authority said on December 25 that the Vietnamese port city drew an estimated US$4.46 billion of foreign investment in 2026, up 54% from 2025, with US$3.92 billion of it in industrial parks and economic zones. Electronics, computers and optical products took 43.5% of new and added capital, including LG Innotek's US$1 billion semiconductor package substrate plant, a US$329 million increase by robot maker Rorze and two increases totaling US$310 million by Taiwan's Lite-On."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "工業區與經濟區的外資包括 96 件新案 21.84 億美元、110 件增資 15.64 億美元，以及 6 件出資或購股 1.69 億美元，達年度計畫的 107.51%。來源以南韓 32.1% 最高，日本與新加坡各 15.5%，香港 10%，台灣 8.9%。全市目前有 1923 件有效外資案，註冊資本約 544 億美元。管委會副主任 Nguyễn Thị Bích Dung 表示，2027 年目標約 40 億至 45 億美元，壓力來自鄰近省市的交通條件與地價競爭。",
+            "en": "Investment in the parks and zones comprised 96 new projects worth US$2.18 billion, 110 capital increases worth US$1.56 billion and six capital contributions or share purchases worth US$169 million, or 107.51% of the annual plan. South Korea was the largest source at 32.1%, followed by Japan and Singapore at 15.5% each, Hong Kong at 10% and Taiwan at 8.9%. The city has 1,923 active foreign projects with about US$54.4 billion registered. Deputy head Nguyen Thi Bich Dung said the 2027 target of roughly US$4 billion to US$4.5 billion faces pressure from neighboring areas' transport links and land prices."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "封裝基板位於晶片與電路板之間，是先進封裝的關鍵材料。《海防報》7 月報導，LG Innotek 的基板廠占地逾 32 公頃，設在南亭武工業區第二區，規劃 2027 年第三季試營運、2028 年第三季量產；該公司在海防已有三座廠，主要生產相機模組。海防自由貿易區 7 月 30 日啟動，面積約 6292 公頃，優先產業可享 30 年 10% 企業所得稅率。土地是瓶頸之一：28 個工業區案合計 9248.93 公頃，截至 12 月 21 日完成清理 67.26%。",
+            "en": "Package substrates sit between a chip and the circuit board and are a key material for advanced packaging. Hai Phong newspaper reported in July that the LG Innotek plant covers more than 32 hectares in zone 2 of Nam Dinh Vu Industrial Park, with trial operation planned for the third quarter of 2027 and mass production for the third quarter of 2028; the company already runs three plants in the city, mainly making camera modules. The Hai Phong Free Trade Zone, launched on July 30 and covering about 6,292 hectares, offers priority industries a 10% corporate tax rate for 30 years. Land is a constraint: 67.26% of the 9,248.93 hectares needed for 28 industrial park projects had been cleared by December 21."
+          }
+        }
+      ],
+      "metric": "44.55 億美元",
+      "metricLabel": {
+        "zh": "海防 2026 年估計外資",
+        "en": "Estimated 2026 foreign investment in Hai Phong"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "越南法律報 · 管委會記者會數據",
+            "en": "Phap Luat Viet Nam · Authority briefing data"
+          },
+          "url": "https://baophapluat.vn/hai-phong-thu-hut-hon-4-45-ty-usd-von-fdi-trong-nam-2026.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "CafeF · 投資來源與代表案件",
+            "en": "CafeF · Sources and major projects"
+          },
+          "url": "https://cafef.vn/hai-phong-thu-hut-gan-446-ty-usd-von-fdi-nam-2026-188261227072330687.chn",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "公論報 · 2027 年目標與土地",
+            "en": "Cong Luan · 2027 target and land"
+          },
+          "url": "https://congluan.vn/su-dong-hanh-la-thoi-nam-cham-hut-dai-bang-post372585.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "海防報 · LG Innotek 基板廠時程",
+            "en": "Hai Phong newspaper · LG Innotek plant schedule"
+          },
+          "url": "https://baohaiphong.vn/hai-phong-dong-y-chu-truong-dau-tu-du-an-ban-dan-1-ty-usd-cua-lg-innotek-547021.html",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "越南海防市：工業區與經濟區；LG Innotek 基板廠位於南亭武工業區第二區（專案場址）",
+        "en": "Hai Phong, Vietnam: industrial parks and economic zones; the LG Innotek substrate plant is in Nam Dinh Vu Industrial Park, zone 2 (project site)"
+      },
+      "market": {
+        "eventDate": "2026-12-25",
+        "countries": {
+          "zh": "越南；南韓；日本；新加坡；台灣",
+          "en": "Vietnam; South Korea; Japan; Singapore; Taiwan"
+        },
+        "industries": {
+          "zh": "外資；封裝基板；電子零組件；工業自動化；園區",
+          "en": "Foreign investment; package substrates; electronic components; industrial automation; industrial parks"
+        },
+        "chain": {
+          "zh": "園區投資與電子零組件至封裝基板、終端工廠",
+          "en": "Industrial park investment and electronic components to package substrates and end-use factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "工業區與經濟區外資 39.17 億美元，達年度計畫 107.51%。",
+            "en": "Parks and zones drew US$3.92 billion, 107.51% of the annual plan."
+          },
+          "demand": {
+            "zh": "未公布這些工廠的客戶訂單。",
+            "en": "No customer orders for these plants were disclosed."
+          },
+          "fdi": {
+            "zh": "全市外資估 44.55 億美元，年增 54%；台灣占園區外資 8.9%。",
+            "en": "Citywide foreign investment is estimated at US$4.46 billion, up 54%; Taiwan supplied 8.9% of zone investment."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "封裝基板、電子零組件與機器人製造在同一城市擴大。",
+            "en": "Package substrates, electronic components and robot manufacturing are expanding in one city."
+          },
+          "timing": {
+            "zh": "12 月 25 日記者會公布，屬全年估計值；LG Innotek 案 7 月已核准。",
+            "en": "Announced at a briefing on December 25 as a full-year estimate; the LG Innotek project was approved in July."
+          },
+          "unknowns": {
+            "zh": "金額為註冊或增資資本，不是已投入的資金。報導未列各廠產能，光寶科與 Rorze 增資的實際用途也未說明。",
+            "en": "The figures are registered or added capital, not money already spent. Plant capacities were not reported, nor was the specific use of the Lite-On and Rorze increases."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "全市外資",
+            "en": "Citywide foreign investment"
+          },
+          "current": 4.455,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 全年估計",
+            "en": "Full-year 2026 estimate"
+          },
+          "owner": {
+            "zh": "海防經濟區管理委員會，由越南法律報報導",
+            "en": "Hai Phong Economic Zone Management Board, reported by Phap Luat Viet Nam"
+          },
+          "sourceUrl": "https://baophapluat.vn/hai-phong-thu-hut-hon-4-45-ty-usd-von-fdi-trong-nam-2026.html",
+          "kind": "官方估計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.54,
+          "baseStatus": "來源稱約年增 54%，未列 2025 年金額。"
+        },
+        {
+          "name": {
+            "zh": "工業區與經濟區外資",
+            "en": "Investment in industrial parks and economic zones"
+          },
+          "current": 3.917,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 全年估計",
+            "en": "Full-year 2026 estimate"
+          },
+          "owner": {
+            "zh": "海防經濟區管理委員會，由越南法律報報導",
+            "en": "Hai Phong Economic Zone Management Board, reported by Phap Luat Viet Nam"
+          },
+          "sourceUrl": "https://baophapluat.vn/hai-phong-thu-hut-hon-4-45-ty-usd-von-fdi-trong-nam-2026.html",
+          "kind": "官方估計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.543,
+          "baseStatus": "來源提供年增率，未列 2025 年金額。"
+        },
+        {
+          "name": {
+            "zh": "LG Innotek 封裝基板廠",
+            "en": "LG Innotek package substrate plant"
+          },
+          "current": 1.0,
+          "unit": "USD billion",
+          "period": {
+            "zh": "專案註冊資本",
+            "en": "Registered project capital"
+          },
+          "owner": {
+            "zh": "海防經濟區管理委員會，由越南法律報報導",
+            "en": "Hai Phong Economic Zone Management Board, reported by Phap Luat Viet Nam"
+          },
+          "sourceUrl": "https://baophapluat.vn/hai-phong-thu-hut-hon-4-45-ty-usd-von-fdi-trong-nam-2026.html",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "Rorze 增資",
+            "en": "Rorze capital increase"
+          },
+          "current": 0.32875,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年增資",
+            "en": "Capital increase in 2026"
+          },
+          "owner": {
+            "zh": "海防經濟區管理委員會，由越南法律報報導",
+            "en": "Hai Phong Economic Zone Management Board, reported by Phap Luat Viet Nam"
+          },
+          "sourceUrl": "https://baophapluat.vn/hai-phong-thu-hut-hon-4-45-ty-usd-von-fdi-trong-nam-2026.html",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "光寶科兩次增資合計",
+            "en": "Lite-On, two increases combined"
+          },
+          "current": 0.31,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年增資",
+            "en": "Capital increase in 2026"
+          },
+          "owner": {
+            "zh": "海防經濟區管理委員會，由越南法律報報導",
+            "en": "Hai Phong Economic Zone Management Board, reported by Phap Luat Viet Nam"
+          },
+          "sourceUrl": "https://baophapluat.vn/hai-phong-thu-hut-hon-4-45-ty-usd-von-fdi-trong-nam-2026.html",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "電子、電腦與光學產品占比",
+            "en": "Share of electronics, computers and optical products"
+          },
+          "current": 0.435,
+          "unit": "%",
+          "period": {
+            "zh": "2026 全年估計",
+            "en": "Full-year 2026 estimate"
+          },
+          "owner": {
+            "zh": "海防經濟區管理委員會，由越南法律報報導",
+            "en": "Hai Phong Economic Zone Management Board, reported by Phap Luat Viet Nam"
+          },
+          "sourceUrl": "https://baophapluat.vn/hai-phong-thu-hut-hon-4-45-ty-usd-von-fdi-trong-nam-2026.html",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "基板廠到 2028 年第三季才規劃量產，設備選型通常早於這個時點。對精密電源與量測設備業者而言，值得追問的是基板鍍膜、蝕刻與電性測試設備由南韓總部還是海防當地採購，以及 Rorze 增產的機器人供應哪些設備廠。註冊資本與設備支出是兩回事，目前看不出採購規模。",
+        "en": "The substrate plant is not due to start mass production until the third quarter of 2028, and tools are usually chosen well before that. For suppliers of precision power and measurement equipment, worth asking is whether coating, etching and electrical test tools are bought by Korean headquarters or locally in Hai Phong, and which equipment makers will use the robots Rorze adds. Registered capital is not equipment spending, so the size of purchases is not visible yet."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "thailand-foreign-business-approvals",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "泰國前 11 月核准外資 3441.57 億泰銖、年增 11%，新加坡居首；資料中心服務列投資促進類前三大",
+        "en": "Thailand approves THB 344.16 billion of foreign business investment in 11 months, up 11%; data center services rank among the top promoted categories"
+      },
+      "summary": {
+        "zh": "泰國商業發展廳 12 月 25 日公布，2026 年 1 至 11 月依《外國人經商法》核准 1165 家外資業者，投資額 3441.57 億泰銖，家數與金額分別年增 20% 與 11%。新加坡以 1009.14 億泰銖居首，含電路板代工製造；近八成金額來自投資促進委員會（BOI）獎勵案，資料中心等電腦相關服務是三大類之一。",
+        "en": "Thailand's Department of Business Development said on December 25 that it approved 1,165 foreign businesses under the Foreign Business Act in January to November 2026, with THB 344.16 billion of investment, up 20% by number and 11% by value. Singapore led with THB 100.91 billion, including contract manufacturing of circuit boards; nearly 80% of the value came through Board of Investment privileges, where computer services such as data centers are one of the three main categories."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "金額第二至第五名為日本 653.78 億泰銖、中國 492.78 億泰銖、香港 431.85 億泰銖與美國 81.01 億泰銖；家數則以中國 211 家最多。經 BOI 管道的有 596 家、2724.63 億泰銖。東部經濟走廊核准 357 家、1110.76 億泰銖，占全國金額 32%。11 月單月核准 108 家、223.86 億泰銖。",
+            "en": "Japan followed at THB 65.38 billion, China at THB 49.28 billion, Hong Kong at THB 43.19 billion and the United States at THB 8.10 billion; China had the most approvals, at 211. The Board of Investment route accounted for 596 businesses and THB 272.46 billion. The Eastern Economic Corridor took 357 approvals and THB 111.08 billion, 32% of the national value. In November alone 108 businesses were approved with THB 22.39 billion."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "核准名單涵蓋電子製造與資料中心兩端：美國業者從事電子產品研發與斷路器等代工製造，新加坡業者生產電路板，11 月核准項目則有資料中心的電力與冷卻系統供應。泰國同時在重算 2027 年 1 至 4 月的工業電價，資料中心專屬費率尚未定案。",
+            "en": "The approvals span electronics manufacturing and data centers: U.S. companies work on electronics research and contract manufacturing of items such as circuit breakers, Singaporean companies make circuit boards, and November approvals included suppliers of electrical and cooling systems for data centers. Thailand is also recalculating its industrial power rate for January to April 2027 and has yet to settle a separate data center tariff."
+          }
+        }
+      ],
+      "metric": "3441.57 億泰銖",
+      "metricLabel": {
+        "zh": "前 11 月依外國人經商法核准投資額",
+        "en": "Investment approved under the Foreign Business Act, Jan to Nov"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "The Nation · 前 11 月核准外資",
+            "en": "The Nation · 11-month foreign approvals"
+          },
+          "url": "https://www.nationthailand.com/business/investment/40075046",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "曼谷商業新聞 · 國別與業務內容",
+            "en": "Bangkok Biznews · Countries and activities"
+          },
+          "url": "https://www.bangkokbiznews.com/economics/1266223",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Post Today · 東部經濟走廊與 11 月數據",
+            "en": "Post Today · EEC and November data"
+          },
+          "url": "https://www.posttoday.com/business/753851",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-25",
+        "countries": {
+          "zh": "泰國；新加坡；日本；中國；香港；美國",
+          "en": "Thailand; Singapore; Japan; China; Hong Kong; United States"
+        },
+        "industries": {
+          "zh": "外資；電路板；電子製造；資料中心；電力與冷卻",
+          "en": "Foreign investment; circuit boards; electronics manufacturing; data centers; power and cooling"
+        },
+        "chain": {
+          "zh": "外資投資至電路板與電子工廠、資料中心供電及散熱",
+          "en": "Foreign investment to circuit board and electronics factories, data center power and cooling"
+        },
+        "changes": {
+          "investment": {
+            "zh": "核准投資額 3441.57 億泰銖，年增 11%。",
+            "en": "Approved investment reached THB 344.16 billion, up 11%."
+          },
+          "demand": {
+            "zh": "未公布資料中心算力需求。",
+            "en": "No data on demand for computing capacity was published."
+          },
+          "fdi": {
+            "zh": "新加坡 1009.14 億、日本 653.78 億、中國 492.78 億泰銖。",
+            "en": "Singapore THB 100.91 billion, Japan THB 65.38 billion and China THB 49.28 billion."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "數據顯示外資同時流向電路板製造與資料中心配套。",
+            "en": "The data shows foreign capital going to both circuit boards and data center support services."
+          },
+          "timing": {
+            "zh": "12 月 25 日公布，涵蓋 2026 年 1 至 11 月。",
+            "en": "Published on December 25, covering January to November 2026."
+          },
+          "unknowns": {
+            "zh": "統計只涵蓋須依《外國人經商法》核准的業務，不等於泰國全部外資，也未拆分資料中心與電路板各占多少。",
+            "en": "The data covers only activities that need approval under the Foreign Business Act, not all foreign investment in Thailand, and does not break out data centers or circuit boards."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "核准投資總額",
+            "en": "Total approved investment"
+          },
+          "current": 344157000000,
+          "unit": "泰銖",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "泰國商業發展廳，由 The Nation 報導",
+            "en": "Thai Department of Business Development, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/investment/40075046",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.11,
+          "baseStatus": "來源稱增加 329.95 億泰銖，未直接列去年同期金額。"
+        },
+        {
+          "name": {
+            "zh": "新加坡",
+            "en": "Singapore"
+          },
+          "current": 100914000000,
+          "unit": "泰銖",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "泰國商業發展廳，由 The Nation 報導",
+            "en": "Thai Department of Business Development, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/investment/40075046",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "日本",
+            "en": "Japan"
+          },
+          "current": 65378000000,
+          "unit": "泰銖",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "泰國商業發展廳，由 The Nation 報導",
+            "en": "Thai Department of Business Development, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/investment/40075046",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "中國",
+            "en": "China"
+          },
+          "current": 49278000000,
+          "unit": "泰銖",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "泰國商業發展廳，由 The Nation 報導",
+            "en": "Thai Department of Business Development, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/investment/40075046",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "東部經濟走廊",
+            "en": "Eastern Economic Corridor"
+          },
+          "current": 111076000000,
+          "unit": "泰銖",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "泰國商業發展廳，由 The Nation 報導",
+            "en": "Thai Department of Business Development, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/investment/40075046",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "核准家數",
+            "en": "Businesses approved"
+          },
+          "current": 1165,
+          "unit": "家",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "泰國商業發展廳，由 The Nation 報導",
+            "en": "Thai Department of Business Development, reported by The Nation"
+          },
+          "sourceUrl": "https://www.nationthailand.com/business/investment/40075046",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.2,
+          "baseStatus": "來源稱增加 192 家，未直接列去年同期家數。"
+        }
+      ],
+      "ceoView": {
+        "zh": "11 月核准名單出現資料中心電力與冷卻系統的供應商，顯示配套業者也在進場。對精密電源與量測設備業者而言，值得追問的是這些供應商負責機房哪一段供電、採用哪些認證標準，以及電路板廠的電鍍與測試設備來源。官方沒有拆分產業金額，無法判斷各類設備的需求量。",
+        "en": "November approvals included suppliers of electrical and cooling systems for data centers, a sign that support businesses are moving in too. For suppliers of precision power and measurement equipment, worth asking is which part of the power chain these companies cover, which certification standards they follow, and where circuit board plants source plating and test tools. The authorities do not split the value by industry, so demand for each type of equipment cannot be judged."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "taiwan-cleanroom-backlog",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣五家無塵室工程商在手訂單合計逾 1 兆元；亞翔 4492.6 億元創新高，前 11 月新單九成來自東南亞",
+        "en": "Order backlog at five Taiwanese cleanroom builders tops NT$1 trillion; L&K Engineering holds a record NT$449.26 billion, with 90% of new orders from Southeast Asia"
+      },
+      "summary": {
+        "zh": "《經濟日報》12 月 27 日報導，亞翔、漢唐、帆宣、洋基工程與聖暉的已訂未交訂單合計突破 1 兆元，主要來自台灣與海外晶圓廠擴建。亞翔截至 11 月底在手訂單 4492.6 億元，較 2025 年底的 1778.1 億元增加逾 152%；前 11 月新簽 3604.4 億元，98% 為半導體工程，約 90% 來自東南亞，以新加坡為主要據點。",
+        "en": "The Economic Daily News reported on December 27 that undelivered orders at L&K Engineering, United Integrated Services, Marketech, Yankey Engineering and Acter total more than NT$1 trillion, driven by fab construction in Taiwan and abroad. L&K's backlog stood at NT$449.26 billion at the end of November, up more than 152% from NT$177.81 billion at the end of 2025; it signed NT$360.44 billion of new contracts in 11 months, 98% of them in semiconductors and about 90% in Southeast Asia, mainly Singapore."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "亞翔前 11 月營收 1005.2 億元、年增 49.5%。漢唐已簽約未認列的合約為 1939.3 億元，是 6 月法說會公布的數字，前 11 月營收 928.5 億元、年增 57.9%；帆宣在手訂單 1709 億元，半導體相關業務占營收逾八成。報導未列洋基工程與聖暉的金額。",
+            "en": "L&K's revenue for the first 11 months was NT$100.52 billion, up 49.5%. United Integrated Services had NT$193.93 billion of signed but unrecognized contracts, a figure given at its June investor conference, and 11-month revenue of NT$92.85 billion, up 57.9%. Marketech's backlog is NT$170.9 billion, with more than 80% of revenue tied to semiconductors. The report gave no amounts for Yankey or Acter."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "無塵室與廠務工程在設備進廠前完成，是晶圓廠與封裝廠投產的前置工序。亞翔董事長姚祖驤表示，近四年在新加坡取得的統包合約約 6000 億元；公司 12 月 24 日法說會指出，2027 年新加坡重點是記憶體前段晶圓廠、先進封裝廠與 12 吋晶圓代工新廠，也規劃在美國設立分公司。漢唐的客戶包括台積電與美光。",
+            "en": "Cleanroom and facility work comes before tools move in and is a prerequisite for starting a fab or packaging plant. L&K chairman Yao Tsu-hsiang said the company has won about NT$600 billion of turnkey contracts in Singapore over the past four years. At its December 24 investor conference it said its 2027 focus in Singapore is a front-end memory fab, an advanced packaging plant and a new 12-inch foundry, and that it plans a U.S. branch. United Integrated Services counts TSMC and Micron among its customers."
+          }
+        }
+      ],
+      "metric": "逾 1 兆元",
+      "metricLabel": {
+        "zh": "五家無塵室工程商在手訂單合計",
+        "en": "Combined backlog of five cleanroom builders"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 無塵室工程商在手訂單",
+            "en": "Economic Daily News · Cleanroom builders' backlog"
+          },
+          "url": "https://money.udn.com/money/story/5612/9963989",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合新聞網 · 亞翔法說資料",
+            "en": "United Daily News · L&K briefing data"
+          },
+          "url": "https://udn.com/news/story/7252/9958674",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ，Yahoo 股市轉載 · 亞翔法說會",
+            "en": "MoneyDJ via Yahoo · L&K investor conference"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E4%BA%9E%E7%BF%94%E5%9C%A8%E6%89%8B%E8%A8%82%E5%96%AE%E5%86%8D%E5%89%B5%E9%AB%98-2027%E5%B9%B4%E5%8F%B0-%E6%98%9F%E9%A0%98%E8%BB%8D-%E5%B8%83%E5%B1%80%E7%BE%8E%E5%9C%8B-092900154.html",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "新加坡與台灣：晶圓廠、記憶體廠及先進封裝廠工程（專案場址，業主名稱未全部公開）",
+        "en": "Singapore and Taiwan: fab, memory and advanced packaging construction (project sites; not all owners are named)"
+      },
+      "market": {
+        "eventDate": "2026-12-27",
+        "countries": {
+          "zh": "台灣；新加坡；美國",
+          "en": "Taiwan; Singapore; United States"
+        },
+        "industries": {
+          "zh": "無塵室與廠務工程；晶圓製造；記憶體；先進封裝",
+          "en": "Cleanroom and facility engineering; wafer fabrication; memory; advanced packaging"
+        },
+        "chain": {
+          "zh": "廠務設備工程至晶圓製造、記憶體與先進封裝",
+          "en": "Facility equipment and engineering to wafer fabrication, memory and advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "亞翔前 11 月新簽約 3604.4 億元，已超過 2025 年全年。",
+            "en": "L&K signed NT$360.44 billion of contracts in 11 months, already above its 2025 total."
+          },
+          "demand": {
+            "zh": "五家在手訂單合計逾 1 兆元。",
+            "en": "Combined backlog at the five companies exceeds NT$1 trillion."
+          },
+          "fdi": {
+            "zh": "海外工程以新加坡為主，未涉及單一外資核准案。",
+            "en": "Overseas work centers on Singapore; no single foreign investment approval is involved."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "在手訂單反映晶圓廠與封裝廠擴建的施工進度。",
+            "en": "Backlog reflects how far fab and packaging plant construction has progressed."
+          },
+          "timing": {
+            "zh": "合計數由《經濟日報》12 月 27 日報導；亞翔數據為 11 月底，12 月 24 日法說會公布。",
+            "en": "The combined figure was reported on December 27; L&K's data is as of end-November and was presented on December 24."
+          },
+          "unknowns": {
+            "zh": "各公司數字的截止日不同，漢唐是上半年的資料，合計值為報導估算。在手訂單會隨工程進度認列，也可能調整或延後。",
+            "en": "The companies' figures have different cut-off dates, United Integrated Services' being from the first half, and the total is the newspaper's tally. Backlog is recognized as work progresses and can be changed or delayed."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "五家在手訂單合計下限",
+            "en": "Combined backlog of five companies, minimum"
+          },
+          "current": 1000,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "最近公布值合計",
+            "en": "Latest published figures combined"
+          },
+          "owner": {
+            "zh": "經濟日報",
+            "en": "Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9963989",
+          "kind": "媒體引述，超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "亞翔在手訂單",
+            "en": "L&K Engineering backlog"
+          },
+          "current": 449.26,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 11 月底",
+            "en": "End of November 2026"
+          },
+          "owner": {
+            "zh": "公司資料，由經濟日報報導",
+            "en": "Company data, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9963989",
+          "kind": "公司實績，在手訂單",
+          "comparison": "無",
+          "base": 177.81,
+          "basePeriod": {
+            "zh": "2025 年底",
+            "en": "End of 2025"
+          },
+          "reportedRate": null,
+          "baseStatus": "基期為 2025 年底，非去年同期；報導稱增加逾 152%。"
+        },
+        {
+          "name": {
+            "zh": "亞翔前 11 月新簽約",
+            "en": "L&K Engineering new contracts"
+          },
+          "current": 360.44,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "公司資料，由經濟日報報導",
+            "en": "Company data, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9963989",
+          "kind": "公司實績，新簽約",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "漢唐已簽約未認列合約",
+            "en": "United Integrated Services unrecognized contracts"
+          },
+          "current": 193.93,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年 6 月法說會公布",
+            "en": "Given at June 2026 investor conference"
+          },
+          "owner": {
+            "zh": "公司資料，由經濟日報報導",
+            "en": "Company data, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9963989",
+          "kind": "公司實績，在手訂單",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "帆宣在手訂單",
+            "en": "Marketech backlog"
+          },
+          "current": 170.9,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "最近公布值",
+            "en": "Latest published figure"
+          },
+          "owner": {
+            "zh": "公司資料，由經濟日報報導",
+            "en": "Company data, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9963989",
+          "kind": "公司實績，在手訂單",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "廠務工程訂單領先設備進廠，亞翔點名的記憶體前段廠、先進封裝廠與 12 吋代工廠都在新加坡。對精密電源與量測設備業者而言，值得追問的是各廠無塵室交付日期與設備搬入的間隔，以及當地服務據點是否跟得上。在手訂單包含土建與機電，占比未公開，不能據此推算製程設備的金額。",
+        "en": "Facility orders come ahead of tool installation, and the front-end memory fab, advanced packaging plant and 12-inch foundry that L&K cites are all in Singapore. For suppliers of precision power and measurement equipment, worth asking is how long after cleanroom handover tools move in at each site, and whether local service capacity can keep up. Backlog includes civil and electrical work in undisclosed proportions, so process tool spending cannot be derived from it."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "taipower-grid-orders",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台電年底加速強韌電網決標，中興電第四季得標逾 126 億元，含大林電廠 75.59 億元開關場統包",
+        "en": "Taipower speeds up grid contracts at year-end; CHEM wins more than NT$12.6 billion in the fourth quarter, including a NT$7.56 billion switchyard"
+      },
+      "summary": {
+        "zh": "《工商時報》12 月 26 日彙整，台電年底加速強韌電網計畫決標，第四季中興電得標逾 126 億元、士電逾 51 億元、華城逾 20 億元、亞力逾 12 億元。最大單筆是中興電取得的大林電廠燃氣機組 161kV 開關場統包工程，金額近 75.59 億元；業者訂單能見度多數到 2029 年，需求還包括半導體廠擴產與 AI 資料中心。",
+        "en": "The Commercial Times reported on December 26 that Taipower has sped up contract awards under its grid resilience program, with fourth-quarter wins of more than NT$12.6 billion for CHEM, NT$5.1 billion for Shihlin Electric, NT$2 billion for Fortune Electric and NT$1.2 billion for Allis Electric. The largest is CHEM's nearly NT$7.56 billion turnkey contract for a 161kV switchyard at the Dalin power plant's gas units. Most of the companies have orders through 2029, with chip plant expansion and AI data centers adding to demand."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "中興電另取得通霄電廠第二期 345kV 氣體絕緣開關設備與監控保護工程 14.62 億元，以及大甲溪發電廠天輪分廠 345kV 開關場擴容 10.73 億元。士電 12 月得標逾 40 億元，包括 30.03 億元的 345kV 電力變壓器與並聯電抗器，及 9.56 億元的 345kV 變壓器。多數標案集中在 2028 年前完工，中興電部分台電長單延伸到 2032 年。",
+            "en": "CHEM also won NT$1.46 billion of 345kV gas-insulated switchgear and monitoring work for phase two of the Tongxiao plant and NT$1.07 billion for a 345kV switchyard expansion at the Tienlun branch of the Dajia River plant. Shihlin Electric won more than NT$4 billion in December, including NT$3.00 billion of 345kV transformers and shunt reactors and NT$956 million of 345kV transformers. Most projects are due before 2028, while some of CHEM's Taipower orders run to 2032."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "開關場、變壓器與氣體絕緣開關設備決定電廠電力能否送到科學園區與工業用戶，是晶圓廠與資料中心擴建的前提。報導指出，重電廠的需求除了台電計畫，還有半導體廠海內外建廠、美國電力基礎建設、AI 資料中心，以及太陽能與離岸風電。",
+            "en": "Switchyards, transformers and gas-insulated switchgear determine whether power from generating plants reaches science parks and industrial users, so they come before fab and data center expansion. The report said demand for heavy electrical equipment also comes from chip plants in Taiwan and abroad, U.S. power infrastructure, AI data centers, solar and offshore wind."
+          }
+        }
+      ],
+      "metric": "逾 126 億元",
+      "metricLabel": {
+        "zh": "中興電第四季台電標案得標金額",
+        "en": "CHEM's fourth-quarter contract wins"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "工商時報 · 第四季台電標案彙整",
+            "en": "Commercial Times · Fourth-quarter Taipower awards"
+          },
+          "url": "https://www.ctee.com.tw/news/20261226700044-430503",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報 · 大林電廠開關場標案",
+            "en": "Commercial Times · Dalin switchyard contract"
+          },
+          "url": "https://www.ctee.com.tw/news/20261224700892-430503",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "台灣高雄大林電廠、苗栗通霄電廠及台中大甲溪發電廠天輪分廠（專案場址）",
+        "en": "Dalin power plant in Kaohsiung, Tongxiao power plant in Miaoli and the Tienlun branch of the Dajia River plant in Taichung, Taiwan (project sites)"
+      },
+      "market": {
+        "eventDate": "2026-12-26",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "重電設備；電網；電力基礎設施；半導體用電",
+          "en": "Heavy electrical equipment; power grid; power infrastructure; power for chipmaking"
+        },
+        "chain": {
+          "zh": "變壓器與開關設備至供電、晶圓廠及資料中心",
+          "en": "Transformers and switchgear to power supply, fabs and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "單筆最大標案近 75.59 億元。",
+            "en": "The largest single contract is worth nearly NT$7.56 billion."
+          },
+          "demand": {
+            "zh": "訂單能見度多數到 2029 年，部分已接 2030 年後出貨。",
+            "en": "Most order books run through 2029, with some shipments booked after 2030."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "電網與開關場工程影響新增用電能否如期供應。",
+            "en": "Grid and switchyard work affects whether new power demand can be served on time."
+          },
+          "timing": {
+            "zh": "《工商時報》12 月 26 日彙整第四季標案，各案決標日不同。",
+            "en": "The Commercial Times compiled fourth-quarter awards on December 26; award dates vary by contract."
+          },
+          "unknowns": {
+            "zh": "金額來自單一媒體彙整，未逐筆核對政府採購公告，部分個案無法分辨是否全由台電發包。標案金額會在數年內分批認列。",
+            "en": "The amounts come from one newspaper's tally and were not checked against government procurement notices, and it is unclear whether every listed contract was awarded by Taipower. Contract values are recognized over several years."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "中興電得標下限",
+            "en": "CHEM contract wins, minimum"
+          },
+          "current": 12.6,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第四季",
+            "en": "Fourth quarter of 2026"
+          },
+          "owner": {
+            "zh": "工商時報",
+            "en": "Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261226700044-430503",
+          "kind": "媒體引述，超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "士電得標下限",
+            "en": "Shihlin Electric contract wins, minimum"
+          },
+          "current": 5.1,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第四季",
+            "en": "Fourth quarter of 2026"
+          },
+          "owner": {
+            "zh": "工商時報",
+            "en": "Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261226700044-430503",
+          "kind": "媒體引述，超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "華城得標下限",
+            "en": "Fortune Electric contract wins, minimum"
+          },
+          "current": 2.0,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第四季",
+            "en": "Fourth quarter of 2026"
+          },
+          "owner": {
+            "zh": "工商時報",
+            "en": "Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261226700044-430503",
+          "kind": "媒體引述，超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "亞力得標下限",
+            "en": "Allis Electric contract wins, minimum"
+          },
+          "current": 1.2,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026 年第四季",
+            "en": "Fourth quarter of 2026"
+          },
+          "owner": {
+            "zh": "工商時報",
+            "en": "Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261226700044-430503",
+          "kind": "媒體引述，超過此值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "大林電廠 161kV 開關場統包",
+            "en": "Dalin 161kV switchyard turnkey contract"
+          },
+          "current": 7.559,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "單一合約金額",
+            "en": "Single contract value"
+          },
+          "owner": {
+            "zh": "工商時報",
+            "en": "Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261226700044-430503",
+          "kind": "媒體引述，合約金額",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "從 161kV 到 345kV 的開關場與變壓器標案，多數要在 2028 年前完工，時程與晶圓廠擴建重疊。對精密電源與量測設備業者而言，值得追問的是新增供電到位前，廠區如何處理電壓驟降與備援電力，以及監控保護系統採用哪些量測規格。標案金額屬重電設備，與製程電源是不同市場，不能互相推算。",
+        "en": "Most of these 161kV and 345kV switchyard and transformer contracts are due before 2028, overlapping with fab expansion. For suppliers of precision power and measurement equipment, worth asking is how sites handle voltage dips and backup power until the new supply arrives, and which measurement specifications the monitoring and protection systems use. These awards are for heavy electrical equipment, a different market from process power, so one cannot be inferred from the other."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "SK 海力士說的「量產」，代表已經大量出貨嗎？",
+        "en": "Does SK hynix's \"mass production\" mean volume shipments have begun?"
+      },
+      "text": {
+        "zh": "還沒有證據顯示如此。公司表示提前量產是為了向多家全球客戶提供量產等級的產品做驗證，沒有說明交貨時間；Omdia 分析師認為目前較像商用樣品，大量生產要看輝達 Vera Rubin Ultra 的時程，最快 2027 年下半年。",
+        "en": "Nothing shows that yet. The company said the early start lets it supply production-grade units to several global customers for qualification and gave no delivery date. An Omdia analyst sees the current output as commercial samples, with volume production tied to Nvidia's Vera Rubin Ultra and possible from the second half of 2027."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "台灣超過中國，是因為中國賣得少，還是台灣賣得多？",
+        "en": "Did Taiwan pass China because China sold less or because Taiwan sold more?"
+      },
+      "text": {
+        "zh": "兩者都有，但台灣的增加較大。12 個月內美國自台灣進口增加約 1175 億美元，自中國進口減少約 533 億美元。單月來看，2026 年 6 月至 9 月中國仍高於台灣，10 月台灣才再度小幅領先。",
+        "en": "Both, but Taiwan's gain was larger. Over the 12 months, U.S. imports from Taiwan rose by about US$117.5 billion while those from China fell by about US$53.3 billion. Month by month, China was still ahead from June to September 2026, and Taiwan moved slightly ahead again in October."
+      }
+    },
+    {
+      "id": 5,
+      "question": {
+        "zh": "無塵室訂單為什麼集中在新加坡？",
+        "en": "Why are cleanroom orders concentrated in Singapore?"
+      },
+      "text": {
+        "zh": "亞翔列出的 2027 年新加坡工程包括記憶體前段晶圓廠、先進封裝廠與 12 吋晶圓代工新廠。公司表示近四年在當地取得的統包合約約 6000 億元，截至 11 月底，東協占在手訂單 82%，台灣約 16%。",
+        "en": "L&K's 2027 work in Singapore includes a front-end memory fab, an advanced packaging plant and a new 12-inch foundry. The company says it has won about NT$600 billion of turnkey contracts there over four years; at the end of November, ASEAN made up 82% of its backlog and Taiwan about 16%."
+      }
+    }
+  ],
+  "context": [
+    {
+      "title": {
+        "zh": "環球晶與美光的長約",
+        "en": "GlobalWafers' long-term deal with Micron"
+      },
+      "text": {
+        "zh": "環球晶 12 月 21 日股東臨時會通過私募上限 5 億美元的可轉換公司債，由美光全數認購，轉換價不低於每股 900 元。《財訊》報導，雙方簽有 10 年長約，董事長徐秀蘭表示 2027 年各尺寸矽晶圓產能已售罄，價格自 2027 年第一季起調漲。",
+        "en": "GlobalWafers shareholders on December 21 approved a private placement of up to US$500 million of convertible bonds, to be bought entirely by Micron, at a conversion price of at least NT$900 per share. Wealth Magazine reported that the two have a 10-year supply contract; chairwoman Doris Hsu said 2027 capacity is sold out across wafer sizes and prices will rise from the first quarter of 2027."
+      }
+    },
+    {
+      "title": {
+        "zh": "第三季晶圓代工與封測營收",
+        "en": "Third-quarter foundry and packaging revenue"
+      },
+      "text": {
+        "zh": "Counterpoint Research 12 月 23 日公布，2026 年第三季純晶圓代工營收 623 億美元、年增 36%，台積電以 467 億美元占約 75%；委外封測營收 147 億美元、年增 30%。前段晶圓製造設備支出為 487 億美元，年增 41.8%。",
+        "en": "Counterpoint Research said on December 23 that pure-play foundry revenue rose 36% to US$62.3 billion in the third quarter of 2026, with TSMC's US$46.7 billion making up about 75%, while outsourced packaging and test revenue rose 30% to US$14.7 billion. Front-end fab equipment spending rose 41.8% to US$48.7 billion."
+      }
+    },
+    {
+      "title": {
+        "zh": "台灣製造業景氣",
+        "en": "Taiwan manufacturing sentiment"
+      },
+      "text": {
+        "zh": "台灣經濟研究院公布，11 月製造業營業氣候測驗點為 99.66，較 10 月增加 0.59 點；28.2% 的製造業者看好未來半年，22.0% 看壞。景氣預測中心主任孫明德提醒，AI 投資帶來的資金缺口可能成為變數。",
+        "en": "The Taiwan Institute of Economic Research said its manufacturing sentiment index rose 0.59 points to 99.66 in November; 28.2% of manufacturers expect better business over the next six months and 22.0% expect worse. Forecasting director Gordon Sun warned that funding gaps from heavy AI investment could become a risk."
+      }
+    }
+  ],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "台積電代工 HBM4E 基礎晶粒只見於韓國媒體，SK 海力士新聞稿未具名。海防為全年估計的註冊資本；泰國統計只含須依《外國人經商法》核准的業務。無塵室訂單合計與台電標案都來自單一媒體彙整，各公司資料截止日不同，未逐筆核對原始公告。",
+    "en": "TSMC's role in the HBM4E base die appears only in Korean media and is not named in SK hynix's release. Hai Phong's figures are full-year estimates of registered capital, and Thailand's cover only activities needing approval under the Foreign Business Act. The cleanroom backlog total and the Taipower awards are tallies by single newspapers with differing cut-off dates and were not checked against each original filing."
+  }
+}

@@ -1,21 +1,73 @@
 {
   "weekStart": "2026-12-27",
-  "generatedAt": "2026-12-26T10:08:23Z",
+  "generatedAt": "2026-12-27T10:21:13Z",
   "throughline": {
-    "zh": "胡志明市園區 2026 年估吸引 166.5 億美元投資，泰國重算工業電價；中國商務部稱美國晶片法案若實施將反制，台灣電路板產值估首破兆元，愛普擬買進力積電股票以穩定料源。",
-    "en": "Ho Chi Minh City's zones drew an estimated US$16.65 billion in 2026 and Thailand is recalculating industrial power rates; China's commerce ministry vowed countermeasures if the U.S. chip bill takes effect, Taiwan's circuit board output is seen passing NT$1 trillion, and AP Memory plans to buy PSMC shares to secure supply."
+    "zh": "SK 海力士提前量產 HBM4E，美國自台灣進口首度高於中國，台灣無塵室工程商在手訂單逾 1 兆元；胡志明市、海防與泰國的外資增加，中國則稱美國晶片法案若實施將反制，台灣電路板產值估首破兆元。",
+    "en": "SK hynix started HBM4E production early, U.S. imports from Taiwan passed those from China for the first time in 34 years, and Taiwanese cleanroom builders hold more than NT$1 trillion of orders. Investment rose in Ho Chi Minh City, Hai Phong and Thailand, China vowed to counter the U.S. chip bill if it takes effect, and Taiwan's circuit board output is seen passing NT$1 trillion."
   },
   "highlights": [
+    {
+      "id": "memory-hbm4e-and-supply",
+      "category": "tech",
+      "title": {
+        "zh": "SK 海力士提前量產 HBM4E，愛普擬入股力積電",
+        "en": "SK hynix starts HBM4E early; AP Memory to buy into PSMC"
+      },
+      "summary": {
+        "zh": "SK 海力士 12 月 27 日宣布提前量產 8 層 32GB HBM4E，韓媒稱基礎晶粒由台積電代工，大量出貨時間未公布。愛普通過以最多 10 億元買進力積電股票以穩定料源；晶豪科則確認部分系統遭攻擊、資料外洩，稱營運正常。",
+        "en": "SK hynix said on December 27 that it has started early mass production of 8-high 32GB HBM4E; Korean media say TSMC makes the base die, and no volume shipment date was given. AP Memory approved buying up to NT$1 billion of PSMC shares to secure supply, while ESMT confirmed that some systems were attacked and data leaked but said operations are normal."
+      },
+      "references": [
+        {
+          "date": "2026-12-28",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-27",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-27",
+          "storyId": 10
+        }
+      ]
+    },
+    {
+      "id": "taiwan-ai-exports-and-construction",
+      "category": "taiwan",
+      "title": {
+        "zh": "台灣對美出口超越中國，建廠與電網訂單同步增加",
+        "en": "Taiwan passes China in U.S. imports as fab and grid orders grow"
+      },
+      "summary": {
+        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國，增額主要來自資通與視聽產品。台灣五家無塵室工程商在手訂單逾 1 兆元，亞翔新單約九成來自東南亞；台電加速電網決標，中興電第四季得標逾 126 億元。",
+        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years, with most of the growth in information, communication and audio-video products. Five Taiwanese cleanroom builders hold more than NT$1 trillion of orders, about 90% of L&K's new contracts being in Southeast Asia, and Taipower sped up grid awards, with CHEM winning more than NT$12.6 billion in the fourth quarter."
+      },
+      "references": [
+        {
+          "date": "2026-12-28",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-28",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-28",
+          "storyId": 6
+        }
+      ]
+    },
     {
       "id": "southeast-asia-investment-and-power",
       "category": "global",
       "title": {
-        "zh": "越南吸引資料中心與光模組投資，泰國重算工業電價",
-        "en": "Vietnam draws data center and optical module investment as Thailand recalculates power rates"
+        "zh": "胡志明市、海防與泰國外資增加，泰國重算工業電價",
+        "en": "Investment rises in Ho Chi Minh City, Hai Phong and Thailand as Thai power rates are recalculated"
       },
       "summary": {
-        "zh": "胡志明市園區與自由貿易區 2026 年估吸引 166.5 億美元，包括 21 億美元的 AI 資料中心；中際旭創越南子公司註冊資本增至約 8568 萬美元。泰國 2027 年 1 至 4 月工業電價將低於原定每度 4.73 泰銖，新價 1 月上半月公布，資料中心專屬費率未定。",
-        "en": "Ho Chi Minh City's industrial and free trade zones drew an estimated US$16.65 billion in 2026, including a US$2.1 billion AI data center, and Zhongji Innolight's Vietnam unit raised its registered capital to about US$85.7 million. Thailand's January to April 2027 industrial rate will be below the planned THB 4.73 per kWh, with the new rate due in the first half of January and a data center tariff undecided."
+        "zh": "胡志明市園區與自由貿易區 2026 年估吸引 166.5 億美元，含 21 億美元的 AI 資料中心；海防外資估 44.55 億美元、年增 54%，LG Innotek 封裝基板廠占 10 億美元。泰國前 11 月核准外資 3441.57 億泰銖、年增 11%，2027 年 1 至 4 月工業電價將低於原定每度 4.73 泰銖，新價 1 月上半月公布。",
+        "en": "Ho Chi Minh City's zones drew an estimated US$16.65 billion in 2026, including a US$2.1 billion AI data center, and Hai Phong an estimated US$4.46 billion, up 54%, with US$1 billion for LG Innotek's package substrate plant. Thailand approved THB 344.16 billion of foreign business investment in 11 months, up 11%, and its January to April 2027 industrial power rate will be below the planned THB 4.73 per kWh, with the new rate due in the first half of January."
       },
       "references": [
         {
@@ -29,6 +81,14 @@
         {
           "date": "2026-12-27",
           "storyId": 9
+        },
+        {
+          "date": "2026-12-28",
+          "storyId": 3
+        },
+        {
+          "date": "2026-12-28",
+          "storyId": 4
         }
       ]
     },
@@ -77,28 +137,6 @@
         {
           "date": "2026-12-27",
           "storyId": 8
-        }
-      ]
-    },
-    {
-      "id": "memory-supply-and-security",
-      "category": "tech",
-      "title": {
-        "zh": "愛普擬入股力積電，晶豪科確認資料外洩",
-        "en": "AP Memory to buy into PSMC; ESMT confirms a data leak"
-      },
-      "summary": {
-        "zh": "愛普董事會通過一年內以最多 10 億元買進力積電股票，以穩定關鍵料源。晶豪科 12 月 26 日公告部分資訊系統遭攻擊且有資料外洩，稱營運正常，外洩範圍仍在釐清。",
-        "en": "AP Memory's board approved buying up to NT$1 billion of PSMC shares within a year to secure key material supply. ESMT said on December 26 that some of its systems were attacked and data leaked, adding that operations are normal and the extent is still being determined."
-      },
-      "references": [
-        {
-          "date": "2026-12-27",
-          "storyId": 3
-        },
-        {
-          "date": "2026-12-27",
-          "storyId": 10
         }
       ]
     }
