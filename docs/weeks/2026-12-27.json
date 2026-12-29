@@ -1,21 +1,21 @@
 {
   "weekStart": "2026-12-27",
-  "generatedAt": "2026-12-28T11:55:10Z",
+  "generatedAt": "2026-12-29T11:57:21Z",
   "throughline": {
-    "zh": "美國晶片出口管制法確定 1 月 1 日生效，新加坡起訴 Megaspeed；供應鏈仍在擴產，台達電獲准在泰國投資逾 136 億泰銖生產 AI 電源設備，SK 海力士提前量產 HBM4E，台灣對美出口首度超越中國。",
-    "en": "The U.S. chip export law is set to take effect on January 1 and Singapore charged Megaspeed. The supply chain kept expanding: Delta won approval to invest more than THB 13.6 billion in AI power equipment in Thailand, SK hynix started HBM4E production early, and U.S. imports from Taiwan passed those from China for the first time in 34 years."
+    "zh": "美國晶片出口管制法 1 月初生效，新加坡起訴 Megaspeed，美國國防部則把長鑫存儲移出名單；供應鏈仍在擴產，台達電、鴻海分別加碼泰國與越南，但集邦預估 NAND 合約價第一季轉跌。",
+    "en": "The U.S. chip export law takes effect in early January, Singapore charged Megaspeed, and the Pentagon took CXMT off its military company list. The supply chain kept expanding, with Delta and Foxconn adding to Thailand and Vietnam, but TrendForce expects NAND contract prices to fall in the first quarter."
   },
   "highlights": [
     {
       "id": "us-china-chip-controls",
       "category": "global",
       "title": {
-        "zh": "美國晶片出口管制法 1 月 1 日生效，新加坡起訴 Megaspeed",
-        "en": "U.S. chip export law takes effect January 1 as Singapore charges Megaspeed"
+        "zh": "美國晶片出口管制法 1 月初生效，Megaspeed 被起訴、長鑫存儲除名",
+        "en": "U.S. chip export law takes effect in early January; Megaspeed charged, CXMT delisted"
       },
       "summary": {
-        "zh": "川普 12 月 27 日改口不簽署也不否決，《出口管制現代化法案》將自動成為法律，中國先前稱將堅決反制。新加坡 12 月 28 日起訴 Megaspeed，指其共謀非法移轉 576 台、約 1.62 億美元的輝達晶片伺服器；智邦則已向美方申請更正實體清單別名。",
-        "en": "Trump said on December 27 that he will neither sign nor veto the Export Controls Modernization Act, so it becomes law automatically; China had earlier vowed firm countermeasures. Singapore on December 28 charged Megaspeed with conspiring to illegally transfer 576 Nvidia-chip servers worth about US$162 million, while Accton has asked the U.S. to correct an Entity List alias."
+        "zh": "川普不簽署也不否決，《出口管制現代化法案》自動成為法律，中國稱將堅決反制。新加坡起訴 Megaspeed，指其共謀非法移轉 576 台、約 1.62 億美元的輝達晶片伺服器；美國國防部因法院判決把長鑫存儲移出中國軍事企業名單，設備出口限制不變。",
+        "en": "Trump neither signed nor vetoed the Export Controls Modernization Act, so it becomes law automatically, and China vowed firm countermeasures. Singapore charged Megaspeed with conspiring to illegally transfer 576 Nvidia-chip servers worth about US$162 million, while the Pentagon removed CXMT from its Chinese military company list after a court ruling, leaving tool export limits in place."
       },
       "references": [
         {
@@ -25,6 +25,10 @@
         {
           "date": "2026-12-29",
           "storyId": 3
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 4
         },
         {
           "date": "2026-12-27",
@@ -40,17 +44,25 @@
       "id": "southeast-asia-investment-and-power",
       "category": "global",
       "title": {
-        "zh": "台達電泰國擴產逾 136 億泰銖，越南、泰國與馬來西亞投資增加",
-        "en": "Delta adds more than THB 13.6 billion in Thailand as investment rises across Vietnam, Thailand and Malaysia"
+        "zh": "台達電、鴻海加碼泰越，泰國 11 月產出年增 7.66%",
+        "en": "Delta and Foxconn add to Thailand and Vietnam as Thai output rises 7.66%"
       },
       "summary": {
-        "zh": "泰國核准台達電子公司擴產，2027 年 10 月起生產 AI 伺服器電源設備；眾達檳城光模組廠估 2027 年上半年放量，馬來西亞國能發包 275kV 開關站供應柔佛資料中心。胡志明市園區與自由貿易區估吸引 166.5 億美元，海防外資年增 54%，泰國前 11 月核准外資年增 11%，工業電價則在重算。",
-        "en": "Thailand approved a Delta expansion that will make AI server power equipment from October 2027; PCL's Penang optical module plant is due to ramp in the first half of 2027, and Malaysia's TNB awarded a 275kV switching station for a Johor data center. Ho Chi Minh City's zones drew an estimated US$16.65 billion, Hai Phong's foreign investment rose 54%, Thai approvals rose 11% in 11 months, and Thailand is recalculating its industrial power rate."
+        "zh": "泰國核准台達電子公司逾 136 億泰銖擴產 AI 伺服器電源，鴻海增資越南充電與儲能設備子公司 3.7 億美元，胡志明市與海防的外資也大增。泰國 11 月製造業產出年增 7.66%，光收發模組帶動通訊設備增 78.26%；馬來西亞國能發包 275kV 開關站供應柔佛資料中心。",
+        "en": "Thailand approved a Delta expansion of more than THB 13.6 billion for AI server power, Foxconn is putting US$370 million into a Vietnam unit that makes charging and storage equipment, and foreign investment surged in Ho Chi Minh City and Hai Phong. Thai factory output rose 7.66% in November, with optical transceivers lifting communication equipment 78.26%, and Malaysia's TNB awarded a 275kV switching station for a Johor data center."
       },
       "references": [
         {
           "date": "2026-12-29",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 3
         },
         {
           "date": "2026-12-29",
@@ -86,17 +98,25 @@
       "id": "memory-hbm4e-and-supply",
       "category": "tech",
       "title": {
-        "zh": "SK 海力士提前量產 HBM4E，華邦電與晶豪科遭網路攻擊",
-        "en": "SK hynix starts HBM4E early; Winbond and ESMT hit by cyberattacks"
+        "zh": "NAND 合約價估轉跌，SK 海力士提前量產 HBM4E",
+        "en": "NAND contract prices seen falling as SK hynix starts HBM4E early"
       },
       "summary": {
-        "zh": "SK 海力士 12 月 27 日宣布提前量產 8 層 32GB HBM4E，大量出貨時間未公布。愛普通過以最多 10 億元買進力積電股票以穩定料源；晶豪科確認部分資料外洩，華邦電也有系統遭入侵、是否外洩仍在調查，兩家都稱營運未受重大影響。",
-        "en": "SK hynix said on December 27 that it has started early mass production of 8-high 32GB HBM4E, without giving a volume shipment date. AP Memory approved buying up to NT$1 billion of PSMC shares to secure supply; ESMT confirmed that some data leaked, and Winbond is still checking for leaks after a breach, with both reporting no major impact on operations."
+        "zh": "集邦預估 2027 年第一季 NAND 合約價下跌 3% 至 8%，DRAM 漲幅縮至 3% 至 8%；SK 海力士提前量產 8 層 32GB HBM4E。南茂簽 240 億元聯貸支應擴產，愛普最多以 10 億元買進力積電股票；晶豪科確認部分資料外洩，華邦電系統遭入侵仍在調查。",
+        "en": "TrendForce expects NAND contract prices to fall 3% to 8% in the first quarter of 2027 and DRAM gains to slow to 3% to 8%, while SK hynix started early mass production of 8-high 32GB HBM4E. ChipMOS signed a NT$24 billion loan for expansion and AP Memory will buy up to NT$1 billion of PSMC shares; ESMT confirmed a data leak and Winbond is still investigating a breach."
       },
       "references": [
         {
+          "date": "2026-12-30",
+          "storyId": 1
+        },
+        {
           "date": "2026-12-28",
           "storyId": 1
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 8
         },
         {
           "date": "2026-12-29",
@@ -116,12 +136,12 @@
       "id": "taiwan-ai-exports-and-construction",
       "category": "taiwan",
       "title": {
-        "zh": "台灣對美出口超越中國，景氣連 12 紅；新加坡設備產出大增",
-        "en": "Taiwan passes China in U.S. imports and posts a record red streak; Singapore equipment output jumps"
+        "zh": "台灣對美出口超越中國，中研院估 2027 年成長 7.16%",
+        "en": "Taiwan passes China in U.S. imports; Academia Sinica sees 7.16% growth in 2027"
       },
       "summary": {
-        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國；台灣 11 月景氣連 12 個月亮紅燈，但領先指標連兩月下滑。五家無塵室工程商在手訂單逾 1 兆元，台電加速電網決標；新加坡 11 月精密工程產出年增 54.7%，主要來自半導體設備。",
-        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years; Taiwan's business signal was red for a record 12th month in November, though the leading index fell for a second month. Five cleanroom builders hold more than NT$1 trillion of orders and Taipower sped up grid awards, while Singapore's precision engineering output rose 54.7%, mainly on semiconductor equipment."
+        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國；台灣 11 月景氣連 12 紅，中研院估 2027 年成長 7.16%，但提醒部分 AI 伺服器訂單可能延後。英業達加碼休士頓廠 2.2 億美元，五家無塵室工程商在手訂單逾 1 兆元；新加坡 11 月精密工程產出年增 54.7%。",
+        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years. Taiwan's business signal was red for a record 12th month, and Academia Sinica forecasts 7.16% growth in 2027 but warns that some AI server orders could slip. Inventec is adding US$220 million in Houston, five cleanroom builders hold more than NT$1 trillion of orders, and Singapore's precision engineering output rose 54.7% in November."
       },
       "references": [
         {
@@ -129,8 +149,16 @@
           "storyId": 2
         },
         {
+          "date": "2026-12-30",
+          "storyId": 10
+        },
+        {
           "date": "2026-12-29",
           "storyId": 6
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 5
         },
         {
           "date": "2026-12-29",
@@ -143,6 +171,10 @@
         {
           "date": "2026-12-28",
           "storyId": 6
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 9
         }
       ]
     },
@@ -150,17 +182,25 @@
       "id": "boards-and-packaging-materials",
       "category": "tech",
       "title": {
-        "zh": "台積電傳為 CoPoS 選設備，電路板產值破兆元、被動元件擴產",
-        "en": "TSMC said to pick CoPoS tools as board output tops NT$1 trillion and passive makers expand"
+        "zh": "台積電傳為 CoPoS 選設備，台灣訂下矽光子與 IC 設計目標",
+        "en": "TSMC said to pick CoPoS tools; Taiwan sets silicon photonics and chip design goals"
       },
       "summary": {
-        "zh": "韓媒報導台積電正為面板級封裝 CoPoS 挑選設備，業界預期 2028 年前後量產；三星電機玻璃基板據報通過博通初步評估。台商電路板產值 2026 年估 1 兆 2269 億元、年增 34.1%，華新科規劃 2027 年電阻與 MLCC 產能各增 10%，三福化橋頭封裝化學品廠 2029 年量產。",
-        "en": "Korean media reported that TSMC is choosing tools for CoPoS panel-level packaging, with mass production expected around 2028, and that Samsung Electro-Mechanics' glass substrate passed an initial Broadcom check. Taiwanese circuit board output is estimated at NT$1.2269 trillion in 2026, up 34.1%; Walsin plans 10% more resistor and MLCC capacity in 2027, and San Fu Chemical's Qiaotou packaging chemicals plant is due in 2029."
+        "zh": "韓媒報導台積電正為面板級封裝 CoPoS 挑選設備，業界預期 2028 年前後量產。經濟部目標 2029 年完成 12.8 Tbps 矽光子模組，並在 2030 年讓 IC 設計重返全球第二；台商電路板產值 2026 年估 1 兆 2269 億元，華新科 2027 年電阻與 MLCC 產能各增 10%。",
+        "en": "Korean media reported that TSMC is choosing tools for CoPoS panel-level packaging, with mass production expected around 2028. Taiwan's economy ministry aims for a 12.8 Tbps silicon photonics module by 2029 and a return to second place in chip design by 2030. Taiwanese circuit board output is estimated at NT$1.2269 trillion in 2026, and Walsin plans 10% more resistor and MLCC capacity in 2027."
       },
       "references": [
         {
           "date": "2026-12-29",
           "storyId": 5
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-30",
+          "storyId": 7
         },
         {
           "date": "2026-12-29",

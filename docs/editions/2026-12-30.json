@@ -1,0 +1,2075 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T11:57:21.347Z",
+  "coverage": {
+    "focus": {
+      "zh": "記憶體合約價、東南亞電子製造與電動車電源、美國 DRAM 廠名單異動、台廠赴美擴產、矽光子與 IC 設計政策、封測與工具機",
+      "en": "Memory contract prices, Southeast Asian electronics and EV power equipment, a U.S. list change for a DRAM maker, Taiwanese expansion in the U.S., silicon photonics and chip design policy, test and machine tools"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "AI 需求仍帶動製造投資，但各環節步調不同：泰國 11 月通訊設備產出年增 78.26%，鴻海增資越南 3.7 億美元、英業達加碼休士頓 2.2 億美元；集邦則預估 NAND 合約價第一季轉跌，中研院也提醒部分 AI 伺服器訂單可能延後。",
+    "en": "AI demand is still driving factory investment, but not evenly. Thailand's communication equipment output rose 78.26% in November, Foxconn is adding US$370 million in Vietnam and Inventec US$220 million in Houston, while TrendForce expects NAND contract prices to fall in the first quarter and Academia Sinica warns that some AI server orders could be delayed."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "集邦預估 2027 年第一季 NAND 合約價下跌 3% 至 8%，DRAM 漲幅縮至 3% 至 8%。",
+        "en": "TrendForce expects NAND contract prices to fall 3% to 8% in 1Q27, with DRAM gains slowing to 3% to 8%."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "鴻海增資越南電動車零組件子公司 3.7 億美元，該廠生產充電器與儲能電力轉換系統。",
+        "en": "Foxconn is putting US$370 million into a Vietnam unit that makes EV chargers and power conversion systems for storage."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "泰國 11 月製造業產出年增 7.66%，光收發模組帶動通訊設備增 78.26%。",
+        "en": "Thai factory output rose 7.66% in November as optical transceivers lifted communication equipment 78.26%."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "美國國防部把長鑫存儲移出中國軍事企業名單，但設備出口限制不變。",
+        "en": "The Pentagon took CXMT off its Chinese military company list, but tool export limits remain."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "英業達增加休士頓廠裝修支出 2.2 億美元，將生產 ASIC 伺服器主機板。",
+        "en": "Inventec is adding US$220 million at its Houston plant, which will make boards for ASIC servers."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "trendforce-memory-1q27-outlook",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：集邦預估 2027 年第一季 NAND Flash 合約價下跌 3% 至 8%，DRAM 漲幅縮至 3% 至 8%",
+        "en": "Follow-up: TrendForce sees NAND contract prices falling 3% to 8% in 1Q27 as DRAM gains slow to 3% to 8%"
+      },
+      "summary": {
+        "zh": "集邦科技 12 月 29 日公布 2027 年第一季記憶體合約價預測：NAND Flash 季減 3% 至 8%，一般型 DRAM 季增 3% 至 8%，並認為 NAND 明年全年供過於求。集邦把轉弱歸因於美國出口管制壓低亞洲伺服器採購，以及消費電子需求疲弱；NAND 只有企業級 SSD 價格持平。",
+        "en": "TrendForce on December 29 forecast that NAND flash contract prices will fall 3% to 8% in the first quarter of 2027 while conventional DRAM rises 3% to 8%, with NAND oversupplied through the year. It cited U.S. export controls that cut server buying in Asia and weak consumer electronics demand; enterprise SSDs are the only NAND product expected to hold steady."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "分品項看，伺服器 DRAM 續漲，但部分客戶的價格受長約限制；PC 與繪圖用 DRAM 小幅上漲，手機用 LPDDR4X、LPDDR5X 價格上漲而成交量縮小，消費型 DRAM 大致持平。NAND 方面，消費級 SSD、eMMC 與 UFS 都下跌，晶圓跌幅最大。集邦 12 月 12 日時預估 NAND 持平至下跌 5%，12 月 23 日更新時只給方向，這次才公布跌幅。",
+            "en": "By product, server DRAM keeps rising, though long-term agreements limit prices for some customers. PC and graphics DRAM rise slightly, mobile LPDDR4X and LPDDR5X prices rise on lower volume, and consumer DRAM is broadly flat. In NAND, client SSDs, eMMC and UFS all fall, with wafers dropping most. TrendForce had forecast NAND at flat to down 5% on December 12 and gave only the direction in a December 23 update, so the size of the decline is new."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "記憶體是伺服器與 SSD 的主要零組件，價格直接影響台灣模組廠與伺服器代工廠的成本。集邦指出，美國限制遠端使用算力與先進製程投片後，中國雲端業者與部分新興算力租賃業者縮減伺服器採購，多出來的供給由北美雲端業者吸收，DRAM 廠也把更多產能轉往 HBM。科技新報 12 月 28 日引述集邦資料，部分 PC、伺服器與模組廠開始轉售先前囤積的 DRAM，32GB 伺服器 DDR5 模組現貨均價 12 月 7 日為 1365 美元，比 9 至 10 月約 2200 美元的高點低約 38%。",
+            "en": "Memory is a main component of servers and SSDs, so prices feed directly into costs at Taiwan's module makers and server ODMs. TrendForce said Chinese cloud providers and some smaller compute-rental firms cut server purchases after the U.S. restricted remote computing access and advanced-node wafer starts; North American cloud providers are absorbing the surplus, and DRAM makers are moving more capacity to HBM. TechNews, citing TrendForce data on December 28, reported that some PC, server and module makers have begun reselling DRAM they had stockpiled. The average spot price of a 32GB server DDR5 module was US$1,365 on December 7, about 38% below a peak of roughly US$2,200 in September and October."
+          }
+        }
+      ],
+      "metric": "3% 至 8%",
+      "metricLabel": {
+        "zh": "2027 年第一季 NAND 合約價預估跌幅",
+        "en": "Forecast 1Q27 fall in NAND contract prices"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "集邦科技 DRAMeXchange · 2027 年第一季合約價預測",
+            "en": "TrendForce DRAMeXchange · 1Q27 contract price forecast"
+          },
+          "url": "https://dramexchange.com/weeklyresearch/post/2/12939.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報，聯合新聞網 · 各品項走勢",
+            "en": "Economic Daily News via UDN · Trends by product"
+          },
+          "url": "https://udn.com/news/story/7240/9968673",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "科技新報 · 庫存轉售與現貨價",
+            "en": "TechNews · Inventory resale and spot prices"
+          },
+          "url": "https://technews.tw/2026/12/28/pc-and-server-vendors-offload-memory-inventory/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；南韓；美國；中國",
+          "en": "Taiwan; South Korea; United States; China"
+        },
+        "industries": {
+          "zh": "DRAM；NAND Flash；SSD；HBM",
+          "en": "DRAM; NAND flash; SSD; HBM"
+        },
+        "chain": {
+          "zh": "記憶體製造至模組、SSD 與伺服器",
+          "en": "Memory manufacturing to modules, SSDs and servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未揭露投資金額；集邦稱 DRAM 廠擴大 HBM 生產。",
+            "en": "No investment amount; TrendForce says DRAM makers are expanding HBM output."
+          },
+          "demand": {
+            "zh": "亞洲伺服器採購轉弱，北美雲端業者吸收部分供給。",
+            "en": "Server buying in Asia has weakened while North American cloud providers absorb some supply."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "合約價影響台灣模組廠、控制晶片廠與伺服器代工廠的成本。",
+            "en": "Contract prices affect costs at Taiwan's module makers, controller designers and server ODMs."
+          },
+          "timing": {
+            "zh": "集邦 12 月 29 日公布，適用 2027 年第一季。",
+            "en": "Published on December 29 for the first quarter of 2027."
+          },
+          "unknowns": {
+            "zh": "以上都是預測，季度合約仍在議價。集邦沒有公布各品項的個別漲跌幅。",
+            "en": "All figures are forecasts and quarterly contracts are still being negotiated. TrendForce did not publish a range for each product."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "NAND Flash 合約價跌幅上緣",
+            "en": "NAND contract price fall, upper end"
+          },
+          "current": 0.08,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://dramexchange.com/weeklyresearch/post/2/12939.html",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "NAND Flash 合約價跌幅下緣",
+            "en": "NAND contract price fall, lower end"
+          },
+          "current": 0.03,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://dramexchange.com/weeklyresearch/post/2/12939.html",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "一般型 DRAM 合約價漲幅上緣",
+            "en": "Conventional DRAM contract rise, upper end"
+          },
+          "current": 0.08,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://dramexchange.com/weeklyresearch/post/2/12939.html",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "一般型 DRAM 合約價漲幅下緣",
+            "en": "Conventional DRAM contract rise, lower end"
+          },
+          "current": 0.03,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://dramexchange.com/weeklyresearch/post/2/12939.html",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "32GB 伺服器 DDR5 模組現貨均價",
+            "en": "Average spot price, 32GB server DDR5 module"
+          },
+          "current": 1365,
+          "unit": "USD",
+          "period": {
+            "zh": "2026-12-07",
+            "en": "Dec 7, 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由科技新報報導",
+            "en": "TrendForce, reported by TechNews"
+          },
+          "sourceUrl": "https://technews.tw/2026/12/28/pc-and-server-vendors-offload-memory-inventory/",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": 2200,
+          "basePeriod": {
+            "zh": "2026 年 9 至 10 月高點",
+            "en": "Sep to Oct 2026 peak"
+          },
+          "reportedRate": null,
+          "baseStatus": "高點為報導所列約數。"
+        }
+      ],
+      "ceoView": {
+        "zh": "NAND 價格轉跌、DRAM 產能移往 HBM，記憶體廠的設備採購可能因產品別而分歧。對精密電源與量測設備業者而言，值得追問的是 NAND 蝕刻與沉積機台的交期有沒有往後延，以及 HBM 相關機台是否補上缺口。這次預測只談價格，沒有提到任何廠商調整資本支出，還不能據此判斷設備需求。",
+        "en": "With NAND prices turning down and DRAM capacity moving to HBM, tool purchases may diverge by product at memory makers. For suppliers of precision power and measurement equipment, worth asking is whether deliveries of NAND etch and deposition tools are slipping and whether HBM-related tools fill the gap. The forecast covers prices only and mentions no change in capital spending, so it does not show equipment demand."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "foxconn-vietnam-ev-energy",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "鴻海以 3.7 億美元增資越南電動車零組件子公司，該廠生產充電設備與儲能電力轉換系統",
+        "en": "Foxconn puts US$370 million into its Vietnam EV component unit, which makes chargers and power conversion systems for energy storage"
+      },
+      "summary": {
+        "zh": "鴻海 12 月 29 日公告，新加坡子公司以 3.7 億美元（約新台幣 122.1 億元）認購越南子公司 Foxconn EV Energy & Component 的現金增資，累計持股金額達 6.337 億美元、持股 100%。這家公司位於廣寧省，登記產品包括電動車充電器、充電控制器與儲能用電力轉換系統；公告只說目的是長期投資，沒有公布產能或時程。",
+        "en": "Foxconn said on December 29 that its Singapore subsidiary will subscribe US$370 million (about NT$12.21 billion) in a cash capital increase at Foxconn EV Energy & Component (Vietnam), taking its cumulative holding to US$633.7 million at 100% ownership. The unit, in Quang Ninh province, is registered to make EV chargers, charging controllers and power conversion systems for energy storage; the filing gives long-term investment as the purpose, with no capacity or schedule."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "越南媒體 The Investor 今年 8 月引述商業登記資料報導，這家公司設在廣寧省 Song Khoai 工業區，登記資本額由 7.51 兆越南盾增至 9.02 兆越南盾，並新增充電站的製造、加工與組裝業務。中央社報導，鴻海 2007 年進入越南，截至 2026 年 4 月在 7 個省市有 27 個投資案，總額 57 億美元。",
+            "en": "Citing business registration records, The Investor reported in August that the unit is based in Song Khoai Industrial Park and had raised its charter capital from VND 7.51 trillion to VND 9.02 trillion, adding the manufacture, processing and assembly of charging stations. CNA reported that Foxconn entered Vietnam in 2007 and had 27 projects in seven provinces and cities worth US$5.7 billion as of April 2026."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "充電設備與儲能系統的核心是電力轉換，用到功率元件、控制板與散熱零組件，與伺服器電源同屬電力電子供應鏈。鴻海在越南的產線涵蓋筆電、平板、主機板、伺服器、網通設備與車用零件，中央社稱集團也在當地擴充 AI 伺服器產能；關係企業訊芯-KY 則在越南生產系統級封裝與高速光收發模組，並推進矽光子與共同封裝光學元件量產。",
+            "en": "Chargers and storage systems are built around power conversion, using power devices, control boards and cooling parts from the same power electronics supply chain as server power supplies. Foxconn's Vietnam lines cover laptops, tablets, motherboards, servers, network gear and auto parts, and CNA said the group is also adding AI server capacity there. Affiliate ShunSin makes system-in-package products and high-speed optical modules in Vietnam and is ramping silicon photonics and co-packaged optics components."
+          }
+        }
+      ],
+      "metric": "3.7 億美元",
+      "metricLabel": {
+        "zh": "對越南子公司的現金增資",
+        "en": "Cash capital increase in the Vietnam unit"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "鴻海公告，MoneyDJ 刊載 · 交易金額與持股",
+            "en": "Foxconn filing via MoneyDJ · Transaction amount and holding"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=10fa97fc-efba-4bcc-9545-be0f512088dc",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 增資案與越南布局",
+            "en": "CNA · Capital increase and Vietnam operations"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612290295.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Investor · 廠址與登記產品",
+            "en": "The Investor · Site and registered products"
+          },
+          "url": "https://theinvestor.vn/foxconns-vietnam-unit-raises-capital-to-370-mln-adds-ev-charger-manufacturing-d19719.html",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "越南廣寧省 Song Khoai 工業區（專案地點）",
+        "en": "Song Khoai Industrial Park, Quang Ninh province, Vietnam (project site)"
+      },
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；越南；新加坡",
+          "en": "Taiwan; Vietnam; Singapore"
+        },
+        "industries": {
+          "zh": "電動車充電設備；儲能；電源轉換；零組件",
+          "en": "EV charging equipment; energy storage; power conversion; components"
+        },
+        "chain": {
+          "zh": "電力電子零組件至充電與儲能電源設備工廠",
+          "en": "Power electronics components to charging and storage equipment plants"
+        },
+        "changes": {
+          "investment": {
+            "zh": "現金增資 3.7 億美元。",
+            "en": "A cash capital increase of US$370 million."
+          },
+          "demand": {
+            "zh": "未公布客戶或訂單。",
+            "en": "No customers or orders were disclosed."
+          },
+          "fdi": {
+            "zh": "台灣企業透過新加坡子公司對越南增資 3.7 億美元。",
+            "en": "A Taiwanese group is adding US$370 million to Vietnam through its Singapore unit."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "資金投入東南亞的充電與儲能電力轉換產線。",
+            "en": "The money goes to a Southeast Asian maker of charging and storage power conversion equipment."
+          },
+          "timing": {
+            "zh": "董事會 12 月 29 日通過並公告。",
+            "en": "Approved by the board and disclosed on December 29."
+          },
+          "unknowns": {
+            "zh": "公告沒有說明資金用途細節、產能或客戶，也沒有說明這次增資與 8 月登記資本額變更的關係。",
+            "en": "The filing does not detail the use of funds, capacity or customers, or how this increase relates to the change in registered capital in August."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "本次現金增資",
+            "en": "This capital increase"
+          },
+          "current": 0.37,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12-29 公告",
+            "en": "Announced Dec 29, 2026"
+          },
+          "owner": {
+            "zh": "鴻海公告",
+            "en": "Foxconn filing"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=10fa97fc-efba-4bcc-9545-be0f512088dc",
+          "kind": "公司實績，董事會通過",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "累計持有金額",
+            "en": "Cumulative holding"
+          },
+          "current": 0.633698,
+          "unit": "USD billion",
+          "period": {
+            "zh": "本次交易後",
+            "en": "After this transaction"
+          },
+          "owner": {
+            "zh": "鴻海公告",
+            "en": "Foxconn filing"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=10fa97fc-efba-4bcc-9545-be0f512088dc",
+          "kind": "公司實績，累計持有",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "鴻海在越南總投資額",
+            "en": "Foxconn's total investment in Vietnam"
+          },
+          "current": 5.7,
+          "unit": "USD billion",
+          "period": {
+            "zh": "截至 2026 年 4 月",
+            "en": "As of April 2026"
+          },
+          "owner": {
+            "zh": "中央社報導",
+            "en": "Reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612290295.aspx",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "這家越南子公司登記的產品是充電器與儲能電力轉換系統，製造與出廠測試都需要大功率電源與精密量測。對精密電源與量測設備業者而言，值得追問的是新資金有多少用在測試產線、產品的功率與電壓範圍，以及量產時間。公告只寫長期投資，沒有任何產能資料，目前無法估算設備需求。",
+        "en": "The Vietnam unit is registered to make chargers and storage power conversion systems, and both production and final testing need high-power sources and precise measurement. For suppliers of such equipment, worth asking is how much of the money goes to test lines, what power and voltage ranges the products cover, and when volume production starts. The filing says only long-term investment and gives no capacity data, so equipment demand cannot be sized."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "thailand-manufacturing-production",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "泰國 11 月製造業生產指數年增 7.66%，為今年最大增幅；光收發模組帶動通訊設備產出增 78.26%",
+        "en": "Thailand's factory output rises 7.66% in November, the fastest this year, as optical transceivers lift communication equipment 78.26%"
+      },
+      "summary": {
+        "zh": "泰國工業部 12 月 28 日公布，11 月製造業生產指數為 102.08，年增 7.66%，是今年以來最大增幅。通訊設備產出年增 78.26%，主要是資料中心用的光收發模組；以晶片為主的電子零組件與電路板年增 18.52%，不過整體產能利用率只有 61.05%。",
+        "en": "Thailand's Ministry of Industry said on December 28 that its manufacturing production index rose 7.66% from a year earlier to 102.08 in November, the strongest gain this year. Communication equipment output rose 78.26%, led by optical transceivers for data centers, and electronic components and circuit boards, mainly chips, rose 18.52%, although overall capacity utilization was only 61.05%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "產能利用率高於 10 月修正後的 59.73%，10 月生產指數年增率也上修為 0.79%。成長一部分來自基期與復工：車廠補回 10 月水災停產的進度，石油煉製因去年同期停工維修、基期低而年增 14.21%。冷氣機所屬的一般機械年減 17.97%，部分業者把產線移走；初級塑膠與合成橡膠年減 10.98%。同月資本財進口年增 93%，達 158 億美元，以電機與通訊設備為主。",
+            "en": "Utilization was up from a revised 59.73% in October, and October's output growth was revised to 0.79%. Part of the gain came from recovery and base effects: carmakers made up for flood stoppages in October, and refining rose 14.21% against a year-earlier period of maintenance shutdowns. General machinery, mainly air conditioners, fell 17.97% as some makers moved production lines, and primary plastics and synthetic rubber fell 10.98%. Capital goods imports rose 93% to US$15.8 billion in the month, led by electrical machinery and communication equipment."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "光收發模組把電訊號轉成光訊號，是資料中心交換器與伺服器之間的連接零組件，泰國近年吸引光通訊與電路板廠設廠。泰國投資促進委員會統計，今年前 9 個月收到 41 件電路板與組件投資申請。工業經濟辦公室預估 2027 年製造業生產指數與工業生產毛額成長 2.0% 至 2.8%，並點名地緣衝突、資安攻擊、高利率、電價與生產成本為風險。",
+            "en": "Optical transceivers convert electrical signals to light and link switches and servers in data centers, and Thailand has drawn optical and circuit board makers in recent years. The Board of Investment received 41 applications for circuit boards and assemblies in the first nine months of the year. The Office of Industrial Economics forecasts growth of 2.0% to 2.8% in both the production index and industrial GDP in 2027, naming geopolitical conflict, cyberattacks, high interest rates, and power and production costs as risks."
+          }
+        }
+      ],
+      "metric": "7.66%",
+      "metricLabel": {
+        "zh": "11 月製造業生產指數年增率",
+        "en": "November manufacturing output growth, year on year"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "新華社 · 11 月生產指數與產能利用率",
+            "en": "Xinhua · November index and capacity utilization"
+          },
+          "url": "https://english.news.cn/asiapacific/20261228/dba59afa143743ebb9f7fe20c5d61072/c.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "InfoQuest，RYT9 刊載 · 分業數據與 2027 年預估",
+            "en": "InfoQuest via RYT9 · Sector data and 2027 outlook"
+          },
+          "url": "https://www.ryt9.com/s/iq/12865383",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "曼谷商業新聞 · 進口與產業策略",
+            "en": "Bangkok Biznews · Imports and industry strategy"
+          },
+          "url": "https://www.bangkokbiznews.com/economics/1266557",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Thai Enquirer · 投資促進委員會申請統計",
+            "en": "Thai Enquirer · Board of Investment application data"
+          },
+          "url": "https://www.thaienquirer.com/77380/thai-enquirer-news-summary-december-29-2026/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-28",
+        "countries": {
+          "zh": "泰國",
+          "en": "Thailand"
+        },
+        "industries": {
+          "zh": "光收發模組；電路板；電子零組件；資料中心",
+          "en": "Optical transceivers; circuit boards; electronic components; data centers"
+        },
+        "chain": {
+          "zh": "電子零組件與電路板工廠至資料中心",
+          "en": "Electronic component and circuit board factories to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "11 月資本財進口年增 93%，達 158 億美元。",
+            "en": "Capital goods imports rose 93% to US$15.8 billion in November."
+          },
+          "demand": {
+            "zh": "AI、雲端與資料中心帶動通訊設備與晶片產出。",
+            "en": "AI, cloud and data center demand lifted communication equipment and chip output."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "泰國電子業成長集中在光通訊、晶片與電路板。",
+            "en": "Growth in Thai electronics is concentrated in optical links, chips and circuit boards."
+          },
+          "timing": {
+            "zh": "12 月 28 日公布 11 月數據。",
+            "en": "November data released on December 28."
+          },
+          "unknowns": {
+            "zh": "官方沒有公布光收發模組的產量或出口值。增幅含低基期與水災後復工的影響，無法單獨拆出 AI 需求的貢獻。",
+            "en": "No volume or export value was given for optical transceivers. The gain includes a low base and post-flood recovery, so the contribution of AI demand cannot be separated."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "製造業生產指數年增率",
+            "en": "Manufacturing production index growth"
+          },
+          "current": 0.0766,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "泰國工業經濟辦公室，由新華社報導",
+            "en": "Thailand OIE, reported by Xinhua"
+          },
+          "sourceUrl": "https://english.news.cn/asiapacific/20261228/dba59afa143743ebb9f7fe20c5d61072/c.html",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.0766,
+          "baseStatus": "報導未列去年同期指數。"
+        },
+        {
+          "name": {
+            "zh": "通訊設備產出年增率",
+            "en": "Communication equipment output growth"
+          },
+          "current": 0.7826,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "泰國工業經濟辦公室，由新華社報導",
+            "en": "Thailand OIE, reported by Xinhua"
+          },
+          "sourceUrl": "https://english.news.cn/asiapacific/20261228/dba59afa143743ebb9f7fe20c5d61072/c.html",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.7826,
+          "baseStatus": "報導未列去年同期指數。"
+        },
+        {
+          "name": {
+            "zh": "電子零組件與電路板產出年增率",
+            "en": "Electronic components and boards output growth"
+          },
+          "current": 0.1852,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "泰國工業經濟辦公室，由新華社報導",
+            "en": "Thailand OIE, reported by Xinhua"
+          },
+          "sourceUrl": "https://english.news.cn/asiapacific/20261228/dba59afa143743ebb9f7fe20c5d61072/c.html",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.1852,
+          "baseStatus": "報導未列去年同期指數。"
+        },
+        {
+          "name": {
+            "zh": "產能利用率",
+            "en": "Capacity utilization"
+          },
+          "current": 0.6105,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年 11 月，水準值",
+            "en": "November 2026, level"
+          },
+          "owner": {
+            "zh": "泰國工業經濟辦公室，由新華社報導",
+            "en": "Thailand OIE, reported by Xinhua"
+          },
+          "sourceUrl": "https://english.news.cn/asiapacific/20261228/dba59afa143743ebb9f7fe20c5d61072/c.html",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 0.5973,
+          "basePeriod": {
+            "zh": "2026 年 10 月修正值",
+            "en": "October 2026, revised"
+          },
+          "reportedRate": null,
+          "baseStatus": "前月修正值。"
+        },
+        {
+          "name": {
+            "zh": "資本財進口額",
+            "en": "Capital goods imports"
+          },
+          "current": 15.8,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "泰國工業經濟辦公室，由曼谷商業新聞報導",
+            "en": "Thailand OIE, reported by Bangkok Biznews"
+          },
+          "sourceUrl": "https://www.bangkokbiznews.com/economics/1266557",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.93,
+          "baseStatus": "報導未列去年同期金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "光收發模組與晶片產出大增，同月資本財進口也跳升，表示泰國的電子產線仍在添設備。對精密電源與量測設備業者而言，值得追問的是光模組廠的老化測試與自動化測試規格、哪些機台在當地採購，以及產能利用率何時回升。統計沒有拆出設備種類，增幅也受低基期影響，不宜直接當成需求數字。",
+        "en": "Output of optical transceivers and chips jumped as capital goods imports surged, a sign that Thai electronics lines are still adding equipment. For suppliers of precision power and measurement equipment, worth asking is what burn-in and automated test specifications optical module plants use, which tools are bought locally, and how fast utilization recovers. The data do not break down equipment types and the gain is helped by a low base, so it should not be read as a demand figure."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "cxmt-pentagon-delisting",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "美國國防部把長鑫存儲移出中國軍事企業名單，設備出口與政府採購限制不變",
+        "en": "Pentagon removes CXMT from its Chinese military company list; tool export and procurement limits stay in place"
+      },
+      "summary": {
+        "zh": "美國國防部 12 月 28 日在《聯邦公報》公告，把中國最大 DRAM 廠長鑫存儲移出「中國軍事企業」名單，理由是遵守 8 月 18 日上訴法院對禾賽科技案的判決。國防部保留重新列名的權力，設備出口與政府採購限制也沒有變；長鑫月產約 30 萬片 DRAM 晶圓，產品以 DDR5 與 LPDDR5X 為主，和南亞科同屬 DRAM 市場。",
+        "en": "The Pentagon said in a Federal Register notice on December 28 that it had removed CXMT, China's largest DRAM maker, from its list of Chinese military companies, citing an August 18 appeals court ruling in a case brought by lidar maker Hesai. It kept the right to relist the company, and limits on tool exports and government purchases are unchanged. CXMT makes about 300,000 DRAM wafers a month, mainly DDR5 and LPDDR5X, in the same market as Taiwan's Nanya Technology."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "最新進展",
+            "en": "Latest development"
+          },
+          "text": {
+            "zh": "路透報導，法院認定國防部把禾賽列入名單時，沒有給它反駁證據的機會。長鑫今年也為列名一事控告國防部，這次除名「不影響」日後以其他理由重新列入。長鑫 7 月在上海上市募資 86 億美元，10 月公布第三季獲利 544 億人民幣；美光與 SK 海力士美國掛牌股票 12 月 28 日下跌 3% 至 5%。",
+            "en": "Reuters reported that the court found the Pentagon had listed Hesai without giving it a chance to contest the evidence. CXMT also sued over its own listing this year, and the removal is \"without prejudice\" to relisting it on other grounds. CXMT raised US$8.6 billion in a Shanghai listing in July and reported third-quarter profit of 54.4 billion yuan in October; Micron and U.S.-listed SK hynix shares fell 3% to 5% on December 28."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "長鑫是全球第四大 DRAM 廠，排在三星、SK 海力士與美光之後，擴產仍依賴浸潤式深紫外光機等進口設備，HBM 則離量產還遠。經濟日報彙整外電指出，除名沒有解除設備禁令，短期內難以緩解記憶體吃緊。工商時報分析，若中國業者加快擴產，標準型 DRAM 供給增加，南亞科受影響最直接，華邦電的利基型 DRAM 也面對中國業者競爭。",
+            "en": "CXMT ranks fourth in DRAM behind Samsung, SK hynix and Micron. Its expansion still depends on imported tools such as immersion DUV scanners, and its HBM is far from mass production. The Economic Daily News, compiling foreign reports, said the removal does not lift tool restrictions and is unlikely to ease tight memory supply soon. The Commercial Times said that if Chinese makers expand faster, added commodity DRAM supply would affect Nanya most directly, while Winbond's specialty DRAM also competes with Chinese suppliers."
+          }
+        }
+      ],
+      "metric": "30 萬片",
+      "metricLabel": {
+        "zh": "長鑫存儲 DRAM 月產晶圓約數",
+        "en": "CXMT's approximate monthly DRAM wafers"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透，Yahoo 刊載 · 除名公告與法院判決",
+            "en": "Reuters via Yahoo · Removal notice and court ruling"
+          },
+          "url": "https://www.yahoo.com/news/politics/articles/us-removes-cxmt-pentagons-list-152355213.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報，聯合新聞網 · 產能與仍有效的限制",
+            "en": "Economic Daily News via UDN · Capacity and remaining limits"
+          },
+          "url": "https://udn.com/news/story/6811/9968137",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報 · 對台灣記憶體廠的分析",
+            "en": "Commercial Times · Analysis for Taiwan's memory makers"
+          },
+          "url": "https://www.ctee.com.tw/news/20261229700642-430201",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-28",
+        "countries": {
+          "zh": "美國；中國；台灣；南韓",
+          "en": "United States; China; Taiwan; South Korea"
+        },
+        "industries": {
+          "zh": "DRAM；半導體設備；出口管制",
+          "en": "DRAM; semiconductor equipment; export controls"
+        },
+        "chain": {
+          "zh": "半導體設備至 DRAM 製造；出口政策",
+          "en": "Semiconductor tools to DRAM manufacturing; export policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未涉及新投資。",
+            "en": "No new investment is involved."
+          },
+          "demand": {
+            "zh": "未公布新訂單。",
+            "en": "No new orders were disclosed."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "長鑫與台灣 DRAM 廠競爭標準型與利基型產品。",
+            "en": "CXMT competes with Taiwan's DRAM makers in commodity and specialty products."
+          },
+          "timing": {
+            "zh": "12 月 28 日刊登《聯邦公報》。",
+            "en": "Published in the Federal Register on December 28."
+          },
+          "unknowns": {
+            "zh": "對南亞科與華邦電的影響是媒體推論，兩家公司沒有回應。美國晶片出口管制法 1 月初生效後，設備限制可能再變。",
+            "en": "The effect on Nanya and Winbond is media analysis and neither company has commented. Tool limits may change again once the U.S. chip export law takes effect in early January."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "長鑫存儲 DRAM 月產能（約）",
+            "en": "CXMT monthly DRAM capacity (approx.)"
+          },
+          "current": 300000,
+          "unit": "wafers/month",
+          "period": {
+            "zh": "每月，2026 年 12 月報導",
+            "en": "Per month, reported December 2026"
+          },
+          "owner": {
+            "zh": "經濟日報彙整外電",
+            "en": "Economic Daily News, compiling foreign reports"
+          },
+          "sourceUrl": "https://udn.com/news/story/6811/9968137",
+          "kind": "媒體引述，約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "長鑫存儲上市募資額",
+            "en": "CXMT listing proceeds"
+          },
+          "current": 8.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 7 月",
+            "en": "July 2026"
+          },
+          "owner": {
+            "zh": "路透報導",
+            "en": "Reported by Reuters"
+          },
+          "sourceUrl": "https://www.yahoo.com/news/politics/articles/us-removes-cxmt-pentagons-list-152355213.html",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "除名改變的是名單，不是設備出口許可，長鑫能買到哪些機台仍由商務部規定。對精密電源與量測設備業者而言，值得追問的是新法的設備清單會不會納入零組件與維修服務，以及台灣記憶體廠會不會因競爭調整擴產節奏。國防部保留重新列名的權力，中國客戶的合規狀態還會變動。",
+        "en": "The change is to a list, not to tool export licenses, and what CXMT can buy still depends on Commerce Department rules. For suppliers of precision power and measurement equipment, worth asking is whether the new law's tool list will cover components and servicing, and whether Taiwan's memory makers will adjust expansion plans in response to competition. The Pentagon can relist the company, so the compliance status of Chinese customers may still shift."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "inventec-us-houston-expansion",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "英業達增加休士頓廠裝修支出 2.2 億美元，廠內將設無塵室生產 ASIC 伺服器主機板",
+        "en": "Inventec adds US$220 million of fit-out spending at its Houston plant, including cleanroom lines for ASIC server boards"
+      },
+      "summary": {
+        "zh": "英業達董事會 12 月 29 日通過，美國子公司將增加休士頓廠裝修支出 2.2 億美元，並對北美子公司增資 6000 萬美元。中央社報導，經費高是因為部分電路板組裝製程需要無塵室，支援客製化 AI 晶片（ASIC）新專案；休士頓廠除了組裝 AI 伺服器，也會承接部分主機板產品。",
+        "en": "Inventec's board on December 29 approved US$220 million of additional fit-out spending at its Houston plant and a US$60 million capital injection into its North American units. CNA reported that costs are high because some circuit board assembly steps for new custom AI chip (ASIC) projects need a cleanroom; Houston will take on some motherboard products as well as final assembly of AI servers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "公告寫明支出目的為長期業務擴展，承作廠商還沒決定。6000 萬美元先由母公司注入北美控股公司，再由控股公司以同額增資美國子公司，兩層是同一筆資金。董事會同日也通過，以債轉股方式對馬來西亞子公司投入 3800 萬美元以改善財務結構，並授權分批處分約 406.3 萬股穩懋股票。",
+            "en": "The filing gives long-term business expansion as the purpose and says contractors are not yet chosen. The US$60 million goes from the parent to its North American holding company and then, in the same amount, to the U.S. operating unit, so it is one sum passing through two layers. The board also approved converting US$38 million of debt to equity at its Malaysian unit to strengthen its finances, and authorized the gradual sale of about 4.063 million shares of WIN Semiconductors."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "台灣伺服器代工廠正把 AI 伺服器組裝移到美國，以就近供應雲端客戶。把主機板組裝也搬到當地，代表供應鏈往上游多移了一段，連帶需要表面黏著、檢測與測試產線。英業達 11 月合併營收 851.36 億元、年增 63.2%，公司當時說第四季伺服器出貨以 ASIC 與通用型產品為主。",
+            "en": "Taiwan's server ODMs are moving AI server assembly to the United States to be closer to cloud customers. Bringing board assembly along moves one more upstream step, which calls for surface-mount, inspection and test lines. Inventec's November revenue was NT$85.136 billion, up 63.2% from a year earlier, and the company said at the time that ASIC and general-purpose products led fourth-quarter server shipments."
+          }
+        }
+      ],
+      "metric": "2.2 億美元",
+      "metricLabel": {
+        "zh": "休士頓廠增加的裝修支出",
+        "en": "Added fit-out spending at the Houston plant"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "英業達公告，MoneyDJ 刊載 · 休士頓廠裝修",
+            "en": "Inventec filing via MoneyDJ · Houston fit-out"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a0cf7160-05ec-45e3-ae88-3fd4bb3ff63a",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 無塵室與 ASIC 專案",
+            "en": "CNA · Cleanroom and ASIC projects"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612290284.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報，聯合新聞網 · 增資與馬來西亞子公司",
+            "en": "Economic Daily News via UDN · Capital increase and Malaysian unit"
+          },
+          "url": "https://udn.com/news/story/7252/9968906",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 11 月營收與出貨組合",
+            "en": "CNA · November revenue and shipment mix"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612070274.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "美國德州休士頓（專案地點）",
+        "en": "Houston, Texas, United States (project site)"
+      },
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；美國；馬來西亞",
+          "en": "Taiwan; United States; Malaysia"
+        },
+        "industries": {
+          "zh": "AI 伺服器；主機板；ASIC；ODM",
+          "en": "AI servers; motherboards; ASIC; ODM"
+        },
+        "chain": {
+          "zh": "主機板組裝至 AI 伺服器整機",
+          "en": "Board assembly to complete AI servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "休士頓廠裝修 2.2 億美元，北美增資 6000 萬美元。",
+            "en": "US$220 million for the Houston fit-out and a US$60 million North American capital increase."
+          },
+          "demand": {
+            "zh": "公司稱為滿足客戶產能需求，未具名。",
+            "en": "The company cited customer capacity needs without naming customers."
+          },
+          "fdi": {
+            "zh": "台灣企業對美國製造據點增加投資。",
+            "en": "A Taiwanese manufacturer is raising its investment in a U.S. plant."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "ASIC 伺服器的主機板組裝開始移往美國。",
+            "en": "Board assembly for ASIC servers is starting to move to the United States."
+          },
+          "timing": {
+            "zh": "董事會 12 月 29 日通過。",
+            "en": "Approved by the board on December 29."
+          },
+          "unknowns": {
+            "zh": "公告沒有列出原本的裝修預算與專案總額，也沒有說明投產時間、產能與客戶。",
+            "en": "The filing does not give the original budget or project total, nor a start date, capacity or customers."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "休士頓廠裝修支出",
+            "en": "Houston fit-out spending"
+          },
+          "current": 0.22,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12-29 通過",
+            "en": "Approved Dec 29, 2026"
+          },
+          "owner": {
+            "zh": "英業達公告",
+            "en": "Inventec filing"
+          },
+          "sourceUrl": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a0cf7160-05ec-45e3-ae88-3fd4bb3ff63a",
+          "kind": "規劃估算，董事會通過",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "北美子公司增資",
+            "en": "North American capital increase"
+          },
+          "current": 0.06,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12-29 通過",
+            "en": "Approved Dec 29, 2026"
+          },
+          "owner": {
+            "zh": "英業達，由經濟日報報導",
+            "en": "Inventec, reported by the Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7252/9968906",
+          "kind": "規劃估算，董事會通過",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "ASIC 主機板要在無塵室組裝，表示電路板的製程條件變嚴，檢測與供電測試也會跟著提高。對精密電源與量測設備業者而言，值得追問的是休士頓產線的測試站配置、供電電壓與機櫃功率，以及設備由台灣還是美國採購。廠商名單與投產時間都未定，現在只能確認金額。",
+        "en": "Cleanroom assembly for ASIC boards points to tighter process conditions, with inspection and power testing likely to follow. For suppliers of precision power and measurement equipment, worth asking is how test stations will be set up in Houston, what supply voltage and rack power apply, and whether tools are bought in Taiwan or the United States. Contractors and start date are open, so only the amount is confirmed."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "taiwan-silicon-photonics-program",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣經濟部設定矽光子目標：2029 年完成 12.8 Tbps 模組，2031 年全球市占由 30% 升至 50%",
+        "en": "Taiwan targets a 12.8 Tbps silicon photonics module by 2029 and a 50% global share by 2031, up from 30%"
+      },
+      "summary": {
+        "zh": "經濟部長龔明鑫 12 月 28 日公布矽光子產業目標，要在 2029 年完成傳輸速率 12.8 Tbps 的光電模組，是今年 3.2 Tbps 的四倍，並在 2031 年把台灣全球市占由約 30% 提高到 50%。工研院已串聯 20 家台灣廠商，涵蓋設計、製程與封裝；經濟部投入 2 億元建置的測試實驗室，把平均測試時間由三週縮短為一週。",
+        "en": "Economy minister Kung Ming-hsin on December 28 set silicon photonics targets of a 12.8 Tbps optical module by 2029, four times this year's 3.2 Tbps, and a rise in Taiwan's global share from about 30% to 50% by 2031. The Industrial Technology Research Institute has linked 20 Taiwanese companies across design, process and packaging, and a NT$200 million test lab funded by the ministry has cut average test time from three weeks to one."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "經濟部引述國際研究機構，全球光傳輸市場今年約 8600 億元，2031 年估超過 1.7 兆元。測試實驗室目前能做單通道 200G 測試，涵蓋逾九成矽光子測試項目，測試成本降低逾 20%；下一步擴充到 400G 多通道，目標 2028 年再把成本降幅拉高到 60% 以上。",
+            "en": "Citing international research firms, the ministry put the global optical transmission market at about NT$860 billion this year and more than NT$1.7 trillion in 2031. The lab can now test 200G per channel, covers over 90% of silicon photonics test items and has cut test costs by more than 20%; it plans to add 400G multi-channel testing and aims for a cost reduction of more than 60% by 2028."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "矽光子把光學元件做在矽晶片上，再與運算晶片封裝在一起，用光取代銅線傳輸，目的是減少資料中心的耗電與延遲。發表會上展示的廠商包括聯發科的 224G 高速介面、上詮與波若威的光纖連接元件、穩懋的雷射量產平台，以及高明鐵精度 16 奈米的定位設備。主要瓶頸是光電晶片速度、光纖封裝密度、高功率雷射與光損耗。",
+            "en": "Silicon photonics builds optical parts on silicon and packages them with computing chips, replacing copper links with light to cut power use and delay in data centers. Companies showing work at the event included MediaTek with a 224G interface, FOCI and Browave with fiber connectors, WIN Semiconductors with a laser production platform, and Gmt Global with positioning equipment accurate to 16 nanometers. The main hurdles are chip speed, fiber packaging density, high-power lasers and optical loss."
+          }
+        }
+      ],
+      "metric": "12.8 Tbps",
+      "metricLabel": {
+        "zh": "2029 年矽光子模組速率目標",
+        "en": "2029 silicon photonics module speed target"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "風傳媒 · 目標、廠商與測試實驗室",
+            "en": "Storm Media · Targets, companies and test lab"
+          },
+          "url": "https://www.storm.mg/article/11195307",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 市場規模與市占目標",
+            "en": "Economic Daily News · Market size and share target"
+          },
+          "url": "https://money.udn.com/money/story/7307/9966154",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-28",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "矽光子；先進封裝；測試；光通訊",
+          "en": "Silicon photonics; advanced packaging; test; optical links"
+        },
+        "chain": {
+          "zh": "晶片設計、雷射元件至封裝測試與資料中心",
+          "en": "Chip design and laser parts to packaging, test and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "經濟部投入 2 億元建置測試實驗室。",
+            "en": "The ministry put NT$200 million into a test lab."
+          },
+          "demand": {
+            "zh": "未公布客戶訂單。",
+            "en": "No customer orders were disclosed."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "目標涵蓋光電晶片、封裝與測試，直接關係 AI 資料中心的連接方式。",
+            "en": "The targets span optical chips, packaging and test, and bear on how AI data centers are wired."
+          },
+          "timing": {
+            "zh": "12 月 28 日記者會公布，期程到 2031 年。",
+            "en": "Announced on December 28, running to 2031."
+          },
+          "unknowns": {
+            "zh": "市占與速率都是政策目標，經濟部沒有說明 30% 市占的計算方式，也沒有公布達標所需的總經費。",
+            "en": "Both share and speed are policy targets. The ministry did not explain how the 30% share is calculated or give a total budget."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "台灣矽光子全球市占目標",
+            "en": "Target for Taiwan's global silicon photonics share"
+          },
+          "current": 0.5,
+          "unit": "%",
+          "period": {
+            "zh": "2031 年",
+            "en": "2031"
+          },
+          "owner": {
+            "zh": "台灣經濟部，由風傳媒報導",
+            "en": "Taiwan MOEA, reported by Storm Media"
+          },
+          "sourceUrl": "https://www.storm.mg/article/11195307",
+          "kind": "官方陳述，政策目標",
+          "comparison": "無",
+          "base": 0.3,
+          "basePeriod": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "經濟部所稱目前市占，約數。"
+        },
+        {
+          "name": {
+            "zh": "光電模組速率目標",
+            "en": "Optical module speed target"
+          },
+          "current": 12.8,
+          "unit": "Tbps",
+          "period": {
+            "zh": "2029 年",
+            "en": "2029"
+          },
+          "owner": {
+            "zh": "台灣經濟部，由風傳媒報導",
+            "en": "Taiwan MOEA, reported by Storm Media"
+          },
+          "sourceUrl": "https://www.storm.mg/article/11195307",
+          "kind": "官方陳述，政策目標",
+          "comparison": "無",
+          "base": 3.2,
+          "basePeriod": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "今年已開發的速率。"
+        },
+        {
+          "name": {
+            "zh": "測試實驗室投入",
+            "en": "Test lab funding"
+          },
+          "current": 0.2,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "截至 2026 年 12 月",
+            "en": "As of December 2026"
+          },
+          "owner": {
+            "zh": "台灣經濟部，由風傳媒報導",
+            "en": "Taiwan MOEA, reported by Storm Media"
+          },
+          "sourceUrl": "https://www.storm.mg/article/11195307",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "單通道速率要由 200G 走向 400G，雷射供電的穩定度與測試精度都會成為關鍵。對精密電源與量測設備業者而言，值得追問的是實驗室 400G 設備的採購規格、雷射驅動電源的雜訊要求，以及哪些測試項目會移到量產線。目前公布的是政策目標，廠商的量產訂單還沒有數字。",
+        "en": "As channel speeds move from 200G to 400G, stable laser power and test accuracy become central. For suppliers of precision power and measurement equipment, worth asking is what the lab will specify for 400G tools, what noise limits apply to laser drive supplies, and which tests will move to production lines. These are policy targets, and no company has given volume order figures."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "taiwan-ic-design-ranking",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "經濟部長證實台灣 IC 設計產值被中國超越、退居全球第三，目標 2030 年重返第二",
+        "en": "Taiwan's economy minister confirms China has passed Taiwan in chip design output and targets a return to second place by 2030"
+      },
+      "summary": {
+        "zh": "經濟部長龔明鑫 12 月 29 日受訪時表示，中國 IC 設計產值已超越台灣，台灣由全球第二退到第三，政府目標是 2030 年重返第二。他把機會放在客製化 AI 晶片（ASIC）與排除中國供應商的「非紅供應鏈」，並以 460 億元的「晶創計畫」支援，但沒有提供產值或市占數字。",
+        "en": "Economy minister Kung Ming-hsin said in an interview on December 29 that China's chip design output has passed Taiwan's, moving Taiwan from second to third worldwide, and that the government aims to regain second place by 2030. He pointed to custom AI chips (ASICs) and supply chains that exclude Chinese suppliers, backed by a NT$46 billion chip innovation program, but gave no output or market share figures."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "最新進展",
+            "en": "Latest development"
+          },
+          "text": {
+            "zh": "龔明鑫說，中國業者主要靠龐大的內需市場擴大占有率，台灣 IC 設計業的課題是與中國競爭，而不是要不要赴美投資。他認為美國晶片出口管制法對台灣的影響屬於中性：晶片位置查核與客戶身分審查會增加行政成本，但 AI 訂單預期持續成長。投資審議仍要求最先進技術、最大產能與最完整的供應鏈留在台灣。",
+            "en": "Kung said Chinese firms gained share mainly through a large home market, and that the issue for Taiwan's designers is competition with China rather than whether to invest in the United States. He called the effect of the U.S. chip export law on Taiwan neutral: chip location checks and customer screening add administrative cost, but AI orders should keep growing. Investment reviews still require that the most advanced technology, the largest capacity and the most complete supply chain stay in Taiwan."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "IC 設計公司委託晶圓代工廠生產，再交給封測廠，是台灣半導體鏈的訂單來源之一。市調機構 IDC 在 2025 年 12 月就預估，台灣市占會在 2026 年落到第三。經濟部長舉聯發科近期增資吸引多家美國公司入股為例，說明外資看好台灣的 AI 晶片能力。",
+            "en": "Chip designers outsource production to foundries and then to packaging and test houses, making them a source of orders for Taiwan's chip chain. Research firm IDC forecast in December 2025 that Taiwan would slip to third in 2026. Kung cited MediaTek's recent capital increase, which drew several U.S. companies as investors, as a sign of foreign interest in Taiwan's AI chip skills."
+          }
+        }
+      ],
+      "metric": "2030 年",
+      "metricLabel": {
+        "zh": "重返全球第二的目標年",
+        "en": "Target year to regain second place"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MoneyDJ · 部長談產值排名與目標",
+            "en": "MoneyDJ · Minister on ranking and target"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c293bad7-18a7-4103-b934-19c4c6de8972",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "鏡週刊 · 晶創計畫經費",
+            "en": "Mirror Media · Program budget"
+          },
+          "url": "https://www.mirrormedia.mg/story/20261229-181fin-190748",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報，聯合新聞網 · IDC 於 2025 年 12 月的預估",
+            "en": "Economic Daily News via UDN · IDC forecast from December 2025"
+          },
+          "url": "https://udn.com/news/story/7240/9185080",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；中國；美國",
+          "en": "Taiwan; China; United States"
+        },
+        "industries": {
+          "zh": "晶片設計；ASIC；晶圓代工",
+          "en": "Chip design; ASIC; foundry"
+        },
+        "chain": {
+          "zh": "晶片設計至晶圓代工",
+          "en": "Chip design to foundry"
+        },
+        "changes": {
+          "investment": {
+            "zh": "晶創計畫經費 460 億元。",
+            "en": "The chip innovation program has NT$46 billion."
+          },
+          "demand": {
+            "zh": "部長稱 ASIC 需求上升，未給數字。",
+            "en": "The minister said ASIC demand is rising, without figures."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "IC 設計是台灣晶圓代工與封測的訂單來源之一。",
+            "en": "Chip design is one source of orders for Taiwan's foundries and packaging houses."
+          },
+          "timing": {
+            "zh": "12 月 29 日電台專訪。",
+            "en": "Radio interview on December 29."
+          },
+          "unknowns": {
+            "zh": "部長沒有說明排名依據的統計來源與期間，報導也沒有列出中國與台灣的產值。",
+            "en": "The minister did not name the data source or period behind the ranking, and the reports give no output figures for either side."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "晶創計畫經費",
+            "en": "Chip innovation program budget"
+          },
+          "current": 46,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "計畫期間",
+            "en": "Program period"
+          },
+          "owner": {
+            "zh": "台灣經濟部，由鏡週刊報導",
+            "en": "Taiwan MOEA, reported by Mirror Media"
+          },
+          "sourceUrl": "https://www.mirrormedia.mg/story/20261229-181fin-190748",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "政府把資源放在客製化 AI 晶片，這類晶片多半採先進製程與先進封裝，投片與測試需求會落在台灣的晶圓廠與封測廠。對精密電源與量測設備業者而言，值得追問的是晶創計畫有多少經費用於試產與測試設備，以及 ASIC 專案的測試功率規格。部長沒有公布分項預算，目前只有方向。",
+        "en": "The government is backing custom AI chips, which mostly use advanced nodes and packaging, so wafer starts and testing would fall to Taiwan's fabs and test houses. For suppliers of precision power and measurement equipment, worth asking is how much of the program pays for pilot production and test tools, and what test power ASIC projects need. No budget breakdown was given, so only the direction is clear."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "chipmos-expansion-financing",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "南茂簽 240 億元聯貸支應擴產，並入股測試設備服務商捷創科技 7.74%",
+        "en": "ChipMOS secures a NT$24 billion loan for expansion and buys 7.74% of test equipment service firm Jiechuang Technology"
+      },
+      "summary": {
+        "zh": "封測廠南茂 12 月 29 日宣布簽訂 240 億元、七年期聯貸，用於中長期擴產與營運資金，並以 16.8 億元興建自動倉儲大樓。公司同時以 2.278 億元參與捷創科技私募、取得 7.74% 股權，換取機台維修產能的優先使用權；董事長鄭世杰說，記憶體客戶擴廠帶動測試產能需求。",
+        "en": "Packaging and test company ChipMOS said on December 29 that it signed a seven-year, NT$24 billion syndicated loan for capacity expansion and working capital, and will build an automated warehouse for NT$1.68 billion. It is also paying NT$227.8 million for a 7.74% stake in Jiechuang Technology through a private placement, gaining priority access to equipment maintenance capacity. Chairman S.J. Cheng said memory customers' fab expansions are driving demand for test capacity."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "聯貸由土地銀行、台灣銀行、彰化銀行、華南銀行與國泰世華銀行主辦，共八家銀行參與，自首次動用日起算七年。私募認購價每股 134 元，共 170 萬股，比捷創收盤價 170.5 元低約 21.4%。倉儲大樓採租地委建，由豐澤工程承作，金額未稅。",
+            "en": "Land Bank of Taiwan, Bank of Taiwan, Chang Hwa Bank, Hua Nan Bank and Cathay United Bank led the eight-bank loan, which runs seven years from first drawdown. ChipMOS is buying 1.7 million shares at NT$134 each, about 21.4% below Jiechuang's closing price of NT$170.5. The warehouse will be built on leased land by Fengze Engineering, with the price quoted before tax."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "封裝與測試是晶片出貨前的最後一段，測試機、分類機與探針機的可用時間直接決定產能。捷創有逾 20 年測試機台維修經驗，也支援原廠已停產的機型。南茂提到的需求來源，還包括高階混合訊號測試與未來的光通訊測試。",
+            "en": "Packaging and test is the last step before chips ship, and output depends on how many hours testers, handlers and probers can run. Jiechuang has more than 20 years of experience servicing such tools, including models their makers have discontinued. ChipMOS also named high-end mixed-signal testing and future optical communication testing as sources of demand."
+          }
+        }
+      ],
+      "metric": "240 億元",
+      "metricLabel": {
+        "zh": "七年期聯貸額度",
+        "en": "Seven-year syndicated loan"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "科技新報 · 聯貸與倉儲大樓",
+            "en": "TechNews · Loan and warehouse"
+          },
+          "url": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 入股捷創與測試需求",
+            "en": "CNA · Jiechuang stake and test demand"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612290248.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中時新聞網 · 捷創業務與銀行團",
+            "en": "China Times · Jiechuang's business and bank group"
+          },
+          "url": "https://www.chinatimes.com/realtimenews/20261229003806-260410",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "封測；記憶體測試；測試設備維修",
+          "en": "Packaging and test; memory test; test equipment service"
+        },
+        "chain": {
+          "zh": "測試設備至記憶體封裝與測試",
+          "en": "Test equipment to memory packaging and test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "聯貸 240 億元、倉儲大樓 16.8 億元、入股 2.278 億元。",
+            "en": "A NT$24 billion loan, a NT$1.68 billion warehouse and a NT$227.8 million stake."
+          },
+          "demand": {
+            "zh": "公司稱記憶體客戶擴廠帶動測試需求。",
+            "en": "The company says memory customers' expansions are lifting test demand."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "封測廠開始以入股確保機台維修能量。",
+            "en": "A test house is taking equity to secure tool maintenance capacity."
+          },
+          "timing": {
+            "zh": "12 月 29 日董事會通過並公告。",
+            "en": "Approved and disclosed on December 29."
+          },
+          "unknowns": {
+            "zh": "聯貸是可動用額度，不等於資本支出。南茂沒有公布擴產規模、時程或設備採購金額。",
+            "en": "The loan is a borrowing limit, not capital spending. ChipMOS gave no expansion size, schedule or tool budget."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "聯貸額度",
+            "en": "Syndicated loan"
+          },
+          "current": 24,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "七年期",
+            "en": "Seven-year term"
+          },
+          "owner": {
+            "zh": "南茂，由科技新報報導",
+            "en": "ChipMOS, reported by TechNews"
+          },
+          "sourceUrl": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money",
+          "kind": "公司實績，已簽約額度",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "自動倉儲大樓",
+            "en": "Automated warehouse"
+          },
+          "current": 1.68,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-12-29 通過",
+            "en": "Approved Dec 29, 2026"
+          },
+          "owner": {
+            "zh": "南茂，由科技新報報導",
+            "en": "ChipMOS, reported by TechNews"
+          },
+          "sourceUrl": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money",
+          "kind": "規劃估算，未稅",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "入股捷創科技",
+            "en": "Stake in Jiechuang Technology"
+          },
+          "current": 0.2278,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-12-29 通過",
+            "en": "Approved Dec 29, 2026"
+          },
+          "owner": {
+            "zh": "南茂，由中央社報導",
+            "en": "ChipMOS, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612290248.aspx",
+          "kind": "規劃估算，董事會通過",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "封測廠用入股換取維修優先權，表示舊機台的維修與零件供應已經影響產能。對精密電源與量測設備業者而言，值得追問的是南茂停產機型的占比、哪些電源與量測模組需要替換，以及記憶體測試的新機採購時程。公司只公布融資額度，沒有設備預算，還不能換算成訂單。",
+        "en": "Taking a stake in exchange for maintenance priority suggests that upkeep and parts for older tools already affect output. For suppliers of precision power and measurement equipment, worth asking is what share of ChipMOS's fleet is discontinued models, which power and measurement modules need replacing, and when new memory testers will be ordered. The company gave a financing limit but no tool budget, so it cannot be converted into orders."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "goodway-awea-machine-tools",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "工具機廠程泰、亞崴在手訂單 13 億與 18 億元，能見度到 2027 年第二季，螺桿與線軌交期拉長",
+        "en": "Machine tool makers Goodway and Awea hold NT$1.3 billion and NT$1.8 billion of orders into 2Q27 as screw and guideway lead times stretch"
+      },
+      "summary": {
+        "zh": "台灣工具機廠程泰與亞崴 12 月 29 日在法說會表示，在手訂單分別約 13 億元與 18 億元，訂單出貨比大於 1，能見度到 2027 年第二季。需求來自航太、半導體與自動化的高精度加工，程泰的設備也用來生產 AI 伺服器水冷接頭；不過滾珠螺桿與線性滑軌交期拉長，影響出貨時間。",
+        "en": "Taiwanese machine tool makers Goodway and Awea told investors on December 29 that they hold orders of about NT$1.3 billion and NT$1.8 billion, with orders exceeding shipments and visibility into the second quarter of 2027. Demand comes from high-precision machining for aerospace, semiconductors and automation, and Goodway's machines also make liquid cooling connectors for AI servers, but longer lead times for ball screws and linear guideways are affecting deliveries."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "中國仍是集團最大銷售地區，但低階產品價格競爭激烈，程泰改以高階訂單為主。東南亞與印度今年表現較強，程泰的泰國業績優於 2025 年，亞崴今年在越南設立辦公室。程泰的研磨方案用於 AI 機器人諧波減速機鋼輪與航太引擎扣件；汽車業放緩則壓低模具廠的設備需求。",
+            "en": "China is still the group's largest sales region, but low-end price competition is intense and Goodway is concentrating on high-end orders. Southeast Asia and India were stronger this year: Goodway's Thai business is ahead of 2025, and Awea opened an office in Vietnam. Goodway's grinding systems are used for steel gears in robot harmonic reducers and for aerospace engine fasteners, while a slowdown in the car industry is holding back demand from mold makers."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "工具機是半導體設備零組件、散熱接頭與機器人減速機的加工設備，上游關鍵零組件是滾珠螺桿與線性滑軌。上銀 12 月 24 日表示，這兩項產品交期都超過 7 個月，與程泰、亞崴所說的零組件交期拉長一致。",
+            "en": "Machine tools cut parts for chip equipment, cooling connectors and robot reducers, and rely on ball screws and linear guideways as key components. Hiwin said on December 24 that lead times for both exceed seven months, consistent with what Goodway and Awea described."
+          }
+        }
+      ],
+      "metric": "31 億元",
+      "metricLabel": {
+        "zh": "兩家公司在手訂單合計（約）",
+        "en": "Combined order backlog (approx.)"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報，中央社供稿 · 訂單、應用與交期",
+            "en": "Economic Daily News, from CNA · Orders, uses and lead times"
+          },
+          "url": "https://money.udn.com/money/story/5612/9968895",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "財訊快報，Yahoo 刊載 · 在手訂單與海外據點",
+            "en": "Wealth Express via Yahoo · Backlog and overseas sites"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E7%A8%8B%E6%B3%B0-%E4%BA%9E%E5%B4%B4%E8%A8%82%E5%96%AE%E8%83%BD%E8%A6%8B%E5%BA%A6%E7%9C%8B%E8%87%B3%E6%98%8E%E5%B9%B4q2-%E5%9C%A8%E6%89%8B%E8%A8%82%E5%96%AE%E5%88%86%E5%88%A5%E9%81%9413%E5%84%84%E5%92%8C18%E5%84%84%E5%85%83-083044051.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 上銀談零組件交期",
+            "en": "CNA · Hiwin on component lead times"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612240319.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；中國；越南；泰國；美國",
+          "en": "Taiwan; China; Vietnam; Thailand; United States"
+        },
+        "industries": {
+          "zh": "工具機；自動化；半導體設備零組件；散熱",
+          "en": "Machine tools; automation; chip equipment parts; cooling"
+        },
+        "chain": {
+          "zh": "加工設備與零組件至終端工廠自動化",
+          "en": "Machining equipment and components to end-use factory automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "亞崴今年新設越南辦公室，未公布金額。",
+            "en": "Awea opened a Vietnam office this year; no amount was given."
+          },
+          "demand": {
+            "zh": "訂單出貨比大於 1，汽車相關需求較弱。",
+            "en": "Orders exceed shipments; car-related demand is weaker."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "訂單反映半導體、伺服器散熱與機器人零件的加工需求。",
+            "en": "The orders reflect machining demand for chip equipment, server cooling and robot parts."
+          },
+          "timing": {
+            "zh": "12 月 29 日線上法說會。",
+            "en": "Online investor conference on December 29."
+          },
+          "unknowns": {
+            "zh": "兩家公司沒有公布各應用的訂單比重，也沒有說明螺桿與線軌的交期延長多久。",
+            "en": "Neither company broke down orders by use or said how much longer screw and guideway lead times have become."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "亞崴在手訂單（約）",
+            "en": "Awea order backlog (approx.)"
+          },
+          "current": 1.8,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "截至 2026 年 12 月",
+            "en": "As of December 2026"
+          },
+          "owner": {
+            "zh": "亞崴，由經濟日報刊載",
+            "en": "Awea, carried by the Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9968895",
+          "kind": "公司實績，約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "程泰在手訂單（約）",
+            "en": "Goodway order backlog (approx.)"
+          },
+          "current": 1.3,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "截至 2026 年 12 月",
+            "en": "As of December 2026"
+          },
+          "owner": {
+            "zh": "程泰，由經濟日報刊載",
+            "en": "Goodway, carried by the Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9968895",
+          "kind": "公司實績，約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "工具機訂單延伸到第二季，但滾珠螺桿與線性滑軌卡住交期，半導體設備的機構件可能受同一瓶頸影響。對精密電源與量測設備業者而言，值得追問的是自家機構件供應商是否也在等這兩項零件，以及水冷接頭的加工產能夠不夠。公司沒有拆分半導體訂單，無法判斷需求規模。",
+        "en": "Machine tool orders reach into the second quarter, but ball screws and guideways are slowing deliveries, and mechanical parts for chip tools may face the same bottleneck. For suppliers of precision power and measurement equipment, worth asking is whether their own mechanical suppliers are waiting for these parts and whether machining capacity for cooling connectors is sufficient. Semiconductor orders are not broken out, so their size is unknown."
+      }
+    },
+    {
+      "id": 10,
+      "topic": "academia-sinica-2027-forecast",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "中研院估台灣 2027 年經濟成長 7.16%，稱美國晶片管制可能使部分 AI 伺服器訂單延後",
+        "en": "Academia Sinica sees Taiwan growing 7.16% in 2027 and says U.S. chip controls may delay some AI server orders"
+      },
+      "summary": {
+        "zh": "中研院經濟所 12 月 29 日把台灣 2026 年經濟成長預測由 10.16% 上修到 13.62%，並預估 2027 年成長 7.16%，高於央行的 7.08% 與主計總處的 6.51%。研究團隊認為美國晶片出口管制整體影響中性，但 AI 伺服器、機櫃、電路板、散熱與電源供應商可能因海外訂單延後而偏負面。",
+        "en": "Academia Sinica on December 29 raised its forecast for Taiwan's 2026 growth to 13.62% from 10.16% and projected 7.16% for 2027, above the central bank's 7.08% and the statistics agency's 6.51%. Its researchers see U.S. chip export controls as neutral overall, but slightly negative for makers of AI servers, racks, circuit boards, cooling and power supplies because overseas orders could be delayed."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "2027 年實質出口估成長 13.25%，低於 2026 年的 24.44%；民間投資成長由 15.39% 降到 6.75%。各季成長率依序為 10.15%、7.33%、5.68% 與 5.82%，上半年高於下半年。消費者物價估漲 2.04%，是主要機構中最高。",
+            "en": "Real exports are forecast to grow 13.25% in 2027, down from 24.44% in 2026, and private investment growth is seen slowing from 15.39% to 6.75%. Quarterly growth is put at 10.15%, 7.33%, 5.68% and 5.82%, stronger in the first half than the second. Consumer prices are forecast to rise 2.04%, the highest among major forecasters."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "台灣出口高度依賴 AI 伺服器與晶片。報告引用彭博共識與經濟學人智庫資料，微軟、Alphabet、亞馬遜、Meta 與甲骨文 2027 年資本支出合計約 1.094 兆美元，年增 40.3%，低於 2026 年估計的 92.1%。研究員林常青說，供電、電網與地方許可可能延後資料中心啟用與伺服器交貨，AI 投資能否回收則是最大的不確定因素。先進製程、先進封裝與測試的影響評為中性偏正面。",
+            "en": "Taiwan's exports depend heavily on AI servers and chips. Citing Bloomberg consensus and EIU data, the report puts 2027 capital spending by Microsoft, Alphabet, Amazon, Meta and Oracle at about US$1.094 trillion, up 40.3%, after an estimated 92.1% in 2026. Researcher Lin Chang-ching said power supply, grid work and local permits could delay data center openings and server deliveries, and that the biggest uncertainty is whether AI investment pays off. The effect on advanced nodes, advanced packaging and test is rated neutral to positive."
+          }
+        }
+      ],
+      "metric": "7.16%",
+      "metricLabel": {
+        "zh": "2027 年台灣經濟成長預測",
+        "en": "Forecast 2027 growth for Taiwan"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 經濟成長與物價預測",
+            "en": "CNA · Growth and price forecasts"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612290099.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "科技報橘 · 各產業影響評估與雲端資本支出",
+            "en": "TechOrange · Impact by industry and cloud capital spending"
+          },
+          "url": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "AI 伺服器；電源供應；散熱；先進封裝；總體經濟預測",
+          "en": "AI servers; power supplies; cooling; advanced packaging; economic forecasts"
+        },
+        "chain": {
+          "zh": "先進封裝、AI 伺服器與電源至資料中心；景氣預測",
+          "en": "Advanced packaging, AI servers and power to data centers; economic forecast"
+        },
+        "changes": {
+          "investment": {
+            "zh": "2027 年民間投資估成長 6.75%。",
+            "en": "Private investment is forecast to grow 6.75% in 2027."
+          },
+          "demand": {
+            "zh": "2027 年實質出口估成長 13.25%。",
+            "en": "Real exports are forecast to grow 13.25% in 2027."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "報告逐一評估出口管制對台灣電子供應鏈各環節的影響。",
+            "en": "The report assesses how export controls affect each part of Taiwan's electronics supply chain."
+          },
+          "timing": {
+            "zh": "12 月 29 日發布。",
+            "en": "Released on December 29."
+          },
+          "unknowns": {
+            "zh": "產業影響是研究團隊依既有基準所做的推論，不是各產業的成長預測，也沒有量化訂單延後的金額。",
+            "en": "The industry assessments are inferences from the institute's baseline, not growth forecasts for each sector, and delayed orders are not quantified."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年經濟成長率",
+            "en": "2027 GDP growth"
+          },
+          "current": 0.0716,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "中研院經濟所，由中央社報導",
+            "en": "Academia Sinica, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612290099.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "2027 年實質出口成長率",
+            "en": "2027 real export growth"
+          },
+          "current": 0.1325,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "中研院經濟所，由中央社報導",
+            "en": "Academia Sinica, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612290099.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": 0.2444,
+          "basePeriod": {
+            "zh": "2026 年預估",
+            "en": "2026 estimate"
+          },
+          "reportedRate": null,
+          "baseStatus": "2026 年為同一機構預估值。"
+        },
+        {
+          "name": {
+            "zh": "2027 年民間投資成長率",
+            "en": "2027 private investment growth"
+          },
+          "current": 0.0675,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "中研院經濟所，由中央社報導",
+            "en": "Academia Sinica, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612290099.aspx",
+          "kind": "預測",
+          "comparison": "無",
+          "base": 0.1539,
+          "basePeriod": {
+            "zh": "2026 年預估",
+            "en": "2026 estimate"
+          },
+          "reportedRate": null,
+          "baseStatus": "2026 年為同一機構預估值。"
+        },
+        {
+          "name": {
+            "zh": "2026 年經濟成長率",
+            "en": "2026 GDP growth"
+          },
+          "current": 0.1362,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "中研院經濟所，由中央社報導",
+            "en": "Academia Sinica, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612290099.aspx",
+          "kind": "預測",
+          "comparison": "預測修訂",
+          "base": 0.1016,
+          "basePeriod": {
+            "zh": "2026 年 7 月預測",
+            "en": "July 2026 forecast"
+          },
+          "reportedRate": null,
+          "baseStatus": "同一機構前次預測。"
+        },
+        {
+          "name": {
+            "zh": "五大雲端業者資本支出",
+            "en": "Capital spending by five cloud providers"
+          },
+          "current": 1094,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "彭博共識與 EIU，由科技報橘報導",
+            "en": "Bloomberg consensus and EIU, reported by TechOrange"
+          },
+          "sourceUrl": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/",
+          "kind": "預測",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.403,
+          "baseStatus": "報導未列 2026 年金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "報告把電源、散熱與機櫃列為可能因訂單延後而受壓的環節，先進封裝與測試則偏正面，同一家供應商的不同產品線可能走向不同。對精密電源與量測設備業者而言，值得追問的是伺服器電源客戶的交期有沒有改動，以及封裝測試端是否提前拉貨。這是研究推論，沒有訂單數據支持，仍需向客戶確認。",
+        "en": "The report lists power supplies, cooling and racks as exposed to delayed orders while advanced packaging and test lean positive, so product lines at one supplier could diverge. For suppliers of precision power and measurement equipment, worth asking is whether server power customers have changed delivery dates and whether packaging and test buyers are pulling orders forward. This is research inference without order data, so it needs checking with customers."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "同樣是記憶體，DRAM 還在漲，NAND 為什麼先跌？",
+        "en": "Why is NAND falling first while DRAM still rises?"
+      },
+      "text": {
+        "zh": "差別主要在供給去向。DRAM 廠把產能轉去做 HBM，一般型 DRAM 的供給因此受限；NAND 沒有類似的出口，消費級 SSD、手機與 PC 需求又疲弱，只剩企業級 SSD 撐住價格。集邦因此認為 NAND 在 2027 年全年供過於求。",
+        "en": "The difference lies mainly in where supply goes. DRAM makers are moving capacity to HBM, which limits conventional DRAM. NAND has no similar outlet, and demand from client SSDs, phones and PCs is weak, leaving enterprise SSDs as the only product holding its price. TrendForce therefore sees NAND oversupplied throughout 2027."
+      }
+    },
+    {
+      "id": 4,
+      "question": {
+        "zh": "長鑫存儲除名後，就能自由購買美國設備了嗎？",
+        "en": "Can CXMT now buy U.S. tools freely?"
+      },
+      "text": {
+        "zh": "不能。國防部名單和商務部的設備出口管制是兩套制度，這次只動了前者。國防部也說明，除名是為了遵守法院對程序的判決，並保留以其他理由重新列名的權力。",
+        "en": "No. The Pentagon list and the Commerce Department's tool export controls are separate systems, and only the first has changed. The Pentagon also said it acted to comply with a court ruling on procedure and kept the right to relist the company on other grounds."
+      }
+    },
+    {
+      "id": 6,
+      "question": {
+        "zh": "12.8 Tbps 為什麼不能只靠提高單一通道的速度？",
+        "en": "Why can't 12.8 Tbps come from faster channels alone?"
+      },
+      "text": {
+        "zh": "因為單一通道目前約 200Gbps，正往 400Gbps 推進，要達到 12.8 Tbps 仍需要數十個通道並行。通道越多，光纖就越密，封裝對位、雷射功率與光損耗都更難控制，所以經濟部把光纖封裝密度與高功率雷射列為主要瓶頸。",
+        "en": "A single channel runs at about 200 Gbps today and is moving toward 400 Gbps, so 12.8 Tbps still needs dozens of channels in parallel. More channels mean denser fiber, and alignment, laser power and optical loss all become harder to control, which is why the ministry lists fiber packaging density and high-power lasers among the main hurdles."
+      }
+    }
+  ],
+  "context": [
+    {
+      "title": {
+        "zh": "美國晶片出口管制法即將生效",
+        "en": "U.S. chip export law about to take effect"
+      },
+      "text": {
+        "zh": "《出口管制現代化法案》未經川普簽署，1 月初自動成為法律，媒體對日期有 1 月 1 日與 1 月 2 日兩種說法。依中研院整理，先進晶片許可自生效日適用，遠端算力規則 60 天內訂定，關鍵設備與維修清單 90 天內提出、規則 150 天內訂定。",
+        "en": "The Export Controls Modernization Act becomes law without Trump's signature in early January; outlets differ between January 1 and January 2. According to Academia Sinica, licensing for advanced chips applies from enactment, remote computing rules are due within 60 days, and a list of key tools and servicing within 90 days, with rules within 150 days."
+      }
+    },
+    {
+      "title": {
+        "zh": "集邦先前下修 AI 伺服器出貨預估",
+        "en": "TrendForce's earlier cut to AI server shipments"
+      },
+      "text": {
+        "zh": "集邦 12 月 23 日把 2027 年全球 AI 伺服器出貨成長率下修到 28% 至 29%，並預估 2028 年放緩至約 8%，理由是美國出口管制與零組件供應不均。HBM、處理器、載板與高階 MLCC 仍然短缺。",
+        "en": "On December 23 TrendForce cut its forecast for 2027 global AI server shipment growth to 28% to 29% and put 2028 at about 8%, citing U.S. export controls and uneven component supply. HBM, processors, substrates and high-end MLCCs remain short."
+      }
+    }
+  ],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "記憶體價格與中研院數字都是預測。鴻海與英業達的金額來自公司公告，但兩家都沒有公布產能與投產時間，英業達也沒有說明 2.2 億美元以外的原有預算。長鑫除名對台灣記憶體廠的影響是媒體分析。IC 設計排名由經濟部長口頭說明，沒有附上數據。",
+    "en": "Memory prices and the Academia Sinica figures are forecasts. The Foxconn and Inventec amounts come from company filings, but neither gave capacity or start dates, and Inventec did not disclose its budget beyond the US$220 million. The effect of CXMT's removal on Taiwan's memory makers is media analysis. The chip design ranking was stated verbally by the economy minister without supporting data."
+  }
+}
