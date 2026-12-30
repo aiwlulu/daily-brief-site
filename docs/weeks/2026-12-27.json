@@ -1,9 +1,9 @@
 {
   "weekStart": "2026-12-27",
-  "generatedAt": "2026-12-29T11:57:21Z",
+  "generatedAt": "2026-12-30T11:56:49.000Z",
   "throughline": {
-    "zh": "美國晶片出口管制法 1 月初生效，新加坡起訴 Megaspeed，美國國防部則把長鑫存儲移出名單；供應鏈仍在擴產，台達電、鴻海分別加碼泰國與越南，但集邦預估 NAND 合約價第一季轉跌。",
-    "en": "The U.S. chip export law takes effect in early January, Singapore charged Megaspeed, and the Pentagon took CXMT off its military company list. The supply chain kept expanding, with Delta and Foxconn adding to Thailand and Vietnam, but TrendForce expects NAND contract prices to fall in the first quarter."
+    "zh": "美國晶片出口管制法 1 月初生效，新加坡起訴 Megaspeed；東南亞的投資與晶片貿易持續擴大，但集邦預估 NAND 合約價第一季轉跌，台灣製造業也預期 2027 年上半年利潤率下滑。",
+    "en": "The U.S. chip export law takes effect in early January and Singapore charged Megaspeed. Investment and chip trade kept expanding in Southeast Asia, but TrendForce expects NAND contract prices to fall in the first quarter and Taiwanese manufacturers expect lower margins in the first half of 2027."
   },
   "highlights": [
     {
@@ -44,12 +44,12 @@
       "id": "southeast-asia-investment-and-power",
       "category": "global",
       "title": {
-        "zh": "台達電、鴻海加碼泰越，泰國 11 月產出年增 7.66%",
-        "en": "Delta and Foxconn add to Thailand and Vietnam as Thai output rises 7.66%"
+        "zh": "台達電、鴻海加碼泰越，菲律賓晶片出口年增 77.2%",
+        "en": "Delta and Foxconn add to Thailand and Vietnam as Philippine chip exports jump 77.2%"
       },
       "summary": {
-        "zh": "泰國核准台達電子公司逾 136 億泰銖擴產 AI 伺服器電源，鴻海增資越南充電與儲能設備子公司 3.7 億美元，胡志明市與海防的外資也大增。泰國 11 月製造業產出年增 7.66%，光收發模組帶動通訊設備增 78.26%；馬來西亞國能發包 275kV 開關站供應柔佛資料中心。",
-        "en": "Thailand approved a Delta expansion of more than THB 13.6 billion for AI server power, Foxconn is putting US$370 million into a Vietnam unit that makes charging and storage equipment, and foreign investment surged in Ho Chi Minh City and Hai Phong. Thai factory output rose 7.66% in November, with optical transceivers lifting communication equipment 78.26%, and Malaysia's TNB awarded a 275kV switching station for a Johor data center."
+        "zh": "泰國核准台達電子公司逾 136 億泰銖擴產 AI 伺服器電源，鴻海增資越南充電與儲能設備子公司 3.7 億美元，北寧工業區全年登記資本約 17.29 億美元。菲律賓 11 月半導體出口年增 77.2%，泰國製造業產出年增 7.66%，但泰國經常帳逆差達 75 億美元創新高；峇淡島一處資料中心工地發生邊坡崩塌。",
+        "en": "Thailand approved a Delta expansion of more than THB 13.6 billion for AI server power, Foxconn is putting US$370 million into a Vietnam unit that makes charging and storage equipment, and Bac Ninh's industrial parks registered about US$1.729 billion in 2026. Philippine chip exports rose 77.2% and Thai factory output 7.66% in November, but Thailand posted a record US$7.5 billion current account deficit, and a slope collapsed at a data center site in Batam."
       },
       "references": [
         {
@@ -63,6 +63,26 @@
         {
           "date": "2026-12-30",
           "storyId": 3
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 2
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 5
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 8
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 9
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 7
         },
         {
           "date": "2026-12-29",
@@ -136,17 +156,25 @@
       "id": "taiwan-ai-exports-and-construction",
       "category": "taiwan",
       "title": {
-        "zh": "台灣對美出口超越中國，中研院估 2027 年成長 7.16%",
-        "en": "Taiwan passes China in U.S. imports; Academia Sinica sees 7.16% growth in 2027"
+        "zh": "台灣出口熱度延續，79.9% 製造業者預期供應鏈或資金風險",
+        "en": "Taiwan's export boom continues, but 79.9% of manufacturers expect supply or cash-flow risks"
       },
       "summary": {
-        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國；台灣 11 月景氣連 12 紅，中研院估 2027 年成長 7.16%，但提醒部分 AI 伺服器訂單可能延後。英業達加碼休士頓廠 2.2 億美元，五家無塵室工程商在手訂單逾 1 兆元；新加坡 11 月精密工程產出年增 54.7%。",
-        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years. Taiwan's business signal was red for a record 12th month, and Academia Sinica forecasts 7.16% growth in 2027 but warns that some AI server orders could slip. Inventec is adding US$220 million in Houston, five cleanroom builders hold more than NT$1 trillion of orders, and Singapore's precision engineering output rose 54.7% in November."
+        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國，中研院估台灣 2027 年成長 7.16%。不過中經院調查顯示製造業預期 2027 年上半年利潤率下滑，DIGITIMES 也估全球伺服器出貨成長由 14.4% 放緩至 9.6%。",
+        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years, and Academia Sinica forecasts 7.16% growth for Taiwan in 2027. But a CIER survey shows manufacturers expect lower margins in the first half of 2027, and DIGITIMES sees global server shipment growth slowing from 14.4% to 9.6%."
       },
       "references": [
         {
           "date": "2026-12-28",
           "storyId": 2
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 1
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 3
         },
         {
           "date": "2026-12-30",
@@ -175,6 +203,10 @@
         {
           "date": "2026-12-30",
           "storyId": 9
+        },
+        {
+          "date": "2026-12-31",
+          "storyId": 10
         }
       ]
     },
@@ -182,20 +214,28 @@
       "id": "boards-and-packaging-materials",
       "category": "tech",
       "title": {
-        "zh": "台積電傳為 CoPoS 選設備，台灣訂下矽光子與 IC 設計目標",
-        "en": "TSMC said to pick CoPoS tools; Taiwan sets silicon photonics and chip design goals"
+        "zh": "Google AI 晶片產量傳追上輝達，台積電為 CoPoS 選設備",
+        "en": "Google's AI chip output said to near Nvidia's; TSMC reportedly choosing CoPoS tools"
       },
       "summary": {
-        "zh": "韓媒報導台積電正為面板級封裝 CoPoS 挑選設備，業界預期 2028 年前後量產。經濟部目標 2029 年完成 12.8 Tbps 矽光子模組，並在 2030 年讓 IC 設計重返全球第二；台商電路板產值 2026 年估 1 兆 2269 億元，華新科 2027 年電阻與 MLCC 產能各增 10%。",
-        "en": "Korean media reported that TSMC is choosing tools for CoPoS panel-level packaging, with mass production expected around 2028. Taiwan's economy ministry aims for a 12.8 Tbps silicon photonics module by 2029 and a return to second place in chip design by 2030. Taiwanese circuit board output is estimated at NT$1.2269 trillion in 2026, and Walsin plans 10% more resistor and MLCC capacity in 2027."
+        "zh": "路透報導，Google 預期 2027 年委由台積電等代工的 AI 晶片產量與輝達大致相當；韓媒則稱台積電正為面板級封裝 CoPoS 挑選設備。經濟部訂下 2029 年完成 12.8 Tbps 矽光子模組的目標，昇陽半導體因設備交期把年底再生晶圓月產能目標降到約 110 萬片。",
+        "en": "Reuters reported that Google expects its 2027 AI chip output at TSMC and other foundries to roughly match Nvidia's, and Korean media said TSMC is choosing tools for CoPoS panel-level packaging. Taiwan's economy ministry aims for a 12.8 Tbps silicon photonics module by 2029, and Phoenix Silicon cut its year-end reclaimed wafer target to about 1.1 million a month because of tool delivery delays."
       },
       "references": [
+        {
+          "date": "2026-12-31",
+          "storyId": 4
+        },
         {
           "date": "2026-12-29",
           "storyId": 5
         },
         {
           "date": "2026-12-30",
+          "storyId": 6
+        },
+        {
+          "date": "2026-12-31",
           "storyId": 6
         },
         {

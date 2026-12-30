@@ -1,0 +1,2144 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T11:56:49.000Z",
+  "coverage": {
+    "focus": {
+      "zh": "台灣製造業成本與資金調查、菲律賓與泰國科技貿易、伺服器與 AI 晶片出貨預測、再生晶圓產能、東南亞資料中心與半導體投資",
+      "en": "A survey of costs and cash flow in Taiwanese manufacturing, tech trade in the Philippines and Thailand, server and AI chip forecasts, reclaimed wafer capacity, and data center and chip investment in Southeast Asia"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "AI 相關貿易持續放大，但成本與瓶頸也更明顯：菲律賓 11 月半導體出口年增 77.2%，泰國經常帳逆差達 75 億美元創新高；中經院調查有 79.9% 的台灣製造業者預期供應鏈或資金風險，DIGITIMES 也估 2027 年伺服器出貨成長放緩至 9.6%。",
+    "en": "AI-related trade keeps growing, but costs and bottlenecks are showing more clearly. Philippine chip exports rose 77.2% in November and Thailand posted a record US$7.5 billion current account deficit, while 79.9% of Taiwanese manufacturers in a CIER survey expect supply-chain or cash-flow risks and DIGITIMES sees server shipment growth slowing to 9.6% in 2027."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "台灣製造業估 2027 年上半年利潤率轉降，79.9% 預期有供應鏈或資金風險。",
+        "en": "Taiwanese manufacturers expect margins to fall in 1H27, and 79.9% see supply-chain or cash-flow risks."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "菲律賓 11 月半導體出口年增 77.2% 至 57.2 億美元，晶片進口增至逾 3 倍。",
+        "en": "Philippine chip exports rose 77.2% to US$5.72 billion in November as chip imports more than tripled."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "DIGITIMES 估 2027 年全球伺服器出貨成長 9.6%，低於 2026 年的 14.4%。",
+        "en": "DIGITIMES forecasts 9.6% growth in global server shipments in 2027, down from 14.4% in 2026."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "路透報導，Google 預期 2027 年 AI 晶片產量與輝達大致相當，由台積電等廠代工。",
+        "en": "Google expects its 2027 AI chip output at TSMC and others to roughly match Nvidia's, Reuters reports."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "泰國 11 月經常帳逆差 75 億美元創新高，AI 與資料中心進口是原因之一。",
+        "en": "Thailand's current account deficit hit a record US$7.5 billion in November, partly on AI and data center imports."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "cier-manufacturing-outlook-1h27",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "中經院：台灣製造業估 2027 年上半年利潤率轉降，79.9% 預期面臨供應鏈或資金風險",
+        "en": "Taiwan manufacturers expect margins to fall in 1H27, and 79.9% see supply-chain or cash-flow risks, CIER survey finds"
+      },
+      "summary": {
+        "zh": "中華經濟研究院 12 月 30 日公布半年度營運展望調查，製造業對 2027 年上半年利潤率的擴散指數由 53.1% 降到 48%，由擴張轉為緊縮；79.9% 的製造業者預期會遇到供應鏈或資金周轉風險。主因是進貨漲得比售價快：業者估計上半年採購價再漲 2.0%，售價只漲 0.6%。",
+        "en": "The Chung-Hua Institution for Economic Research (CIER) said on December 30 that its diffusion index for manufacturers' profit margins in the first half of 2027 fell to 48% from 53.1%, moving into contraction, while 79.9% of manufacturers expect supply-chain or cash-flow risks. Input costs are outrunning selling prices: firms expect purchase prices to rise another 2.0% and selling prices only 0.6%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "2026 年下半年，製造業採購價平均上漲 7.8%，售價平均上漲 3.5%，差距 4.3 個百分點；營運狀況擴散指數由上半年的 64.1% 降到 61.0%，對明年上半年的預期再降到 54.6%，仍屬擴張。擔心風險的業者中，56.8% 認為採購價居高而售價跟不上，44.7% 擔心關鍵材料缺貨、配給或交期拉長，31.7% 擔心客戶放緩下單。電子暨光學業有 40% 回報交期拉長，這些業者平均延長 36.7%。",
+            "en": "In the second half of 2026, purchase prices rose 7.8% on average and selling prices 3.5%, a gap of 4.3 percentage points. The operating conditions index slipped to 61.0% from 64.1% in the first half and is expected to ease to 54.6% in the first half of 2027, still in expansion. Among firms expecting risks, 56.8% cited high purchase prices they cannot pass on, 44.7% shortages, rationing or longer lead times for key materials, and 31.7% slower customer orders. In electronics and optics, 40% reported longer lead times, with an average increase of 36.7%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "中經院指出，訂單集中在 AI 與半導體核心供應鏈，以及伺服器、散熱、電源設備、廠務工程與高階零組件；電路板、IC 載板與部分關鍵零組件缺貨，則推高價格、拉長交期。對資料中心與算力投資，28.1% 的製造業者認為過熱，高於 2025 年底的 25.7%，認為正常或尚可接受的比率由 52.3% 降到 38.6%。院長連賢明說，第一季要看美國出口管制細節，第二季要看大型雲端業者是否縮減資本支出，小型業者受到的衝擊可能較大。",
+            "en": "CIER said orders are concentrated in core AI and semiconductor supply chains, along with servers, cooling, power equipment, factory engineering and high-end components, while shortages of circuit boards, IC substrates and some key parts are raising prices and stretching lead times. On data center and computing investment, 28.1% of manufacturers now call it overheated, up from 25.7% at the end of 2025, and those who see it as normal or acceptable fell to 38.6% from 52.3%. CIER president Lien Hsien-ming said the points to watch are details of U.S. export controls in the first quarter and whether large cloud providers cut spending in the second, with smaller firms likely to be hit harder."
+          }
+        }
+      ],
+      "metric": "79.9%",
+      "metricLabel": {
+        "zh": "預期明年上半年有供應鏈或資金風險的製造業者",
+        "en": "Manufacturers expecting supply-chain or cash-flow risks in 1H27"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 利潤率與供應鏈風險",
+            "en": "CNA · Margins and supply-chain risks"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612300195.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由財經 · 價格與營運指數",
+            "en": "Liberty Times · Price and operating indexes"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5688131",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "MoneyDJ · AI 投資看法",
+            "en": "MoneyDJ · Views on AI investment"
+          },
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b6a5aaea-5b67-4078-bca5-ec8d392f63d7",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "NOWnews · 交期與資金壓力",
+            "en": "NOWnews · Lead times and working capital"
+          },
+          "url": "https://www.nownews.com/news/6904935",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-30",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "AI 半導體；伺服器；散熱；電源；載板",
+          "en": "AI semiconductors; servers; cooling; power supplies; substrates"
+        },
+        "chain": {
+          "zh": "零組件與載板至伺服器及工廠自動化",
+          "en": "Components and substrates to servers and factory automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "56.6% 的製造業者已投資或規劃投資，未公布金額。",
+            "en": "56.6% of manufacturers have invested or plan to; no amounts were given."
+          },
+          "demand": {
+            "zh": "營運展望指數降到 54.6%，擴張放緩。",
+            "en": "The operating outlook index eased to 54.6%, a slower expansion."
+          },
+          "fdi": {
+            "zh": "調查未涵蓋外資金額。",
+            "en": "The survey does not cover foreign investment."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "調查涵蓋台灣製造業的成本、交期與資金狀況。",
+            "en": "The survey covers costs, lead times and cash flow across Taiwanese manufacturing."
+          },
+          "timing": {
+            "zh": "12 月 30 日公布，展望期間為 2027 年上半年。",
+            "en": "Published on December 30, covering the first half of 2027."
+          },
+          "unknowns": {
+            "zh": "擴散指數反映看升與看降業者的比率，不是利潤率本身；報導也沒有按公司規模或產品別列出利潤率變化。",
+            "en": "A diffusion index measures how many firms expect a rise or fall, not the margin itself, and the reports give no margin change by company size or product."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "預期面臨供應鏈或資金風險的製造業者",
+            "en": "Manufacturers expecting supply-chain or cash-flow risks"
+          },
+          "current": 0.799,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年上半年",
+            "en": "First half of 2027"
+          },
+          "owner": {
+            "zh": "中經院調查，由中央社報導",
+            "en": "CIER survey, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300195.aspx",
+          "kind": "媒體引述，問卷調查",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "利潤率展望擴散指數",
+            "en": "Profit margin outlook diffusion index"
+          },
+          "current": 0.48,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年上半年",
+            "en": "First half of 2027"
+          },
+          "owner": {
+            "zh": "中經院調查，由中央社報導",
+            "en": "CIER survey, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300195.aspx",
+          "kind": "預測，問卷調查",
+          "comparison": "無",
+          "base": 0.531,
+          "basePeriod": {
+            "zh": "前次調查",
+            "en": "Previous survey"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "營運狀況展望擴散指數",
+            "en": "Operating outlook diffusion index"
+          },
+          "current": 0.546,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年上半年",
+            "en": "First half of 2027"
+          },
+          "owner": {
+            "zh": "中經院調查，由中央社報導",
+            "en": "CIER survey, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300195.aspx",
+          "kind": "預測，問卷調查",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "採購價格預期漲幅",
+            "en": "Expected rise in purchase prices"
+          },
+          "current": 0.02,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年上半年",
+            "en": "First half of 2027"
+          },
+          "owner": {
+            "zh": "中經院調查，由中央社報導",
+            "en": "CIER survey, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300195.aspx",
+          "kind": "預測，較 2026 年下半年平均",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "銷售價格預期漲幅",
+            "en": "Expected rise in selling prices"
+          },
+          "current": 0.006,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年上半年",
+            "en": "First half of 2027"
+          },
+          "owner": {
+            "zh": "中經院調查，由中央社報導",
+            "en": "CIER survey, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300195.aspx",
+          "kind": "預測，較 2026 年下半年平均",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "採購價格平均漲幅",
+            "en": "Average rise in purchase prices"
+          },
+          "current": 0.078,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年下半年",
+            "en": "Second half of 2026"
+          },
+          "owner": {
+            "zh": "中經院調查，由自由財經報導",
+            "en": "CIER survey, reported by Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5688131",
+          "kind": "媒體引述，問卷調查",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "銷售價格平均漲幅",
+            "en": "Average rise in selling prices"
+          },
+          "current": 0.035,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年下半年",
+            "en": "Second half of 2026"
+          },
+          "owner": {
+            "zh": "中經院調查，由自由財經報導",
+            "en": "CIER survey, reported by Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5688131",
+          "kind": "媒體引述，問卷調查",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "認為資料中心與算力投資過熱的製造業者",
+            "en": "Manufacturers calling data center investment overheated"
+          },
+          "current": 0.281,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年底",
+            "en": "End of 2026"
+          },
+          "owner": {
+            "zh": "中經院調查，由中央社報導",
+            "en": "CIER survey, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300195.aspx",
+          "kind": "媒體引述，問卷調查",
+          "comparison": "無",
+          "base": 0.257,
+          "basePeriod": {
+            "zh": "2025 年底",
+            "en": "End of 2025"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出基期數值。"
+        }
+      ],
+      "ceoView": {
+        "zh": "調查顯示載板、電路板與關鍵零組件缺貨仍在推高成本，回報交期延長的電子業者平均拉長 36.7%。對精密電源與量測設備業者而言，值得追問的是自家功率元件與電路板的交期是否同步延長，以及台灣設備客戶會不會因資金壓力延後驗收或付款。調查沒有依產品別拆分，還看不出設備採購是否已經放慢。",
+        "en": "Shortages of substrates, circuit boards and key parts are still raising costs, and electronics firms reporting longer lead times put the average increase at 36.7%. For suppliers of precision power and measurement equipment, worth asking is whether their own power devices and boards face the same delays, and whether cash pressure could lead Taiwanese tool customers to postpone acceptance or payment. The survey is not broken down by product, so it does not show whether equipment buying has slowed."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "philippines-november-trade",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "菲律賓 11 月半導體出口年增 77.2% 至 57.2 億美元，晶片進口增至逾 3 倍，貿易逆差擴大到 69 億美元",
+        "en": "Philippine chip exports rise 77.2% to US$5.72 billion in November, but chip imports more than triple and the trade gap widens to US$6.9 billion"
+      },
+      "summary": {
+        "zh": "菲律賓統計局 12 月 29 日公布，11 月出口年增 36.2% 至 94.4 億美元，其中半導體出口年增 77.2% 至 57.2 億美元。進口年增 50.0% 至 163.4 億美元，半導體進口達 67 億美元、為去年同月的 3 倍多，使貿易逆差擴大 74.2% 至 69 億美元。",
+        "en": "The Philippine Statistics Authority said on December 29 that November exports rose 36.2% from a year earlier to US$9.44 billion, including a 77.2% jump in semiconductor exports to US$5.72 billion. Imports climbed 50.0% to US$16.34 billion as chip imports more than tripled to US$6.7 billion, widening the trade deficit 74.2% to US$6.9 billion."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "電子產品占 11 月出口的 72.7%，金額 68.6 億美元、年增 63.3%；電子產品進口 75.8 億美元，占進口 46.4%，比去年同月多 46.4 億美元。最大出口市場是美國，金額 21.8 億美元、年增 86.9%；對越南出口 16.8 億美元，一年前只有約 1 億美元。進口來源以南韓的 44.1 億美元最多，中國 42.8 億美元居次。累計前 11 月出口 941.5 億美元、年增 21.6%，為 1991 年有統計以來同期最高，半導體占 464.2 億美元。",
+            "en": "Electronics made up 72.7% of November exports at US$6.86 billion, up 63.3%. Electronics imports were US$7.58 billion, or 46.4% of the total, and US$4.64 billion more than a year earlier. The United States was the largest market at US$2.18 billion, up 86.9%, while exports to Vietnam reached US$1.68 billion from about US$100 million. South Korea was the largest supplier at US$4.41 billion, followed by China at US$4.28 billion. Exports for the first 11 months rose 21.6% to US$94.15 billion, the highest for the period since the series began in 1991, with semiconductors at US$46.42 billion."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "菲律賓的半導體業以封裝與測試為主，要先進口晶片與材料，加工後再出口，所以進出口會一起放大。原物料與中間財占 11 月進口的 49.7%，資本財占 22.9%。中央社引述分析師說法，半導體進口增速高於出口，代表菲律賓從 AI 熱潮得到的淨貿易收益較少；當地銀行 Chinabank 也提醒，美國新的晶片出口管制可能影響晶片需求。",
+            "en": "The Philippine chip industry centers on assembly and test, importing dies and materials and exporting finished parts, so imports and exports tend to grow together. Raw materials and intermediate goods were 49.7% of November imports and capital goods 22.9%. Analysts cited by CNA said chip imports growing faster than exports suggest the country is getting less net trade benefit from the AI boom, and Chinabank cautioned that new U.S. chip export controls could weigh on demand."
+          }
+        }
+      ],
+      "metric": "57.2 億美元",
+      "metricLabel": {
+        "zh": "11 月半導體出口",
+        "en": "November semiconductor exports"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "菲律賓統計局 · 11 月商品貿易統計",
+            "en": "Philippine Statistics Authority · November merchandise trade"
+          },
+          "url": "https://psa.gov.ph/statistics/export-import/monthly",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "馬尼拉公報 · 半導體出口與市場",
+            "en": "Manila Bulletin · Chip exports and markets"
+          },
+          "url": "https://mb.com.ph/2026/12/29/philippine-exports-hit-record-942-billion-at-end-november-as-dti-eyes-historic-100-billion-milestone",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 半導體進口",
+            "en": "CNA · Chip imports"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612303004.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "菲律賓每日詢問者報 · 銀行看法",
+            "en": "Philippine Daily Inquirer · Bank commentary"
+          },
+          "url": "https://business.inquirer.net/628412/ph-trade-deficit-widened-in-november-amid-limited-gains-from-ai-boom",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "菲律賓；南韓；中國；美國；越南",
+          "en": "Philippines; South Korea; China; United States; Vietnam"
+        },
+        "industries": {
+          "zh": "半導體；封裝測試；電子零組件",
+          "en": "Semiconductors; packaging and test; electronic components"
+        },
+        "chain": {
+          "zh": "進口晶片與材料至封裝測試，再出口至電子組裝",
+          "en": "Imported dies and materials to packaging and test, then export to electronics assembly"
+        },
+        "changes": {
+          "investment": {
+            "zh": "資本財進口 37.4 億美元，未列出半導體投資。",
+            "en": "Capital goods imports were US$3.74 billion; chip investment is not broken out."
+          },
+          "demand": {
+            "zh": "半導體出口年增 77.2%，對美出口年增 86.9%。",
+            "en": "Chip exports rose 77.2% and shipments to the United States 86.9%."
+          },
+          "fdi": {
+            "zh": "貿易統計未包含外資金額。",
+            "en": "The trade data do not include foreign investment."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "菲律賓是東南亞封裝測試基地，數據反映 AI 相關晶片的跨國流動。",
+            "en": "The Philippines is a Southeast Asian packaging and test base, and the data show how AI-related chips move across borders."
+          },
+          "timing": {
+            "zh": "12 月 29 日公布 11 月初步統計。",
+            "en": "Preliminary November data published on December 29."
+          },
+          "unknowns": {
+            "zh": "11 月數據為初步統計。統計局網頁只列電子產品總額，半導體的進出口數字取自媒體引述；官方沒有說明對越南出口大增的原因。",
+            "en": "The November data are preliminary. The statistics office web page lists only total electronics, so the chip figures come from media reports, and no official reason was given for the surge in exports to Vietnam."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "半導體出口",
+            "en": "Semiconductor exports"
+          },
+          "current": 5.72,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "菲律賓統計局，由馬尼拉公報報導",
+            "en": "Philippine Statistics Authority, reported by Manila Bulletin"
+          },
+          "sourceUrl": "https://mb.com.ph/2026/12/29/philippine-exports-hit-record-942-billion-at-end-november-as-dti-eyes-historic-100-billion-milestone",
+          "kind": "官方統計，媒體引述",
+          "comparison": "YoY",
+          "base": 3.23,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.772,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "半導體進口",
+            "en": "Semiconductor imports"
+          },
+          "current": 6.7,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "菲律賓統計局，由中央社報導",
+            "en": "Philippine Statistics Authority, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612303004.aspx",
+          "kind": "官方統計，媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "報導稱為去年同月 3 倍多，未列金額。"
+        },
+        {
+          "name": {
+            "zh": "出口總額",
+            "en": "Total exports"
+          },
+          "current": 9.44,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "菲律賓統計局",
+            "en": "Philippine Statistics Authority"
+          },
+          "sourceUrl": "https://psa.gov.ph/statistics/export-import/monthly",
+          "kind": "官方統計，初步值",
+          "comparison": "YoY",
+          "base": 6.93,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.362,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "進口總額",
+            "en": "Total imports"
+          },
+          "current": 16.34,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "菲律賓統計局",
+            "en": "Philippine Statistics Authority"
+          },
+          "sourceUrl": "https://psa.gov.ph/statistics/export-import/monthly",
+          "kind": "官方統計，初步值",
+          "comparison": "YoY",
+          "base": 10.89,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.5,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "電子產品出口",
+            "en": "Electronics exports"
+          },
+          "current": 6.86,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "菲律賓統計局，由馬尼拉公報報導",
+            "en": "Philippine Statistics Authority, reported by Manila Bulletin"
+          },
+          "sourceUrl": "https://mb.com.ph/2026/12/29/philippine-exports-hit-record-942-billion-at-end-november-as-dti-eyes-historic-100-billion-milestone",
+          "kind": "官方統計，媒體引述",
+          "comparison": "YoY",
+          "base": 4.19,
+          "basePeriod": {
+            "zh": "2025 年 11 月",
+            "en": "November 2025"
+          },
+          "reportedRate": 0.633,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "貿易逆差",
+            "en": "Trade deficit"
+          },
+          "current": 6.9,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "菲律賓統計局",
+            "en": "Philippine Statistics Authority"
+          },
+          "sourceUrl": "https://psa.gov.ph/statistics/export-import/monthly",
+          "kind": "官方統計，初步值",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.742,
+          "baseStatus": "統計局網頁未在此列出基期金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "菲律賓的晶片進口增速超過出口，反映封裝與測試廠正在大量進料。對精密電源與量測設備業者而言，值得追問的是增加的產品需不需要更高功率的測試與預燒，以及當地廠商是擴充產線還是提高稼動率。貿易數據看不出設備投資，37.4 億美元的資本財進口也沒有拆分。",
+        "en": "Chip imports are growing faster than exports, showing that packaging and test plants are taking in large volumes. For suppliers of precision power and measurement equipment, worth asking is whether the added products need higher-power test and burn-in, and whether local plants are adding lines or running existing ones harder. Trade data do not show equipment spending, and the US$3.74 billion of capital goods imports is not broken down."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "digitimes-server-forecast-2031",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "DIGITIMES 估 2027 年全球伺服器出貨成長放緩至 9.6%，廣達占 20.5%、鴻海占 14.5%",
+        "en": "DIGITIMES sees global server shipment growth slowing to 9.6% in 2027, with Quanta at 20.5% and Foxconn at 14.5%"
+      },
+      "summary": {
+        "zh": "DIGITIMES 12 月 29 日發布預測，2026 年全球伺服器出貨 1898 萬台、年增 14.4%，2027 年成長放緩至 9.6%。它列出的限制包括北美供電不足、中國算力管制、借貸成本偏高與載板供應瓶頸；台灣代工廠中，廣達 2027 年占比估達 20.5%，鴻海估達 14.5%。",
+        "en": "DIGITIMES forecast on December 29 that global server shipments will reach 18.98 million units in 2026, up 14.4%, with growth slowing to 9.6% in 2027. It cited limited power supply in North America, computing curbs on China, high borrowing costs and substrate bottlenecks. Among Taiwanese ODMs, it expects Quanta to hold a 20.5% share in 2027 and Foxconn 14.5%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "高階 AI 伺服器占出貨比重，2027 年估為 20.9%，2031 年升到 28.4%。DIGITIMES 預估 2026 至 2031 年出貨的年複合成長率為 9%，2031 年突破 2900 萬台；2028 年成長回升，2029 年因 1.4 奈米製程、PCIe 7.0 與共同封裝光學處於導入期而放慢。採購端以亞馬遜占 18.7% 最高，Meta 占 18.3%；美國五大雲端業者 2027 年資本支出成長率上修到 45.5%。",
+            "en": "High-end AI servers are forecast at 20.9% of shipments in 2027, rising to 28.4% in 2031. DIGITIMES expects compound annual growth of 9% from 2026 to 2031, taking shipments past 29 million units, with growth picking up in 2028 and slowing in 2029 while 1.4nm chips, PCIe 7.0 and co-packaged optics are being introduced. Amazon is the largest buyer at 18.7%, followed by Meta at 18.3%, and guidance for 2027 capital spending growth at the five largest U.S. cloud providers has been raised to 45.5%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "台灣代工廠負責把晶片、載板、電源與散熱零組件組成伺服器與機櫃，雲端客戶的機型選擇會直接影響接單。DIGITIMES 認為，廣達受惠於 Meta 擴大新一代通用機型訂單，鴻海則來自亞馬遜 Graviton 5 與超微平台的機種。Arm 架構占比估由 2026 年的 23.9% 升到 2031 年的 37.8%，並在 2028 年成為最大類別。",
+            "en": "Taiwanese ODMs assemble chips, substrates, power supplies and cooling parts into servers and racks, so cloud customers' platform choices directly shape their orders. DIGITIMES said Quanta benefits from Meta's larger orders for new general-purpose models and Foxconn from systems based on Amazon's Graviton 5 and AMD chips. Arm-based servers are forecast to rise from 23.9% of shipments in 2026 to 37.8% in 2031 and become the largest category in 2028."
+          }
+        }
+      ],
+      "metric": "9.6%",
+      "metricLabel": {
+        "zh": "2027 年伺服器出貨成長率預測",
+        "en": "Forecast growth in 2027 server shipments"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報，聯合新聞網 · DIGITIMES 伺服器預測",
+            "en": "Economic Daily News via UDN · DIGITIMES server forecast"
+          },
+          "url": "https://udn.com/news/story/7240/9968888",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "壹蘋新聞網 · 出貨與代工占比",
+            "en": "Nextapple News · Shipments and ODM shares"
+          },
+          "url": "https://news.nextapple.com/finance/20261230/8CF97261D8071F2FE8753BF8C02953E3",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；美國；中國",
+          "en": "Taiwan; United States; China"
+        },
+        "industries": {
+          "zh": "伺服器 ODM；AI 伺服器；載板；資料中心",
+          "en": "Server ODMs; AI servers; substrates; data centers"
+        },
+        "chain": {
+          "zh": "載板與零組件至伺服器代工及資料中心",
+          "en": "Substrates and components to server ODMs and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "美國五大雲端業者 2027 年資本支出成長率上修到 45.5%。",
+            "en": "2027 capital spending growth guidance at five U.S. cloud providers was raised to 45.5%."
+          },
+          "demand": {
+            "zh": "伺服器出貨成長由 14.4% 放緩至 9.6%。",
+            "en": "Server shipment growth slows from 14.4% to 9.6%."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣代工廠是全球伺服器的主要製造者。",
+            "en": "Taiwanese ODMs build a large share of the world's servers."
+          },
+          "timing": {
+            "zh": "12 月 29 日發布，預測期間到 2031 年。",
+            "en": "Published on December 29, with forecasts to 2031."
+          },
+          "unknowns": {
+            "zh": "全部是第三方預測，內容取自媒體報導，未能開啟 DIGITIMES 原始報告。這裡統計所有伺服器，不能與集邦 12 月 23 日的 AI 伺服器成長預測直接比較。",
+            "en": "These are third-party forecasts taken from media reports; the original DIGITIMES report could not be opened. They cover all servers and are not directly comparable with TrendForce's December 23 forecast for AI servers."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年伺服器出貨成長率",
+            "en": "2027 server shipment growth"
+          },
+          "current": 0.096,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "DIGITIMES，由經濟日報報導",
+            "en": "DIGITIMES, reported by the Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9968888",
+          "kind": "預測",
+          "comparison": "無",
+          "base": 0.144,
+          "basePeriod": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "全球伺服器出貨",
+            "en": "Global server shipments"
+          },
+          "current": 18980000,
+          "unit": "台",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "DIGITIMES，由經濟日報報導",
+            "en": "DIGITIMES, reported by the Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9968888",
+          "kind": "預測，全年估計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.144,
+          "baseStatus": "報導未列 2025 年台數。"
+        },
+        {
+          "name": {
+            "zh": "廣達伺服器出貨占比",
+            "en": "Quanta share of server shipments"
+          },
+          "current": 0.205,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "DIGITIMES，由經濟日報報導",
+            "en": "DIGITIMES, reported by the Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9968888",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "鴻海伺服器出貨占比",
+            "en": "Foxconn share of server shipments"
+          },
+          "current": 0.145,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "DIGITIMES，由經濟日報報導",
+            "en": "DIGITIMES, reported by the Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9968888",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "高階 AI 伺服器占比",
+            "en": "High-end AI server share"
+          },
+          "current": 0.209,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "DIGITIMES，由經濟日報報導",
+            "en": "DIGITIMES, reported by the Economic Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7240/9968888",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "這份預測把北美供電與載板列為 2027 年伺服器成長的限制，問題在供給而不只在需求。對精密電源與量測設備業者而言，值得追問的是代工廠的電源架與機櫃測試能力是否也卡關，以及 Arm 機型增加後單櫃功率怎麼變化。數字全是第三方預測，不宜直接換算成設備需求。",
+        "en": "The forecast names North American power supply and substrates as limits on 2027 server growth, so the constraint is supply as well as demand. For suppliers of precision power and measurement equipment, worth asking is whether ODMs' power shelves and rack testing are also bottlenecks, and how rack power changes as Arm models grow. These are all third-party forecasts and should not be converted directly into equipment demand."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "google-tpu-tsmc-volume",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "路透：Google 預期 2027 年委由台積電等代工的 AI 晶片產量，將與輝達大致相當",
+        "en": "Google expects its 2027 AI chip output at TSMC and other foundries to roughly match Nvidia's, Reuters reports"
+      },
+      "summary": {
+        "zh": "路透 12 月 29 日引述兩名知情人士報導，Google 預期 2027 年在台積電等晶圓代工廠生產的自研 AI 晶片，數量將與輝達大致相當。DIGITIMES Research 的估計是 Google 801 萬顆、年增 134%，輝達 910 萬顆、年增 18.2%；台積電表示不評論傳言與個別客戶業務。",
+        "en": "Reuters reported on December 29, citing two people familiar with the plans, that Google expects production of its own AI chips at contract manufacturers such as TSMC to roughly match Nvidia's volume in 2027. DIGITIMES Research estimates 8.01 million units for Google, up 134%, and 9.1 million for Nvidia, up 18.2%; TSMC said it does not comment on rumors or individual customers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "各家估計不一。集邦整理的預測中，摩根大通估 Google 晶片出貨由 2026 年的 460 萬顆增至 2027 年的 950 萬顆，輝達由 890 萬顆增至 1030 萬顆；瑞銀則估 Google 的 TPU 封裝量 900 萬顆，略高於輝達 GPU 的 880 萬顆。路透並報導，Meta 已同意租用 Crux AI 2027 年大部分 TPU 算力，這家公司由 Google 與黑石支持。",
+            "en": "Estimates vary. In forecasts compiled by TrendForce, JPMorgan sees Google shipments rising from 4.6 million units in 2026 to 9.5 million in 2027 and Nvidia's from 8.9 million to 10.3 million, while UBS puts Google's TPU packaging volume at 9 million, slightly above 8.8 million Nvidia GPUs. Reuters also said Meta has agreed to lease most of the 2027 TPU capacity held by Crux AI, a venture backed by Google and Blackstone."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "TPU 與輝達 GPU 都要用到先進製程、高頻寬記憶體與先進封裝，兩者同時放量，會在同一批晶圓代工與封裝產能上競爭。客製化晶片增加，也讓台灣的晶圓代工、封裝測試與伺服器代工廠面對更多平台。路透同時報導，部分輝達經銷商近月取消訂單增加，但需求仍大於供給，短期財務影響可能有限。",
+            "en": "TPUs and Nvidia GPUs both need advanced process nodes, high-bandwidth memory and advanced packaging, so ramping both means drawing on the same foundry and packaging capacity. More custom chips also give Taiwan's foundry, packaging and test, and server companies more platforms to support. Reuters added that some Nvidia distributors have seen more cancellations in recent months, though the immediate financial effect may be limited because demand still exceeds supply."
+          }
+        }
+      ],
+      "metric": "801 萬顆",
+      "metricLabel": {
+        "zh": "2027 年 Google AI 晶片出貨估計",
+        "en": "Estimated 2027 Google AI chip shipments"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透，WTVB 刊載 · Google 產量預期",
+            "en": "Reuters via WTVB · Google output expectations"
+          },
+          "url": "https://wtvbam.com/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "首爾經濟日報 · DIGITIMES Research 估計",
+            "en": "Seoul Economic Daily · DIGITIMES Research estimates"
+          },
+          "url": "https://en.sedaily.com/world/2026/12/30/google-tpu-output-nears-nvidia-gpu-levels-next-year",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "集邦科技新聞 · 各機構預測",
+            "en": "TrendForce News · Forecasts by institution"
+          },
+          "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；美國",
+          "en": "Taiwan; United States"
+        },
+        "industries": {
+          "zh": "晶圓代工；AI 半導體；先進封裝；HBM",
+          "en": "Foundry; AI semiconductors; advanced packaging; HBM"
+        },
+        "chain": {
+          "zh": "晶片設計與晶圓代工至先進封裝及伺服器",
+          "en": "Chip design and foundry to advanced packaging and servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布產能投資金額。",
+            "en": "No capacity investment was disclosed."
+          },
+          "demand": {
+            "zh": "DIGITIMES Research 估 Google 晶片年增 134%。",
+            "en": "DIGITIMES Research estimates 134% growth in Google chips."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "兩大客戶的晶片都仰賴台積電代工。",
+            "en": "Both companies rely on TSMC to make their chips."
+          },
+          "timing": {
+            "zh": "路透 12 月 29 日報導，產量期間為 2027 年。",
+            "en": "Reported by Reuters on December 29 for 2027 output."
+          },
+          "unknowns": {
+            "zh": "Google 與輝達都沒有公布產量，台積電也未證實。各機構對晶片、出貨與封裝量的定義不同，數字不能直接相減。",
+            "en": "Neither Google nor Nvidia has published volumes and TSMC has not confirmed them. Institutions define chips, shipments and packaging volume differently, so their figures cannot be compared directly."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "Google AI 晶片出貨",
+            "en": "Google AI chip shipments"
+          },
+          "current": 8010000,
+          "unit": "顆",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "DIGITIMES Research，由首爾經濟日報報導",
+            "en": "DIGITIMES Research, reported by Seoul Economic Daily"
+          },
+          "sourceUrl": "https://en.sedaily.com/world/2026/12/30/google-tpu-output-nears-nvidia-gpu-levels-next-year",
+          "kind": "預測",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 1.34,
+          "baseStatus": "報導未列 2026 年數量。"
+        },
+        {
+          "name": {
+            "zh": "輝達 AI 晶片出貨",
+            "en": "Nvidia AI chip shipments"
+          },
+          "current": 9100000,
+          "unit": "顆",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "DIGITIMES Research，由首爾經濟日報報導",
+            "en": "DIGITIMES Research, reported by Seoul Economic Daily"
+          },
+          "sourceUrl": "https://en.sedaily.com/world/2026/12/30/google-tpu-output-nears-nvidia-gpu-levels-next-year",
+          "kind": "預測",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.182,
+          "baseStatus": "報導未列 2026 年數量。"
+        }
+      ],
+      "ceoView": {
+        "zh": "兩大 AI 晶片平台若同時放量，先進封裝與測試的產能會更吃緊。對精密電源與量測設備業者而言，值得追問的是 TPU 用的封裝製程和 GPU 是否共用機台，以及測試座與預燒的功率規格有何不同。產量來自匿名消息與機構估計，尚無公司證實。",
+        "en": "If both major AI chip platforms ramp together, advanced packaging and test capacity will tighten further. For suppliers of precision power and measurement equipment, worth asking is whether TPU packaging shares tools with GPUs and how power requirements differ for test and burn-in. The volumes come from unnamed sources and outside estimates, with no company confirmation."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "bank-of-thailand-tech-exports",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "追蹤：泰國 11 月經常帳逆差 75 億美元創新高，央行稱 AI 與資料中心相關進口為主因之一",
+        "en": "Follow-up: Thailand posts a record US$7.5 billion current account deficit in November, partly on AI and data center imports"
+      },
+      "summary": {
+        "zh": "泰國央行 12 月 29 日公布，11 月經常帳逆差 75 億美元，為單月最高紀錄，高於 10 月的 72 億美元。央行說明，逆差來自黃金與中間財進口，後者以 AI 技術與資料中心產品為主，屬於累積產能的投資；不過 11 月民間投資月減 2.6%，資料中心相關電腦進口也較先前放緩。",
+        "en": "The Bank of Thailand said on December 29 that the current account deficit reached US$7.5 billion in November, the largest monthly gap on record and up from US$7.2 billion in October. It attributed the deficit to imports of gold and intermediate goods, especially AI and data center products, which it views as investment in future capacity; even so, private investment fell 2.6% from October and imports of data center computers slowed from earlier levels."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "不含黃金的出口月增 3.5%，由電子產品帶動，包括銷往美國的通訊設備與銷往歐洲的儲存裝置。不含黃金的進口月增 1.0%，主要是來自台灣與中國的積體電路與通訊設備。製造業產出月增 2.6%，來自 AI 相關產品與車廠水災後補產。央行預期 2027 年可能仍有逆差，但會隨出口恢復而縮小，2028 年可望逐步回到順差。",
+            "en": "Exports excluding gold rose 3.5% from October, led by electronics including communication equipment to the United States and storage devices to Europe. Imports excluding gold rose 1.0%, mainly integrated circuits and communication equipment from Taiwan and China. Manufacturing output rose 2.6% on AI-related products and catch-up car production after floods. The central bank expects a deficit could continue in 2027 but narrow as exports recover, with a gradual return to surplus in 2028."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "泰國的資料中心與電子組裝廠要先進口晶片、伺服器與通訊設備，投資期間進口會先於出口增加。央行並引述投資促進委員會資料，指服務中國客戶、需要先進晶片的泰國資料中心占比不高，因此美國晶片出口管制的直接影響目前有限，但業者可能要增加客戶查核。",
+            "en": "Thailand's data centers and electronics plants must first import chips, servers and communication equipment, so imports rise ahead of exports while projects are being built. Citing Board of Investment data, the central bank said few Thai data centers serve Chinese customers that need advanced chips, so the direct effect of U.S. chip export controls is limited for now, although operators may have to screen customers more closely."
+          }
+        }
+      ],
+      "metric": "75 億美元",
+      "metricLabel": {
+        "zh": "11 月經常帳逆差",
+        "en": "November current account deficit"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "MGR Online · 央行說明經常帳逆差",
+            "en": "MGR Online · Central bank on the deficit"
+          },
+          "url": "https://mgronline.com/stockmarket/detail/9690000122121",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "MGR Online · 11 月經濟數據",
+            "en": "MGR Online · November economic data"
+          },
+          "url": "https://mgronline.com/stockmarket/detail/9690000122078",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Pattaya Mail · 展望與出口管制",
+            "en": "Pattaya Mail · Outlook and export controls"
+          },
+          "url": "https://www.pattayamail.com/latestnews/news/thailand-records-historic-current-account-deficit-but-bot-sees-investment-led-growth-576439",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "泰國每日新聞 · 10 月逆差比較",
+            "en": "Daily News Thailand · October comparison"
+          },
+          "url": "https://www.dailynews.co.th/news/6474236/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "泰國；台灣；中國；美國",
+          "en": "Thailand; Taiwan; China; United States"
+        },
+        "industries": {
+          "zh": "資料中心；電子零組件；通訊設備",
+          "en": "Data centers; electronic components; communication equipment"
+        },
+        "chain": {
+          "zh": "進口晶片與伺服器至資料中心及電子工廠",
+          "en": "Imported chips and servers to data centers and electronics factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "11 月民間投資月減 2.6%。",
+            "en": "Private investment fell 2.6% from October."
+          },
+          "demand": {
+            "zh": "不含黃金的出口月增 3.5%，由電子產品帶動。",
+            "en": "Exports excluding gold rose 3.5% on the month, led by electronics."
+          },
+          "fdi": {
+            "zh": "未公布 11 月外人直接投資金額。",
+            "en": "No November foreign direct investment figure was reported."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣是泰國積體電路與通訊設備的主要來源之一。",
+            "en": "Taiwan is one of Thailand's main sources of integrated circuits and communication equipment."
+          },
+          "timing": {
+            "zh": "12 月 29 日公布 11 月數據。",
+            "en": "November data published on December 29."
+          },
+          "unknowns": {
+            "zh": "央行沒有拆分 AI 與資料中心產品占逆差的金額，黃金進口也推高了數字。成長率是月增率，不能與泰國商務部的年增率直接比較。",
+            "en": "The central bank did not say how much of the deficit came from AI and data center goods, and gold imports also raised the total. The growth rates are month on month and are not comparable with the commerce ministry's annual rates."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "經常帳逆差",
+            "en": "Current account deficit"
+          },
+          "current": 7.5,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年 11 月",
+            "en": "November 2026"
+          },
+          "owner": {
+            "zh": "泰國央行，由 MGR Online 報導",
+            "en": "Bank of Thailand, reported by MGR Online"
+          },
+          "sourceUrl": "https://mgronline.com/stockmarket/detail/9690000122121",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": 7.2,
+          "basePeriod": {
+            "zh": "2026 年 10 月",
+            "en": "October 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "10 月數字取自泰國每日新聞。"
+        }
+      ],
+      "ceoView": {
+        "zh": "泰國資料中心的電腦進口在大增後放緩，民間投資也月減，代表建置節奏可能有起伏。對精密電源與量測設備業者而言，值得追問的是已核准的資料中心與電源廠有多少進入設備安裝，以及客戶查核會不會拖慢出貨。單月數據受黃金影響，不足以判斷投資趨勢。",
+        "en": "Thai imports of data center computers slowed after a surge and private investment dipped, so the pace of construction may be uneven. For suppliers of precision power and measurement equipment, worth asking is how many approved data centers and power equipment plants have reached tool installation, and whether customer screening will delay shipments. One month of data, distorted by gold, is not enough to judge the trend."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "psi-reclaim-wafer-capacity",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "昇陽半導體 2027 年資本支出 20.95 億元，設備交期使今年底再生晶圓月產能目標降到 110 萬片",
+        "en": "Phoenix Silicon budgets NT$2.095 billion for 2027 as tool delivery delays trim its year-end reclaimed wafer target to 1.1 million a month"
+      },
+      "summary": {
+        "zh": "再生晶圓廠昇陽半導體董事會 12 月 29 日通過 2027 年資本支出 20.95 億元，主要購置生產設備，低於今年的 48.22 億元。受部分設備調度與交期影響，今年底月產能目標由 120 萬片下修到約 110 萬片；興建中的台中港 FAB3B 預計 2027 年底投片、2028 年放量。",
+        "en": "The board of reclaimed wafer maker Phoenix Silicon International approved a 2027 capital budget of NT$2.095 billion on December 29, mainly for production equipment and down from NT$4.822 billion this year. Tool scheduling and delivery delays have cut its year-end capacity target to about 1.1 million wafers a month from 1.2 million; the FAB3B plant being built in Taichung Port is due to start wafers at the end of 2027 and ramp up in 2028."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "再生晶圓月產能預估 2027 年約 150 萬片、2028 年約 180 萬片，FAB3B 全部建成後至少增加 60 萬片。晶圓薄化月產能由目前約 4 萬片增至 2027 年 5 萬片、2028 年 6 萬片，需求來自 AI 伺服器電源與整合驅動的功率元件。資金來自自有資金與銀行借款。",
+            "en": "Reclaimed wafer capacity is projected at about 1.5 million a month in 2027 and 1.8 million in 2028, with FAB3B adding at least 600,000 when fully built. Wafer thinning capacity is to rise from about 40,000 a month to 50,000 in 2027 and 60,000 in 2028, driven by power devices for AI servers, including integrated driver chips. Funding comes from its own cash and bank loans."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "再生晶圓是把測試與監控用的矽晶圓重新研磨、清洗後再使用，晶圓廠用它檢查沉積、蝕刻與研磨機台的狀況。法人估計，每片產品晶圓所需的再生晶圓，5 奈米約 2 片、3 奈米約 2.5 片、2 奈米約 3.15 片。工商時報報導，再生晶圓約占昇陽營收 85%，其中九成來自晶圓代工客戶。",
+            "en": "Reclaimed wafers are test and monitor wafers that are polished and cleaned for reuse; fabs run them to check deposition, etch and polishing tools. Analysts estimate that each product wafer needs about 2 reclaimed wafers at 5nm, 2.5 at 3nm and 3.15 at 2nm. The Commercial Times reported that reclaimed wafers make up about 85% of the company's revenue, with foundries accounting for 90% of that."
+          }
+        }
+      ],
+      "metric": "20.95 億元",
+      "metricLabel": {
+        "zh": "2027 年資本支出預算",
+        "en": "2027 capital budget"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 董事會核准預算",
+            "en": "CNA · Board approves budget"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612290317.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "NOWnews · 產能目標與新廠時程",
+            "en": "NOWnews · Capacity targets and new plant schedule"
+          },
+          "url": "https://www.nownews.com/news/6904870",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報 · 客戶與製程用量",
+            "en": "Commercial Times · Customers and usage by node"
+          },
+          "url": "https://www.ctee.com.tw/news/20261230700200-439901",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "台灣台中港科技產業園區 FAB3B（專案地點，興建中）",
+        "en": "FAB3B, Taichung Port Technology Industrial Park, Taiwan (project site, under construction)"
+      },
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "半導體材料；再生晶圓；晶圓代工；晶圓薄化",
+          "en": "Semiconductor materials; reclaimed wafers; foundry; wafer thinning"
+        },
+        "chain": {
+          "zh": "材料與設備至晶圓製造",
+          "en": "Materials and equipment to wafer fabrication"
+        },
+        "changes": {
+          "investment": {
+            "zh": "2027 年資本支出 20.95 億元，今年為 48.22 億元。",
+            "en": "NT$2.095 billion in 2027 against NT$4.822 billion this year."
+          },
+          "demand": {
+            "zh": "公司稱先進製程推升再生晶圓需求。",
+            "en": "The company says advanced nodes are lifting demand for reclaimed wafers."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "再生晶圓用量反映先進製程的機台監控需求。",
+            "en": "Reclaimed wafer use reflects tool monitoring needs at advanced nodes."
+          },
+          "timing": {
+            "zh": "12 月 29 日董事會通過，2027 年起執行。",
+            "en": "Approved on December 29, with spending from 2027."
+          },
+          "unknowns": {
+            "zh": "公司沒有說明哪些設備延遲、延遲多久。2027 年預算是否已包含 FAB3B 全部設備，報導也沒有交代。2027 與 2028 年的產能數字，NOWnews 寫為公司預估，工商時報則歸為法人預估。",
+            "en": "The company did not say which tools are late or by how long, and the reports do not state whether the 2027 budget covers all FAB3B equipment. NOWnews presents the 2027 and 2028 capacity figures as company projections, while the Commercial Times attributes them to analysts."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "2027 年資本支出預算",
+            "en": "2027 capital budget"
+          },
+          "current": 2.095,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "昇陽半導體，由中央社報導",
+            "en": "Phoenix Silicon, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612290317.aspx",
+          "kind": "公司目標，董事會核准預算",
+          "comparison": "無",
+          "base": 4.822,
+          "basePeriod": {
+            "zh": "2026 年投資",
+            "en": "2026 investment"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "再生晶圓月產能目標",
+            "en": "Reclaimed wafer capacity target"
+          },
+          "current": 1100000,
+          "unit": "wafers/month",
+          "period": {
+            "zh": "2026 年底",
+            "en": "End of 2026"
+          },
+          "owner": {
+            "zh": "昇陽半導體，由 NOWnews 報導",
+            "en": "Phoenix Silicon, reported by NOWnews"
+          },
+          "sourceUrl": "https://www.nownews.com/news/6904870",
+          "kind": "公司目標",
+          "comparison": "預測修訂",
+          "base": 1200000,
+          "basePeriod": {
+            "zh": "原目標",
+            "en": "Original target"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出基期數值。"
+        },
+        {
+          "name": {
+            "zh": "再生晶圓月產能預估",
+            "en": "Projected reclaimed wafer capacity"
+          },
+          "current": 1500000,
+          "unit": "wafers/month",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "昇陽半導體，由 NOWnews 報導",
+            "en": "Phoenix Silicon, reported by NOWnews"
+          },
+          "sourceUrl": "https://www.nownews.com/news/6904870",
+          "kind": "預測，公司或法人預估",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "再生晶圓月產能預估",
+            "en": "Projected reclaimed wafer capacity"
+          },
+          "current": 1800000,
+          "unit": "wafers/month",
+          "period": {
+            "zh": "2028 年",
+            "en": "2028"
+          },
+          "owner": {
+            "zh": "昇陽半導體，由 NOWnews 報導",
+            "en": "Phoenix Silicon, reported by NOWnews"
+          },
+          "sourceUrl": "https://www.nownews.com/news/6904870",
+          "kind": "預測，公司或法人預估",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "設備交期已經讓一家材料廠下修年底產能，顯示瓶頸不只在前段大型機台。對精密電源與量測設備業者而言，值得追問的是延遲的是研磨、清洗還是檢測設備，以及 FAB3B 的設備採購何時下單。公司沒有列出供應商與機台類型，無法判斷哪些零組件缺料。",
+        "en": "Tool delivery delays have already led one materials company to trim its year-end capacity, so the bottleneck is not limited to large front-end tools. For suppliers of precision power and measurement equipment, worth asking is whether polishing, cleaning or inspection tools are late, and when orders for FAB3B will be placed. The company did not name suppliers or tool types, so it is unclear which components are short."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "batam-data-center-landslide",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "印尼峇淡島資料中心工地邊坡崩塌，泥流波及住宅與漁塭，當局展開技術檢查",
+        "en": "Slope collapses at a data center site in Batam, Indonesia, sending mud to homes and fish ponds; technical checks begin"
+      },
+      "summary": {
+        "zh": "印尼峇淡島農薩區 Teluk Mata Ikan 一處資料中心工地 12 月 28 日中午前後在大雨中發生邊坡崩塌，紅泥流向住宅、漁塭與海面，沒有人員死亡。峇淡市防災局說，挖填土坡的擋土牆承受不住雨量而倒塌，並已協調各單位進行現場技術檢查。",
+        "en": "A slope collapsed in heavy rain around midday on December 28 at a data center construction site in Teluk Mata Ikan, in the Nongsa district of Batam, Indonesia, sending red mud toward homes, fish ponds and the sea. No deaths were reported. The city disaster agency said a retaining wall on cut-and-fill ground could not withstand the rainfall, and it is coordinating technical checks at the site."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "防災局派員清理並發放物資，工地邊緣的混凝土結構也出現斷裂。當地媒體 Ulasan 報導，崩塌點鄰近 PT Equator Gate System Batam 的資料中心專案；前一天農薩數位園區路口附近才發生泥流，沖走數千尾養殖魚。居民認為工地邊緣缺少護坡與排水，並質疑環評；氣象單位提醒降雨可能持續。",
+            "en": "The agency sent crews and relief supplies, and a concrete structure at the edge of the site also broke. Local outlet Ulasan reported that the collapse was near a data center project run by PT Equator Gate System Batam, and that a mudflow near the Nongsa Digital Park junction a day earlier swept away thousands of farmed fish. A resident said the edge lacked slope protection and drainage and questioned the environmental assessment, while forecasters warned that rain could continue."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "峇淡島與新加坡隔海相望，農薩數位園區是印尼吸引資料中心的重點園區。資料中心在機房與供電設備進場前要先整地，邊坡與排水屬於最前段的土建工程，若需要補強，後續機電與電力設備的進場時間也可能跟著調整；目前沒有官方說明工程是否停工。",
+            "en": "Batam lies across the strait from Singapore, and Nongsa Digital Park is one of Indonesia's main zones for attracting data centers. Sites must be graded before halls and power equipment go in, so slopes and drainage are part of the earliest civil works. Any reinforcement could shift when electrical and mechanical equipment arrives, though officials have not said whether work has stopped."
+          }
+        }
+      ],
+      "metric": "12 月 28 日",
+      "metricLabel": {
+        "zh": "邊坡崩塌日期",
+        "en": "Date of the slope collapse"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "Liputan6 · 防災局說明",
+            "en": "Liputan6 · Disaster agency account"
+          },
+          "url": "https://www.liputan6.com/regional/read/8361316/tebing-proyek-data-center-batam-longsor",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Ulasan · 地點與居民說法",
+            "en": "Ulasan · Location and residents' account"
+          },
+          "url": "https://ulasan.co/longsor-di-teluk-mata-ikan-lumpur-kuning-kembali-cemari-laut-batam/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Nature World News · 事件整理",
+            "en": "Nature World News · Event summary"
+          },
+          "url": "https://www.natureworldnews.com/articles/74753/20261229/batam-landslide-data-center-construction-site-sends-mud-toward-homes-ponds-sea.htm",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "印尼峇淡島農薩區 Teluk Mata Ikan（專案地點）",
+        "en": "Teluk Mata Ikan, Nongsa district, Batam, Indonesia (project site)"
+      },
+      "market": {
+        "eventDate": "2026-12-28",
+        "countries": {
+          "zh": "印尼；新加坡",
+          "en": "Indonesia; Singapore"
+        },
+        "industries": {
+          "zh": "資料中心；園區建設",
+          "en": "Data centers; site construction"
+        },
+        "chain": {
+          "zh": "資料中心土建與機房建設",
+          "en": "Data center civil works and construction"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布專案金額。",
+            "en": "The project value was not disclosed."
+          },
+          "demand": {
+            "zh": "無需求資料。",
+            "en": "No demand data were disclosed."
+          },
+          "fdi": {
+            "zh": "無新增外資資料。",
+            "en": "No foreign investment was disclosed."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "事件發生在東南亞主要的資料中心園區周邊。",
+            "en": "The incident occurred around one of Southeast Asia's main data center zones."
+          },
+          "timing": {
+            "zh": "12 月 28 日中午前後發生。",
+            "en": "It happened around midday on December 28."
+          },
+          "unknowns": {
+            "zh": "防災局與 Liputan6 都沒有點名業主，專案公司只見於 Ulasan 報導；開發商尚未公開回應，容量、損失金額與是否停工也沒有資料。",
+            "en": "Neither the disaster agency nor Liputan6 named the owner; the project company appears only in Ulasan's report. The developer has not responded publicly, and there is no information on capacity, losses or a work stoppage."
+          }
+        }
+      },
+      "metrics": [],
+      "ceoView": {
+        "zh": "資料中心的時程風險可能出在最前段的土建，而不只是電力與設備。對精密電源與量測設備業者而言，值得追問的是峇淡園區其他案場的整地與排水狀況，以及機電設備的進場時間有沒有變動。業主與工程進度都還沒有官方資訊，無法估計影響。",
+        "en": "Schedule risk at data centers can arise in early civil works and not only in power or equipment. For suppliers of precision power and measurement equipment, worth asking is the state of grading and drainage at other Batam sites and whether delivery dates for electrical equipment have moved. There is no official information on the owner or progress, so the effect cannot be estimated."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "bac-ninh-semiconductor-projects",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "越南北寧工業區 2026 年吸引 223 個專案、17.29 億美元，光模組廠 Terahop 占 5 億美元",
+        "en": "Vietnam's Bac Ninh industrial parks draw 223 projects and US$1.729 billion in 2026, including US$500 million from Terahop"
+      },
+      "summary": {
+        "zh": "越通社 12 月 30 日報導，越南北寧的工業區 2026 年吸引 223 個專案，其中 156 個為外資，登記資本約 17.29 億美元，另有 8.52 兆越南盾。其中新加坡商 Terahop 登記投資 5 億美元生產光模組；MCC 越南第二期也已動工，將做晶片封裝測試與 6 吋矽晶圓。",
+        "en": "Vietnam News Agency reported on December 30 that Bac Ninh's industrial parks attracted 223 projects in 2026, 156 of them foreign, with registered capital of about US$1.729 billion plus VND 8.52 trillion. They include a US$500 million optical module plant by Singapore's Terahop, and MCC Vietnam has started a second phase for chip packaging, testing and 6-inch silicon wafers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "北寧規劃 72 個工業區，已核准 42 個、約 12,416 公頃，出租率 52.4%，現有約 1,200 公頃可立即使用的土地。當地推動 50 項電網工程，總額約 13.1 兆越南盾，其中 10 項已送電、11 項施工中。官員承認，晶片設計、封裝與測試人才不足，供水、供電與環保設施也要符合更高標準。",
+            "en": "Bac Ninh plans 72 industrial parks, of which 42 covering about 12,416 hectares are approved; occupancy is 52.4% and about 1,200 hectares are ready for use. The area has 50 grid projects worth about VND 13.1 trillion, with 10 energized and 11 under construction. Officials acknowledged shortages of talent in chip design, packaging and testing, and said power, water and environmental facilities must meet higher standards."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "北寧已有艾克爾與 Hana Micron 的封裝測試廠，當地半導體協會有 35 家會員，也包括立訊。MCC 是中國揚杰科技旗下公司，第一期投資 2.15 億美元，年產能約 48 億顆表面黏著元件與 120 億顆小訊號元件；12 月 18 日公布的第二期中，6 吋晶圓產線約 4300 萬美元，讓當地由後段封裝往前延伸到晶圓製造。",
+            "en": "Bac Ninh already hosts packaging and test plants run by Amkor and Hana Micron, and its semiconductor association has 35 members, including Luxshare. MCC, a unit of China's Yangjie Technology, spent US$215 million on its first phase, with annual capacity of about 4.8 billion surface-mount and 12 billion small-signal parts. The second phase, announced on December 18, includes a 6-inch wafer line of about US$43 million, extending local activity from back-end packaging into wafer production."
+          }
+        }
+      ],
+      "metric": "17.29 億美元",
+      "metricLabel": {
+        "zh": "2026 年登記資本，美元部分",
+        "en": "Registered capital in 2026, U.S. dollar portion"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "越通社，Bnews 刊載 · 北寧投資數據",
+            "en": "VNA via Bnews · Bac Ninh investment data"
+          },
+          "url": "https://bnews.vn/hut-them-du-an-ban-dan-bac-ninh-huong-toi-trung-tam-san-xuat-va-kiem-thu-chip/469293.html",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "VietnamPlus · 工業區與電網",
+            "en": "VietnamPlus · Industrial parks and grid"
+          },
+          "url": "https://www.vietnamplus.vn/hut-them-du-an-ban-dan-bac-ninh-huong-toi-trung-tam-san-xuat-va-kiem-thu-chip-post1157517.vnp",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "TNGlobal · MCC 第二期",
+            "en": "TNGlobal · MCC second phase"
+          },
+          "url": "https://technode.global/2026/12/22/chinas-micro-commercial-components-expands-chip-factory-in-vietnams-bac-ninh/",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "越南北寧安豐 II-C 工業區（MCC 第二期專案地點）",
+        "en": "Yen Phong II-C Industrial Park, Bac Ninh, Vietnam (MCC second-phase site)"
+      },
+      "market": {
+        "eventDate": "2026-12-30",
+        "countries": {
+          "zh": "越南；新加坡；中國",
+          "en": "Vietnam; Singapore; China"
+        },
+        "industries": {
+          "zh": "封裝測試；光模組；功率與小訊號元件；FDI",
+          "en": "Packaging and test; optical modules; discrete devices; FDI"
+        },
+        "chain": {
+          "zh": "6 吋晶圓至封裝測試與光模組工廠",
+          "en": "6-inch wafers to packaging, test and optical module factories"
+        },
+        "changes": {
+          "investment": {
+            "zh": "登記資本約 17.29 億美元，另有 8.52 兆越南盾。",
+            "en": "Registered capital of about US$1.729 billion plus VND 8.52 trillion."
+          },
+          "demand": {
+            "zh": "未公布訂單資料。",
+            "en": "No order data were disclosed."
+          },
+          "fdi": {
+            "zh": "223 個專案中有 156 個為外資。",
+            "en": "156 of the 223 projects are foreign."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "北寧是越南北部的半導體後段與電子製造基地。",
+            "en": "Bac Ninh is northern Vietnam's base for chip back-end and electronics manufacturing."
+          },
+          "timing": {
+            "zh": "12 月 30 日報導 2026 年全年數據。",
+            "en": "Full-year 2026 data reported on December 30."
+          },
+          "unknowns": {
+            "zh": "金額為登記資本，不是實際到位資金，報導也沒有拆分外資與內資的金額。MCC 第二期總投資與 Terahop 的投產時間都沒有公布。",
+            "en": "The amounts are registered capital, not money spent, and are not split between foreign and domestic projects. Total investment in MCC's second phase and Terahop's start date were not given."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "工業區登記資本，美元部分",
+            "en": "Registered capital, U.S. dollar portion"
+          },
+          "current": 1.729,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "北寧工業區管理委員會，由越通社報導",
+            "en": "Bac Ninh Industrial Zones Management Board, reported by VNA"
+          },
+          "sourceUrl": "https://bnews.vn/hut-them-du-an-ban-dan-bac-ninh-huong-toi-trung-tam-san-xuat-va-kiem-thu-chip/469293.html",
+          "kind": "官方統計，登記資本",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "Terahop 光模組廠登記資本",
+            "en": "Terahop optical module plant registered capital"
+          },
+          "current": 0.5,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "北寧工業區管理委員會，由越通社報導",
+            "en": "Bac Ninh Industrial Zones Management Board, reported by VNA"
+          },
+          "sourceUrl": "https://bnews.vn/hut-them-du-an-ban-dan-bac-ninh-huong-toi-trung-tam-san-xuat-va-kiem-thu-chip/469293.html",
+          "kind": "規劃估算，登記資本",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "工業區新專案數",
+            "en": "New industrial park projects"
+          },
+          "current": 223,
+          "unit": "案",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "北寧工業區管理委員會，由越通社報導",
+            "en": "Bac Ninh Industrial Zones Management Board, reported by VNA"
+          },
+          "sourceUrl": "https://bnews.vn/hut-them-du-an-ban-dan-bac-ninh-huong-toi-trung-tam-san-xuat-va-kiem-thu-chip/469293.html",
+          "kind": "官方統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "MCC 越南 6 吋晶圓產線投資",
+            "en": "MCC Vietnam 6-inch wafer line investment"
+          },
+          "current": 0.043,
+          "unit": "USD billion",
+          "period": {
+            "zh": "第二期規劃",
+            "en": "Second-phase plan"
+          },
+          "owner": {
+            "zh": "北寧人民委員會，由 TNGlobal 報導",
+            "en": "Bac Ninh People's Committee, reported by TNGlobal"
+          },
+          "sourceUrl": "https://technode.global/2026/12/22/chinas-micro-commercial-components-expands-chip-factory-in-vietnams-bac-ninh/",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "北寧除了封裝測試，也開始有 6 吋晶圓產線，這類功率與小訊號元件廠會用到沉積、蝕刻與測試設備。對精密電源與量測設備業者而言，值得追問的是 MCC 的設備來源、電力品質要求，以及光模組廠的測試自動化程度。登記資本不等於設備採購，時程也還不清楚。",
+        "en": "Bac Ninh is adding a 6-inch wafer line to its packaging and test base, and plants for discrete devices use deposition, etch and test equipment. For suppliers of precision power and measurement equipment, worth asking is where MCC sources its tools, what power quality it needs, and how automated testing will be at the optical module plants. Registered capital is not equipment spending, and timing is still unclear."
+      }
+    },
+    {
+      "id": 9,
+      "topic": "johor-taiwan-investment-agreement",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "馬來西亞柔佛官員主張更新 33 年的台馬投資保障協定；緯穎在柔佛累計投資逾 30 億令吉",
+        "en": "Johor official calls for an update to the 33-year-old Taiwan-Malaysia investment pact as Wiwynn's Johor investment tops MYR 3 billion"
+      },
+      "summary": {
+        "zh": "馬來西亞柔佛州行政議員李廷漢表示，1993 年生效的台馬投資保障協定已 33 年未更新，現在是檢討的適當時機，並認為更新後可增加台積電考慮投資馬來西亞的誘因。中央社 12 月 30 日報導，伺服器廠緯穎在柔佛的投資已進入第三期，累計逾 30 億令吉，雇用約 4700 人。",
+        "en": "Lee Ting Han, a member of the Johor state executive council, said now is the right time to review the Taiwan-Malaysia investment protection agreement, which took effect in 1993 and has not been updated in 33 years, and that a new version could give TSMC more reason to consider investing in Malaysia. CNA reported on December 30 that server maker Wiwynn is in the third phase of its Johor investment, with more than MYR 3 billion spent to date and about 4,700 employees."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "協定規範投資待遇、資本匯回與投資爭端解決。李廷漢說，提議更新不代表馬來西亞現行制度有缺陷，而是為台商、尤其是大型企業與跨國公司多加一層保障。台灣駐馬來西亞代表連玉蘋也多次呼籲馬方啟動談判。緯穎在當地的員工有 95% 是馬來西亞人。",
+            "en": "The agreement covers treatment of investors, repatriation of capital and dispute settlement. Lee said the proposal does not mean Malaysia's current system is deficient; it would add protection for Taiwanese investors, especially large and multinational companies. Taiwan's representative in Malaysia, Lien Yu-ping, has repeatedly urged the Malaysian government to open talks. Malaysians make up 95% of Wiwynn's local workforce."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "柔佛緊鄰新加坡，台商由傳統產業擴展到半導體與 AI 相關製造。除了緯穎，美超微與機殼廠勤誠也在當地設廠，零組件供應商隨之進駐，形成伺服器組裝聚落。柔佛與新加坡經濟特區的協議在 2025 年 1 月 7 日交換。",
+            "en": "Johor borders Singapore, and Taiwanese companies there have moved from traditional industries into semiconductors and AI-related manufacturing. Besides Wiwynn, Supermicro and chassis maker Chenbro have set up in the state, and component suppliers have followed, forming a server assembly cluster. The Johor-Singapore Special Economic Zone agreement was exchanged on January 7, 2025."
+          }
+        }
+      ],
+      "metric": "30 億令吉以上",
+      "metricLabel": {
+        "zh": "緯穎在柔佛累計投資",
+        "en": "Wiwynn's cumulative investment in Johor"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 柔佛官員談話與台商投資",
+            "en": "CNA · Johor official's remarks and Taiwanese investment"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612300221.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "馬來西亞柔佛州（投資地區）",
+        "en": "Johor state, Malaysia (investment location)"
+      },
+      "market": {
+        "eventDate": "2026-12-30",
+        "countries": {
+          "zh": "馬來西亞；台灣；新加坡",
+          "en": "Malaysia; Taiwan; Singapore"
+        },
+        "industries": {
+          "zh": "伺服器；AI 伺服器組裝；投資政策",
+          "en": "Servers; AI server assembly; investment policy"
+        },
+        "chain": {
+          "zh": "零組件至伺服器組裝；園區與投資政策",
+          "en": "Components to server assembly; industrial zones and investment policy"
+        },
+        "changes": {
+          "investment": {
+            "zh": "緯穎在柔佛累計投資逾 30 億令吉。",
+            "en": "Wiwynn has invested more than MYR 3 billion in Johor."
+          },
+          "demand": {
+            "zh": "未公布訂單資料。",
+            "en": "No order data were disclosed."
+          },
+          "fdi": {
+            "zh": "台商伺服器廠持續擴大在柔佛的投資。",
+            "en": "Taiwanese server makers continue to expand in Johor."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "協定影響台商在馬來西亞設廠的法律保障。",
+            "en": "The agreement affects legal protection for Taiwanese plants in Malaysia."
+          },
+          "timing": {
+            "zh": "中央社 12 月 30 日報導。",
+            "en": "Reported by CNA on December 30."
+          },
+          "unknowns": {
+            "zh": "更新協定是州官員的主張，馬來西亞聯邦政府沒有宣布啟動談判；台積電也沒有公布任何赴馬投資計畫。內容來自單一媒體報導。",
+            "en": "The update is a state official's proposal; Malaysia's federal government has not announced talks, and TSMC has not announced any plan to invest there. The account comes from a single media report."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "緯穎在柔佛累計投資（逾）",
+            "en": "Wiwynn cumulative investment in Johor (more than)"
+          },
+          "current": 3000,
+          "unit": "MYR million",
+          "period": {
+            "zh": "截至 2026 年 12 月",
+            "en": "As of December 2026"
+          },
+          "owner": {
+            "zh": "柔佛州官員，由中央社報導",
+            "en": "Johor state official, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300221.aspx",
+          "kind": "媒體引述，下限值",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "緯穎柔佛員工數（約）",
+            "en": "Wiwynn employees in Johor (approx.)"
+          },
+          "current": 4700,
+          "unit": "人",
+          "period": {
+            "zh": "截至 2026 年 12 月",
+            "en": "As of December 2026"
+          },
+          "owner": {
+            "zh": "柔佛州官員，由中央社報導",
+            "en": "Johor state official, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202612300221.aspx",
+          "kind": "媒體引述，約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "柔佛的伺服器組裝聚落持續擴大，當地對機櫃電源、測試與售後服務的需求可能增加。對精密電源與量測設備業者而言，值得追問的是緯穎第三期的產品功率等級與測試方式，以及供應商是否需要在當地設服務據點。協定更新只是提議，台積電赴馬也沒有任何計畫可供評估。",
+        "en": "Johor's server assembly cluster keeps growing, which may raise local demand for rack power, testing and service. For suppliers of precision power and measurement equipment, worth asking is what power levels and test methods Wiwynn's third phase involves and whether suppliers need a local service base. The pact update is only a proposal, and there is no TSMC plan in Malaysia to assess."
+      }
+    },
+    {
+      "id": 10,
+      "topic": "lumax-process-control-orders",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "製程控制設備商巨路稱在手訂單創新高，但部分半導體與石化客戶放慢專案進度",
+        "en": "Process control supplier Lumax reports a record backlog, though some chip and petrochemical customers have slowed projects"
+      },
+      "summary": {
+        "zh": "台灣製程控制設備商巨路在法說會表示，在手訂單創新高，並預期 2027 年新接訂單與營收優於近幾年，工商時報 12 月 30 日報導。公司同時說，受國際情勢與市場因素影響，部分半導體與石化客戶已放慢專案進度；前 11 月營收約 73.75 億元、年增 11.9%。",
+        "en": "Lumax International, a Taiwanese supplier of process control equipment, told investors that its order backlog is at a record high and that it expects new orders and revenue in 2027 to beat recent years, the Commercial Times reported on December 30. It also said some semiconductor and petrochemical customers have slowed projects because of international and market conditions. Revenue for the first 11 months was about NT$7.375 billion, up 11.9%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "前三季稅後純益 7.35 億元、年減 0.41%，程控事業占營收逾 86%，台灣市場占 70.49%。公司表示，資料中心對業績還沒有明顯影響；產品屬於建廠的最後一道工程，因此是落後指標，市場雜音尚未反映在訂單上。",
+            "en": "Net profit for the first three quarters was NT$735 million, down 0.41%, with process control accounting for more than 86% of revenue and Taiwan for 70.49%. The company said data centers have not yet had a clear effect on its business. Its products are installed in the last stage of plant construction, which makes them a lagging indicator, and market concerns have not shown up in orders."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "巨路代理艾默生等品牌的分散式控制系統、儀表與閥件，用在晶圓廠廠務、石化與電力設施，負責監控壓力、流量與溫度。公司說，與艾默生合作的工業控制 AI 方案已有數家半導體與石化大廠採用。巨路並在新加坡、日本、德國與美國設立子公司，跟隨客戶海外建廠。",
+            "en": "Lumax distributes distributed control systems, instruments and valves from Emerson and other brands, used in fab facilities, petrochemical plants and power stations to monitor pressure, flow and temperature. It said several large chip and petrochemical companies have adopted an industrial control AI system developed with Emerson. Lumax has also set up units in Singapore, Japan, Germany and the United States to follow customers building plants abroad."
+          }
+        }
+      ],
+      "metric": "73.75 億元",
+      "metricLabel": {
+        "zh": "前 11 月營收（約）",
+        "en": "Revenue, first 11 months (approx.)"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "工商時報 · 巨路法說會",
+            "en": "Commercial Times · Lumax investor conference"
+          },
+          "url": "https://www.ctee.com.tw/news/20261230700215-439901",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-29",
+        "countries": {
+          "zh": "台灣；新加坡；日本；德國；美國",
+          "en": "Taiwan; Singapore; Japan; Germany; United States"
+        },
+        "industries": {
+          "zh": "工業自動化；製程控制設備；半導體廠務",
+          "en": "Industrial automation; process control equipment; fab facilities"
+        },
+        "chain": {
+          "zh": "控制設備至晶圓廠廠務與石化工廠自動化",
+          "en": "Control equipment to fab facilities and petrochemical plant automation"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布資本支出。",
+            "en": "No capital spending was disclosed."
+          },
+          "demand": {
+            "zh": "在手訂單創新高，但部分客戶專案放慢。",
+            "en": "The backlog is at a record, but some customer projects have slowed."
+          },
+          "fdi": {
+            "zh": "海外子公司設於新加坡、日本、德國與美國，未公布金額。",
+            "en": "Overseas units are in Singapore, Japan, Germany and the United States; no amounts were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "製程控制設備安裝在建廠末段，可對照晶圓廠工程進度。",
+            "en": "Process control equipment goes in late in construction and can be read against fab project progress."
+          },
+          "timing": {
+            "zh": "12 月 29 日法說會，12 月 30 日報導。",
+            "en": "Investor conference on December 29, reported on December 30."
+          },
+          "unknowns": {
+            "zh": "公司沒有公布在手訂單金額，也沒有說明哪些客戶放慢、延後多久。內容來自單一媒體報導。",
+            "en": "The company did not disclose the size of its backlog, or which customers slowed and by how long. The account comes from a single media report."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "前 11 月合併營收（約）",
+            "en": "Consolidated revenue, first 11 months (approx.)"
+          },
+          "current": 7.375,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "巨路，由工商時報報導",
+            "en": "Lumax, reported by the Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261230700215-439901",
+          "kind": "公司實績，約數",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.119,
+          "baseStatus": "報導未列去年同期金額。"
+        },
+        {
+          "name": {
+            "zh": "前三季稅後純益",
+            "en": "Net profit, first three quarters"
+          },
+          "current": 0.735,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-01 至 2026-09",
+            "en": "Jan to Sep 2026"
+          },
+          "owner": {
+            "zh": "巨路，由工商時報報導",
+            "en": "Lumax, reported by the Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261230700215-439901",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": -0.0041,
+          "baseStatus": "報導未列去年同期金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "巨路的訊號有兩面：訂單創高，但部分半導體客戶放慢專案。對精密電源與量測設備業者而言，值得追問的是放慢的是新廠、擴建還是廠務改造，以及設備進場有沒有跟著往後。公司自稱是落後指標，也沒有點名客戶，因此不能單憑這一點推論前段設備需求。",
+        "en": "The signal is mixed: a record backlog, but some chip customers slowing projects. For suppliers of precision power and measurement equipment, worth asking is whether the slowdown affects new fabs, expansions or facility upgrades, and whether tool move-ins are slipping too. The company calls itself a lagging indicator and named no customers, so this alone does not show demand for front-end tools."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "利潤率擴散指數 48%，代表利潤率是 48% 嗎？",
+        "en": "Does a margin diffusion index of 48% mean margins are 48%?"
+      },
+      "text": {
+        "zh": "不是。擴散指數衡量看法的方向，50% 是分界：高於 50% 代表預期上升的業者比較多，低於 50% 代表預期下降的比較多。這次由 53.1% 降到 48%，意思是預期利潤率下滑的製造業者，已經多過預期上升的業者。",
+        "en": "No. A diffusion index measures the direction of opinion, with 50% as the dividing line: above it, more firms expect a rise; below it, more expect a fall. The move from 53.1% to 48% means manufacturers expecting lower margins now outnumber those expecting higher ones."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "晶片出口大增，菲律賓的貿易逆差為什麼反而擴大？",
+        "en": "Why did the Philippine trade gap widen while chip exports surged?"
+      },
+      "text": {
+        "zh": "因為當地以封裝與測試為主，晶片要先進口再加工出口。11 月半導體出口 57.2 億美元，進口卻有 67 億美元；加上燃料等其他進口，總進口增加的金額就超過出口。進口的晶片部分會在之後加工出口，單月逆差也包含這個時間差。",
+        "en": "Because local plants mostly package and test chips, dies have to be imported before finished parts are exported. In November chip exports were US$5.72 billion and chip imports US$6.7 billion, and with fuel and other goods the rise in total imports exceeded that in exports. Some imported chips will be processed and shipped later, so a single month also reflects that time lag."
+      }
+    },
+    {
+      "id": 6,
+      "question": {
+        "zh": "製程越先進，為什麼要用越多再生晶圓？",
+        "en": "Why do more advanced nodes need more reclaimed wafers?"
+      },
+      "text": {
+        "zh": "先進製程的步驟更多，每道沉積、蝕刻與研磨都要用監控晶圓確認機台狀況，檢查次數隨之增加。法人估計每片產品晶圓需要的再生晶圓，由 5 奈米的約 2 片增至 2 奈米的約 3.15 片。",
+        "en": "Advanced nodes have more steps, and monitor wafers are used to check tool condition at each deposition, etch and polishing stage, so the number of checks rises. Analysts estimate that the need grows from about 2 reclaimed wafers per product wafer at 5nm to about 3.15 at 2nm."
+      }
+    }
+  ],
+  "context": [
+    {
+      "title": {
+        "zh": "美國晶片出口管制法生效日",
+        "en": "Effective date of the U.S. chip export law"
+      },
+      "text": {
+        "zh": "工商時報 12 月 30 日引述經濟部長龔明鑫說法，美國晶片出口管制法將在 2027 年 1 月 2 日生效，對台影響屬中性，但廠商可能要追查銷往東南亞產品的最終去向，合規成本會增加。先前媒體對生效日有 1 月 1 日與 1 月 2 日兩種說法。",
+        "en": "The Commercial Times on December 30 quoted Economy Minister Kung Ming-hsin as saying the U.S. chip export law takes effect on January 2, 2027, and that its impact on Taiwan is neutral, although companies may have to trace where products sold to Southeast Asia end up, raising compliance costs. Media had earlier given either January 1 or January 2."
+      }
+    },
+    {
+      "title": {
+        "zh": "集邦對 AI 伺服器的預測",
+        "en": "TrendForce's AI server forecast"
+      },
+      "text": {
+        "zh": "集邦 12 月 23 日把 2027 年全球 AI 伺服器出貨成長率下修到 28% 至 29%，並預估 2028 年放緩至約 8%。它只計算 AI 伺服器，DIGITIMES 的 9.6% 則涵蓋所有伺服器。",
+        "en": "On December 23 TrendForce cut its forecast for 2027 global AI server shipment growth to 28% to 29% and put 2028 at about 8%. It counts AI servers only, while the 9.6% from DIGITIMES covers all servers."
+      }
+    }
+  ],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "伺服器與 AI 晶片數字都是第三方預測或匿名消息，Google、輝達與台積電沒有證實產量。菲律賓半導體進出口金額取自媒體引述的官方統計。柔佛與巨路兩則只有單一媒體來源。峇淡島工地的業主沒有官方說明。",
+    "en": "Server and AI chip figures are third-party forecasts or come from unnamed sources, and Google, Nvidia and TSMC have not confirmed volumes. Philippine chip trade values are official statistics as quoted by the media. The Johor and Lumax stories rest on one media source each. Officials have not named the owner of the Batam site."
+  }
+}
