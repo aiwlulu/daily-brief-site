@@ -1,10 +1,12 @@
 # Daily Brief｜商業與科技日報
 
+> **In English:** A bilingual (English and Traditional Chinese) daily brief on business and technology, focused on the semiconductor and server supply chain in Taiwan and Southeast Asia. Every story links to its sources, and the site opens in English by default. The rest of this README is in Traditional Chinese.
+
 聚焦台灣與東南亞半導體、封裝、記憶體、伺服器、資料中心電源與終端工廠供應鏈的中英雙語日報。每天整理經查證的事實、數字與來源，並把分析留給讀者。
 
-- 當日：[aiwlulu.github.io/daily-brief-site](https://aiwlulu.github.io/daily-brief-site/)
-- 當週精華：[?view=week](https://aiwlulu.github.io/daily-brief-site/?view=week)
-- 產業行事曆：[?view=events](https://aiwlulu.github.io/daily-brief-site/?view=events)
+- 當日：[aiwlulu.com/daily-brief-site](https://aiwlulu.com/daily-brief-site/)
+- 當週精華：[?view=week](https://aiwlulu.com/daily-brief-site/?view=week)
+- 產業行事曆：[?view=events](https://aiwlulu.com/daily-brief-site/?view=events)
 
 刊期自 2026-10-12 起累積，歷史刊期全部保留。
 
