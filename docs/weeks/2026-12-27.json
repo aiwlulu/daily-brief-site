@@ -1,21 +1,21 @@
 {
   "weekStart": "2026-12-27",
-  "generatedAt": "2026-12-31T02:05:56.125Z",
+  "generatedAt": "2026-12-31T11:58:41.000Z",
   "throughline": {
-    "zh": "美國晶片出口管制法案已送交總統，成法日期待官方確認，新加坡起訴 Megaspeed；東南亞的投資與晶片貿易持續擴大，但集邦預估 NAND 合約價第一季轉跌，台灣製造業也預期 2027 年上半年利潤率下滑。",
-    "en": "The U.S. chip export bill has been presented to the President, with its enactment date yet to be officially confirmed; Singapore charged Megaspeed. Investment and chip trade kept expanding in Southeast Asia, but TrendForce expects NAND contract prices to fall in the first quarter and Taiwanese manufacturers expect lower margins in the first half of 2027."
+    "zh": "美國晶片出口管制法案進入成為法律的最後階段，泰國稱先進晶片停供已影響資料中心投資，新加坡則起訴 Megaspeed；台灣廠商仍持續在美國、越南、泰國與本地擴產。另一方面，集邦預估 NAND 合約價第一季轉跌，台灣製造業也預期 2027 年上半年利潤率下滑。",
+    "en": "The U.S. chip export bill is about to become law, Thailand says halted chip deliveries are affecting data center projects and Singapore charged Megaspeed, while Taiwanese companies keep expanding in the United States, Vietnam, Thailand and at home. TrendForce meanwhile expects NAND contract prices to fall in the first quarter, and Taiwanese manufacturers expect lower margins in the first half of 2027."
   },
   "highlights": [
     {
       "id": "us-china-chip-controls",
       "category": "global",
       "title": {
-        "zh": "美國晶片出口管制法案已送交總統，Megaspeed 被起訴、長鑫存儲除名",
-        "en": "U.S. chip export bill presented to President; Megaspeed charged, CXMT delisted"
+        "zh": "美國晶片管制法案將成為法律，泰國稱晶片停供影響投資；精煉銅關稅元旦上路",
+        "en": "U.S. chip export bill nears law as Thailand reports halted deliveries; copper tariff starts January 1"
       },
       "summary": {
-        "zh": "媒體報導川普表態不簽署也不否決《出口管制現代化法案》；美國國會紀錄確認 12 月 21 日送交總統，媒體所報 1 月 1 日或 1 月 2 日的成法日期尚待美方官方確認。中國稱將堅決反制。新加坡起訴 Megaspeed，指其共謀非法移轉 576 台、約 1.62 億美元的輝達晶片伺服器；美國國防部因法院判決將長鑫存儲移出第 1260H 條名單，通知 12 月 28 日供公眾查閱、12 月 29 日刊登；公告本身未修改設備出口許可規則。",
-        "en": "Media reported that Trump said he would neither sign nor veto the Export Controls Modernization Act. Congressional records confirm presentment on December 21; the reported January 1 or January 2 enactment dates have not been verified in official U.S. records. China vowed firm countermeasures. Singapore charged Megaspeed with conspiring to illegally transfer 576 Nvidia-chip servers worth about US$162 million, while the Pentagon removed CXMT from its Section 1260H list after a court ruling. The notice was available for public inspection on December 28, with a December 29 publication date; the notice itself does not change tool export licensing rules."
+        "zh": "川普表態不簽署也不否決《出口管制現代化法案》，媒體報導的成法日期為 1 月 1 日或 2 日，中國稱將堅決反制。泰國稱晶片業者暫停交付先進晶片，準備與美國磋商；新加坡起訴 Megaspeed，指其共謀非法移轉 576 台輝達晶片伺服器。美國國防部因法院判決將長鑫存儲移出第 1260H 條名單，白宮另宣布 1 月 1 日起對精煉銅課 15% 關稅。",
+        "en": "Trump said he would neither sign nor veto the Export Controls Modernization Act, which media expect to become law on January 1 or 2, and China vowed firm countermeasures. Thailand says chipmakers have suspended advanced chip deliveries and plans talks with Washington, while Singapore charged Megaspeed with conspiring to illegally transfer 576 Nvidia-chip servers. The Pentagon removed CXMT from its Section 1260H list after a court ruling, and the White House set a 15% tariff on refined copper from January 1."
       },
       "references": [
         {
@@ -37,6 +37,14 @@
         {
           "date": "2026-12-27",
           "storyId": 5
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 2
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 3
         }
       ]
     },
@@ -44,12 +52,12 @@
       "id": "southeast-asia-investment-and-power",
       "category": "global",
       "title": {
-        "zh": "台達電、鴻海加碼泰越，菲律賓晶片出口年增 77.2%",
-        "en": "Delta and Foxconn add to Thailand and Vietnam as Philippine chip exports jump 77.2%"
+        "zh": "台灣核准約 13.88 億美元對外投資，台達電、鴻海、健鼎加碼泰越",
+        "en": "Taiwan approves about US$1.388 billion in overseas projects as Delta, Foxconn and Tripod add to Thailand and Vietnam"
       },
       "summary": {
-        "zh": "泰國核准台達電子公司逾 136 億泰銖擴產 AI 伺服器電源，鴻海增資越南充電與儲能設備子公司 3.7 億美元，北寧工業區全年登記資本約 17.29 億美元。菲律賓 11 月半導體出口年增 77.2%，泰國製造業產出年增 7.66%，但泰國 11 月經常帳逆差擴大至 74.95 億美元（央行初步統計）；峇淡島一處資料中心工地發生邊坡崩塌。",
-        "en": "Thailand approved a Delta expansion of more than THB 13.6 billion for AI server power, Foxconn is putting US$370 million into a Vietnam unit that makes charging and storage equipment, and Bac Ninh's industrial parks registered about US$1.729 billion in 2026. Philippine chip exports rose 77.2% and Thai factory output 7.66% in November, but Thailand’s November current account deficit widened to US$7.495 billion (provisional central bank data), and a slope collapsed at a data center site in Batam."
+        "zh": "經濟部核准 8 件對外投資，鴻海與健鼎在越南擴伺服器與電路板廠，鴻海、緯創另擴美國產線；泰國核准台達電子公司逾 136 億泰銖擴產 AI 伺服器電源。菲律賓 11 月半導體出口年增 77.2%，泰國製造業產出年增 7.66%，但泰國經常帳逆差擴大至 74.95 億美元；馬六甲州稱中廣核有意投資逾 50 億令吉為資料中心供電。",
+        "en": "Taiwan approved eight overseas investments, with Foxconn and Tripod expanding server and circuit board plants in Vietnam and Foxconn and Wistron adding U.S. lines, while Thailand approved a Delta expansion of more than THB 13.6 billion for AI server power. In November, Philippine chip exports rose 77.2% and Thai factory output 7.66%, though Thailand's current account deficit widened to US$7.495 billion; Melaka says CGN intends to invest more than RM5 billion in power for data centers."
       },
       "references": [
         {
@@ -111,6 +119,22 @@
         {
           "date": "2026-12-27",
           "storyId": 9
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 1
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 8
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 9
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 10
         }
       ]
     },
@@ -156,12 +180,12 @@
       "id": "taiwan-ai-exports-and-construction",
       "category": "taiwan",
       "title": {
-        "zh": "台灣出口熱度延續，79.9% 製造業者預期供應鏈或資金風險",
-        "en": "Taiwan's export boom continues, but 79.9% of manufacturers expect supply or cash-flow risks"
+        "zh": "台灣投資與出口維持高檔，但製造業預期利潤率下滑",
+        "en": "Taiwan's investment and exports stay high, but manufacturers expect thinner margins"
       },
       "summary": {
-        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國，中研院估台灣 2027 年成長 7.16%。不過中經院調查顯示製造業預期 2027 年上半年利潤率下滑，DIGITIMES 也估全球伺服器出貨成長由 14.4% 放緩至 9.6%。",
-        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years, and Academia Sinica forecasts 7.16% growth for Taiwan in 2027. But a CIER survey shows manufacturers expect lower margins in the first half of 2027, and DIGITIMES sees global server shipment growth slowing from 14.4% to 9.6%."
+        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國；投資台灣三大方案 2026 年新增約 6289 億元，是歷年次高。不過中經院調查顯示 79.9% 的製造業者預期供應鏈或資金風險，台經院 11 月信號值降至 16.08 分，DIGITIMES 也估全球伺服器出貨成長由 14.4% 放緩至 9.6%。台達電創辦人鄭崇華 12 月 30 日辭世。",
+        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years, and the Invest in Taiwan programs added about NT$628.9 billion in 2026, their second-highest year. But 79.9% of manufacturers in a CIER survey expect supply-chain or cash-flow risks, TIER's November signal eased to 16.08, and DIGITIMES sees global server shipment growth slowing from 14.4% to 9.6%. Delta Electronics founder Bruce Cheng died on December 30."
       },
       "references": [
         {
@@ -207,6 +231,22 @@
         {
           "date": "2026-12-31",
           "storyId": 10
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 4
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 6
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 7
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 11
         }
       ]
     },
@@ -214,12 +254,12 @@
       "id": "boards-and-packaging-materials",
       "category": "tech",
       "title": {
-        "zh": "Google AI 晶片產量傳追上輝達，台積電為 CoPoS 選設備",
-        "en": "Google's AI chip output said to near Nvidia's; TSMC reportedly choosing CoPoS tools"
+        "zh": "Google AI 晶片產量傳追上輝達，台積電為 CoPoS 選設備，欣銓擴測試產線",
+        "en": "Google's AI chip output said to near Nvidia's; TSMC reportedly choosing CoPoS tools as Ardentec adds test lines"
       },
       "summary": {
-        "zh": "路透報導，Google 預期 2027 年委由台積電等代工的 AI 晶片產量與輝達大致相當；韓媒則稱台積電正為面板級封裝 CoPoS 挑選設備。經濟部訂下 2029 年完成 12.8 Tbps 矽光子模組的目標，昇陽半導體因設備交期把年底再生晶圓月產能目標降到約 110 萬片。",
-        "en": "Reuters reported that Google expects its 2027 AI chip output at TSMC and other foundries to roughly match Nvidia's, and Korean media said TSMC is choosing tools for CoPoS panel-level packaging. Taiwan's economy ministry aims for a 12.8 Tbps silicon photonics module by 2029, and Phoenix Silicon cut its year-end reclaimed wafer target to about 1.1 million a month because of tool delivery delays."
+        "zh": "路透報導，Google 預期 2027 年委由台積電等代工的 AI 晶片產量與輝達大致相當；韓媒則稱台積電正為面板級封裝 CoPoS 挑選設備。欣銓簽 250 億元聯貸擴充 AI 晶片測試，昇陽半導體因設備交期把年底再生晶圓月產能目標降到約 110 萬片，經濟部訂下 2029 年完成 12.8 Tbps 矽光子模組的目標。",
+        "en": "Reuters reported that Google expects its 2027 AI chip output at TSMC and other foundries to roughly match Nvidia's, and Korean media said TSMC is choosing tools for CoPoS panel-level packaging. Ardentec signed a NT$25 billion loan to expand AI chip testing, Phoenix Silicon cut its year-end reclaimed wafer target to about 1.1 million a month because of tool delays, and Taiwan's economy ministry aims for a 12.8 Tbps silicon photonics module by 2029."
       },
       "references": [
         {
@@ -257,6 +297,10 @@
         {
           "date": "2026-12-27",
           "storyId": 8
+        },
+        {
+          "date": "2027-01-01",
+          "storyId": 5
         }
       ]
     }
