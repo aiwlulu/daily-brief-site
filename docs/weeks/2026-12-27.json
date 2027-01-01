@@ -1,9 +1,9 @@
 {
   "weekStart": "2026-12-27",
-  "generatedAt": "2026-12-31T11:58:41.000Z",
+  "generatedAt": "2027-01-01T11:56:29.000Z",
   "throughline": {
-    "zh": "美國晶片出口管制法案進入成為法律的最後階段，泰國稱先進晶片停供已影響資料中心投資，新加坡則起訴 Megaspeed；台灣廠商仍持續在美國、越南、泰國與本地擴產。另一方面，集邦預估 NAND 合約價第一季轉跌，台灣製造業也預期 2027 年上半年利潤率下滑。",
-    "en": "The U.S. chip export bill is about to become law, Thailand says halted chip deliveries are affecting data center projects and Singapore charged Megaspeed, while Taiwanese companies keep expanding in the United States, Vietnam, Thailand and at home. TrendForce meanwhile expects NAND contract prices to fall in the first quarter, and Taiwanese manufacturers expect lower margins in the first half of 2027."
+    "zh": "美國晶片出口管制法案進入成為法律的最後階段，泰國稱先進晶片停供已影響資料中心投資，印尼則強調輝達晶片不轉口；台灣廠商仍持續在美國、越南、泰國與本地擴產。記憶體方面，韓國 12 月半導體出口創新高，但 DDR5 與 NAND 合約價在年底轉跌，台灣製造業也預期 2027 年上半年利潤率下滑。",
+    "en": "The U.S. chip export bill is about to become law, Thailand says halted chip deliveries are affecting data center projects and Indonesia stresses that its Nvidia chips are not re-exported, while Taiwanese companies keep expanding in the United States, Vietnam, Thailand and at home. In memory, South Korea's chip exports hit a record in December even as DDR5 and NAND contract prices turned down, and Taiwanese manufacturers expect lower margins in the first half of 2027."
   },
   "highlights": [
     {
@@ -56,8 +56,8 @@
         "en": "Taiwan approves about US$1.388 billion in overseas projects as Delta, Foxconn and Tripod add to Thailand and Vietnam"
       },
       "summary": {
-        "zh": "經濟部核准 8 件對外投資，同場核備輝達增資台灣子公司 15 億元；鴻海與健鼎在越南擴伺服器與電路板廠，鴻海、緯創另擴美國產線；泰國核准台達電子公司逾 136 億泰銖擴產 AI 伺服器電源。菲律賓 11 月半導體出口年增 77.2%，泰國製造業產出年增 7.66%，但泰國經常帳逆差擴大至 74.95 億美元；馬六甲州稱中廣核有意投資逾 50 億令吉為資料中心供電。",
-        "en": "Taiwan approved eight overseas investments and recorded Nvidia’s NT$1.5 billion capital increase in Taiwan; Foxconn and Tripod plan to expand server and circuit board plants in Vietnam and Foxconn and Wistron plan to add U.S. lines, while Thailand approved a Delta expansion of more than THB 13.6 billion for AI server power. In November, Philippine chip exports rose 77.2% and Thai factory output 7.66%, though Thailand's current account deficit widened to US$7.495 billion; Melaka says CGN intends to invest more than RM5 billion in power for data centers."
+        "zh": "經濟部核准 8 件對外投資，同場核備輝達增資台灣子公司 15 億元；鴻海與健鼎在越南擴伺服器與電路板廠，鴻海、緯創另擴美國產線；泰國核准台達電子公司逾 136 億泰銖擴產 AI 伺服器電源。菲律賓 11 月半導體出口年增 77.2%，泰國製造業產出年增 7.66%；印尼稱資料中心運轉容量約 800MW、另規劃 1.3GW，新加坡第一季家戶管制電價上漲 7.3%。",
+        "en": "Taiwan approved eight overseas investments and recorded Nvidia’s NT$1.5 billion capital increase in Taiwan; Foxconn and Tripod plan to expand server and circuit board plants in Vietnam and Foxconn and Wistron plan to add U.S. lines, while Thailand approved a Delta expansion of more than THB 13.6 billion for AI server power. In November, Philippine chip exports rose 77.2% and Thai factory output 7.66%. Indonesia puts its operating data center capacity at about 800 MW with 1.3 GW planned, and Singapore's regulated household electricity tariff rises 7.3% for the first quarter."
       },
       "references": [
         {
@@ -135,6 +135,14 @@
         {
           "date": "2027-01-01",
           "storyId": 10
+        },
+        {
+          "date": "2027-01-02",
+          "storyId": 4
+        },
+        {
+          "date": "2027-01-02",
+          "storyId": 7
         }
       ]
     },
@@ -142,14 +150,22 @@
       "id": "memory-hbm4e-and-supply",
       "category": "tech",
       "title": {
-        "zh": "NAND 合約價估轉跌，SK 海力士提前量產 HBM4E",
-        "en": "NAND contract prices seen falling as SK hynix starts HBM4E early"
+        "zh": "韓國晶片出口創新高，DDR5 與 NAND 合約價年底轉跌",
+        "en": "South Korea's chip exports hit a record as DDR5 and NAND contract prices turn down"
       },
       "summary": {
-        "zh": "集邦預估 2027 年第一季 NAND 合約價下跌 3% 至 8%，DRAM 漲幅縮至 3% 至 8%；SK 海力士提前量產 8 層 32GB HBM4E。南茂簽 240 億元聯貸支應擴產，愛普最多以 10 億元買進力積電股票；晶豪科確認部分資料外洩，華邦電系統遭入侵仍在調查。",
-        "en": "TrendForce expects NAND contract prices to fall 3% to 8% in the first quarter of 2027 and DRAM gains to slow to 3% to 8%, while SK hynix started early mass production of 8-high 32GB HBM4E. ChipMOS signed a NT$24 billion loan for expansion and AP Memory will buy up to NT$1 billion of PSMC shares; ESMT confirmed a data leak and Winbond is still investigating a breach."
+        "zh": "韓國 12 月半導體出口 744.5 億美元、年增 258.5%；同月 16Gb DDR5 合約價跌 9.8%，NAND 兩個月跌 20.8%，集邦把第一季 PC DRAM 漲幅預測下修為 0% 至 5%。SK 海力士提前量產 8 層 32GB HBM4E；南茂簽 240 億元聯貸支應擴產，愛普最多以 10 億元買進力積電股票，晶豪科與華邦電則通報資安事件。",
+        "en": "South Korea's chip exports rose 258.5% to US$74.45 billion in December, while the 16Gb DDR5 contract price fell 9.8% that month and NAND 20.8% over two months, and TrendForce cut its first-quarter PC DRAM forecast to a rise of 0% to 5%. SK hynix started early mass production of 8-high 32GB HBM4E; ChipMOS signed a NT$24 billion loan for expansion, AP Memory will buy up to NT$1 billion of PSMC shares, and ESMT and Winbond reported security incidents."
       },
       "references": [
+        {
+          "date": "2027-01-02",
+          "storyId": 1
+        },
+        {
+          "date": "2027-01-02",
+          "storyId": 2
+        },
         {
           "date": "2026-12-30",
           "storyId": 1
@@ -184,8 +200,8 @@
         "en": "Taiwan's investment and exports stay high, but manufacturers expect thinner margins"
       },
       "summary": {
-        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國；投資台灣三大方案 2026 年新增約 6289 億元，是歷年次高。不過中經院調查顯示 79.9% 的製造業者預期供應鏈或資金風險，台經院 11 月信號值降至 16.08 分，DIGITIMES 也估全球伺服器出貨成長由 14.4% 放緩至 9.6%。台達電創辦人鄭崇華 12 月 30 日辭世。",
-        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years, and the Invest in Taiwan programs added about NT$628.9 billion in 2026, their second-highest year. But 79.9% of manufacturers in a CIER survey expect supply-chain or cash-flow risks, TIER's November signal eased to 16.08, and DIGITIMES sees global server shipment growth slowing from 14.4% to 9.6%. Delta Electronics founder Bruce Cheng died on December 30."
+        "zh": "美國近 12 個月自台灣進口 2933 億美元，34 年來首度高於中國；投資台灣三大方案 2026 年新增約 6289 億元，是歷年次高。不過中經院調查顯示 79.9% 的製造業者預期供應鏈或資金風險，DIGITIMES 也估全球伺服器出貨成長由 14.4% 放緩至 9.6%。中油 1 月發電用天然氣降價 11.38%；台達電創辦人鄭崇華 12 月 30 日辭世。",
+        "en": "U.S. imports from Taiwan reached US$293.3 billion over 12 months, above China's for the first time in 34 years, and the Invest in Taiwan programs added about NT$628.9 billion in 2026, their second-highest year. But 79.9% of manufacturers in a CIER survey expect supply-chain or cash-flow risks, and DIGITIMES sees global server shipment growth slowing from 14.4% to 9.6%. CPC cut January gas prices for power plants by 11.38%, and Delta Electronics founder Bruce Cheng died on December 30."
       },
       "references": [
         {
@@ -247,6 +263,14 @@
         {
           "date": "2027-01-01",
           "storyId": 11
+        },
+        {
+          "date": "2027-01-02",
+          "storyId": 3
+        },
+        {
+          "date": "2027-01-02",
+          "storyId": 6
         }
       ]
     },
@@ -258,8 +282,8 @@
         "en": "Google's AI chip output said to near Nvidia's; TSMC reportedly choosing CoPoS tools as Ardentec adds test lines"
       },
       "summary": {
-        "zh": "路透報導，Google 預期 2027 年委由台積電等代工的 AI 晶片產量與輝達大致相當；韓媒則稱台積電正為面板級封裝 CoPoS 挑選設備。欣銓簽 250 億元聯貸擴充 AI 晶片測試，昇陽半導體因設備交期把年底再生晶圓月產能目標降到約 110 萬片，經濟部訂下 2029 年完成 12.8 Tbps 矽光子模組的目標。",
-        "en": "Reuters reported that Google expects its 2027 AI chip output at TSMC and other foundries to roughly match Nvidia's, and Korean media said TSMC is choosing tools for CoPoS panel-level packaging. Ardentec signed a NT$25 billion loan to expand AI chip testing, Phoenix Silicon cut its year-end reclaimed wafer target to about 1.1 million a month because of tool delays, and Taiwan's economy ministry aims for a 12.8 Tbps silicon photonics module by 2029."
+        "zh": "路透報導，Google 預期 2027 年委由台積電等代工的 AI 晶片產量與輝達大致相當；韓媒則稱台積電正為面板級封裝 CoPoS 挑選設備。欣銓簽 250 億元聯貸擴充 AI 晶片測試，昇陽半導體因設備交期把年底再生晶圓月產能目標降到約 110 萬片；集邦指第一季 MLCC 合約價從持平到漲逾 30% 不等，台廠與陸廠調漲。",
+        "en": "Reuters reported that Google expects its 2027 AI chip output at TSMC and other foundries to roughly match Nvidia's, and Korean media said TSMC is choosing tools for CoPoS panel-level packaging. Ardentec signed a NT$25 billion loan to expand AI chip testing, and Phoenix Silicon cut its year-end reclaimed wafer target to about 1.1 million a month because of tool delays. TrendForce says first-quarter MLCC contract prices range from flat to up more than 30%, with Taiwanese and Chinese makers raising quotes."
       },
       "references": [
         {
@@ -300,6 +324,10 @@
         },
         {
           "date": "2027-01-01",
+          "storyId": 5
+        },
+        {
+          "date": "2027-01-02",
           "storyId": 5
         }
       ]

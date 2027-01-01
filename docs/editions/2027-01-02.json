@@ -1,0 +1,1662 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T11:56:29.000Z",
+  "coverage": {
+    "focus": {
+      "zh": "韓國半導體出口、記憶體合約價、台灣與新加坡能源價格、印尼資料中心、被動元件價格、台灣半導體設備零件",
+      "en": "South Korean chip exports, memory contract prices, energy prices in Taiwan and Singapore, data centers in Indonesia, passive component prices and chip equipment parts made in Taiwan"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "記憶體出口金額與價格在年底出現分歧：韓國 12 月半導體出口達 744.5 億美元、年增 258.5%，但同月 16Gb DDR5 合約價下跌 9.8%，NAND 兩個月跌 20.8%。能源成本也走向不同，台灣 1 月發電用天然氣降價 11.38%，新加坡第一季家戶電價則上漲 7.3%。",
+    "en": "Memory export value and prices parted ways at year-end: South Korea's chip exports rose 258.5% to US$74.45 billion in December, while the 16Gb DDR5 contract price fell 9.8% that month and NAND 20.8% over two months. Energy costs also diverged, with gas for Taiwan's power plants 11.38% cheaper in January and Singapore's household electricity tariff up 7.3% for the quarter."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "韓國 12 月半導體出口 744.5 億美元創新高，對東協半導體出口前 25 天年增約 240%。",
+        "en": "South Korea's chip exports hit a record US$74.45 billion in December; chip shipments to ASEAN rose about 240% in the first 25 days."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "16Gb DDR5 合約價 12 月跌 9.8%，NAND 兩個月跌 20.8%，集邦下修第一季 PC DRAM 預測。",
+        "en": "The 16Gb DDR5 contract price fell 9.8% in December and NAND 20.8% in two months; TrendForce trimmed its first-quarter PC DRAM forecast."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "中油 1 月發電用天然氣降價 11.38%，台電估每月省 60 億元；工業氣價不變。",
+        "en": "CPC cut January gas prices for power plants by 11.38%, saving Taipower an estimated NT$6 billion a month; industrial gas prices are unchanged."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "印尼稱輝達晶片不轉口，資料中心運轉容量約 800MW，另規劃 1.3GW。",
+        "en": "Indonesia says Nvidia chips will not be re-exported; it has about 800 MW of data centers running and 1.3 GW planned."
+      }
+    },
+    {
+      "id": 5,
+      "text": {
+        "zh": "第一季 MLCC 合約價從持平到漲逾 30%，台廠與陸廠調漲，消費級現貨續跌。",
+        "en": "First-quarter MLCC contracts range from flat to up more than 30%, with Taiwanese and Chinese makers raising quotes as consumer spot prices fall."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "korea-december-2026-semiconductor-exports",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "韓國 12 月半導體出口 744.5 億美元創新高、年增 258.5%，對東協半導體出口前 25 天增逾兩倍",
+        "en": "South Korea's chip exports hit a record US$74.45 billion in December, up 258.5%, with chip shipments to ASEAN more than tripling in the first 25 days"
+      },
+      "summary": {
+        "zh": "韓國產業通商資源部 1 月 1 日公布，12 月半導體出口 744.5 億美元、年增 258.5%，首度單月突破 700 億美元，占總出口 1413 億美元的一半以上。同月對東協出口 260.1 億美元、年增 111%；其中 12 月 1 日至 25 日的半導體為 126 億美元、年增約 240%。",
+        "en": "South Korea's trade ministry said on January 1 that chip exports reached US$74.45 billion in December, up 258.5% and above US$70 billion for the first time, more than half of total exports of US$141.3 billion. Exports to ASEAN rose 111% to US$26.01 billion, and chips made up US$12.6 billion of shipments to the region from December 1 to 25, up about 240%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "包含 AI 伺服器用企業級 SSD 的電腦類出口為 106.7 億美元、年增 421.9%，首度突破 100 億美元；半導體設備進口 33.7 億美元、年增 50.7%。2026 年全年半導體出口 5342 億美元，是 2025 年 1734 億美元的三倍多；對東協出口 2170 億美元、年增 77%，也是歷年最高。12 月總出口年增 103.3%，高於路透調查預估的 87.9%。",
+            "en": "Computer exports, which include enterprise SSDs for AI servers, rose 421.9% to US$10.67 billion, passing US$10 billion for the first time, while imports of chipmaking equipment rose 50.7% to US$3.37 billion. For all of 2026, chip exports came to US$534.2 billion, more than triple the US$173.4 billion of 2025, and exports to ASEAN rose 77% to a record US$217 billion. Total December exports grew 103.3%, above the 87.9% median forecast in a Reuters poll."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "韓國是 DRAM、NAND 與 HBM 的主要生產國，東南亞則有記憶體封裝測試與電子組裝廠。產業通商資源部把成長歸因於 AI 基礎設施投資帶動的需求，以及年底集中出貨；全年部分則指出記憶體合約價上漲是主因。該部列出的 16Gb DDR5 合約價，2025 年平均為 7.7 美元，2026 年第四季平均為 49 美元，因此出口金額的增幅不能直接當成出貨量的增幅。同一張表也顯示，12 月價格已由 11 月的 51 美元降到 46 美元。",
+            "en": "South Korea is a main producer of DRAM, NAND and HBM, and Southeast Asia hosts memory packaging, test and electronics assembly plants. The ministry credited demand from AI infrastructure and year-end shipments for December's growth, and higher memory contract prices for the full-year gain. Its price table puts a 16Gb DDR5 chip at an average of US$7.7 in 2025 and US$49 in the fourth quarter of 2026, so the rise in export value is not a measure of shipment volume. The same table shows the price slipping from US$51 in November to US$46 in December."
+          }
+        }
+      ],
+      "metric": "744.5 億美元",
+      "metricLabel": {
+        "zh": "韓國 12 月半導體出口",
+        "en": "South Korea's December chip exports"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "韓國產業通商資源部 · 12 月及全年進出口動向",
+            "en": "South Korea MOTIR · December and 2026 trade data"
+          },
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "路透／Free Malaysia Today · 12 月出口與市場預期",
+            "en": "Reuters via Free Malaysia Today · December exports and forecasts"
+          },
+          "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/south-korea-s-exports-more-than-doubled-in-december-on-ai-boom",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "亞洲日報 · 2026 年全年出口",
+            "en": "Aju Press · Full-year 2026 exports"
+          },
+          "url": "https://www.ajupress.com/view/20270101094709051",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2027-01-01",
+        "countries": {
+          "zh": "韓國；東協；中國；美國",
+          "en": "South Korea; ASEAN; China; United States"
+        },
+        "industries": {
+          "zh": "DRAM；NAND；HBM；企業級 SSD；半導體設備",
+          "en": "DRAM; NAND; HBM; enterprise SSDs; chipmaking equipment"
+        },
+        "chain": {
+          "zh": "記憶體與 SSD 至封裝測試、伺服器",
+          "en": "Memory and SSDs to packaging, test and servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "公告未提供新投資；半導體設備進口年增 50.7%。",
+            "en": "No new investment was announced; chipmaking equipment imports rose 50.7%."
+          },
+          "demand": {
+            "zh": "12 月半導體出口年增 258.5%，電腦類出口年增 421.9%。",
+            "en": "December chip exports rose 258.5% and computer exports 421.9%."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "東協是韓國記憶體的主要出口地區之一，當地有封裝測試與電子組裝產能。",
+            "en": "ASEAN is one of the main destinations for South Korean memory and hosts packaging, test and assembly capacity."
+          },
+          "timing": {
+            "zh": "統計期間為 2026 年 12 月與全年，1 月 1 日公布。",
+            "en": "Data cover December and full-year 2026 and were released on January 1."
+          },
+          "unknowns": {
+            "zh": "新聞稿沒有單獨列出台灣、越南或馬來西亞，也沒有拆分價格與出貨量各自的貢獻。東協的半導體數字只涵蓋 12 月 1 日至 25 日，不能與全月數字直接相比。",
+            "en": "The release does not list Taiwan, Vietnam or Malaysia separately, or split growth between price and volume. The ASEAN chip figure covers only December 1 to 25 and cannot be compared directly with full-month data."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "半導體出口",
+            "en": "Semiconductor exports"
+          },
+          "current": 74.45,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12",
+            "en": "Dec 2026"
+          },
+          "owner": {
+            "zh": "韓國產業通商資源部",
+            "en": "South Korea's trade ministry"
+          },
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 2.585,
+          "baseStatus": "來源只公布年增率，未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "對東協出口",
+            "en": "Exports to ASEAN"
+          },
+          "current": 26.01,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12",
+            "en": "Dec 2026"
+          },
+          "owner": {
+            "zh": "韓國產業通商資源部",
+            "en": "South Korea's trade ministry"
+          },
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 1.11,
+          "baseStatus": "來源只公布年增率，未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "電腦類出口（含企業級 SSD）",
+            "en": "Computer exports, including enterprise SSDs"
+          },
+          "current": 10.67,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12",
+            "en": "Dec 2026"
+          },
+          "owner": {
+            "zh": "韓國產業通商資源部",
+            "en": "South Korea's trade ministry"
+          },
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 4.219,
+          "baseStatus": "來源只公布年增率，未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "半導體設備進口",
+            "en": "Chipmaking equipment imports"
+          },
+          "current": 3.37,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12",
+            "en": "Dec 2026"
+          },
+          "owner": {
+            "zh": "韓國產業通商資源部",
+            "en": "South Korea's trade ministry"
+          },
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.507,
+          "baseStatus": "來源只公布年增率，未列去年同月金額。"
+        },
+        {
+          "name": {
+            "zh": "對東協半導體出口",
+            "en": "Chip exports to ASEAN"
+          },
+          "current": 12.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12-01 至 2026-12-25",
+            "en": "Dec 1 to 25, 2026"
+          },
+          "owner": {
+            "zh": "韓國產業通商資源部",
+            "en": "South Korea's trade ministry"
+          },
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 2.4,
+          "baseStatus": "來源只公布年增率，未列去年同期金額。"
+        },
+        {
+          "name": {
+            "zh": "全年半導體出口",
+            "en": "Full-year chip exports"
+          },
+          "current": 534.2,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "韓國產業通商資源部",
+            "en": "South Korea's trade ministry"
+          },
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": 173.4,
+          "basePeriod": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "reportedRate": 2.08,
+          "baseStatus": "來源列出 2025 年全年金額。"
+        },
+        {
+          "name": {
+            "zh": "全年對東協出口",
+            "en": "Full-year exports to ASEAN"
+          },
+          "current": 217.0,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "韓國產業通商資源部",
+            "en": "South Korea's trade ministry"
+          },
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1&rowPageC=0&displayAuthor=&searchCategory=0&schClear=on&startDtD=&endDtD=&searchCondition=1&searchKeyword=",
+          "kind": "官方統計",
+          "comparison": "YoY",
+          "base": 122.5,
+          "basePeriod": {
+            "zh": "2025 年",
+            "en": "2025"
+          },
+          "reportedRate": 0.77,
+          "baseStatus": "來源列出 2025 年全年金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，韓國半導體設備進口年增約五成，比出口金額更接近蝕刻、沉積等製程設備的實際需求。值得追問的是設備進口中新產線與製程升級各占多少，以及東南亞封測廠的測試機台是否同步增加。出口成長有多少來自漲價仍不清楚，目前不足以推估設備訂單。",
+        "en": "For suppliers of precision power and measurement equipment, the roughly 50% rise in South Korea's chip-tool imports says more about demand for etch and deposition equipment than export value does. Useful questions are how much of it is for new lines rather than upgrades, and whether test capacity in Southeast Asia is growing alongside. How much of the export growth came from prices is unclear, so it is too early to infer tool orders."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "trendforce-memory-1q27-outlook",
+      "category": "tech",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：12 月 16Gb DDR5 晶片合約價下跌 9.8%，NAND 兩個月累計跌 20.8%；集邦下修第一季 PC DRAM 預測",
+        "en": "Follow-up: 16Gb DDR5 contract price falls 9.8% in December and NAND 20.8% in two months as TrendForce trims its PC DRAM forecast"
+      },
+      "summary": {
+        "zh": "集邦科技 12 月 31 日更新的合約價顯示，16Gb DDR5 晶片由 11 月的 51 美元降至 46 美元，月減 9.8%；128Gb MLC NAND 降至 24.25 美元，比 10 月低 20.8%。PC 用 16GB DDR5 模組仍持平在 280 美元，集邦則把 2027 年第一季 PC DRAM 合約價預測由季增 3% 至 8% 下修為 0% 至 5%。",
+        "en": "TrendForce data updated on December 31 show the 16Gb DDR5 chip contract price fell 9.8% in a month to US$46 from US$51, and 128Gb MLC NAND dropped to US$24.25, 20.8% below October. The 16GB DDR5 module sold to PC makers held at US$280, and TrendForce cut its first-quarter 2027 forecast for PC DRAM contract prices to a rise of 0% to 5% from 3% to 8%."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "8Gb DDR4 晶片持平在 28 美元，結束連續八個月的漲勢。NAND 12 月單月下跌 13.92%，跌幅比 11 月更大，而 11 月是 23 個月來首次下跌。首爾經濟日報報導，PC 廠的 DRAM 庫存由第四季初的 7 至 10 週，增加到 12 月的 12 至 15 週。",
+            "en": "The 8Gb DDR4 chip was flat at US$28, ending eight straight monthly gains. NAND fell 13.92% in December alone, a steeper drop than in November, which was its first decline in 23 months. Seoul Economic Daily reported that PC makers' DRAM inventory grew from 7 to 10 weeks at the start of the fourth quarter to 12 to 15 weeks in December."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "DRAM 與 NAND 晶片是台灣記憶體模組廠和伺服器代工廠的主要採購項目。韓聯社引述集邦，DDR5 晶片下跌是因為模組廠減少採購，加上現貨價下滑；模組價格持平，則是 PC 廠多半在 10 月與 11 月已談完第四季合約，12 月成交稀少。集邦也指出，供應商正把部分產能轉往 HBM。12 月 29 日集邦已預估第一季 NAND 合約價下跌 3% 至 8%，三星與 SK 海力士據報 2027 年將以既有產線升級為主，不優先擴充 NAND 新產能。",
+            "en": "DRAM and NAND chips are major purchases for Taiwan's memory module makers and server ODMs. Yonhap, citing TrendForce, linked the DDR5 chip decline to lower buying by module makers and falling spot prices, and said module prices held because most PC makers had settled fourth-quarter contracts in October and November, leaving few deals in December. TrendForce also said suppliers are moving some capacity to HBM. On December 29 it had forecast a 3% to 8% fall in first-quarter NAND contract prices, and Samsung and SK hynix are reported to be favoring upgrades of existing NAND lines over new capacity in 2027."
+          }
+        }
+      ],
+      "metric": "9.8%",
+      "metricLabel": {
+        "zh": "16Gb DDR5 合約價月減幅度",
+        "en": "Monthly fall in 16Gb DDR5 contract price"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "集邦科技 · 12 月 DRAM 合約價報告摘要",
+            "en": "TrendForce · December DRAM contract price summary"
+          },
+          "url": "https://www.trendforce.com/research/download/RP261231CP",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "首爾經濟日報 · DDR5 與 NAND 合約價",
+            "en": "Seoul Economic Daily · DDR5 and NAND contract prices"
+          },
+          "url": "https://en.sedaily.com/business/2027/01/01/even-ddr5-prices-fall-10-percent-nand-drops-21-percent-in",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Arab Hardware · 韓聯社引述集邦的價格原因",
+            "en": "Arab Hardware · Price drivers, citing Yonhap and TrendForce"
+          },
+          "url": "https://arabhardware.net/en/news/dram-contract-prices-december",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "集邦新聞 · 三星與 SK 海力士 NAND 升級計畫",
+            "en": "TrendForce News · Samsung and SK hynix NAND upgrades"
+          },
+          "url": "https://www.trendforce.com/news/2026/12/31/news-samsung-sk-hynix-reportedly-favor-nand-upgrades-over-new-capacity-in-2027-amid-oversupply-risks/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-31",
+        "countries": {
+          "zh": "台灣；韓國",
+          "en": "Taiwan; South Korea"
+        },
+        "industries": {
+          "zh": "DRAM；NAND；SSD；記憶體模組；PC",
+          "en": "DRAM; NAND; SSDs; memory modules; PCs"
+        },
+        "chain": {
+          "zh": "記憶體至 PC 與伺服器整機",
+          "en": "Memory to PCs and servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "三星與 SK 海力士據報以產線升級為主，未公布新增 NAND 產能。",
+            "en": "Samsung and SK hynix are reported to favor line upgrades; no new NAND capacity was announced."
+          },
+          "demand": {
+            "zh": "模組廠減少採購 DDR5 晶片，PC 廠庫存升至 12 至 15 週。",
+            "en": "Module makers bought fewer DDR5 chips, and PC makers' inventory rose to 12 to 15 weeks."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "合約價影響台灣模組廠與伺服器、PC 代工廠的採購成本。",
+            "en": "Contract prices feed into purchasing costs for Taiwan's module makers and its server and PC ODMs."
+          },
+          "timing": {
+            "zh": "價格為 2026 年 12 月，預測期間為 2027 年第一季。",
+            "en": "Prices are for December 2026; the forecast covers the first quarter of 2027."
+          },
+          "unknowns": {
+            "zh": "集邦公開摘要只說第一季 PC DRAM 價格持平至小漲，0% 至 5% 的數字來自媒體引述的付費報告。這些價格是標準型晶片與 PC 模組的平均值，不包含 HBM 或伺服器 DRAM，12 月模組成交量也偏少。",
+            "en": "TrendForce's public summary says only that first-quarter PC DRAM prices will be flat to slightly up; the 0% to 5% range comes from media citing its paid report. The prices are averages for commodity chips and PC modules, exclude HBM and server DRAM, and rest on few module deals in December."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "16Gb DDR5 晶片合約價",
+            "en": "16Gb DDR5 chip contract price"
+          },
+          "current": 46,
+          "unit": "USD",
+          "period": {
+            "zh": "2026-12",
+            "en": "Dec 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由首爾經濟日報報導",
+            "en": "TrendForce, reported by Seoul Economic Daily"
+          },
+          "sourceUrl": "https://en.sedaily.com/business/2027/01/01/even-ddr5-prices-fall-10-percent-nand-drops-21-percent-in",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": 51,
+          "basePeriod": {
+            "zh": "2026 年 11 月",
+            "en": "Nov 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出 11 月價格，月減 9.8%。"
+        },
+        {
+          "name": {
+            "zh": "16Gb DDR5 合約價月減幅度",
+            "en": "Monthly fall, 16Gb DDR5 contract price"
+          },
+          "current": 0.098,
+          "unit": "%",
+          "period": {
+            "zh": "2026-12 較 11 月",
+            "en": "Dec vs Nov 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由首爾經濟日報報導",
+            "en": "TrendForce, reported by Seoul Economic Daily"
+          },
+          "sourceUrl": "https://en.sedaily.com/business/2027/01/01/even-ddr5-prices-fall-10-percent-nand-drops-21-percent-in",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "128Gb MLC NAND 合約價",
+            "en": "128Gb MLC NAND contract price"
+          },
+          "current": 24.25,
+          "unit": "USD",
+          "period": {
+            "zh": "2026-12",
+            "en": "Dec 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由首爾經濟日報報導",
+            "en": "TrendForce, reported by Seoul Economic Daily"
+          },
+          "sourceUrl": "https://en.sedaily.com/business/2027/01/01/even-ddr5-prices-fall-10-percent-nand-drops-21-percent-in",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": 28.17,
+          "basePeriod": {
+            "zh": "2026 年 11 月",
+            "en": "Nov 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出 11 月價格，月減 13.92%；10 月為 30.61 美元。"
+        },
+        {
+          "name": {
+            "zh": "NAND 兩個月累計跌幅",
+            "en": "Two-month fall, NAND contract price"
+          },
+          "current": 0.208,
+          "unit": "%",
+          "period": {
+            "zh": "2026-12 較 10 月",
+            "en": "Dec vs Oct 2026"
+          },
+          "owner": {
+            "zh": "集邦科技，由首爾經濟日報報導",
+            "en": "TrendForce, reported by Seoul Economic Daily"
+          },
+          "sourceUrl": "https://en.sedaily.com/business/2027/01/01/even-ddr5-prices-fall-10-percent-nand-drops-21-percent-in",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "第一季 PC DRAM 合約價漲幅上緣",
+            "en": "First-quarter PC DRAM contract rise, upper end"
+          },
+          "current": 0.05,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技，由首爾經濟日報報導",
+            "en": "TrendForce, reported by Seoul Economic Daily"
+          },
+          "sourceUrl": "https://en.sedaily.com/business/2027/01/01/even-ddr5-prices-fall-10-percent-nand-drops-21-percent-in",
+          "kind": "預測",
+          "comparison": "預測修訂",
+          "base": 0.08,
+          "basePeriod": {
+            "zh": "前次預測上緣",
+            "en": "Previous forecast, upper end"
+          },
+          "reportedRate": null,
+          "baseStatus": "前次預測為季增 3% 至 8%。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，NAND 價格轉跌時，記憶體廠的擴產節奏值得留意，而三星與 SK 海力士據報以升級既有產線為主，仍會用到蝕刻與沉積設備。值得追問的是 V9、V10 轉換的採購訂單何時發出，以及 DRAM 產能轉往 HBM 是否帶動先進封裝與測試設備。單月價格變動不足以判斷資本支出方向。",
+        "en": "For suppliers of precision power and measurement equipment, falling NAND prices make the pace of memory expansion worth watching, though the line upgrades reported at Samsung and SK hynix would still use etch and deposition tools. The points to check are when orders for the V9 and V10 conversions are placed, and whether the shift of DRAM capacity to HBM adds packaging and test equipment. One month of prices is not enough to read capital spending."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "taiwan-cpc-gas-price-power-users",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "中油 1 月發電用天然氣降價 11.38%，台電估每月省 60 億元燃料成本；工業用氣價不變",
+        "en": "CPC cuts gas prices for power plants by 11.38% in January, saving Taipower an estimated NT$6 billion a month; industrial gas prices stay flat"
+      },
+      "summary": {
+        "zh": "台灣中油 12 月 31 日宣布，2027 年 1 月電業用戶天然氣價格調降 11.38%，每立方公尺由約 25.91 元降至 22.96 元，是 2026 年 7 月以來首次調降。台電估算每月可省約 60 億元燃料成本；工業與民生用戶氣價不變，現行電價則已決議凍結到 3 月底。",
+        "en": "Taiwan's state-run CPC said on December 31 that natural gas for power generators will cost 11.38% less in January 2027, falling to about NT$22.96 per cubic meter from NT$25.91, the first cut since July 2026. Taipower estimates savings of about NT$6 billion a month in fuel costs. Gas prices for industrial and household users are unchanged, and electricity rates are already frozen through the end of March."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "中油說明，東北亞液化天然氣現貨需求偏低，亞洲現貨價格下跌，因此依政府核定的公式調降電業氣價。工業與民生用戶的平均售價仍遠低於成本，差額由中油吸收。《中國時報》報導，2026 年電業氣價全年上漲 99.4%，前一次調降在 7 月，幅度為 4.72%。",
+            "en": "CPC said weak spot demand for liquefied natural gas in Northeast Asia had pushed Asian spot prices lower, and that the cut follows the government-approved formula. Average prices for industrial and household users remain well below cost, with CPC absorbing the gap. China Times reported that gas prices for generators rose 99.4% over 2026 and that the previous cut, in July, was 4.72%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "天然氣是台電發電成本的重要來源，而晶圓廠、封測廠與資料中心都是用電大戶，燃料成本會透過電價審議影響它們的電費。經濟部 12 月 16 日決議電價不調整，平均每度維持 3.7823 元到 2027 年 3 月底，工業用電平均為每度 4.27 元。立法院 11 月通過撥補台電 711 億元。《中國時報》引述知情人士說，經濟部承諾 2027 年民生電價不漲，但承諾不含工業電價；若氣價後續再降，4 月工業電價可能不需調整。",
+            "en": "Gas is a major part of Taipower's generation cost, and chip fabs, packaging plants and data centers are heavy electricity users whose bills follow the outcome of rate reviews. On December 16 the economy ministry left rates unchanged, keeping the average at NT$3.7823 per kWh through March 2027, with industrial power averaging NT$4.27. In November the legislature approved NT$71.1 billion for Taipower. China Times reported that the ministry's pledge not to raise household rates in 2027 does not cover industrial rates, and cited an unnamed source as saying that no industrial adjustment may be needed in April if gas prices fall further."
+          }
+        }
+      ],
+      "metric": "11.38%",
+      "metricLabel": {
+        "zh": "電業用戶天然氣降價幅度",
+        "en": "Cut in gas price for power generators"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 中油 1 月天然氣價格",
+            "en": "CNA · CPC's January gas prices"
+          },
+          "url": "https://www.cna.com.tw/news/ahel/202612310250.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由財經 · 電業氣價每立方公尺金額",
+            "en": "Liberty Times · Gas price per cubic meter"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689200",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "太報 · 台電燃料成本估算",
+            "en": "Taisounds · Taipower's fuel cost estimate"
+          },
+          "url": "https://www.taisounds.com/news/content/77/318385",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中國時報 · 2026 年氣價與工業電價",
+            "en": "China Times · 2026 gas prices and industrial power rates"
+          },
+          "url": "https://www.chinatimes.com/newspapers/20270101000531-260110",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合報 · 12 月電價審議結果",
+            "en": "United Daily News · December electricity rate decision"
+          },
+          "url": "https://udn.com/news/story/7266/9944129",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-31",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "天然氣；發電；半導體製造用電；資料中心用電",
+          "en": "Natural gas; power generation; electricity for chip plants and data centers"
+        },
+        "chain": {
+          "zh": "電力供應至晶圓製造與資料中心",
+          "en": "Power supply to wafer fabs and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新投資。",
+            "en": "No new investment was announced."
+          },
+          "demand": {
+            "zh": "中油稱東北亞液化天然氣現貨需求偏低。",
+            "en": "CPC cited weak spot demand for liquefied natural gas in Northeast Asia."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "燃料成本是台灣電價審議的主要依據之一，影響晶圓廠與資料中心電費。",
+            "en": "Fuel cost is a main input to Taiwan's electricity rate reviews, which set bills for fabs and data centers."
+          },
+          "timing": {
+            "zh": "2027 年 1 月起適用；下一次電價審議結果將影響 4 月起的電價。",
+            "en": "Applies from January 2027; the next rate review affects prices from April."
+          },
+          "unknowns": {
+            "zh": "60 億元是台電估算，不是已實現的節省，中油也沒有公布後續月份的價格。報導對 2026 年氣價漲幅的說法不一：台電稱由 3 月前的 12.6 元漲到 21.86 元，自由財經與《中國時報》則稱 12 月約 25.9 元，各方沒有說明計價基礎是否相同。",
+            "en": "The NT$6 billion is Taipower's estimate, not a realized saving, and CPC has not given prices for later months. Accounts of the 2026 increase differ: Taipower cites a rise from NT$12.6 before March to NT$21.86, while Liberty Times and China Times put December at about NT$25.9, and none explains whether the pricing basis is the same."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "電業用戶天然氣降價幅度",
+            "en": "Cut in gas price for power generators"
+          },
+          "current": 0.1138,
+          "unit": "%",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "台灣中油，由中央社報導",
+            "en": "CPC, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/ahel/202612310250.aspx",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "電業用戶天然氣價格（每立方公尺）",
+            "en": "Gas price for power generators, per cubic meter"
+          },
+          "current": 22.9578,
+          "unit": "NTD",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "台灣中油，由自由財經報導",
+            "en": "CPC, reported by Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5689200",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": 25.9059,
+          "basePeriod": {
+            "zh": "2026 年 12 月",
+            "en": "Dec 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "來源列出 2026 年 12 月價格。"
+        },
+        {
+          "name": {
+            "zh": "台電每月節省燃料成本",
+            "en": "Taipower's monthly fuel savings"
+          },
+          "current": 6,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027-01 起，每月",
+            "en": "Monthly from Jan 2027"
+          },
+          "owner": {
+            "zh": "台電，由太報報導",
+            "en": "Taipower, reported by Taisounds"
+          },
+          "sourceUrl": "https://www.taisounds.com/news/content/77/318385",
+          "kind": "官方估計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "平均電價（每度）",
+            "en": "Average electricity rate, per kWh"
+          },
+          "current": 3.7823,
+          "unit": "NTD",
+          "period": {
+            "zh": "至 2027-03-31",
+            "en": "Through Mar 31, 2027"
+          },
+          "owner": {
+            "zh": "經濟部，由聯合報報導",
+            "en": "MOEA, reported by United Daily News"
+          },
+          "sourceUrl": "https://udn.com/news/story/7266/9944129",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，台灣晶圓廠的電費與製程設備、廠務電源的能源效率規格直接相關。值得追問的是 4 月工業電價是否調整，以及客戶採購射頻電源或資料中心電源轉換設備時，是否提高效率要求。單月氣價調降不代表電價會下降，目前仍無法據此判斷採購時程。",
+        "en": "For suppliers of precision power and measurement equipment, electricity costs at Taiwan's fabs bear directly on efficiency requirements for process tools and facility power. The questions are whether industrial rates change in April, and whether customers ask for higher efficiency when buying RF power or data center power conversion equipment. One month of cheaper gas does not mean lower electricity rates, so it says little about purchase timing."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "indonesia-data-center-capacity-nvidia-reexport",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "印尼稱輝達晶片只供國內資料中心、不轉口；全國運轉容量約 800MW，另有 1.3GW 規劃中",
+        "en": "Indonesia says Nvidia chips are for domestic data centers, not re-export; 800 MW is operating and 1.3 GW planned"
+      },
+      "summary": {
+        "zh": "印尼經濟統籌部長 Airlangga Hartarto 12 月 30 日表示，進口的輝達晶片只用於國內資料中心，不會轉售國外，以回應美國對轉運的疑慮。他說全國有 182 座資料中心、運轉容量約 800MW，另有 1.3GW 投資規劃；峇淡島 Kabil 一處採用輝達技術、金額 45 億美元的資料中心已進入施工。",
+        "en": "Indonesia's Coordinating Economic Minister Airlangga Hartarto said on December 30 that imported Nvidia chips are used only in domestic data centers and will not be resold abroad, responding to U.S. concerns about transshipment. He said the country has 182 data centers with about 800 MW in operation and another 1.3 GW planned, and that a US$4.5 billion project using Nvidia technology in Kabil, Batam, is under construction."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "182 座資料中心裡有 94 座在雅加達、16 座在峇淡島。部長並說，政府正在擬定高效能運算設備的管理規定，也在審查亞馬遜雲端（AWS）把翻新繪圖處理器部署到印尼機房的計畫，審查重點包括技術可行性、資安與法規。",
+            "en": "Of the 182 data centers, 94 are in Jakarta and 16 in Batam. The minister said the government is drafting rules for high-performance computing hardware and is reviewing a plan by Amazon Web Services to deploy refurbished GPUs in Indonesian facilities, looking at technical feasibility, security and compliance."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "美國 2026 年 11 月中旬起，要求對印尼、泰國、馬來西亞與新加坡等地出口最先進的 AI 晶片須先取得許可，峇淡島又緊鄰新加坡，因此晶片流向成為焦點。同樣位於 Kabil 工業區的 Firmus 與 DayOne 園區規劃 360MW，《Construction Review》12 月 31 日報導第二棟建築已動工，第一棟的前三間機房接近完工；DayOne 4 月已與峇淡島電力公司簽約，2026 至 2027 年分階段取得 450MW 供電。",
+            "en": "Since mid-November 2026 the United States has required licenses for the most advanced AI chips shipped to Indonesia, Thailand, Malaysia and Singapore, among others, and Batam sits next to Singapore, which puts attention on where chips end up. In the same Kabil industrial estate, Firmus and DayOne plan a 360 MW campus; Construction Review reported on December 31 that work on a second building has begun and the first three data halls in the first are near completion. DayOne signed a deal with PLN Batam in April for 450 MW of supply in phases over 2026 and 2027."
+          }
+        }
+      ],
+      "metric": "800MW",
+      "metricLabel": {
+        "zh": "印尼資料中心運轉容量",
+        "en": "Operating data center capacity in Indonesia"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "安塔拉通訊社 · 資料中心容量與投資規劃",
+            "en": "ANTARA · Data center capacity and pipeline"
+          },
+          "url": "https://en.antaranews.com/news/452072/govt-boosts-data-center-ecosystem-to-drive-8-pct-growth-target",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "CNN 印尼 · 輝達晶片不轉口說明",
+            "en": "CNN Indonesia · Statement on Nvidia chip re-exports"
+          },
+          "url": "https://www.cnnindonesia.com/teknologi/20261231122857-185-1444811/airlangga-tegaskan-chip-nvidia-di-ri-bukan-untuk-diekspor-ulang",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Construction Review · Firmus 峇淡島園區進度",
+            "en": "Construction Review · Firmus Batam campus progress"
+          },
+          "url": "https://constructionreviewonline.com/firmus-batam-ai-campus-starts-building-2-of-360mw-site/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Thailand Business News · 美國晶片許可涵蓋國家",
+            "en": "Thailand Business News · Countries covered by U.S. chip licensing"
+          },
+          "url": "https://www.thailand-business-news.com/medias/348751-thai-business-media-48-hour-review-dec-30-2026-jan-1-2027",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "印尼峇淡島 Kabil 工業區（專案地點）",
+        "en": "Kabil Industrial Estate, Batam, Indonesia (project site)"
+      },
+      "market": {
+        "eventDate": "2026-12-30",
+        "countries": {
+          "zh": "印尼；新加坡；美國",
+          "en": "Indonesia; Singapore; United States"
+        },
+        "industries": {
+          "zh": "資料中心；AI 晶片；供電",
+          "en": "Data centers; AI chips; power supply"
+        },
+        "chain": {
+          "zh": "AI 伺服器至資料中心與供電",
+          "en": "AI servers to data centers and power supply"
+        },
+        "changes": {
+          "investment": {
+            "zh": "峇淡島 Kabil 專案 45 億美元已施工，全國另有 1.3GW 規劃。",
+            "en": "The US$4.5 billion Kabil project in Batam is under construction; another 1.3 GW is planned nationally."
+          },
+          "demand": {
+            "zh": "未公布客戶或使用率。",
+            "en": "No customers or utilization figures were given."
+          },
+          "fdi": {
+            "zh": "規劃中的投資未區分國內與外國資金。",
+            "en": "The pipeline is not split between domestic and foreign capital."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "印尼是東南亞資料中心擴建地點之一，先進晶片供應須取得美國許可。",
+            "en": "Indonesia is one of Southeast Asia's data center build-out locations and needs U.S. licenses for advanced chips."
+          },
+          "timing": {
+            "zh": "12 月 30 日發言；1.3GW 的完工時間未公布。",
+            "en": "Statement made on December 30; no completion dates were given for the 1.3 GW."
+          },
+          "unknowns": {
+            "zh": "部長沒有說明 45 億美元專案的開發商，也沒有來源證實它就是 Firmus 園區。Firmus 第二棟動工只有單一媒體報導。不轉口是政府立場，查核方式與高效能運算設備規定的內容都還沒公布。",
+            "en": "The minister did not name the developer of the US$4.5 billion project, and no source confirms that it is the Firmus campus. The start of Firmus's second building rests on one media report. The re-export statement is the government's position, and neither the verification method nor the content of the hardware rules has been published."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "運轉中容量",
+            "en": "Operating capacity"
+          },
+          "current": 800,
+          "unit": "MW",
+          "period": {
+            "zh": "2026-12-30 公布",
+            "en": "Stated Dec 30, 2026"
+          },
+          "owner": {
+            "zh": "印尼經濟統籌部長 Airlangga Hartarto，由安塔拉通訊社報導",
+            "en": "Minister Airlangga Hartarto, reported by ANTARA"
+          },
+          "sourceUrl": "https://en.antaranews.com/news/452072/govt-boosts-data-center-ecosystem-to-drive-8-pct-growth-target",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "規劃中新增容量",
+            "en": "Planned additional capacity"
+          },
+          "current": 1300,
+          "unit": "MW",
+          "period": {
+            "zh": "2026-12-30 公布，規劃中",
+            "en": "Pipeline stated Dec 30, 2026"
+          },
+          "owner": {
+            "zh": "印尼經濟統籌部長 Airlangga Hartarto，由安塔拉通訊社報導",
+            "en": "Minister Airlangga Hartarto, reported by ANTARA"
+          },
+          "sourceUrl": "https://en.antaranews.com/news/452072/govt-boosts-data-center-ecosystem-to-drive-8-pct-growth-target",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "峇淡島 Kabil 專案金額",
+            "en": "Kabil project in Batam"
+          },
+          "current": 4.5,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026-12-30 公布",
+            "en": "Stated Dec 30, 2026"
+          },
+          "owner": {
+            "zh": "印尼經濟統籌部長 Airlangga Hartarto，由安塔拉通訊社報導",
+            "en": "Minister Airlangga Hartarto, reported by ANTARA"
+          },
+          "sourceUrl": "https://en.antaranews.com/news/452072/govt-boosts-data-center-ecosystem-to-drive-8-pct-growth-target",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "Firmus 與 DayOne 園區規劃容量",
+            "en": "Planned Firmus and DayOne campus"
+          },
+          "current": 360,
+          "unit": "MW",
+          "period": {
+            "zh": "規劃容量",
+            "en": "Planned capacity"
+          },
+          "owner": {
+            "zh": "Firmus，由 Construction Review 報導",
+            "en": "Firmus, reported by Construction Review"
+          },
+          "sourceUrl": "https://constructionreviewonline.com/firmus-batam-ai-campus-starts-building-2-of-360mw-site/",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，峇淡島園區牽涉大容量供電、機櫃電源轉換與液冷配套，是實際施工中的用電需求。值得追問的是 450MW 供電何時分階段到位，以及先進晶片許可是否已核發，因為兩者都會影響電源設備的安裝時間。專案開發商與晶片供應狀況仍不明確，暫時難以據此安排交期。",
+        "en": "For suppliers of precision power and measurement equipment, the Batam campuses involve large grid connections, rack power conversion and liquid cooling, with construction already under way. The points to verify are when each phase of the 450 MW supply arrives and whether licenses for advanced chips have been granted, since both affect when power equipment is installed. The developer and chip supply remain unclear, which makes delivery planning premature."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "trendforce-mlcc-1q27-contract-pricing",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "集邦：第一季 MLCC 合約價從持平到漲逾 30% 不等，台廠與陸廠調漲，消費級現貨價續跌",
+        "en": "TrendForce: first-quarter MLCC contract prices range from flat to up more than 30% as Taiwanese and Chinese makers raise quotes while consumer spot prices fall"
+      },
+      "summary": {
+        "zh": "集邦科技 12 月 30 日指出，2027 年第一季積層陶瓷電容（MLCC）合約談判大致完成，各供應商價格從季持平到上漲逾 30% 不等。日韓龍頭多維持上季報價，台灣與中國供應商則因承接轉出的消費級訂單而調漲；部分伺服器代工廠的 AI 級 MLCC 庫存不到兩週。",
+        "en": "TrendForce said on December 30 that talks on first-quarter 2027 contracts for multilayer ceramic capacitors (MLCCs) are largely complete, with prices ranging from flat to more than 30% higher depending on the supplier. Leading Japanese and South Korean makers mostly kept last quarter's quotes, while Taiwanese and Chinese suppliers raised theirs as they take on consumer-grade orders shifted from those makers. Some ODMs hold less than two weeks of AI-grade supply."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "消費級市場走勢相反。深圳通路的中低容值 MLCC 現貨價 12 月續跌，已吐回第三季一半以上的漲幅；部分筆電代工廠 12 月 MLCC 採購量年減 10% 至 20%。集邦認為，若 1 月初補貨仍慢，消費級合約價可能在第二季開始下跌，AI 級則因供應持續吃緊而有支撐。集邦預估 2027 年全球 MLCC 需求量年減約 1%，產值則成長逾 10%。",
+            "en": "The consumer segment is moving the other way. Shenzhen spot prices for low- and medium-capacitance MLCCs kept falling in December and have given back more than half of their third-quarter gains, and some notebook ODMs cut December purchases by 10% to 20% from a year earlier. TrendForce said consumer contract prices could start falling in the second quarter if restocking stays slow in early January, while AI-grade prices are supported by continuing shortages. It forecasts global MLCC volume down about 1% in 2027 and production value up more than 10%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "MLCC 用於穩定電壓與濾除雜訊，伺服器主機板、電源供應器與加速卡都會大量使用。集邦預估，日韓供應商的新產能最快 2028 年才會開出，2027 年全球 AI 伺服器出貨仍成長 28% 至 29%，但美國出口管制與客戶審查可能延後部分出貨。台灣被動元件廠華新科 12 月 28 日表示，2027 年 MLCC 月產能將增加 10%。",
+            "en": "MLCCs stabilize voltage and filter noise, and servers use them in large numbers on motherboards, power supplies and accelerator cards. TrendForce does not expect new capacity from Japanese and South Korean suppliers before 2028 and still sees AI server shipments growing 28% to 29% in 2027, though U.S. export controls and customer screening may delay some of them. Taiwanese passive component maker Walsin said on December 28 that it will raise monthly MLCC capacity by 10% in 2027."
+          }
+        }
+      ],
+      "metric": "逾 30%",
+      "metricLabel": {
+        "zh": "第一季 MLCC 合約價最大漲幅",
+        "en": "Largest first-quarter MLCC contract increase"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "集邦科技 · 第一季 MLCC 合約價分析",
+            "en": "TrendForce · First-quarter MLCC contract pricing"
+          },
+          "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+          "type": "First-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-30",
+        "countries": {
+          "zh": "台灣；日本；韓國；中國",
+          "en": "Taiwan; Japan; South Korea; China"
+        },
+        "industries": {
+          "zh": "被動元件；MLCC；AI 伺服器；筆電",
+          "en": "Passive components; MLCCs; AI servers; notebooks"
+        },
+        "chain": {
+          "zh": "零組件至伺服器與 PC 整機",
+          "en": "Components to servers and PCs"
+        },
+        "changes": {
+          "investment": {
+            "zh": "集邦預估日韓供應商新產能最快 2028 年開出。",
+            "en": "TrendForce expects no new Japanese or South Korean capacity before 2028."
+          },
+          "demand": {
+            "zh": "AI 級需求吃緊；部分筆電代工廠採購量年減 10% 至 20%。",
+            "en": "AI-grade supply is tight; some notebook ODMs cut purchases by 10% to 20%."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "台灣有被動元件供應商，也有大量採購 MLCC 的伺服器與筆電代工廠。",
+            "en": "Taiwan has both passive component suppliers and the server and notebook ODMs that buy MLCCs in volume."
+          },
+          "timing": {
+            "zh": "談判結果適用 2027 年第一季。",
+            "en": "Contract results apply to the first quarter of 2027."
+          },
+          "unknowns": {
+            "zh": "集邦沒有點名個別廠商，也沒有公布各家漲幅或 AI 級與消費級各自的平均價格。華新科擴產數字出自先前報導，與這次合約漲幅沒有直接對應。",
+            "en": "TrendForce did not name individual makers or publish increases by supplier or average prices for AI and consumer grades. Walsin's capacity figure comes from earlier reporting and is not tied to these contract increases."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "合約價最大漲幅，超過",
+            "en": "Largest contract price increase, more than"
+          },
+          "current": 0.3,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年第一季",
+            "en": "1Q27"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+          "kind": "研究機構統計，超過",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "全球 MLCC 產值成長",
+            "en": "Growth in global MLCC production value"
+          },
+          "current": 0.1,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+          "kind": "預測，超過",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "全球 MLCC 需求量變動",
+            "en": "Change in global MLCC volume"
+          },
+          "current": -0.01,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "AI 伺服器出貨成長，上緣",
+            "en": "AI server shipment growth, upper end"
+          },
+          "current": 0.29,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "集邦科技",
+            "en": "TrendForce"
+          },
+          "sourceUrl": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+          "kind": "預測",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，MLCC 是電源轉換模組的基本用料，AI 級庫存不到兩週可能影響自家產品與客戶機櫃電源的交期。值得追問的是高容值、高耐壓品項是否也在漲價之列，以及第二供應來源的認證進度。集邦沒有公布分項價格，成本影響仍無法量化。",
+        "en": "For suppliers of precision power and measurement equipment, MLCCs are a basic input to power conversion modules, and AI-grade stocks of less than two weeks could affect lead times for both their own products and customers' rack power. The points to check are whether high-capacitance, high-voltage parts are among those rising and how far second-source qualification has progressed. Without prices by grade, the cost effect cannot be quantified."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "victor-taichung-vacuum-pump-rotor",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "工具機廠台中精機與日揚合作開發半導體真空幫浦轉子，新興產業客戶占比近 6 成",
+        "en": "Machine tool maker Victor Taichung develops chip vacuum pump rotors with Highlight Tech; new industries near 60% of customers"
+      },
+      "summary": {
+        "zh": "中央社 1 月 1 日報導，台中精機透過經濟部技術司計畫，與台穩精密、日揚科技合作開發半導體真空幫浦的關鍵轉子模組，之後將進入實際場域測試。這類轉子過去多仰賴國外供應；公司稱 2026 年新興產業客戶占比已近 6 成，並預估 2027 年營運成長約 1 成。",
+        "en": "CNA reported on January 1 that Victor Taichung is developing rotor modules for semiconductor vacuum pumps with Highlight Tech and a local machining company under an economy ministry technology program, with field testing to follow. Such rotors have mostly come from foreign suppliers. The company says new industries made up nearly 60% of its customers in 2026 and expects business to grow about 10% in 2027."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "分工上，台穩精密負責加工製造，日揚提供真空腔體技術。台中精機也投入超高精度加工設備，協助國內治具廠生產 CoWoS 先進封裝所需的高階治具，並爭取台積電與日月光認證。在資料中心散熱方面，公司把射出成型技術用於超薄風扇葉片，採用台達電的國產控制器，已有產品量產。",
+            "en": "The machining partner makes the parts, and Highlight Tech contributes vacuum chamber technology. Victor Taichung is also building ultra-precision machines to help domestic fixture makers produce high-end fixtures for CoWoS advanced packaging and is seeking qualification at TSMC and ASE. For data center cooling, it applies injection molding to ultra-thin fan blades using a locally made controller from Delta Electronics, with some products in mass production."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "真空幫浦用來維持蝕刻、沉積等製程腔體的真空環境，轉子的加工精度會影響抽氣效率與運轉壽命。台灣工具機業同時面臨中國與韓國的價格競爭，以及日本高階機種的壓力；台中精機協理鄭生懋說，台灣工具機出口曾接近 30 億美元、全球排名第 5，近 3 年則都是第 7。",
+            "en": "Vacuum pumps maintain the vacuum in etch and deposition chambers, and rotor precision affects pumping efficiency and service life. Taiwan's machine tool makers face price competition from China and South Korea and pressure from Japanese high-end machines. An associate vice president at Victor Taichung said Taiwan's machine tool exports once neared US$3 billion and ranked fifth worldwide, but have ranked seventh for the past three years."
+          }
+        }
+      ],
+      "metric": "近 6 成",
+      "metricLabel": {
+        "zh": "2026 年新興產業客戶占比",
+        "en": "New-industry share of customers, 2026"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社／Yahoo 股市 · 台中精機半導體布局",
+            "en": "CNA via Yahoo Finance Taiwan · Victor Taichung's chip work"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E4%B8%AD%E7%B2%BE%E6%A9%9F%E6%94%9C%E6%89%8B%E5%8F%B0%E5%BB%A0%E6%94%BB%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%97%9C%E9%8D%B5%E8%BD%89%E5%AD%90-%E6%96%B0%E8%88%88%E5%AE%A2%E6%88%B6%E5%8D%A0%E6%AF%94%E8%BF%916%E6%88%90-021020138.html",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2027-01-01",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "工具機；真空幫浦；先進封裝治具；資料中心散熱",
+          "en": "Machine tools; vacuum pumps; advanced packaging fixtures; data center cooling"
+        },
+        "chain": {
+          "zh": "設備與零組件至晶圓製造、先進封裝",
+          "en": "Equipment and components to wafer fabrication and advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "屬經濟部技術司計畫，金額未公布。",
+            "en": "Part of an economy ministry technology program; funding was not disclosed."
+          },
+          "demand": {
+            "zh": "公司稱新興產業客戶占比近 6 成，未公布訂單金額。",
+            "en": "The company puts new industries at nearly 60% of customers but gave no order value."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "真空幫浦轉子是晶圓廠製程設備的關鍵零件，台灣過去多依賴進口。",
+            "en": "Vacuum pump rotors are key parts for fab process tools that Taiwan has mostly imported."
+          },
+          "timing": {
+            "zh": "1 月 1 日報導；場域測試與量產時間未公布。",
+            "en": "Reported on January 1; no dates were given for field testing or mass production."
+          },
+          "unknowns": {
+            "zh": "消息來自單一媒體對公司的採訪。近 6 成是客戶占比，不是營收占比；轉子還沒有進入場域測試，台積電與日月光認證也尚未取得。",
+            "en": "The information comes from one media interview with the company. The nearly 60% is a share of customers, not revenue, the rotor has yet to enter field testing, and qualification at TSMC and ASE has not been obtained."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "新興產業客戶占比，約",
+            "en": "New-industry share of customers, approx."
+          },
+          "current": 0.6,
+          "unit": "%",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "台中精機，由中央社報導",
+            "en": "Victor Taichung, reported by CNA"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E4%B8%AD%E7%B2%BE%E6%A9%9F%E6%94%9C%E6%89%8B%E5%8F%B0%E5%BB%A0%E6%94%BB%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%97%9C%E9%8D%B5%E8%BD%89%E5%AD%90-%E6%96%B0%E8%88%88%E5%AE%A2%E6%88%B6%E5%8D%A0%E6%AF%94%E8%BF%916%E6%88%90-021020138.html",
+          "kind": "媒體引述，公司約數",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "營運成長預估，約",
+            "en": "Expected business growth, approx."
+          },
+          "current": 0.1,
+          "unit": "%",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "台中精機，由中央社報導",
+            "en": "Victor Taichung, reported by CNA"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E4%B8%AD%E7%B2%BE%E6%A9%9F%E6%94%9C%E6%89%8B%E5%8F%B0%E5%BB%A0%E6%94%BB%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%97%9C%E9%8D%B5%E8%BD%89%E5%AD%90-%E6%96%B0%E8%88%88%E5%AE%A2%E6%88%B6%E5%8D%A0%E6%AF%94%E8%BF%916%E6%88%90-021020138.html",
+          "kind": "公司目標，預估",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，真空幫浦與射頻電源、氣體流量控制同在製程腔體周邊，台灣本地零件供應增加可能改變設備次系統的供應方式。值得追問的是轉子何時開始場域測試、測試放在哪一種製程，以及治具認證進度。目前沒有訂單或量產資料，還看不出實際影響。",
+        "en": "For suppliers of precision power and measurement equipment, vacuum pumps sit alongside RF power and gas flow control around the process chamber, so more local parts in Taiwan could change how tool subsystems are sourced. The questions are when field tests start, on which process, and how fixture qualification is going. With no order or production data, the practical effect cannot be seen yet."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "singapore-regulated-electricity-tariff-1q27",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "新加坡第一季管制電價上調：家戶漲 7.3%，含非家戶平均漲 7.5%，反映天然氣成本",
+        "en": "Singapore raises regulated electricity tariffs for the first quarter: 7.3% for households and 7.5% on average across all customers, on gas costs"
+      },
+      "summary": {
+        "zh": "新加坡能源市場管理局 12 月 30 日公布，2027 年 1 月至 3 月家戶管制電價為每度 30.68 分新元（未稅），比上季高 2.09 分、漲 7.3%。新加坡能源集團表示，含非家戶在內的整體管制電價平均上漲 7.5%，主因是中東緊張情勢推高天然氣成本。",
+        "en": "Singapore's Energy Market Authority said on December 30 that the regulated household electricity tariff for January to March 2027 is 30.68 Singapore cents per kWh before tax, up 2.09 cents or 7.3% from the previous quarter. SP Group said regulated tariffs across all customers, including non-households, rise by an average of 7.5%, mainly because Middle East tensions lifted natural gas costs."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "管制電價每季檢討，第一季價格採用 2026 年 10 月 1 日至 12 月 15 日的平均天然氣價格。管線煤氣同步上調 0.87 分新元至每度 22.32 分。",
+            "en": "Regulated tariffs are reviewed every quarter, and the first-quarter rate uses average natural gas prices from October 1 to December 15, 2026. Town gas also rises by 0.87 cent to 22.32 cents per kWh."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "新加坡發電用的天然氣仰賴進口，價格又與油價連動，因此燃料成本會很快反映到電價。當地有晶圓廠、記憶體廠與資料中心，用電成本是營運支出之一。同一週台灣中油則因亞洲現貨價格下跌，調降 1 月發電用氣價，兩地的計價方式不同：新加坡回看前一季平均，台灣中油則依政府核定公式逐月調整。",
+            "en": "Singapore imports the natural gas it uses for power, priced under contracts linked to oil, so fuel costs pass quickly into tariffs. The country hosts wafer fabs, memory plants and data centers, for which electricity is an operating cost. In the same week Taiwan's CPC cut January gas prices for generators as Asian spot prices fell. The two use different methods: Singapore looks back at the previous quarter's average, while CPC adjusts monthly under a government-approved formula."
+          }
+        }
+      ],
+      "metric": "7.3%",
+      "metricLabel": {
+        "zh": "家戶管制電價季增幅",
+        "en": "Quarterly rise in household tariff"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "新加坡能源市場管理局 · 第一季電價與煤氣價格",
+            "en": "Energy Market Authority · First-quarter electricity and gas tariffs"
+          },
+          "url": "https://www.ema.gov.sg/news-events/news/media-releases/2026/higher-fuel-prices-amid-middle-east-tension-lead-to-increase-electricity-town-gas-tariffs",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "新加坡能源集團 · 第一季電價調整說明",
+            "en": "SP Group · First-quarter tariff revision"
+          },
+          "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 中油 1 月天然氣價格",
+            "en": "CNA · CPC's January gas prices"
+          },
+          "url": "https://www.cna.com.tw/news/ahel/202612310250.aspx",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-30",
+        "countries": {
+          "zh": "新加坡",
+          "en": "Singapore"
+        },
+        "industries": {
+          "zh": "電力；天然氣；半導體製造用電；資料中心用電",
+          "en": "Electricity; natural gas; power for chip plants and data centers"
+        },
+        "chain": {
+          "zh": "電力供應至晶圓製造與資料中心",
+          "en": "Power supply to wafer fabs and data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新投資。",
+            "en": "No new investment was announced."
+          },
+          "demand": {
+            "zh": "未公布用電量變化。",
+            "en": "No change in consumption was given."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "新加坡是東南亞晶圓製造與資料中心據點，電價與進口天然氣成本連動。",
+            "en": "Singapore is a Southeast Asian base for wafer fabrication and data centers, with power prices tied to imported gas."
+          },
+          "timing": {
+            "zh": "適用 2027 年 1 月 1 日至 3 月 31 日。",
+            "en": "Applies from January 1 to March 31, 2027."
+          },
+          "unknowns": {
+            "zh": "管制電價適用向新加坡能源集團購電的用戶，大型工廠與資料中心若與售電業者簽約，實際電價不會公布，因此不能用 7.5% 推算它們的成本。",
+            "en": "The regulated tariff applies to customers buying from SP Group. Large plants and data centers that contract with retailers do not publish their prices, so the 7.5% figure cannot be used to estimate their costs."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "家戶電價季增幅",
+            "en": "Quarterly rise in household tariff"
+          },
+          "current": 0.073,
+          "unit": "%",
+          "period": {
+            "zh": "2027-01 至 2027-03",
+            "en": "Jan–Mar 2027"
+          },
+          "owner": {
+            "zh": "新加坡能源市場管理局",
+            "en": "Energy Market Authority of Singapore"
+          },
+          "sourceUrl": "https://www.ema.gov.sg/news-events/news/media-releases/2026/higher-fuel-prices-amid-middle-east-tension-lead-to-increase-electricity-town-gas-tariffs",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "整體管制電價平均季增幅",
+            "en": "Average quarterly rise, all regulated customers"
+          },
+          "current": 0.075,
+          "unit": "%",
+          "period": {
+            "zh": "2027-01 至 2027-03",
+            "en": "Jan–Mar 2027"
+          },
+          "owner": {
+            "zh": "新加坡能源集團",
+            "en": "SP Group"
+          },
+          "sourceUrl": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "家戶管制電價（每度，未稅）",
+            "en": "Household tariff per kWh, before tax"
+          },
+          "current": 30.68,
+          "unit": "SGD cents",
+          "period": {
+            "zh": "2027-01 至 2027-03",
+            "en": "Jan–Mar 2027"
+          },
+          "owner": {
+            "zh": "新加坡能源市場管理局",
+            "en": "Energy Market Authority of Singapore"
+          },
+          "sourceUrl": "https://www.ema.gov.sg/news-events/news/media-releases/2026/higher-fuel-prices-amid-middle-east-tension-lead-to-increase-electricity-town-gas-tariffs",
+          "kind": "官方陳述",
+          "comparison": "QoQ",
+          "base": 28.59,
+          "basePeriod": {
+            "zh": "2026 年第四季",
+            "en": "4Q26"
+          },
+          "reportedRate": 0.073,
+          "baseStatus": "來源列出上一季電價。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，電價上升會讓新加坡晶圓廠與資料中心更在意電源轉換效率與用電量測。值得追問的是客戶是否簽有固定電價合約，以及節能改造是否列入 2027 年預算。管制電價不等於大型用戶的合約價，實際影響仍不明確。",
+        "en": "For suppliers of precision power and measurement equipment, higher tariffs give Singapore's fabs and data centers more reason to look at conversion efficiency and power metering. The questions are whether customers hold fixed-price contracts and whether energy upgrades are in 2027 budgets. Regulated tariffs are not what large users pay under contract, so the real effect is unclear."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "韓國半導體出口金額增至三倍多，出貨量也增加這麼多嗎？",
+        "en": "South Korea's chip export value more than tripled. Did shipment volume rise as much?"
+      },
+      "text": {
+        "zh": "官方沒有公布出貨量。同一份新聞稿列出的 16Gb DDR5 合約價，由 2025 年平均 7.7 美元升至 2026 年第四季的 49 美元，NAND 由 3.5 美元升至 27.7 美元，價格漲幅比出口金額增幅還大。不過這些是標準型產品價格，HBM 與長約產品的價格不在表內，因此無法直接換算出貨量。",
+        "en": "The ministry gave no shipment volumes. Its release puts the 16Gb DDR5 contract price at US$7.7 on average in 2025 and US$49 in the fourth quarter of 2026, and NAND at US$3.5 and US$27.7, increases larger than the growth in export value. These are commodity prices, however, and the table leaves out HBM and long-term contracts, so volume cannot be worked out from it."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "DDR5 晶片跌價，為什麼 PC 用模組價格沒跌？",
+        "en": "Why did PC module prices hold when DDR5 chips got cheaper?"
+      },
+      "text": {
+        "zh": "兩者的買方與談約時間不同。晶片主要賣給模組廠，12 月採購減少，價格先跌；模組賣給 PC 廠，多數廠商在 10 月與 11 月已談完第四季合約，12 月只有零星成交，所以平均價維持 280 美元。",
+        "en": "The buyers and the timing of contracts differ. Chips go mainly to module makers, which bought less in December, so prices moved first. Modules go to PC makers, most of which settled fourth-quarter contracts in October and November, leaving only sporadic December deals at an average of US$280."
+      }
+    },
+    {
+      "id": 3,
+      "question": {
+        "zh": "發電用天然氣降價，台灣電價會跟著降嗎？",
+        "en": "Will Taiwan's electricity rates fall with gas prices?"
+      },
+      "text": {
+        "zh": "目前不會。經濟部 12 月已決議平均電價維持每度 3.7823 元到 3 月底。4 月起的電價要再經審議，台電也表示氣價仍處高檔：降價後每立方公尺約 22.96 元，仍高於中東戰事推高燃料價格之前的約 13 元。",
+        "en": "Not for now. In December the economy ministry kept the average rate at NT$3.7823 per kWh through March. Rates from April need another review, and Taipower says gas is still expensive: about NT$22.96 per cubic meter after the cut, compared with about NT$13 before conflict in the Middle East drove up fuel prices."
+      }
+    }
+  ],
+  "context": [
+    {
+      "title": {
+        "zh": "美國晶片出口管制法案進度",
+        "en": "U.S. chip export bill: status"
+      },
+      "text": {
+        "zh": "《2026 年出口管制現代化法案》12 月 20 日與 21 日經國會兩院通過，川普表示不簽署也不否決。美國律師事務所 Troutman Pepper Locke 說明，法案將在 1 月 1 日前後自動成為法律，中央社 1 月 1 日則寫 1 月 2 日生效；到台灣時間 1 月 1 日晚間，還沒有查到官方的成法公告。法案要求美國商務部在成法後 60 天內公布遠端使用算力的最終規定，民事罰款上限提高為每件 120 萬美元或交易金額的四倍，以較高者為準。",
+        "en": "Congress passed the Export Controls Modernization Act of 2026 on December 20 and 21, and President Trump said he would neither sign nor veto it. Law firm Troutman Pepper Locke says it becomes law automatically on or around January 1, while CNA on January 1 gave January 2 as the effective date. No official notice of enactment had been found as of the evening of January 1, Taipei time. The act gives the Commerce Department 60 days after enactment to publish final rules on remote access to computing power and raises the maximum civil penalty to US$1.2 million per violation or four times the transaction value, whichever is greater."
+      }
+    },
+    {
+      "title": {
+        "zh": "台積電 1 月 14 日法說會",
+        "en": "TSMC's January 14 earnings call"
+      },
+      "text": {
+        "zh": "台積電預計 1 月 14 日舉行法說會，公布第一季與 2027 年展望。中央社報導，市場預估其 2027 年資本支出為 800 億至 850 億美元，這不是公司數字。市場另傳先進製程 2027 年調漲 5% 至 10%，台積電 12 月 29 日回應不評論價格，並稱定價策略始終以策略導向。",
+        "en": "TSMC is due to hold its earnings call on January 14, covering the first-quarter and 2027 outlook. CNA reported market estimates of US$80 billion to US$85 billion for its 2027 capital spending, which are not company figures. There is also market talk of a 5% to 10% price increase for advanced nodes in 2027; TSMC said on December 29 that it does not comment on prices and that its pricing is strategic, not opportunistic."
+      }
+    }
+  ],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "韓國對東協的半導體出口只涵蓋 12 月 1 日至 25 日。記憶體合約價與第一季 PC DRAM 預測區間，多由媒體引述集邦的付費報告。台電每月省 60 億元是估算，各報導的天然氣價格基礎也不一致。印尼 45 億美元專案的開發商沒有公布；台中精機一則只有單一媒體來源。",
+    "en": "South Korea's chip exports to ASEAN cover only December 1 to 25. Memory contract prices and the first-quarter PC DRAM range come mostly from media citing TrendForce's paid report. Taipower's NT$6 billion monthly saving is an estimate, and reports differ on the basis for gas prices. The developer of Indonesia's US$4.5 billion project has not been named, and the Victor Taichung story rests on one media source."
+  }
+}
