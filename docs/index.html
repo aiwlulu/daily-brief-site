@@ -18,7 +18,7 @@
   <a class="skip" id="skip" href="#stories">Skip to stories</a>
   <header class="masthead">
     <a class="brand" href="./"><span class="brand-mark">DB</span><span>DAILY BRIEF<small id="brand-sub">商業與科技日報</small></span></a>
-    <label class="search"><span id="search-label" class="sr-only">搜尋</span><span id="search-icon" class="search-glyph" aria-hidden="true"></span><input id="search" aria-labelledby="search-label" type="text" placeholder="公司、事件或關鍵字" autocomplete="off"><button id="clear-search" class="clear-search" type="button" aria-label="清除搜尋" hidden>×</button></label>
+    <div class="search" role="search"><span id="search-label" class="sr-only">搜尋</span><span id="search-icon" class="search-glyph" aria-hidden="true"></span><input id="search" enterkeyhint="search" aria-labelledby="search-label" type="text" placeholder="公司、事件或關鍵字" autocomplete="off"><button id="clear-search" class="clear-search" type="button" aria-label="清除搜尋" hidden>×</button><button type="button" id="search-results" hidden></button></div>
     <nav aria-label="閱讀設定">
       <a id="how-link" class="how-link" href="./how.html">How it’s made</a>
       <button id="lang" type="button" aria-label="切換為繁體中文">中</button>
@@ -51,7 +51,12 @@
         <button id="today" type="button">回到今天</button>
       </div>
     </section>
-    <div class="coverage"><p id="coverage" role="status" aria-live="polite"></p><button id="latest" type="button" hidden>閱讀最新一期</button></div>
+    <div class="coverage" aria-live="polite">
+      <time id="missing-date" hidden></time>
+      <h1 id="missing-title" hidden></h1>
+      <p id="coverage"></p>
+      <button id="latest" type="button" hidden>閱讀最新一期</button>
+    </div>
     <section class="hero" aria-labelledby="headline">
       <div class="edition-line">
         <span class="eyebrow" id="edition"></span><span id="story-total"></span><span class="publication-status" id="publication-status"></span>
@@ -86,7 +91,7 @@
       <div id="numbers-charts" class="viz-grid"></div>
       </div>
     </section>
-    <section id="stories" class="news" aria-labelledby="news-title">
+    <section id="stories" tabindex="-1" class="news" aria-labelledby="news-title">
       <div class="section-top"><h2 id="news-title">今日新聞</h2><span id="count" role="status" aria-live="polite"></span></div>
       <div class="list-bar">
         <div id="filters" class="filters" role="group" aria-label="新聞分類"></div>

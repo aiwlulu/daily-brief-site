@@ -1,5 +1,5 @@
 import {icon} from './icons.mjs';
-import {shiftDate} from './dates.mjs';
+import {shiftDate,taipeiToday} from './dates.mjs';
 // Custom calendar; native button semantics retain keyboard and screen-reader support.
 export function mountCalendar({date, locale, available, select}) {
   const opener=document.getElementById('calendar-open'), panel=document.getElementById('calendar-panel');
@@ -18,15 +18,16 @@ export function mountCalendar({date, locale, available, select}) {
     const weekdays=n('div');weekdays.className='calendar-weekdays';weekdays.setAttribute('aria-hidden','true');(zh?['日','一','二','三','四','五','六']:['S','M','T','W','T','F','S']).forEach(x=>weekdays.append(n('span',x)));panel.append(weekdays);
     const grid=n('div');grid.className='calendar-grid';grid.setAttribute('role','group');grid.setAttribute('aria-labelledby','calendar-month');
     const offset=new Date(first+'T12:00:00Z').getUTCDay();
-    const published=new Set(available());
+    const published=new Set(available()), today=taipeiToday();
     for(let i=0;i<42;i++){
       const value=shiftDate(first,i-offset),b=n('button',String(Number(value.slice(-2))));b.type='button';b.dataset.date=value;b.tabIndex=value===focusDate?0:-1;
       b.className=(value.slice(0,7)!==month?'outside ':'')+(published.has(value)?'published ':'');b.setAttribute('aria-label',value+(published.has(value)?(zh?'，已有刊期':', edition available'):(zh?'，尚無刊期':', no edition')));b.setAttribute('aria-pressed',String(value===date()));
+      if(value===today)b.setAttribute('aria-current','date');
       b.onclick=()=>{select(value);close();opener.focus();};
       b.onkeydown=e=>{const steps={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7};if(e.key in steps){e.preventDefault();focusDate=shiftDate(value,steps[e.key]);month=focusDate.slice(0,7);render(true);}};
       grid.append(b);
     }
-    panel.append(grid);const note=n('p',zh?'圓點表示已有日報':'Dots indicate available editions');note.className='calendar-note';panel.append(note);
+    panel.append(grid);const note=n('p',zh?'圓點代表已出刊，圓框代表今天':'Dot = published · Ring = today');note.className='calendar-note';panel.append(note);
     if(focus)panel.querySelector('[data-date="'+focusDate+'"]').focus();
   }
   opener.onclick=()=>{if(!panel.hidden){close();return;}month=date().slice(0,7);focusDate=date();render(true);panel.hidden=false;

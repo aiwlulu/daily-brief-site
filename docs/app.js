@@ -38,9 +38,14 @@ async function choosePeriod() {
     const digest=period==='week' ? (weeklyCache.get(weekStart)||fallbackWeekly(loaded,selectedDate)) : null;
     if(version!==requestVersion)return;
     selectedEditions=loaded;weekly=digest;
+  if (data && data.date !== selectedDate) {
+    filter = 'all';
+    query = '';
+    el('search').value = '';
+  }
   const newest = selectedEditions[0];
   const blank = {date:selectedDate, throughline:{zh:'這段期間尚未收錄新聞。',en:'No editions have been published for this period.'},stories:[],deep:[],context:[],memo:{title:{zh:'',en:''},items:[]},lower:[]};
-  data = {...(newest || blank), stories:selectedEditions.flatMap(e => rankStories(e).map(s => ({...s, sourceId:s.id, editionDate:e.date, id:e.date+'-'+s.id})))};
+  data = {...(newest || blank), stories:selectedEditions.flatMap(e => rankStories(e).map((s,index) => ({...s, editionNumber:index+1, sourceId:s.id, editionDate:e.date, id:e.date+'-'+s.id})))};
   data.deep = selectedEditions.flatMap(e => e.deep.map(d => ({...d,id:e.date+'-'+d.id}))).slice(0,3);
   if (data.date !== numbersDate) {
     numbersDate = data.date;
@@ -106,8 +111,19 @@ function renderPeriod() {
   el('today').replaceChildren(icon('current'));
   el('today').setAttribute('aria-label',zh?'回到今天':'Back to today');
   el('today').dataset.tooltip=zh?'回到今天':'Back to today';
-  el('latest').textContent = zh ? '閱讀最新一期' : 'Latest edition';
-  el('latest').hidden = selectedEditions.length > 0;
+  const missing = period !== 'events' && !selectedEditions.length;
+  document.querySelector('.hero').hidden = missing;
+  el('stories').hidden = missing;
+  el('missing-date').hidden = !missing || period !== 'day';
+  el('missing-date').dateTime = selectedDate;
+  el('missing-date').textContent = fmt(selectedDate,{dateStyle:'full'});
+  el('latest').hidden = !missing || !catalog.length;
+  if (missing && catalog.length) {
+    const latest = md(catalog[0].date);
+    el('latest').replaceChildren(node('span',zh?'閱讀最新一期（'+latest+'）':'Read latest edition · '+latest),icon('next'));
+    el('skip').href = '#latest';
+    el('skip').textContent = zh?'跳到最新一期按鈕':'Skip to latest edition button';
+  }
   // The next edition is prepared the evening before; offer it once published.
   const early=catalog[0]?.date>taipeiToday()&&selectedDate===taipeiToday()&&selectedEditions.length;
   el('early').hidden=!early;
@@ -122,7 +138,11 @@ function renderPeriod() {
   el('coverage').textContent = period==='week'
     ? (zh?label+' · 台灣時間 · 已收錄 '+selectedEditions.length+'/7 天 · '+weekly.highlights.length+' 個重點':label+' · Asia/Taipei · '+selectedEditions.length+'/7 days available · '+weekly.highlights.length+' highlights')
     : (zh?'台灣時間 · '+data.stories.length+' 則新聞':'Asia/Taipei · '+data.stories.length+' stories');
-  if(!selectedEditions.length)el('coverage').textContent += zh?' · 尚無刊期，可閱讀最新一期。':' · No edition yet; open the latest edition.';
+  el('coverage').hidden = missing;
+  el('missing-title').hidden = !missing;
+  if (missing) el('missing-title').textContent = period === 'day'
+    ? (zh?'這天尚無日報':'No edition for this date')
+    : (zh?md(range.start)+' 至 '+md(range.end)+' 尚無週報':'No digest for '+md(range.start)+' – '+md(range.end));
   el('theme-label').textContent = zh ? (period === 'week'?'最新刊期主線 · '+data.date:'今日主線') : (period === 'week'?'Latest edition / '+data.date:'Today’s throughline');
   if(period === 'week' && selectedEditions.length) {
     el('context-title').textContent = (zh?'最新刊期產業脈絡 · ':'Latest context · ')+data.date;
@@ -131,7 +151,7 @@ function renderPeriod() {
   }
   document.querySelector('.sources').hidden=period==='week'||!selectedEditions.length;
   document.querySelector('.front-side').hidden=period==='week'||!selectedEditions.length;
-  document.querySelector('.search').hidden=period!=='day';
+  document.querySelector('.search').hidden=period!=='day'||missing;
   document.querySelector('.list-bar').hidden=period==='week'||!data.stories.length;
   document.querySelector('.quick-brief').hidden=period==='week'||!data.stories.length;
   document.querySelector('.deep').hidden=period==='week'||!data.deep.length;
@@ -195,16 +215,19 @@ function renderStories() {
     JSON.stringify({title:s.title,summary:s.summary,sections:s.sections,metric:s.metric,metricLabel:s.metricLabel,sources:s.sources.map(source=>source.name)}).toLocaleLowerCase().includes(query.toLocaleLowerCase())
   );
   el('count').textContent = words[lang].count(matches.length);
-  el('empty').textContent = data.stories.length ? words[lang].empty
-    : (lang === 'zh' ? '當天尚無已發布新聞。' : 'No stories have been published for this date.');
+  el('empty').textContent = words[lang].empty;
   el('reset-results').hidden = matches.length > 0 || !data.stories.length;
   el('empty').hidden = matches.length > 0;
+  const results = el('search-results');
+  results.hidden = !query;
+  results.textContent = words[lang].count(matches.length)+' ↓';
+  results.setAttribute('aria-label',(lang==='zh'?'查看搜尋結果，':'View results, ')+words[lang].count(matches.length));
   el('clear-search').hidden=!query;
   el('clear-search').setAttribute('aria-label',lang==='zh'?'清除搜尋':'Clear search');
   for (const s of matches) {
     const article = node('article', undefined, 'story');
     article.id = 'story-'+s.id;
-    article.append(node('div', String(data.stories.indexOf(s)+1).padStart(2,'0'), 'story-number'));
+    article.append(node('div', storyNumber(s), 'story-number'));
     const content = node('div', undefined, 'story-main');
     const meta = node('div', undefined, 'story-meta');
     // Show when the event happened; older stories without one show the edition date.
@@ -261,8 +284,17 @@ function renderWeekly() {
     const content=node('div');
     content.append(node('span',words[lang][item.category],'week-category category cat-'+item.category),node('h3',t(item.title)),node('p',t(item.summary)));
     const links=node('div',undefined,'week-references');
-    const dates=[...new Set(item.references.map(r=>r.date))];
-    for(const date of dates){const a=node('a',date.slice(5).replace('-','/')+(lang==='zh'?' 日報':' edition'));a.href='./?view=day&date='+date;a.append(icon('right'));links.append(a);}
+    const refs = [...item.references].sort((a,b)=>a.date.localeCompare(b.date));
+    for (const {date,storyId} of refs) {
+      const story = data.stories.find(s=>s.id===date+'-'+storyId);
+      if (!story) continue;
+      const label = date.slice(5).replace('-','/')+' · '+(lang==='zh'?'第 '+storyNumber(story)+' 則':'Story '+storyNumber(story));
+      const a = node('a',label);
+      a.href = './?date='+date+'&lang='+lang+'#s'+storyId;
+      a.setAttribute('aria-label',label+' · '+t(story.title));
+      a.append(icon('right'));
+      links.append(a);
+    }
     content.append(links);article.append(number,content);list.append(article);
   }
 }
@@ -274,7 +306,7 @@ function textSection(target, items) {
     target.append(n);
   });
 }
-const storyNumber=s=>String(data.stories.indexOf(s)+1).padStart(2,'0');
+const storyNumber=s=>String(s.editionNumber).padStart(2,'0');
 let numbersDate, numbersExpanded = false;
 function updateNumbersToggle(){
   const count = data.stories.reduce((sum, story) => sum + (story.metrics?.length || 0), 0);
@@ -322,7 +354,11 @@ function renderLead(){
 function renderBrief(){
   el('brief-list').replaceChildren(...briefItems().slice(1).map(({text,story})=>{
     const li=node('li'),a=node('a');a.href='#story-'+story.id;a.onclick=showAll;
-    a.append(node('b',storyNumber(story)),node('span',t(text)));
+    const summary = node('span');
+    // Preserve the original text, including thousands separators and units.
+    const parts = t(text).split(/([+-]?\d[\d,]*(?:\.\d+)?\s*(?:%|％|兆|億|萬|GW|MW|nm|倍))/g);
+    parts.forEach((part,i)=>summary.append(i%2 ? node('strong',part) : part));
+    a.append(node('b',storyNumber(story)),summary);
     li.append(a);return li;
   }));
 }
@@ -330,7 +366,7 @@ function renderBrief(){
 async function renderUpcoming(){
   // Archive editions skip the list: today's schedule is not part of them.
   el('upcoming').hidden=true;
-  if(period!=='day'||selectedDate<taipeiToday())return;
+  if(period!=='day'||!selectedEditions.length||selectedDate<taipeiToday())return;
   try{events??=await readJson('./events.json');}catch{return;}
   const zh=lang==='zh',next=events.events.filter(e=>e.end>=taipeiToday()).sort((a,b)=>a.start.localeCompare(b.start)).slice(0,3);
   el('upcoming').hidden=!next.length;
@@ -382,7 +418,8 @@ function render() {
   el('lang').textContent = lang === 'zh' ? 'EN' : '中';
   renderTheme();
   el('lang').setAttribute('aria-label',lang === 'zh' ? 'Switch to English' : '切換為繁體中文');
-  el('search').placeholder = lang === 'zh' ? '公司、事件或關鍵字' : 'Company, event or keyword';
+  el('search').placeholder = zh ? '搜尋當日新聞' : 'Search this edition';
+  el('search-label').textContent = el('search').placeholder;
   el('throughline').textContent = t(data.throughline);
   const notes=selectedEditions.map(e=>e.date+' · '+(e.verificationNote?t(e.verificationNote):(lang==='zh'?'此刊期沿用提供的日報，部分原始來源仍待核對；各則限制見分析內容。':'Adapted from the supplied brief; some original sources remain incomplete. See story-specific caveats.')));
   el('source-note').textContent=notes.join('\n\n');
@@ -452,9 +489,14 @@ readJson('./editions/index.json').then(async manifest => {
   el('theme').onclick=()=>{const next=currentTheme()==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('brief-theme',next);}catch{}renderTheme();};
   el('search').addEventListener('input',e=>{
     query=e.target.value.trim();renderStories();
-    // Results sit below the fold, so bring them into view while typing.
-    const top=el('stories').getBoundingClientRect().top;
-    if(query&&(top>innerHeight*.6||top<0))el('stories').scrollIntoView({behavior:'instant'});
+  });
+  const goToResults = () => {
+    el('stories').focus({preventScroll:true});
+    el('stories').scrollIntoView();
+  };
+  el('search-results').onclick = goToResults;
+  el('search').addEventListener('keydown',e=>{
+    if (e.key==='Enter' && !e.isComposing && query) goToResults();
   });
   el('reset-results').onclick = () => {
     filter = 'all';

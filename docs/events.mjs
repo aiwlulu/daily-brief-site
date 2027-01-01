@@ -30,9 +30,11 @@ function chipName(e,lang){
 function status(e,today,lang){
  const zh=lang==='zh';
  if(e.end<today)return ['past',zh?'已結束':'Ended'];
- if(e.start<=today)return ['live',zh?'進行中':'On now'];
+ if(e.start===today)return ['live',zh?'今天開始':'Starts today'];
+ if(e.start<today)return ['live',zh?'進行中':'On now'];
  const d=daysBetween(today,e.start);
- return ['upcoming',zh?d+' 天後':'In '+d+' day'+(d===1?'':'s')];
+ if(d===1)return ['upcoming',zh?'明天開始':'Starts tomorrow'];
+ return ['upcoming',zh?d+' 天後':'In '+d+' days'];
 }
 
 export function renderEvents(root,data,lang,today,state){
