@@ -1,0 +1,112 @@
+{
+  "weekStart": "2027-01-03",
+  "generatedAt": "2027-01-02T11:53:12.000Z",
+  "throughline": {
+    "zh": "新的一週從規則與成本的變動開始：美國晶片出口管制法 1 月 2 日生效，建廠投資抵減的動工期限則已屆滿，馬來西亞同時調高企業的燃料附加費。另一方面，AI 載板、電路板與晶圓測試供應鏈的擴產資金持續增加。",
+    "en": "The week opens with changes in rules and costs: the U.S. chip export law took effect on January 2, the construction deadline for the U.S. fab tax credit has passed, and Malaysia raised fuel surcharges for businesses. Meanwhile, money keeps flowing into AI substrates, circuit boards and wafer test supply."
+  },
+  "highlights": [
+    {
+      "id": "us-chip-law-and-tax-credit",
+      "category": "global",
+      "title": {
+        "zh": "美國晶片出口管制法生效，35% 建廠抵減動工期限屆滿",
+        "en": "U.S. chip export law takes effect as the 35% fab tax credit deadline passes"
+      },
+      "summary": {
+        "zh": "《2026 年出口管制現代化法》1 月 2 日未經川普簽署成為法律，商務部須在 60 天內訂出遠端算力規定、150 天內訂出設備管制。同時，第 48D 條投資抵減的動工期限 12 月 31 日屆滿，延長法案未完成立法，台積電沒有說明德州廠是否適用。",
+        "en": "The Export Controls Modernization Act became law on January 2 without Trump's signature, giving the Commerce Department 60 days for remote computing rules and 150 days for equipment controls. The construction deadline for the Section 48D credit passed on December 31 with no extension, and TSMC has not said whether its Texas fab qualifies."
+      },
+      "references": [
+        {
+          "date": "2027-01-03",
+          "storyId": 1
+        },
+        {
+          "date": "2027-01-03",
+          "storyId": 4
+        }
+      ]
+    },
+    {
+      "id": "power-costs-and-sites",
+      "category": "global",
+      "title": {
+        "zh": "馬來西亞企業燃料附加費大漲，台灣研議遷移水庫光電",
+        "en": "Malaysia raises business fuel surcharges; Taiwan studies moving reservoir solar"
+      },
+      "summary": {
+        "zh": "馬來半島 1 月起分四級收取燃料附加費，超高壓用戶每度 13.44 仙，包含 50kV 以上供電的資料中心，12 月單一費率為 3.79 仙。台灣經濟部不再推動水庫型光電，正評估 6 座水庫既有設施的遷移地點。",
+        "en": "Peninsular Malaysia began charging fuel surcharges in four tiers in January, with ultra-high-voltage users, including data centers supplied above 50 kV, paying 13.44 sen per kWh against a single rate of 3.79 sen in December. Taiwan's economy ministry will no longer promote reservoir solar and is reviewing where to move panels on six reservoirs."
+      },
+      "references": [
+        {
+          "date": "2027-01-03",
+          "storyId": 2
+        },
+        {
+          "date": "2027-01-03",
+          "storyId": 8
+        }
+      ]
+    },
+    {
+      "id": "substrate-and-board-expansion",
+      "category": "tech",
+      "title": {
+        "zh": "台灣載板與電路板投資估創新高，輝達傳加碼三星電機",
+        "en": "Taiwan substrate and board investment set for a record as Nvidia reportedly backs Samsung Electro-Mechanics"
+      },
+      "summary": {
+        "zh": "台資電路板與載板廠 2027 年投資估 3500 億至 4200 億元，欣興資本預算約 891 億元。韓媒報導輝達擬投入約 68 億美元支援三星電機擴建載板廠，金額未獲證實；景碩的輝達專用產線預計 2027 年下半年投產。",
+        "en": "Taiwanese circuit board and substrate makers could invest NT$350 billion to NT$420 billion in 2027, including Unimicron's budget of about NT$89.1 billion. South Korean media say Nvidia plans about US$6.8 billion for Samsung Electro-Mechanics substrate plants, which is unconfirmed, while Kinsus expects to start lines dedicated to Nvidia in the second half of 2027."
+      },
+      "references": [
+        {
+          "date": "2027-01-03",
+          "storyId": 5
+        },
+        {
+          "date": "2027-01-03",
+          "storyId": 6
+        }
+      ]
+    },
+    {
+      "id": "probe-card-supply",
+      "category": "taiwan",
+      "title": {
+        "zh": "Technoprobe 入股景美科技，鞏固探針卡零組件供應",
+        "en": "Technoprobe buys into CMAT to secure probe card components"
+      },
+      "summary": {
+        "zh": "義大利探針卡廠 Technoprobe 將以約 7.81 億元認購景美科技私募新股，取得 10% 股權與一席董事提名權。交易待主管機關核准，預計第一季完成。",
+        "en": "Italian probe card maker Technoprobe will buy new shares in CMAT for about NT$781 million, taking 10% and the right to nominate a director. The deal needs regulatory approval and is expected to close in the first quarter."
+      },
+      "references": [
+        {
+          "date": "2027-01-03",
+          "storyId": 3
+        }
+      ]
+    },
+    {
+      "id": "ai-supply-chain-financing",
+      "category": "taiwan",
+      "title": {
+        "zh": "台灣銀行 2026 年聯貸 808 億美元創新高",
+        "en": "Taiwanese banks' syndicated lending reaches a record US$80.8 billion in 2026"
+      },
+      "summary": {
+        "zh": "台灣的銀行 2026 年完成 251 件聯貸、總額 808 億美元，年增 42%，第四季季增 28.4%。AI 伺服器與封測廠是主要借款人之一，代表案件包括技嘉 500 億元與緯穎 15.2 億美元。",
+        "en": "Banks in Taiwan completed 251 syndicated loans worth US$80.8 billion in 2026, up 42%, with fourth-quarter volume up 28.4% from the third. AI server and packaging companies were among the main borrowers, including Gigabyte at NT$50 billion and Wiwynn at US$1.52 billion."
+      },
+      "references": [
+        {
+          "date": "2027-01-03",
+          "storyId": 7
+        }
+      ]
+    }
+  ]
+}

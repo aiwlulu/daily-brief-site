@@ -1,0 +1,1832 @@
+{
+  "date": "2027-01-03",
+  "generatedAt": "2027-01-02T11:53:12.000Z",
+  "coverage": {
+    "focus": {
+      "zh": "美國晶片出口管制、馬來西亞電費、晶圓測試零組件、美國建廠抵減、AI 載板、台灣電路板投資與聯貸、再生能源場址",
+      "en": "U.S. chip export controls, Malaysian power costs, wafer test components, U.S. fab tax credits, AI substrates, circuit board investment and lending in Taiwan, and renewable energy sites"
+    },
+    "approach": "facts-first"
+  },
+  "throughline": {
+    "zh": "新年起規則與成本同時變動：美國晶片出口管制法 1 月 2 日生效，馬來西亞對超高壓用戶收取每度 13.44 仙的燃料附加費，為 12 月的 3.5 倍以上。擴產資金仍在增加，Technoprobe 以 7.81 億元入股景美科技，台灣電路板與載板廠 2027 年投資估 3500 億至 4200 億元，2026 年聯貸也創下 808 億美元新高。",
+    "en": "Rules and costs changed together at the start of the year: the U.S. chip export law took effect on January 2, and Malaysia began charging ultra-high-voltage users a fuel surcharge of 13.44 sen per kWh, more than 3.5 times December's rate. Money for expansion kept growing, with Technoprobe buying into CMAT for NT$781 million, circuit board and substrate makers expected to invest NT$350 billion to NT$420 billion in 2027, and syndicated lending at a record US$80.8 billion in 2026."
+  },
+  "brief": [
+    {
+      "id": 1,
+      "text": {
+        "zh": "美國晶片出口管制法 1 月 2 日生效，設備管制規則須在 150 天內訂出。",
+        "en": "The U.S. chip export control law took effect January 2; rules on chip equipment are due within 150 days."
+      }
+    },
+    {
+      "id": 2,
+      "text": {
+        "zh": "馬來西亞 1 月燃料附加費分四級，超高壓用戶每度 13.44 仙，12 月為 3.79 仙。",
+        "en": "Malaysia's January fuel surcharge has four tiers; ultra-high-voltage users pay 13.44 sen per kWh, up from 3.79."
+      }
+    },
+    {
+      "id": 3,
+      "text": {
+        "zh": "Technoprobe 以 7.81 億元入股探針卡零組件廠景美科技 10%，仍待核准。",
+        "en": "Technoprobe will pay NT$781 million for 10% of probe card parts maker CMAT, pending approval."
+      }
+    },
+    {
+      "id": 4,
+      "text": {
+        "zh": "美國 35% 晶片投資抵減的動工期限 12 月 31 日屆滿，延長法案未完成立法。",
+        "en": "The construction deadline for the 35% U.S. chip tax credit passed on December 31 with no extension."
+      }
+    },
+    {
+      "id": 6,
+      "text": {
+        "zh": "台灣電路板與載板廠 2027 年投資估 3500 億至 4200 億元，可望創新高。",
+        "en": "Taiwan's circuit board and substrate makers could invest a record NT$350 billion to NT$420 billion in 2027."
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "topic": "us-ai-chip-export-legislation",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "追蹤：美國晶片出口管制法 1 月 2 日生效，川普未簽署；設備管制規則須在 150 天內訂出",
+        "en": "Follow-up: U.S. chip export control law takes effect January 2 without Trump's signature, with equipment rules due within 150 days"
+      },
+      "summary": {
+        "zh": "《2026 年出口管制現代化法》美東時間 1 月 2 日成為法律，美國總統川普在期限前沒有簽署也沒有否決。法律要求企業追蹤先進晶片流向，美國商務部須在 60 天內公布遠端使用算力的最終規定，並在 150 天內訂出晶片製造設備管制，後者最多可再延 90 天。",
+        "en": "The Export Controls Modernization Act of 2026 became law on January 2, Eastern Time, after President Trump neither signed nor vetoed it by the deadline. It requires companies to track advanced chips, and gives the Commerce Department 60 days to publish final rules on remote access to computing power and 150 days to set chip equipment controls, with one possible extension of up to 90 days."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "法律內容與時程",
+            "en": "What the law says and when"
+          },
+          "text": {
+            "zh": "條文把多數義務放在後續規則。商務部與國務院須在 90 天內向國會提交關鍵設備與受管制晶圓廠清單；150 天內除了訂出美國設備的管制與維修許可規定，也要認定各設備供應國是否已採取一致措施，若未一致，美國將把管轄延伸到該國設備。晶片流向查核機制的暫行最終規則則在一年內發布。部分條款即日適用：Troutman Pepper Locke 律師事務所說明，先進晶片輸往受關注國家須申請許可，民事罰款上限提高為每件 120 萬美元或交易金額的四倍，以較高者為準，追溯期延長為 10 年。",
+            "en": "Most of the obligations depend on rules still to come. Commerce and the State Department have 90 days to send Congress a list of key equipment and restricted fabs. Within 150 days they must also set controls and servicing licenses for U.S. equipment and decide whether each supplier country has matching measures; where one does not, U.S. jurisdiction will extend to that country's tools. An interim final rule on verifying where chips end up is due within a year. Some provisions apply at once: law firm Troutman Pepper Locke says advanced chip exports to countries of concern need a license, and the maximum civil penalty rises to US$1.2 million per violation or four times the transaction value, whichever is greater, with a 10-year limitation period."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "法律同時涵蓋三個環節：台灣代工的先進晶片、東南亞資料中心使用的算力，以及美國、日本與荷蘭的晶片製造設備。條文沒有點名台灣或東南亞，但把既有廠房列為例外：法律生效時已存在、且由總部不在受關注國家的企業持有並營運的廠房，不在全國性設備管制範圍內。路透報導，新法可能影響超微、博通與艾司摩爾的銷售，該社檢視企業文件後也發現，中國晶片廠高度依賴外國設備與技術支援。中國先前表示將採取反制，美中延長到 7 月 10 日的貿易休戰則不包含出口管制。台灣經濟部 12 月 24 日初估對台影響有限。",
+            "en": "The law touches three links in the chain: advanced chips made in Taiwan, computing power used in Southeast Asian data centers, and chipmaking equipment from the United States, Japan and the Netherlands. It does not name Taiwan or Southeast Asia, but it exempts some existing plants: those standing on the enactment date and still owned and run by companies headquartered outside countries of concern fall outside the countrywide equipment controls. Reuters reported that the law could hurt sales at AMD, Broadcom and ASML, and that its review of corporate records found Chinese chipmakers rely heavily on foreign machinery and technical support. China has said it will take countermeasures, and the U.S.-China trade truce, extended to July 10, does not cover export controls. Taiwan's economy ministry said on December 24 that it expected limited impact."
+          }
+        }
+      ],
+      "metric": "150 天",
+      "metricLabel": {
+        "zh": "訂定設備管制規則的期限",
+        "en": "Deadline for chip equipment rules"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "路透／Free Malaysia Today · 法律生效",
+            "en": "Reuters via Free Malaysia Today · Law takes effect"
+          },
+          "url": "https://www.freemalaysiatoday.com/category/business/2027/01/02/trump-allows-law-tightening-curbs-on-china-s-access-to-ai-chips-after-nvidia-scandal",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "美國政府出版局 · S.6088 法案文本",
+            "en": "U.S. GPO · Enrolled text of S. 6088"
+          },
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社 · 新法生效與產業影響",
+            "en": "CNA · Law in force and industry impact"
+          },
+          "url": "https://www.cna.com.tw/news/aopl/202701020104.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Troutman Pepper Locke · 條款與時程解析",
+            "en": "Troutman Pepper Locke · Provisions and deadlines"
+          },
+          "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "TVB 新聞 · 生效與中方立場",
+            "en": "TVB News · Entry into force and China's position"
+          },
+          "url": "https://news.tvb.com/tc/1215031-%E7%BE%8E%E5%9C%8B%E9%99%90%E5%88%B6%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88%E5%8C%97%E4%BA%AC%E6%9B%BE%E7%A8%B1%E5%BF%85%E5%A0%85%E6%B1%BA%E5%8F%8D%E5%88%B6",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2027-01-02",
+        "countries": {
+          "zh": "美國；中國；台灣；東南亞；日本；荷蘭",
+          "en": "United States; China; Taiwan; Southeast Asia; Japan; Netherlands"
+        },
+        "industries": {
+          "zh": "AI 晶片；半導體設備；資料中心算力；出口管制",
+          "en": "AI chips; chipmaking equipment; data center computing; export controls"
+        },
+        "chain": {
+          "zh": "半導體設備、晶圓代工至資料中心",
+          "en": "Chipmaking equipment and foundry to data centers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布投資金額。",
+            "en": "No investment figures were given."
+          },
+          "demand": {
+            "zh": "路透稱超微、博通與艾司摩爾的銷售可能受影響，未提供金額。",
+            "en": "Reuters says sales at AMD, Broadcom and ASML could be affected, without giving amounts."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "牽動台灣代工晶片、東南亞資料中心與設備供應。",
+            "en": "It affects chips made in Taiwan, Southeast Asian data centers and equipment supply."
+          },
+          "timing": {
+            "zh": "1 月 2 日生效；60 天、90 天、150 天與一年為後續期限。",
+            "en": "In force January 2, with further deadlines at 60, 90 and 150 days and one year."
+          },
+          "unknowns": {
+            "zh": "截至台灣時間 1 月 2 日晚間，還沒有看到公法編號或商務部的施行公告，遠端算力的門檻與設備清單也未公布。報導中沒有中國在生效後採取的具體措施。",
+            "en": "As of the evening of January 2, Taipei time, no public law number or Commerce Department notice had been found, and the threshold for remote computing and the equipment list are unpublished. Reports show no specific Chinese measures since the law took effect."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "設備管制規則期限",
+            "en": "Deadline for equipment rules"
+          },
+          "current": 150,
+          "unit": "天",
+          "period": {
+            "zh": "自 2027-01-02 起",
+            "en": "From Jan 2, 2027"
+          },
+          "owner": {
+            "zh": "美國國會法案文本",
+            "en": "U.S. Congress, enrolled bill"
+          },
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "kind": "官方陳述，法律期限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "法定期限，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "遠端算力最終規定期限",
+            "en": "Deadline for remote access rules"
+          },
+          "current": 60,
+          "unit": "天",
+          "period": {
+            "zh": "自 2027-01-02 起",
+            "en": "From Jan 2, 2027"
+          },
+          "owner": {
+            "zh": "美國國會法案文本",
+            "en": "U.S. Congress, enrolled bill"
+          },
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "kind": "官方陳述，法律期限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "法定期限，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "設備與晶圓廠清單期限",
+            "en": "Deadline for equipment and fab list"
+          },
+          "current": 90,
+          "unit": "天",
+          "period": {
+            "zh": "自 2027-01-02 起",
+            "en": "From Jan 2, 2027"
+          },
+          "owner": {
+            "zh": "美國國會法案文本",
+            "en": "U.S. Congress, enrolled bill"
+          },
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "kind": "官方陳述，法律期限",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "法定期限，無比較基期。"
+        },
+        {
+          "name": {
+            "zh": "每件民事罰款上限（或交易額四倍）",
+            "en": "Maximum civil penalty per violation, or 4x the transaction"
+          },
+          "current": 0.0012,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2027-01-02 起",
+            "en": "From Jan 2, 2027"
+          },
+          "owner": {
+            "zh": "Troutman Pepper Locke",
+            "en": "Troutman Pepper Locke"
+          },
+          "sourceUrl": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+          "kind": "官方陳述，律師事務所整理",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "前次上限未列入比較。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對精密電源與量測設備業者而言，蝕刻、沉積等製程設備的零組件與維修服務是否列入關鍵設備清單，會決定哪些出貨與服務需要許可。值得追問的是 90 天內的清單如何界定專用零組件，以及日本、荷蘭與其他供應國是否採取一致措施。清單與規則都還沒公布，目前無法判斷受影響的產品範圍。",
+        "en": "For suppliers of precision power and measurement equipment, whether parts and servicing for etch and deposition tools end up on the key equipment list will decide which shipments and services need a license. Useful questions are how the list due within 90 days defines specially designed components, and whether Japan, the Netherlands and other supplier countries adopt matching measures. With neither the list nor the rules published, the affected products cannot yet be identified."
+      }
+    },
+    {
+      "id": 2,
+      "topic": "malaysia-electricity-fuel-adjustment",
+      "category": "global",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "馬來西亞 1 月起分級收取燃料附加費，超高壓用戶每度 13.44 仙，為 12 月的 3.5 倍以上",
+        "en": "Malaysia starts tiered fuel surcharges in January, charging ultra-high-voltage users 13.44 sen per kWh, more than 3.5 times December's rate"
+      },
+      "summary": {
+        "zh": "馬來西亞能源委員會 12 月 31 日公布，馬來半島 1 月起依用電類別分四級收取燃料調整附加費：超高壓用戶每度 13.44 仙、中高壓用戶 8.29 仙、低壓非家用戶 6.60 仙，12 月的單一費率是 3.79 仙。電壓 50kV 以上的資料中心適用超高壓電價，因此落在漲幅最大的一級。",
+        "en": "Malaysia's Energy Commission said on December 31 that Peninsular Malaysia will apply its automatic fuel adjustment in four tiers from January: 13.44 sen per kWh for ultra-high-voltage users, 8.29 sen for medium and high voltage and 6.60 sen for low-voltage businesses, against a single rate of 3.79 sen in December. Data centers supplied above 50 kV are on the ultra-high-voltage tariff, putting them in the tier with the steepest increase."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "新制從 2027 年 1 月 1 日執行到 12 月 31 日，費率每月調整，低成本電力優先分配給家庭用戶。The Star 試算，每月用電 100 萬度的企業，12 月附加費為 3.79 萬令吉，1 月中高壓用戶升至 8.29 萬令吉，超高壓用戶升至 13.44 萬令吉。附加費只是電費的一部分，整體電費的漲幅會比較小。家庭用戶費率定為 3.24 仙，但實際如何套用，政府還沒公布。",
+            "en": "The scheme runs from January 1 to December 31, 2027, with rates adjusted monthly and lower-cost generation going first to households. The Star calculates that a business using 1 million kWh a month paid RM37,900 in surcharges in December and will pay RM82,900 in January on medium or high voltage, or RM134,400 on ultra-high voltage. The surcharge is only part of the bill, so total costs rise by less. The household rate is set at 3.24 sen, but the government has not said how it will be applied."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "馬來西亞是東南亞主要的封裝測試與資料中心據點，電子廠多使用中高壓供電。副首相法迪拉 10 月答覆國會時說，截至 8 月已核准給資料中心專案的供電容量為 12.3GW，並主張由造成額外成本的用戶負擔成本。燃料價格上漲是這波附加費的背景：The Star 報導，12 月計算採用的煤價為每噸 143.93 美元，基準為 97 美元。馬來西亞製造業聯合會指出，每度多 1 仙，每月用電 100 萬度的工廠就多付 1 萬令吉，要求公布計算方式。BIMB Research 則提醒，工業大戶與資料中心成本上升，可能影響競爭力與新投資。",
+            "en": "Malaysia is one of Southeast Asia's main bases for chip packaging, test and data centers, and electronics plants typically take medium- or high-voltage supply. Deputy Prime Minister Fadillah Yusof told parliament in October that data center projects had been approved for 12.3 GW of supply as of August, and argued that users who create extra costs should bear them. Higher fuel prices lie behind the surcharge: The Star reported that December's calculation used coal at US$143.93 a tonne against a baseline of US$97. The Federation of Malaysian Manufacturing said each extra sen per kWh adds RM10,000 to the monthly bill of a plant using 1 million kWh, and asked for the calculation method to be published. BIMB Research warned that higher costs for large industrial users and data centers could weigh on competitiveness and new investment."
+          }
+        }
+      ],
+      "metric": "每度 13.44 仙",
+      "metricLabel": {
+        "zh": "超高壓用戶 1 月燃料附加費",
+        "en": "January fuel surcharge for ultra-high-voltage users"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "馬來西亞能源委員會 · 1 月分級費率",
+            "en": "Malaysia Energy Commission · January tier rates"
+          },
+          "url": "https://www.st.gov.my/AFA",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "The Edge Malaysia · 分級附加費公告",
+            "en": "The Edge Malaysia · Tiered surcharge announcement"
+          },
+          "url": "https://theedgemalaysia.com/node/831686",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Star · 企業附加費試算",
+            "en": "The Star · Surcharge estimates for businesses"
+          },
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/new-year-new-shock",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Star · 產業反應",
+            "en": "The Star · Industry reaction"
+          },
+          "url": "https://www.thestar.com.my/news/nation/2027/01/01/a-different-rate-for-every-tier",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Star · 資料中心電價與核准容量",
+            "en": "The Star · Data center tariff and approved capacity"
+          },
+          "url": "https://www.thestar.com.my/news/nation/2026/10/21/data-centres-to-bear-costs",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "The Edge Malaysia · 製造業聯合會聲明",
+            "en": "The Edge Malaysia · Manufacturers' statement"
+          },
+          "url": "https://theedgemalaysia.com/node/831584",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "適用範圍：馬來半島，不含沙巴與砂拉越。",
+        "en": "Area covered: Peninsular Malaysia, excluding Sabah and Sarawak."
+      },
+      "market": {
+        "eventDate": "2027-01-01",
+        "countries": {
+          "zh": "馬來西亞",
+          "en": "Malaysia"
+        },
+        "industries": {
+          "zh": "電價；資料中心；電子製造；封裝測試",
+          "en": "Electricity prices; data centers; electronics manufacturing; packaging and test"
+        },
+        "chain": {
+          "zh": "供電與電價至資料中心、封測工廠",
+          "en": "Power supply and prices to data centers and packaging plants"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布新投資；BIMB Research 提醒成本可能影響新投資。",
+            "en": "No new investment was announced; BIMB Research said costs could affect it."
+          },
+          "demand": {
+            "zh": "未公布用電量變化。",
+            "en": "No change in power demand was reported."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "影響檳城與柔佛等地電子廠、封測廠與資料中心的電力成本。",
+            "en": "It affects power costs for electronics, packaging and data center operators in places such as Penang and Johor."
+          },
+          "timing": {
+            "zh": "1 月 1 日生效，費率每月調整，實施到 12 月 31 日。",
+            "en": "In effect from January 1 to December 31, with monthly rate changes."
+          },
+          "unknowns": {
+            "zh": "能源委員會沒有公布各級費率的計算方式，也沒有說明 2 月以後的費率。各業者實際增加的電費取決於用電量、供電電壓與合約。",
+            "en": "The commission has not explained how each tier is calculated or given rates beyond January. What each operator pays depends on its consumption, supply voltage and contract."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "超高壓非家用戶",
+            "en": "Ultra-high-voltage businesses"
+          },
+          "current": 13.44,
+          "unit": "sen/kWh",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "馬來西亞能源委員會",
+            "en": "Malaysia's Energy Commission"
+          },
+          "sourceUrl": "https://www.st.gov.my/AFA",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": 3.79,
+          "basePeriod": {
+            "zh": "2026 年 12 月單一費率",
+            "en": "Single rate, December 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "12 月為不分類別的單一費率，每度 3.79 仙，由 The Star 報導。"
+        },
+        {
+          "name": {
+            "zh": "中壓與高壓非家用戶",
+            "en": "Medium- and high-voltage businesses"
+          },
+          "current": 8.29,
+          "unit": "sen/kWh",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "馬來西亞能源委員會",
+            "en": "Malaysia's Energy Commission"
+          },
+          "sourceUrl": "https://www.st.gov.my/AFA",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": 3.79,
+          "basePeriod": {
+            "zh": "2026 年 12 月單一費率",
+            "en": "Single rate, December 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "12 月為不分類別的單一費率，每度 3.79 仙，由 The Star 報導。"
+        },
+        {
+          "name": {
+            "zh": "低壓非家用戶",
+            "en": "Low-voltage businesses"
+          },
+          "current": 6.6,
+          "unit": "sen/kWh",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "馬來西亞能源委員會",
+            "en": "Malaysia's Energy Commission"
+          },
+          "sourceUrl": "https://www.st.gov.my/AFA",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": 3.79,
+          "basePeriod": {
+            "zh": "2026 年 12 月單一費率",
+            "en": "Single rate, December 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "12 月為不分類別的單一費率，每度 3.79 仙，由 The Star 報導。"
+        },
+        {
+          "name": {
+            "zh": "家庭用戶（適用方式待公布）",
+            "en": "Households, application pending"
+          },
+          "current": 3.24,
+          "unit": "sen/kWh",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "馬來西亞能源委員會",
+            "en": "Malaysia's Energy Commission"
+          },
+          "sourceUrl": "https://www.st.gov.my/AFA",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": 3.79,
+          "basePeriod": {
+            "zh": "2026 年 12 月單一費率",
+            "en": "Single rate, December 2026"
+          },
+          "reportedRate": null,
+          "baseStatus": "12 月為不分類別的單一費率，每度 3.79 仙，由 The Star 報導。"
+        },
+        {
+          "name": {
+            "zh": "已核准的資料中心供電容量",
+            "en": "Power supply approved for data centers"
+          },
+          "current": 12.3,
+          "unit": "GW",
+          "period": {
+            "zh": "截至 2026-08",
+            "en": "As of Aug 2026"
+          },
+          "owner": {
+            "zh": "馬來西亞副首相，由 The Star 報導",
+            "en": "Malaysia's deputy prime minister, reported by The Star"
+          },
+          "sourceUrl": "https://www.thestar.com.my/news/nation/2026/10/21/data-centres-to-bear-costs",
+          "kind": "官方陳述，核准容量",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對資料中心電力轉換設備業者而言，附加費依用電量計算，轉換效率的差異會直接反映在馬來西亞營運商的電費上。值得追問的是資料中心業者能否把附加費轉嫁給租戶，以及封測廠是否因此調整測試與老化機台的用電安排。費率每月變動，計算方式也未公開，還不足以推估採購變化。",
+        "en": "For suppliers of data center power conversion equipment, the surcharge is billed per kWh, so differences in conversion efficiency show up directly in Malaysian operators' bills. Useful questions are whether data centers can pass the charge to tenants, and whether packaging plants will change how they run test and burn-in equipment. Rates change monthly and the method is undisclosed, so it is too early to infer purchasing changes."
+      }
+    },
+    {
+      "id": 3,
+      "topic": "technoprobe-cmat-stake",
+      "category": "taiwan",
+      "pick": true,
+      "depth": "lead",
+      "title": {
+        "zh": "義大利探針卡大廠 Technoprobe 以 7.81 億元入股景美科技 10%，強化 AI 晶片測試零組件供應",
+        "en": "Italian probe card maker Technoprobe to take 10% of Taiwan's CMAT for NT$781 million to secure test component supply"
+      },
+      "summary": {
+        "zh": "景美科技 1 月 1 日宣布與義大利探針卡廠 Technoprobe 簽署投資協議，對方將以每股 253 元認購 308.8 萬股私募新股，總額約 7.81 億元，取得 10% 股權與一席董事提名權。景美供應探針卡用的導引板與結構件，交易仍須主管機關核准，預計第一季完成。",
+        "en": "Taiwan's Certain Micro Application Technology (CMAT) said on January 1 that Italian probe card maker Technoprobe will buy 3.088 million new shares at NT$253 each in a private placement worth about NT$781 million, for a 10% stake and the right to nominate one director. CMAT makes guide plates and structural parts for probe cards. The deal needs regulatory approval and is expected to close in the first quarter."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "認購價約為參考價 260.41 元的 97%，股份三年內不得轉讓，資金將用於充實營運資金。這筆金額與景美 2026 年前 11 月的營收 7.81 億元相當，該公司同期營收年增 103.9%。Technoprobe 前三季營收 7.874 億歐元、年增 68.8%，並計畫到 2027 年底把裝置產能擴充到約當 20 億歐元營收的規模。該公司換算這次投資約 2230 萬歐元。",
+            "en": "The price is about 97% of the NT$260.41 reference price, the shares are locked up for three years, and the money will go to working capital. The sum matches CMAT's revenue of NT$781 million for the first 11 months of 2026, which was up 103.9%. Technoprobe's revenue for the first nine months rose 68.8% to EUR 787.4 million, and it plans installed capacity of about EUR 2 billion by the end of 2027. It put the investment at about EUR 22.3 million."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "探針卡是晶圓測試時連接測試機與晶片的介面，AI 晶片的接點更多、更密，導引板上的微孔加工因此更關鍵。景美的產品包括垂直式與 MEMS 探針卡用的導引板，以及測試機補強板，媒體列出的客戶有台積電、穎崴、旺矽、中華精測與 FormFactor，其中多家與 Technoprobe 同屬測試介面業者。景美原訂 2028 年完成宜蘭三廠，2026 年 9 月已因訂單增加先承租兩座廠房，管理層當時說短期產能至少可增加一倍。Technoprobe 執行長費里希表示，入股是強化供應鏈的重要一步，細微鑽孔與精密機械是探針卡效能的關鍵。",
+            "en": "A probe card connects the tester to the chip during wafer test. AI chips have more and denser contacts, which makes the micro-drilled guide plates more critical. CMAT makes guide plates for vertical and MEMS probe cards as well as tester stiffeners, and media list TSMC, WinWay, MPI, CHPT and FormFactor among its customers, several of which are in the same test interface business as Technoprobe. CMAT had planned to finish its third Yilan plant in 2028, but by September 2026 rising orders had led it to rent two more buildings, and management said then that near-term capacity could at least double. Technoprobe CEO Stefano Felici called the stake an important step in strengthening its supply chain, with micro-drilling and precision machining central to probe card performance."
+          }
+        }
+      ],
+      "metric": "7.81 億元",
+      "metricLabel": {
+        "zh": "Technoprobe 認購景美私募金額",
+        "en": "Technoprobe's investment in CMAT"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 投資協議內容",
+            "en": "CNA · Terms of the agreement"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202701010160.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Squawk News · Technoprobe 公司公告",
+            "en": "Squawk News · Technoprobe company announcement"
+          },
+          "url": "https://squawknews.com/news/1174768-technoprobe-s-p-a-to-acquire-10-stake-in-certain-micro-application-technology",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報 · 交易條件與雙方說法",
+            "en": "Commercial Times · Terms and company comments"
+          },
+          "url": "https://www.ctee.com.tw/news/20270101700772-430501",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Technoprobe · 2026 年前三季業績",
+            "en": "Technoprobe · Nine-month 2026 results"
+          },
+          "url": "https://www.technoprobe.com/wp-content/uploads/2026/11/PR-9M-2026.pdf",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "優分析 · 景美營收與客戶",
+            "en": "UAnalyze · CMAT revenue and customers"
+          },
+          "url": "https://uanalyze.com.tw/articles/6437365983",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "財報狗 · 景美宜蘭擴產",
+            "en": "Statementdog · CMAT expansion in Yilan"
+          },
+          "url": "https://statementdog.com/news/17575",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：台灣宜蘭，景美科技擴產廠區。",
+        "en": "Project site: Yilan, Taiwan, where CMAT is expanding."
+      },
+      "market": {
+        "eventDate": "2027-01-01",
+        "countries": {
+          "zh": "台灣；義大利",
+          "en": "Taiwan; Italy"
+        },
+        "industries": {
+          "zh": "探針卡；晶圓測試；測試零組件；AI 晶片",
+          "en": "Probe cards; wafer test; test components; AI chips"
+        },
+        "chain": {
+          "zh": "測試零組件至晶圓測試",
+          "en": "Test components to wafer test"
+        },
+        "changes": {
+          "investment": {
+            "zh": "私募約 7.81 億元，用於營運資金。",
+            "en": "Private placement of about NT$781 million for working capital."
+          },
+          "demand": {
+            "zh": "景美前 11 月營收年增 103.9%，Technoprobe 前三季營收年增 68.8%。",
+            "en": "CMAT's 11-month revenue rose 103.9% and Technoprobe's nine-month revenue 68.8%."
+          },
+          "fdi": {
+            "zh": "屬外人投資，須經濟部投資審議司核准。",
+            "en": "A foreign investment that needs approval from Taiwan's investment review department."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "探針卡零組件是 AI 晶片測試產能的上游。",
+            "en": "Probe card components are upstream of AI chip test capacity."
+          },
+          "timing": {
+            "zh": "12 月 9 日股東臨時會通過、12 月 18 日訂價、1 月 1 日宣布簽約，預計第一季完成。",
+            "en": "Approved by shareholders December 9, priced December 18, signing announced January 1, closing expected in the first quarter."
+          },
+          "unknowns": {
+            "zh": "雙方沒有公布供貨數量、產能保留或價格安排，也沒有說明入股後景美與其他探針卡客戶的關係。證券主管機關與經濟部的審查結果未定。",
+            "en": "The companies did not disclose supply volumes, reserved capacity or pricing, or how the stake affects CMAT's other probe card customers. Reviews by the securities regulator and the economy ministry are pending."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "私募認購總額",
+            "en": "Private placement"
+          },
+          "current": 0.781,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "預計 2027 年第一季完成",
+            "en": "Expected to close in 1Q27"
+          },
+          "owner": {
+            "zh": "景美科技，由中央社報導",
+            "en": "CMAT, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202701010160.aspx",
+          "kind": "規劃估算，待核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "取得股權比例",
+            "en": "Stake acquired"
+          },
+          "current": 0.1,
+          "unit": "%",
+          "period": {
+            "zh": "交割後",
+            "en": "After closing"
+          },
+          "owner": {
+            "zh": "景美科技，由中央社報導",
+            "en": "CMAT, reported by CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202701010160.aspx",
+          "kind": "規劃估算，待核准",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "景美前 11 月營收",
+            "en": "CMAT revenue, 11 months"
+          },
+          "current": 0.781,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-01 至 2026-11",
+            "en": "Jan to Nov 2026"
+          },
+          "owner": {
+            "zh": "景美科技，由優分析報導",
+            "en": "CMAT, reported by UAnalyze"
+          },
+          "sourceUrl": "https://uanalyze.com.tw/articles/6437365983",
+          "kind": "公司實績",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 1.039,
+          "baseStatus": "來源只列年增率，未列去年同期金額。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對測試與量測設備業者而言，探針卡大廠直接入股零組件商，顯示細微鑽孔與結構件已是測試產能的瓶頸之一。值得追問的是 Technoprobe 擴產後的探針卡會搭配哪些測試機台與電源規格，以及景美是否仍會對其他探針卡廠維持供貨。供貨條款未公開，也還沒取得核准，現階段不宜據此調整預測。",
+        "en": "For test and measurement equipment suppliers, a leading probe card maker buying into a parts supplier points to micro-drilling and structural parts as one of the limits on test capacity. Useful questions are which testers and power specifications Technoprobe's added probe cards will be paired with, and whether CMAT will keep supplying other probe card makers. Supply terms are undisclosed and approvals are pending, so it is too early to change forecasts on this basis."
+      }
+    },
+    {
+      "id": 4,
+      "topic": "us-chip-investment-tax-credit-deadline",
+      "category": "global",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "美國 35% 晶片製造投資抵減的動工期限 12 月 31 日屆滿，延長法案未完成立法",
+        "en": "The December 31 construction deadline for the 35% U.S. chip manufacturing tax credit passes without an extension"
+      },
+      "summary": {
+        "zh": "美國第 48D 條先進製造投資抵減只適用於 2026 年 12 月 31 日以前動工的資產，期限已過，延長五年的參議院法案仍停在委員會。這項抵減為合格投資的 35%，涵蓋晶圓廠與半導體設備製造廠，牽動台積電等赴美設廠的台灣供應鏈。",
+        "en": "The Section 48D credit covers only property on which construction began by December 31, 2026. That date has passed, and a Senate bill to extend it by five years is still in committee. The credit equals 35% of qualified investment in chip fabs and chip equipment plants, and matters to TSMC and other Taiwanese suppliers building in the United States."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "適用規則",
+            "en": "How the rule works"
+          },
+          "text": {
+            "zh": "期限看的是動工，不是完工。Holland & Knight 律師事務所說明，實質施工或已支出至少 5% 成本都可認定為動工，依具約束力合約進行的場外施工也算，但只有規劃、申請許可或整地並不符合；2026 年動工的資產，在 2036 年底前啟用即視為持續施工。參議員康寧與凱利 11 月提出延長法案。蕃新聞報導，白宮 12 月 30 日公布的簽署法案清單沒有延長條款，本屆國會 1 月 3 日任期結束後，法案須重新提出。",
+            "en": "What counts is when construction starts, not when it ends. Law firm Holland & Knight says either significant physical work or spending at least 5% of the cost can establish a start, and off-site work under a binding contract counts, while planning, permitting or site clearing alone does not. Property begun in 2026 and in service by the end of 2036 is treated as continuously built. Senators Cornyn and Kelly introduced the extension in November. Taiwan's Yam News reported that the list of signed bills the White House released on December 30 contains no extension, and the bill must be reintroduced after this Congress ends on January 3."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "這項抵減降低晶圓廠與設備廠的建廠成本，也影響廠務、電源與製程設備的採購時程。台積電德州布拉索斯郡 2 奈米廠規劃資本支出約 226 億美元。蕃新聞依申請文件報導，2027 年預計投入約 7.29 億美元，機器設備到 2029 年才進場；台積電 12 月 17 日公告則說，已啟動場外實體作業，並訂購客製化設備與長交期廠務材料。",
+            "en": "The credit lowers the cost of building fabs and equipment plants, and so affects when facility, power and process equipment is ordered. TSMC plans capital spending of about US$22.6 billion on a 2nm fab in Brazos County, Texas. Citing application documents, Yam News reported spending of about US$729 million in 2027, with machinery arriving only in 2029. TSMC said in its December 17 filing that it had started off-site physical work and ordered custom equipment and long-lead facility materials."
+          }
+        }
+      ],
+      "metric": "35%",
+      "metricLabel": {
+        "zh": "第 48D 條投資抵減率",
+        "en": "Section 48D credit rate"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "康乃爾法律資訊研究所 · 美國法典第 48D 條",
+            "en": "Cornell LII · 26 U.S. Code Section 48D"
+          },
+          "url": "https://www.law.cornell.edu/uscode/text/26/48D",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "蕃新聞 · 抵減到期與台積電德州案",
+            "en": "Yam News · Credit deadline and TSMC's Texas plan"
+          },
+          "url": "https://n.yam.com/Article/20270102300409",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Holland & Knight · 動工認定規則",
+            "en": "Holland & Knight · Construction start rules"
+          },
+          "url": "https://www.hklaw.com/en/insights/publications/2026/10/section-48d-deadline-is-near",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "美國參議員康寧辦公室 · 延長法案",
+            "en": "Office of Senator Cornyn · Extension bill"
+          },
+          "url": "https://www.cornyn.senate.gov/news/cornyn-kelly-introduce-bill-to-incentivize-domestic-semiconductor-manufacturing-outcompete-china/",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "Yahoo 股市轉載 · 台積電德州廠公告",
+            "en": "Yahoo Finance Taiwan · TSMC Texas filing"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E7%A9%8D%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E8%A8%88%E7%95%AB%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%BE%B7%E5%B7%9E%E8%A8%AD%E7%AB%8B%E5%85%88%E9%80%B2%E6%99%B6%E5%9C%93%E5%BB%A0-225900862.html",
+          "type": "First-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：美國德州布拉索斯郡，台積電規劃中的晶圓廠。",
+        "en": "Project site: Brazos County, Texas, United States, TSMC's planned fab."
+      },
+      "market": {
+        "eventDate": "2026-12-31",
+        "countries": {
+          "zh": "美國；台灣",
+          "en": "United States; Taiwan"
+        },
+        "industries": {
+          "zh": "晶圓代工；半導體設備；廠務工程；投資抵減",
+          "en": "Foundry; chipmaking equipment; facility engineering; investment tax credit"
+        },
+        "chain": {
+          "zh": "投資政策至晶圓廠與設備",
+          "en": "Investment policy to fabs and equipment"
+        },
+        "changes": {
+          "investment": {
+            "zh": "台積電德州廠規劃資本支出約 226 億美元，未說明是否適用抵減。",
+            "en": "TSMC plans about US$22.6 billion in Texas and has not said whether the credit applies."
+          },
+          "demand": {
+            "zh": "未公布需求數字。",
+            "en": "No demand figures were given."
+          },
+          "fdi": {
+            "zh": "涉及台灣企業對美投資，未公布新金額。",
+            "en": "It concerns Taiwanese investment in the United States; no new amounts were announced."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "影響台灣晶圓代工、設備與廠務業者赴美投資的成本。",
+            "en": "It affects the cost of U.S. investment by Taiwanese foundry, equipment and facility companies."
+          },
+          "timing": {
+            "zh": "動工期限為 2026 年 12 月 31 日。",
+            "en": "The construction start deadline was December 31, 2026."
+          },
+          "unknowns": {
+            "zh": "台積電沒有說明德州廠是否在期限前達到動工標準，也沒有公布各項資產適用抵減的情形。未延長的說法來自媒體對法案清單的整理，目前沒有看到美國財政部的公告。",
+            "en": "TSMC has not said whether the Texas fab met the construction test in time or which assets qualify. That no extension passed comes from a media review of signed bills; no Treasury notice has been found."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "合格投資抵減率",
+            "en": "Credit on qualified investment"
+          },
+          "current": 0.35,
+          "unit": "%",
+          "period": {
+            "zh": "2026-12-31 以前動工",
+            "en": "Construction begun by Dec 31, 2026"
+          },
+          "owner": {
+            "zh": "美國法典第 26 編",
+            "en": "U.S. Code, Title 26"
+          },
+          "sourceUrl": "https://www.law.cornell.edu/uscode/text/26/48D",
+          "kind": "官方陳述，法律規定",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "台積電德州廠規劃資本支出",
+            "en": "TSMC planned spending in Texas"
+          },
+          "current": 22.6,
+          "unit": "USD billion",
+          "period": {
+            "zh": "專案總額",
+            "en": "Project total"
+          },
+          "owner": {
+            "zh": "台積電",
+            "en": "TSMC"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E7%A9%8D%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E8%A8%88%E7%95%AB%E6%96%BC%E7%BE%8E%E5%9C%8B%E5%BE%B7%E5%B7%9E%E8%A8%AD%E7%AB%8B%E5%85%88%E9%80%B2%E6%99%B6%E5%9C%93%E5%BB%A0-225900862.html",
+          "kind": "公司目標，規劃資本支出",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對在美國生產或供應製程電源設備的業者而言，抵減是否延長會影響客戶何時下單，也可能影響自身設廠成本，因為半導體設備製造廠也在適用範圍。值得追問的是客戶哪些專案已在期限前認定動工，以及新國會是否重新提案。各專案的適用狀態多未公開，還不能據此判斷訂單遞延。",
+        "en": "For suppliers that make process power equipment in the United States or sell to fabs there, an extension would affect when customers order and possibly their own plant costs, since chip equipment plants also qualify. Useful questions are which customer projects established a construction start in time, and whether the new Congress reintroduces the bill. Most projects have not disclosed their status, so delays in orders cannot be inferred."
+      }
+    },
+    {
+      "id": 5,
+      "topic": "nvidia-substrate-supply",
+      "category": "tech",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "韓媒：輝達擬投入約 68 億美元支援三星電機擴建 AI 載板廠，景碩專用產線預計今年下半年投產",
+        "en": "Nvidia reportedly plans about US$6.8 billion for Samsung Electro-Mechanics substrate plants, as Kinsus's dedicated line is due to start in the second half of 2027"
+      },
+      "summary": {
+        "zh": "《韓國經濟日報》12 月 31 日引述消息人士報導，輝達擬投入約 9 兆韓元，約 68 億美元，支援三星電機在世宗與釜山擴建 AI 晶片載板產能，預計 1 月簽約、2029 年啟用。兩家公司都還沒有證實金額；台灣景碩的輝達專用產線則預計 2027 年下半年開始生產。",
+        "en": "The Korea Economic Daily, citing unnamed sources, reported on December 31 that Nvidia plans to put about 9 trillion won, or US$6.8 billion, into expanding Samsung Electro-Mechanics' AI chip substrate capacity in Sejong and Busan, with a contract due in January and operations in 2029. Neither company has confirmed the amount. In Taiwan, Kinsus expects to start production on lines dedicated to Nvidia in the second half of 2027."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "報導稱世宗廠約 7 兆韓元、釜山廠約 2 兆韓元。輝達 11 月 17 日的新聞稿已宣布，與三星電機修訂載板供應協議，並支持景碩在桃園幼獅廠把專供輝達的 ABF 載板產能擴充逾 3.5 倍，2027 年下半年開始生產，新增產能目標在 2028 年第三季到位；這份新聞稿沒有列出三星電機的金額。",
+            "en": "The report puts about 7 trillion won into Sejong and 2 trillion won into Busan. In a November 17 release, Nvidia said it had amended its substrate supply agreement with Samsung Electro-Mechanics and was supporting Kinsus in expanding ABF substrate capacity dedicated to Nvidia by more than 3.5 times at its Youth campus in Taoyuan, with production from the second half of 2027 and the added capacity targeted for the third quarter of 2028. That release gave no amount for Samsung Electro-Mechanics."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "ABF 載板承載大尺寸 AI 晶片並連接電路板，供應商集中在台灣、日本與韓國。輝達 10 月把三星電機、日本揖斐電與台灣欣興列為載板夥伴，稱三年內可用的載板產能將增至 2.5 倍。優分析引述業界消息，三星電機 12 月 18 日開始驗證 Rubin GPU 用載板樣品；景碩目前 ABF 產能利用率約 95%。",
+            "en": "ABF substrates carry large AI chips and connect them to circuit boards, and supply is concentrated in Taiwan, Japan and South Korea. In October Nvidia named Samsung Electro-Mechanics, Japan's Ibiden and Taiwan's Unimicron as substrate partners and said its available capacity would rise to 2.5 times the current level within three years. UAnalyze, citing industry sources, said Samsung Electro-Mechanics began validating substrate samples for Rubin GPUs on December 18, and that Kinsus's ABF lines are running at about 95% of capacity."
+          }
+        }
+      ],
+      "metric": "約 68 億美元",
+      "metricLabel": {
+        "zh": "輝達擬支援三星電機的金額（媒體引述）",
+        "en": "Reported Nvidia funding for Samsung Electro-Mechanics"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 轉述韓國經濟日報",
+            "en": "CNA · Citing the Korea Economic Daily"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202701013003.aspx",
+          "type": "Source-limited"
+        },
+        {
+          "name": {
+            "zh": "輝達 · 供應鏈承諾新聞稿",
+            "en": "Nvidia · Supply chain commitments release"
+          },
+          "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "優分析 · 廠區金額與景碩進度",
+            "en": "UAnalyze · Site amounts and Kinsus progress"
+          },
+          "url": "https://uanalyze.com.tw/articles/1355365991",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "聯合新聞網 · 三星電機擴產時程",
+            "en": "UDN · Samsung Electro-Mechanics schedule"
+          },
+          "url": "https://udn.com/news/story/6811/9973992",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：韓國世宗與釜山（三星電機）；台灣桃園幼獅廠區（景碩）。",
+        "en": "Project sites: Sejong and Busan, South Korea (Samsung Electro-Mechanics); Youth campus, Taoyuan, Taiwan (Kinsus)."
+      },
+      "market": {
+        "eventDate": "2026-12-31",
+        "countries": {
+          "zh": "台灣；韓國；日本；美國",
+          "en": "Taiwan; South Korea; Japan; United States"
+        },
+        "industries": {
+          "zh": "ABF 載板；先進封裝；AI GPU",
+          "en": "ABF substrates; advanced packaging; AI GPUs"
+        },
+        "chain": {
+          "zh": "載板至先進封裝",
+          "en": "Substrates to advanced packaging"
+        },
+        "changes": {
+          "investment": {
+            "zh": "媒體引述約 9 兆韓元，未獲公司證實。",
+            "en": "About 9 trillion won is reported, unconfirmed by the companies."
+          },
+          "demand": {
+            "zh": "輝達目標三年內載板可用產能增至 2.5 倍。",
+            "en": "Nvidia targets 2.5 times its current substrate capacity within three years."
+          },
+          "fdi": {
+            "zh": "未提供外資統計。",
+            "en": "No foreign investment statistics were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "欣興、景碩與三星電機同為輝達的載板供應商。",
+            "en": "Unimicron, Kinsus and Samsung Electro-Mechanics all supply substrates to Nvidia."
+          },
+          "timing": {
+            "zh": "12 月 31 日首度報導，傳 1 月簽約、2029 年啟用。",
+            "en": "First reported December 31, with signing expected in January and operations in 2029."
+          },
+          "unknowns": {
+            "zh": "投入金額、出資形式與簽約時間都來自未具名消息，輝達與三星電機沒有公告。",
+            "en": "The amount, form of funding and signing date come from unnamed sources, and neither Nvidia nor Samsung Electro-Mechanics has made an announcement."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "擬投入三星電機的金額",
+            "en": "Planned funding for Samsung Electro-Mechanics"
+          },
+          "current": 6.8,
+          "unit": "USD billion",
+          "period": {
+            "zh": "新廠目標 2029 年啟用",
+            "en": "New plants due in 2029"
+          },
+          "owner": {
+            "zh": "韓國經濟日報，由中央社轉述",
+            "en": "Korea Economic Daily, via CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202701013003.aspx",
+          "kind": "媒體引述，未獲證實",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "輝達可用載板產能目標",
+            "en": "Nvidia substrate capacity target"
+          },
+          "current": 2.5,
+          "unit": "倍",
+          "period": {
+            "zh": "2026-10 起三年內",
+            "en": "Within three years of Oct 2026"
+          },
+          "owner": {
+            "zh": "輝達，由中央社轉述",
+            "en": "Nvidia, via CNA"
+          },
+          "sourceUrl": "https://www.cna.com.tw/news/afe/202701013003.aspx",
+          "kind": "公司目標",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對先進封裝與載板設備的電源、量測業者而言，客戶出資綁定產能，代表設備採購時程可能更早確定。值得追問的是景碩與三星電機的電鍍、乾蝕刻與檢測設備何時進場，以及規格是否由終端客戶指定。韓國部分仍是未證實的報導，簽約前不宜視為確定需求。",
+        "en": "For suppliers of power and measurement equipment to packaging and substrate lines, customers funding capacity may mean equipment schedules are fixed earlier. Useful questions are when plating, dry etch and inspection tools move in at Kinsus and Samsung Electro-Mechanics, and whether the end customer sets the specifications. The Korean part is still an unconfirmed report and should not be treated as firm demand before a contract is signed."
+      }
+    },
+    {
+      "id": 6,
+      "topic": "taiwan-pcb-capex-2027",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣電路板與載板廠 2027 年投資估 3500 億至 4200 億元，欣興資本預算約 891 億元",
+        "en": "Taiwan's circuit board and substrate makers could invest NT$350 billion to NT$420 billion in 2027, with Unimicron budgeting NT$89.1 billion"
+      },
+      "summary": {
+        "zh": "《經濟日報》1 月 2 日彙整，台資電路板與載板廠 2027 年投資總額估 3500 億至 4200 億元，可望創新高，其中欣興、景碩與南電三家載板廠合計逾 2500 億元。新增載板產能多數要到 2027 年下半年至 2029 年才開出，東南亞與中國的多層板及 HDI 新產能則較早量產。",
+        "en": "Taiwanese circuit board and substrate makers could invest a record NT$350 billion to NT$420 billion in 2027, the Economic Daily News estimated on January 2, including more than NT$250 billion by substrate makers Unimicron, Kinsus and Nan Ya PCB. Most new substrate capacity arrives between the second half of 2027 and 2029, while new multilayer and HDI lines in Southeast Asia and China start earlier."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "欣興董事會 12 月 8 日核准把 2027 年資本預算增加約 297 億元，達到約 891 億元，並再增加約 455 億元的長交期設備訂單額度。報導估計，臻鼎 2027 年資本支出 800 億元起跳，景碩未來三年每年超過 200 億元，都用於擴充 ABF 載板。金像電、臻鼎、華通與健鼎則在泰國、越南與中國擴產。",
+            "en": "Unimicron's board approved on December 8 an increase of about NT$29.7 billion in its 2027 capital budget to about NT$89.1 billion, plus about NT$45.5 billion more in orders for long-lead equipment. The newspaper estimates that Zhen Ding will spend at least NT$80 billion in 2027 and Kinsus more than NT$20 billion a year for three years, all on ABF substrates. Gold Circuit, Zhen Ding, Compeq and Tripod are expanding in Thailand, Vietnam and China."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "載板與高階電路板用在 AI 伺服器、加速器與交換器，擴產帶動曝光、濕製程、檢測與自動化設備需求。台灣電路板協會引述機構數據，2027 年至 2028 年載板供給缺口約兩成。設備廠群翊說訂單能見度已超過一年，二廠最快 2028 年底量產，第一期產能可增加 20% 至 40%。報導也提到，部分訂單受 AI 機櫃出貨遞延影響，海外新廠的開辦費用與折舊也會增加。",
+            "en": "Substrates and high-end boards go into AI servers, accelerators and switches, and the expansion drives demand for exposure, wet process, inspection and automation equipment. The Taiwan Printed Circuit Association, citing outside data, puts the substrate supply gap at about 20% in 2027 and 2028. Equipment maker Group Up says it has more than a year of order visibility and that its second plant could start production as early as the end of 2028, adding 20% to 40% in the first phase. The reports also note that delays in AI rack shipments have affected some orders, and that new overseas plants bring start-up costs and depreciation."
+          }
+        }
+      ],
+      "metric": "3500 億至 4200 億元",
+      "metricLabel": {
+        "zh": "2027 年電路板與載板業投資估計",
+        "en": "Estimated 2027 circuit board and substrate investment"
+      },
+      "confidence": {
+        "zh": "中",
+        "en": "Medium"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 電路板廠 2027 年投資",
+            "en": "Economic Daily News · 2027 circuit board investment"
+          },
+          "url": "https://money.udn.com/money/story/5612/9975476",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "Yahoo 股市轉載 · 欣興董事會公告",
+            "en": "Yahoo Finance Taiwan · Unimicron board filing"
+          },
+          "url": "https://tw.stock.yahoo.com/news/%E6%AC%A3%E8%88%88-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E116%E5%B9%B4%E5%BA%A6%E8%B3%87%E6%9C%AC%E9%A0%90%E7%AE%97%E5%8F%8A%E9%95%B7%E4%BA%A4%E6%9C%9F%E8%A8%AD%E5%82%99%E9%A0%90%E4%B8%8B%E8%A8%82%E5%96%AE%E9%87%91%E9%A1%8D-094400365.html",
+          "type": "First-hand"
+        },
+        {
+          "name": {
+            "zh": "經濟日報 · 電路板設備廠訂單",
+            "en": "Economic Daily News · Board equipment orders"
+          },
+          "url": "https://money.udn.com/money/story/5612/9975487",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2027-01-02",
+        "countries": {
+          "zh": "台灣；泰國；越南；中國",
+          "en": "Taiwan; Thailand; Vietnam; China"
+        },
+        "industries": {
+          "zh": "ABF 載板；電路板；HDI；製程設備",
+          "en": "ABF substrates; circuit boards; HDI; process equipment"
+        },
+        "chain": {
+          "zh": "設備與材料至載板、伺服器",
+          "en": "Equipment and materials to substrates and servers"
+        },
+        "changes": {
+          "investment": {
+            "zh": "2027 年合計估 3500 億至 4200 億元。",
+            "en": "An estimated NT$350 billion to NT$420 billion in 2027."
+          },
+          "demand": {
+            "zh": "載板供給缺口估約兩成，部分訂單受機櫃遞延影響。",
+            "en": "The substrate gap is put at about 20%, while rack delays have affected some orders."
+          },
+          "fdi": {
+            "zh": "台廠在泰國、越南與中國擴產，未分列各國金額。",
+            "en": "Taiwanese makers are expanding in Thailand, Vietnam and China, without a breakdown by country."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "載板與電路板是 AI 伺服器與先進封裝的共同上游。",
+            "en": "Substrates and boards are upstream of both AI servers and advanced packaging."
+          },
+          "timing": {
+            "zh": "1 月 2 日報導，投資期間為 2027 年。",
+            "en": "Reported January 2, covering investment in 2027."
+          },
+          "unknowns": {
+            "zh": "總額是報社加總各公司預算與估計值，口徑不一，也可能包含跨年度專案，與各公司實際現金支出不同。",
+            "en": "The total adds up company budgets and estimates on different bases and may include multi-year projects, so it differs from actual cash spending."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "全體投資估計，上緣",
+            "en": "Industry estimate, upper end"
+          },
+          "current": 420,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "經濟日報估算",
+            "en": "Economic Daily News estimate"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9975476",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "全體投資估計，下緣",
+            "en": "Industry estimate, lower end"
+          },
+          "current": 350,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "經濟日報估算",
+            "en": "Economic Daily News estimate"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5612/9975476",
+          "kind": "規劃估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "欣興資本預算",
+            "en": "Unimicron capital budget"
+          },
+          "current": 89.1,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2027 年",
+            "en": "2027"
+          },
+          "owner": {
+            "zh": "欣興",
+            "en": "Unimicron"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E6%AC%A3%E8%88%88-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E116%E5%B9%B4%E5%BA%A6%E8%B3%87%E6%9C%AC%E9%A0%90%E7%AE%97%E5%8F%8A%E9%95%B7%E4%BA%A4%E6%9C%9F%E8%A8%AD%E5%82%99%E9%A0%90%E4%B8%8B%E8%A8%82%E5%96%AE%E9%87%91%E9%A1%8D-094400365.html",
+          "kind": "公司目標，董事會核准預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "公告列出增加約 297 億元，未列調整前總額。"
+        },
+        {
+          "name": {
+            "zh": "欣興增加的長交期設備訂單",
+            "en": "Unimicron's added long-lead equipment orders"
+          },
+          "current": 45.5,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "2026-12-08 核准",
+            "en": "Approved Dec 8, 2026"
+          },
+          "owner": {
+            "zh": "欣興",
+            "en": "Unimicron"
+          },
+          "sourceUrl": "https://tw.stock.yahoo.com/news/%E6%AC%A3%E8%88%88-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E116%E5%B9%B4%E5%BA%A6%E8%B3%87%E6%9C%AC%E9%A0%90%E7%AE%97%E5%8F%8A%E9%95%B7%E4%BA%A4%E6%9C%9F%E8%A8%AD%E5%82%99%E9%A0%90%E4%B8%8B%E8%A8%82%E5%96%AE%E9%87%91%E9%A1%8D-094400365.html",
+          "kind": "公司目標，董事會核准預算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對電漿處理、電鍍電源與檢測設備業者而言，載板廠把長交期設備訂單提前核准，是比營收預測更直接的採購訊號。值得追問的是這些訂單的交期分布，以及泰國、越南新廠是否採用與台灣廠相同的設備規格。總額為媒體估算，部分訂單也受機櫃遞延影響，實際拉貨時點仍不確定。",
+        "en": "For suppliers of plasma treatment, plating power and inspection equipment, board approval of long-lead equipment orders is a more direct purchasing signal than revenue forecasts. Useful questions are how deliveries are spread over time, and whether new plants in Thailand and Vietnam will use the same equipment specifications as those in Taiwan. The total is a media estimate and rack delays have affected some orders, so the timing of deliveries remains uncertain."
+      }
+    },
+    {
+      "id": 7,
+      "topic": "taiwan-syndicated-loans-2026",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣銀行聯貸 2026 年達 808 億美元創新高、年增 42%，AI 供應鏈擴產是主要動能之一",
+        "en": "Taiwanese banks' syndicated lending hit a record US$80.8 billion in 2026, up 42%, with AI supply chain expansion among the drivers"
+      },
+      "summary": {
+        "zh": "倫敦證券交易所集團統計，台灣的銀行 2026 年完成 251 件聯貸、總額 808 億美元，約 2.67 兆元，金額年增 42%，件數與金額都創新高。第四季為 289 億美元、季增 28.4%，AI 伺服器、封測與公共建設是主要資金需求。",
+        "en": "Banks in Taiwan completed 251 syndicated loans worth US$80.8 billion, or about NT$2.67 trillion, in 2026, according to LSEG data. The value rose 42%, and both value and deal count were records. The fourth quarter brought in US$28.9 billion, up 28.4% from the third, with AI servers, chip packaging and test, and public works among the main borrowers."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "電子業的代表案件包括技嘉 500 億元、緯穎 15.2 億美元，工商時報另列出日月光與矽品各約 500 億元。全年最大單一案是交通部鐵道局的聯貸，第四季簽約。銀行也調高放款利率，並更挑選客戶。同期企業也增加發債：科技新報引述央行與櫃買中心統計，金融債與公司債前 11 月合計發行 9776.55 億元、年增 2.24%。",
+            "en": "Electronics deals included Gigabyte's NT$50 billion and Wiwynn's US$1.52 billion, and the Commercial Times also lists about NT$50 billion each for ASE and SPIL. The largest single loan went to the transport ministry's Railway Bureau and was signed in the fourth quarter. Banks raised lending rates and became more selective. Companies also sold more bonds: TechNews, citing the central bank and the Taipei Exchange, put bank and corporate bond issuance at NT$977.655 billion in the first 11 months, up 2.24%."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "AI 伺服器代工廠要先墊付 GPU 等高單價零組件，營運週轉金需求隨出貨增加；封測廠則為擴建廠房與測試設備籌資。欣銓與南茂 12 月底也分別簽下 250 億元與 240 億元聯貸。台灣央行 2026 年下半年已升息半碼，報導引述金融業者預期，AI 投資的資金需求可能往上游材料、設備與零組件廠擴散，但聯貸成長可能放緩。",
+            "en": "AI server makers pay up front for costly parts such as GPUs, so their working capital needs grow with shipments, while packaging and test companies borrow for buildings and testers. Ardentec and ChipMOS signed loans of NT$25 billion and NT$24 billion in late December. Taiwan's central bank raised rates by 12.5 basis points in the second half of 2026. Lenders quoted in the reports expect AI-related borrowing to spread to upstream materials, equipment and component makers, though growth in syndicated lending may slow."
+          }
+        }
+      ],
+      "metric": "808 億美元",
+      "metricLabel": {
+        "zh": "台灣銀行 2026 年聯貸總額",
+        "en": "Syndicated lending by Taiwanese banks in 2026"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "經濟日報 · 2026 年聯貸統計",
+            "en": "Economic Daily News · 2026 syndicated loan data"
+          },
+          "url": "https://money.udn.com/money/story/5613/9974030",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "工商時報 · 聯貸年增率與排名",
+            "en": "Commercial Times · Loan growth and rankings"
+          },
+          "url": "https://www.ctee.com.tw/news/20261231701908-430301",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "科技新報 · 發債、聯貸與企業放款",
+            "en": "TechNews · Bonds, syndicated loans and business lending"
+          },
+          "url": "https://finance.technews.tw/2027/01/02/corporations-scrambling-for-cash/",
+          "type": "Second-hand"
+        }
+      ],
+      "market": {
+        "eventDate": "2026-12-31",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "AI 伺服器；封測；資金；公共建設",
+          "en": "AI servers; packaging and test; financing; public works"
+        },
+        "chain": {
+          "zh": "資金至伺服器與封測擴產",
+          "en": "Financing for server and packaging expansion"
+        },
+        "changes": {
+          "investment": {
+            "zh": "聯貸用於擴產、償債與營運週轉，未分列投資占比。",
+            "en": "Loans fund expansion, refinancing and working capital, without a breakdown."
+          },
+          "demand": {
+            "zh": "第四季聯貸季增 28.4%。",
+            "en": "Fourth-quarter lending rose 28.4% from the third quarter."
+          },
+          "fdi": {
+            "zh": "未提供外資數字。",
+            "en": "No foreign investment figures were given."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "反映伺服器代工與封測廠擴產的資金需求。",
+            "en": "It reflects funding needs for expansion at server and packaging companies."
+          },
+          "timing": {
+            "zh": "統計期間為 2026 年全年，12 月 31 日至 1 月 2 日報導。",
+            "en": "Data cover full-year 2026 and were reported from December 31 to January 2."
+          },
+          "unknowns": {
+            "zh": "媒體沒有列出 AI 供應鏈占聯貸總額的比例。鐵道局案的金額，經濟日報寫 1050 億元，工商時報寫約 900 億元。",
+            "en": "Reports do not give the AI supply chain's share of the total. They also differ on the Railway Bureau loan: NT$105 billion in the Economic Daily News and about NT$90 billion in the Commercial Times."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "全年聯貸總額",
+            "en": "Full-year syndicated lending"
+          },
+          "current": 80.8,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "LSEG，由經濟日報與工商時報報導",
+            "en": "LSEG, reported by Economic Daily News and Commercial Times"
+          },
+          "sourceUrl": "https://www.ctee.com.tw/news/20261231701908-430301",
+          "kind": "媒體引述，LSEG 統計",
+          "comparison": "YoY",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.42,
+          "baseStatus": "來源只列年增率，未列 2025 年金額。"
+        },
+        {
+          "name": {
+            "zh": "第四季聯貸金額",
+            "en": "Fourth-quarter syndicated lending"
+          },
+          "current": 28.9,
+          "unit": "USD billion",
+          "period": {
+            "zh": "2026 年第四季",
+            "en": "4Q26"
+          },
+          "owner": {
+            "zh": "LSEG，由經濟日報報導",
+            "en": "LSEG, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5613/9974030",
+          "kind": "媒體引述，LSEG 統計",
+          "comparison": "QoQ",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": 0.284,
+          "baseStatus": "來源只列季增率，未列第三季金額。"
+        },
+        {
+          "name": {
+            "zh": "全年聯貸件數",
+            "en": "Syndicated loan cases"
+          },
+          "current": 251,
+          "unit": "件",
+          "period": {
+            "zh": "2026 年",
+            "en": "2026"
+          },
+          "owner": {
+            "zh": "LSEG，由經濟日報報導",
+            "en": "LSEG, reported by Economic Daily News"
+          },
+          "sourceUrl": "https://money.udn.com/money/story/5613/9974030",
+          "kind": "媒體引述，LSEG 統計",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對供應測試與電源設備的業者而言，封測廠與伺服器廠取得大額聯貸，代表已有資金支應設備採購，但也增加利率負擔。值得追問的是貸款中有多少用於設備、多少用於庫存週轉。媒體沒有公布用途占比，不能把聯貸成長直接視為設備需求成長。",
+        "en": "For suppliers of test and power equipment, large loans to packaging and server companies mean funds are in place for equipment, but also a heavier interest burden. A useful question is how much goes to equipment and how much to inventory. The reports give no breakdown, so loan growth should not be read as growth in equipment demand."
+      }
+    },
+    {
+      "id": 8,
+      "topic": "taiwan-reservoir-solar-relocation",
+      "category": "taiwan",
+      "pick": false,
+      "depth": "standard",
+      "title": {
+        "zh": "台灣經濟部不再推動水庫型光電，研議遷移 6 座水庫的既有設施",
+        "en": "Taiwan's economy ministry ends new reservoir solar and studies moving panels from six reservoirs"
+      },
+      "summary": {
+        "zh": "總統賴清德 1 月 1 日表示，已指示行政院研議把水庫光電板移到滯洪池或其他適合地點，經濟部隨後說明不再推動水庫型光電，正評估 6 座水庫既有設施的去處。自由時報報導，烏山頭與阿公店兩案共 23.7MW，若提前解約，業者損失估約 6.6 億元。",
+        "en": "President Lai Ching-te said on January 1 that he had asked the Cabinet to study moving solar panels from reservoirs to flood detention basins or other suitable sites. The economy ministry said it will no longer promote reservoir solar and is reviewing where panels on six reservoirs could go. The Liberty Times put the two largest cases it examined, Wushantou and Agongdian, at 23.7 MW combined, with estimated losses of about NT$660 million for operators if contracts end early."
+      },
+      "sections": [
+        {
+          "label": {
+            "zh": "公布數據",
+            "en": "Published data"
+          },
+          "text": {
+            "zh": "6 座設有水面型光電的水庫是阿公店、內埔子、鹽水埤、金湖、鳳山與烏山頭，2017 年至 2022 年陸續併網。經濟部初步盤點 9 座滯洪池、共約 116.24 公頃，光電覆蓋率上限為滿水位面積的 50%，實際可裝設的容量還要確認。賴清德說，近四成民眾對水庫光電不安，但沒有證據顯示光電板會污染水源；經濟部說，公共給水水庫每季檢測的結果都合格。",
+            "en": "The six reservoirs with floating solar are Agongdian, Neipuzi, Yanshuipi, Jinhu, Fengshan and Wushantou, connected to the grid between 2017 and 2022. The ministry has made a first list of nine detention basins covering about 116.24 hectares, where panels may cover at most 50% of the full water surface, and how much capacity they could hold is still to be confirmed. Lai said nearly 40% of the public feels uneasy about reservoir solar but that there is no evidence the panels pollute water, and the ministry said quarterly tests at public supply reservoirs have all met standards."
+          }
+        },
+        {
+          "label": {
+            "zh": "產業背景與供應鏈",
+            "en": "Industry and supply-chain background"
+          },
+          "text": {
+            "zh": "再生能源供應關係到半導體與電子廠的綠電採購。經濟部 2026 年調查預估，企業綠電需求 2030 年為 497 億度、2035 年為 833 億度，以半導體與電子資訊業最迫切。這次討論的兩案規模不大，但遷移涉及饋線容量、環評與售電契約，鳳山水庫則由台電自建，處理相對單純。",
+            "en": "Renewable supply matters for green power purchases by chip and electronics makers. The ministry's 2026 survey projects corporate demand for green power at 49.7 TWh in 2030 and 83.3 TWh in 2035, with chip and electronics companies the most pressed. The two cases are small, but moving them involves feeder capacity, environmental review and power sales contracts. The Fengshan installation was built by Taipower itself and is simpler to handle."
+          }
+        }
+      ],
+      "metric": "6 處",
+      "metricLabel": {
+        "zh": "設有水面型光電的水庫",
+        "en": "Reservoirs with floating solar"
+      },
+      "confidence": {
+        "zh": "高",
+        "en": "High"
+      },
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社 · 總統談水庫光電",
+            "en": "CNA · Lai on reservoir solar"
+          },
+          "url": "https://www.cna.com.tw/news/aipl/202701010045.aspx",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "自由時報 · 水庫光電遷移盤點",
+            "en": "Liberty Times · Review of relocation options"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5690125",
+          "type": "Second-hand"
+        },
+        {
+          "name": {
+            "zh": "中央社／經濟日報 · 經濟部說明與綠電需求",
+            "en": "CNA via Economic Daily News · Ministry statement and green power demand"
+          },
+          "url": "https://money.udn.com/money/story/5612/9975287",
+          "type": "Second-hand"
+        }
+      ],
+      "location": {
+        "zh": "專案地點：台灣 6 座水庫，包括台南烏山頭水庫與高雄阿公店水庫。",
+        "en": "Project sites: six reservoirs in Taiwan, including Wushantou in Tainan and Agongdian in Kaohsiung."
+      },
+      "market": {
+        "eventDate": "2027-01-01",
+        "countries": {
+          "zh": "台灣",
+          "en": "Taiwan"
+        },
+        "industries": {
+          "zh": "再生能源；電力；半導體綠電",
+          "en": "Renewable energy; electricity; green power for chip makers"
+        },
+        "chain": {
+          "zh": "電力供應至晶圓廠與電子工廠",
+          "en": "Power supply to fabs and electronics plants"
+        },
+        "changes": {
+          "investment": {
+            "zh": "未公布遷移預算；兩案提前解約損失估約 6.6 億元。",
+            "en": "No relocation budget was announced; early termination losses in two cases are put at about NT$660 million."
+          },
+          "demand": {
+            "zh": "企業綠電需求 2030 年預估為 497 億度，為先前已公布的調查。",
+            "en": "Corporate green power demand is projected at 49.7 TWh in 2030, from a survey published earlier."
+          },
+          "fdi": {
+            "zh": "阿公店案業者為日本丸紅旗下公司，未公布投資變動。",
+            "en": "The Agongdian operator belongs to Japan's Marubeni; no investment change was announced."
+          }
+        },
+        "facts": {
+          "relevance": {
+            "zh": "再生能源場址的政策調整，關係到企業取得綠電的來源。",
+            "en": "A change in where solar can be built affects sources of green power for companies."
+          },
+          "timing": {
+            "zh": "1 月 1 日宣布研議，沒有公布完成時間。",
+            "en": "The study was announced January 1 without a completion date."
+          },
+          "unknowns": {
+            "zh": "遷移地點、時程、經費與補償方式都還沒決定，6 座水庫的合計裝置容量也沒有公布。",
+            "en": "Sites, timing, budget and compensation are undecided, and total capacity across the six reservoirs was not given."
+          }
+        }
+      },
+      "metrics": [
+        {
+          "name": {
+            "zh": "設有水面型光電的水庫",
+            "en": "Reservoirs with floating solar"
+          },
+          "current": 6,
+          "unit": "處",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "經濟部，由自由時報報導",
+            "en": "MOEA, reported by the Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5690125",
+          "kind": "官方陳述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "烏山頭水庫光電容量",
+            "en": "Solar capacity at Wushantou"
+          },
+          "current": 13.7,
+          "unit": "MW",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "自由時報",
+            "en": "Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5690125",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "阿公店水庫光電容量",
+            "en": "Solar capacity at Agongdian"
+          },
+          "current": 10,
+          "unit": "MW",
+          "period": {
+            "zh": "2027-01",
+            "en": "Jan 2027"
+          },
+          "owner": {
+            "zh": "自由時報",
+            "en": "Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5690125",
+          "kind": "媒體引述",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        },
+        {
+          "name": {
+            "zh": "兩案提前解約損失估計",
+            "en": "Estimated losses if both contracts end early"
+          },
+          "current": 0.66,
+          "unit": "NTD billion",
+          "period": {
+            "zh": "剩餘租約期間",
+            "en": "Remaining lease terms"
+          },
+          "owner": {
+            "zh": "自由時報",
+            "en": "Liberty Times"
+          },
+          "sourceUrl": "https://ec.ltn.com.tw/article/breakingnews/5690125",
+          "kind": "媒體引述，估算",
+          "comparison": "無",
+          "base": null,
+          "basePeriod": null,
+          "reportedRate": null,
+          "baseStatus": "未公布可比基期。"
+        }
+      ],
+      "ceoView": {
+        "zh": "對電力轉換設備業者而言，水庫案場遷移的規模有限，較值得注意的是場址限制會讓太陽光電更偏向屋頂、滯洪池與地面複合使用。值得追問的是遷移案是否沿用既有逆變器，以及新場址的饋線容量。時程與經費都未定，不構成可預期的需求。",
+        "en": "For suppliers of power conversion equipment, the reservoir projects are small; of more interest is that site limits push solar further toward rooftops, detention basins and dual-use land. Useful questions are whether relocated projects will reuse existing inverters and how much feeder capacity new sites have. With no schedule or budget, this is not demand that can be planned for."
+      }
+    }
+  ],
+  "deep": [
+    {
+      "id": 1,
+      "question": {
+        "zh": "美國晶片管制法生效後，哪些事立即改變，哪些還要等？",
+        "en": "What changes at once under the U.S. chip law, and what comes later?"
+      },
+      "text": {
+        "zh": "先進晶片輸往受關注國家的許可要求、較高的罰款與 10 年追溯期，從成法起適用。遠端算力、設備與維修的管制要等商務部訂規則，期限分別是 60 天與 150 天；晶片流向查核機制則是一年內。因此現階段資料中心租用算力與設備維修的具體門檻都還沒有答案。",
+        "en": "License requirements for advanced chips going to countries of concern, higher penalties and the 10-year limitation period apply from enactment. Controls on remote computing and on equipment and servicing wait for Commerce Department rules, due in 60 and 150 days, and chip verification comes within a year. For now there is no specific threshold for rented computing power or for equipment servicing."
+      }
+    },
+    {
+      "id": 2,
+      "question": {
+        "zh": "馬來西亞的附加費升到 12 月的 3.5 倍以上，資料中心電費也會漲這麼多嗎？",
+        "en": "Malaysia's top surcharge is more than 3.5 times December's rate. Will data center bills rise as much?"
+      },
+      "text": {
+        "zh": "不會。燃料附加費是基本電價之外的項目，每度增加 9.65 仙，整體電費的漲幅取決於各業者原本的電價、用量與需量費用。費率也會每月調整，2 月可能升也可能降。",
+        "en": "No. The fuel surcharge comes on top of the base tariff and adds 9.65 sen per kWh, so the change in the total bill depends on each operator's tariff, consumption and capacity charges. Rates are also reset every month and could go up or down in February."
+      }
+    },
+    {
+      "id": 4,
+      "question": {
+        "zh": "過了 12 月 31 日，還在蓋的美國晶圓廠就拿不到抵減了嗎？",
+        "en": "Do U.S. fabs still under construction lose the credit after December 31?"
+      },
+      "text": {
+        "zh": "不一定。法律看的是動工時間，2026 年底前已認定動工的資產，在 2036 年底前啟用仍可適用。認定方式是實質施工或已支出至少 5% 成本，而且要逐項資產判斷，所以同一座園區內可能有些設施適用、有些不適用。",
+        "en": "Not necessarily. The law looks at when construction began, and property that met the test by the end of 2026 still qualifies if it is in service by the end of 2036. The test is significant physical work or spending at least 5% of the cost, applied item by item, so some facilities on one campus may qualify while others do not."
+      }
+    }
+  ],
+  "context": [
+    {
+      "title": {
+        "zh": "泰國投資獎勵新制 1 月適用",
+        "en": "Thailand's new investment incentives apply from January"
+      },
+      "text": {
+        "zh": "泰國投資促進委員會 11 月公布的新制，適用於 2027 年 1 月起送件的申請：大型製造業專案的最低投資額由 100 萬泰銖提高到 2000 萬泰銖，泰國中小企業則降為 50 萬泰銖；核發證書後一年內投資至少 20 億泰銖、且達核准金額四成的專案，可再獲三年企業所得稅減半。電子零組件業者若達到 15% 的在地採購比例，可延長免稅年限。",
+        "en": "Rules announced by Thailand's Board of Investment in November apply to applications filed from January 2027. The minimum investment for large manufacturing projects rises from THB 1 million to THB 20 million, while for Thai small businesses it falls to THB 500,000. Projects that invest at least THB 2 billion and 40% of the approved value within a year of certification get a 50% corporate tax cut for three years. Electronic parts makers can extend tax holidays by reaching 15% local content."
+      }
+    },
+    {
+      "title": {
+        "zh": "下週的數據與活動",
+        "en": "Data and events in the week ahead"
+      },
+      "text": {
+        "zh": "新加坡貿易主管部門 1 月 4 日公布 2026 年第四季經濟成長預估，總理黃循財 12 月 31 日說，近三年每年成長都達到或超過 5%，官方 11 月預估 2026 年成長約 6%。CES 1 月 6 日至 9 日在拉斯維加斯舉行，台積電 1 月 14 日舉行法說會。",
+        "en": "Singapore releases its advance estimate of fourth-quarter 2026 growth on January 4. Prime Minister Lawrence Wong said on December 31 that the economy had grown 5% or more in each of the past three years, and the government's November forecast for 2026 was about 6%. CES runs in Las Vegas from January 6 to 9, and TSMC holds its earnings call on January 14."
+      }
+    }
+  ],
+  "memo": {
+    "title": {
+      "zh": "參考",
+      "en": "Reference"
+    },
+    "items": []
+  },
+  "lower": [],
+  "verificationNote": {
+    "zh": "美國晶片管制法的生效依路透與中央社報導，公法編號與施行公告還沒有公布。輝達支援三星電機的金額來自未具名消息，兩家公司沒有證實。電路板業的投資總額是媒體加總估算。美國投資抵減未延長，以及台積電德州廠的適用情形，都沒有官方說明。",
+    "en": "That the U.S. chip law took effect is based on Reuters and CNA; no public law number or implementing notice has been published. The amount Nvidia may put into Samsung Electro-Mechanics comes from unnamed sources and is unconfirmed. The circuit board investment total is a media estimate. There is no official statement on the lapse of the U.S. tax credit or on whether TSMC's Texas fab qualifies."
+  }
+}
